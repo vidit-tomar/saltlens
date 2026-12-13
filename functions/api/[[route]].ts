@@ -1,15 +1,13 @@
 import { Hono } from 'hono';
 import { handle } from 'hono/cloudflare-pages';
+import type { ApiBindings } from '../lib/env.ts';
+import { extractRoutes } from '../routes/extract.ts';
+import { lookupRoutes } from '../routes/lookup.ts';
+import { searchRoutes } from '../routes/search.ts';
 
-type Bindings = {
-  DB: D1Database;
-  TURNSTILE_SITE_KEY: string;
-  DATA_AS_ON_DATE: string;
-  GEMINI_API_KEY?: string;
-  TURNSTILE_SECRET_KEY?: string;
-};
+export type { ApiBindings as Bindings };
 
-const app = new Hono<{ Bindings: Bindings }>().basePath('/api');
+export const app = new Hono<{ Bindings: ApiBindings }>().basePath('/api');
 
 app.get('/health', (c) => {
   return c.json({
@@ -18,5 +16,9 @@ app.get('/health', (c) => {
     dataAsOn: c.env.DATA_AS_ON_DATE,
   });
 });
+
+app.route('/search', searchRoutes);
+app.route('/extract', extractRoutes);
+app.route('/lookup', lookupRoutes);
 
 export const onRequest = handle(app);
