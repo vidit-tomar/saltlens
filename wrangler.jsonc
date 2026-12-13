@@ -1,0 +1,17 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "saltlens",
+  "compatibility_date": "2026-12-13",
+  "pages_build_output_dir": "./dist",
+  "vars": {
+    "TURNSTILE_SITE_KEY": "1x00000000000000000000AA",
+    "DATA_AS_ON_DATE": "2026-12-13"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "saltlens-db",
+      "database_id": "00000000-0000-0000-0000-000000000000"
+    }
+  ]
+}
