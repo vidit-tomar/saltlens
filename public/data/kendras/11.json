@@ -1,0 +1,42 @@
+[
+  {
+    "kendra_code": "PMBJK00455",
+    "name": "Pradhan Mantri Bhartiya Jan Aushadhi Kendra (Shastri Bhawan)",
+    "address": "Garage No. 29, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi",
+    "pin": "110001",
+    "lat": 28.6167,
+    "lng": 77.2156,
+    "phone": "18001808080",
+    "state": "Delhi"
+  },
+  {
+    "kendra_code": "PMBJK00457",
+    "name": "Pradhan Mantri Bhartiya Jan Aushadhi Kendra (RML Hospital)",
+    "address": "Shop No-1, Subway Near Gate No-4 of RML Hospital, Baba Kharak Singh Marg, New Delhi",
+    "pin": "110001",
+    "lat": 28.6256,
+    "lng": 77.202,
+    "phone": "18001808080",
+    "state": "Delhi"
+  },
+  {
+    "kendra_code": "PMBJK05537",
+    "name": "Pradhan Mantri Bhartiya Jan Aushadhi Kendra (LHMC)",
+    "address": "Lady Hardinge Medical College & Dr. S.K. Hospital, Connaught Place, New Delhi",
+    "pin": "110001",
+    "lat": 28.6345,
+    "lng": 77.2116,
+    "phone": "18001808080",
+    "state": "Delhi"
+  },
+  {
+    "kendra_code": "PMBJK17436",
+    "name": "Pradhan Mantri Bhartiya Jan Aushadhi Kendra (LHMC Patient Area)",
+    "address": "Opposite Patient Waiting Area, Near Water ATM, Lady Hardinge Medical College, New Delhi",
+    "pin": "110001",
+    "lat": 28.6339,
+    "lng": 77.2108,
+    "phone": "18001808080",
+    "state": "Delhi"
+  }
+]

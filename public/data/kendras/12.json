@@ -1,0 +1,42 @@
+[
+  {
+    "kendra_code": "PMBJK00737",
+    "name": "Pradhan Mantri Bhartiya Jan Aushadhi Kendra (Sec 4-7 Chowk)",
+    "address": "Sector 4-7 Chowk, Gurugram, Haryana",
+    "pin": "122001",
+    "lat": 28.4694,
+    "lng": 77.0125,
+    "phone": "18001808080",
+    "state": "Haryana"
+  },
+  {
+    "kendra_code": "PMBJK09702",
+    "name": "Pradhan Mantri Bhartiya Jan Aushadhi Kendra (Vishvakarma Colony)",
+    "address": "Shop No. 2, Plot No. 147, Near Govt College, Vishvakarma Colony, Gurugram, Haryana",
+    "pin": "122001",
+    "lat": 28.4631,
+    "lng": 77.0247,
+    "phone": "18001808080",
+    "state": "Haryana"
+  },
+  {
+    "kendra_code": "PMBJK09917",
+    "name": "Pradhan Mantri Bhartiya Jan Aushadhi Kendra (HUDA Market Sec-5)",
+    "address": "Booth No. 6, HUDA Market, Urban Estate, Sector-5, Gurugram, Haryana",
+    "pin": "122001",
+    "lat": 28.4774,
+    "lng": 77.0189,
+    "phone": "18001808080",
+    "state": "Haryana"
+  },
+  {
+    "kendra_code": "PMBJK10298",
+    "name": "Pradhan Mantri Bhartiya Jan Aushadhi Kendra (Laxman Vihar)",
+    "address": "Shop No. 1659/31, Near Phool Vatika, Laxman Vihar Phase-II, Gurugram, Haryana",
+    "pin": "122001",
+    "lat": 28.4796,
+    "lng": 77.0012,
+    "phone": "18001808080",
+    "state": "Haryana"
+  }
+]

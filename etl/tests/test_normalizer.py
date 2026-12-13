@@ -58,6 +58,7 @@ SYNONYM_CASES = [
     ("Acetaminophen 650 mg Tablet", "paracetamol:650mg|IR|tablet"),
     ("L-Thyroxine 50 mcg Tablet", "levothyroxine:50mcg|IR|tablet"),
     ("L Thyroxine 50 mcg Tablet", "levothyroxine:50mcg|IR|tablet"),
+    ("Levo-Thyroxine Tablets IP 50 mcg", "levothyroxine:50mcg|IR|tablet"),
     ("Thyroxine Sodium 50 mcg Tablet", "levothyroxine:50mcg|IR|tablet"),
     ("Levothyroxine Sodium 50 mcg Tablet", "levothyroxine:50mcg|IR|tablet"),
     ("Amoxycillin 500 mg Capsule", "amoxicillin:500mg|IR|capsule"),
