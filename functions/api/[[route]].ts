@@ -17,6 +17,15 @@ app.get('/health', (c) => {
   });
 });
 
+app.get('/config', (c) => {
+  return c.json({
+    ok: true,
+    dataAsOn: c.env.DATA_AS_ON_DATE,
+    turnstileSiteKey: c.env.TURNSTILE_SITE_KEY ?? '',
+    localMode: c.env.ENVIRONMENT === 'local',
+  });
+});
+
 app.route('/search', searchRoutes);
 app.route('/extract', extractRoutes);
 app.route('/lookup', lookupRoutes);

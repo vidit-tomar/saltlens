@@ -1,1 +1,22 @@
 @import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@media print {
+  body * {
+    visibility: hidden !important;
+  }
+
+  #counter-slip-printable,
+  #counter-slip-printable * {
+    visibility: visible !important;
+  }
+
+  #counter-slip-printable {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    box-shadow: none !important;
+    border: none !important;
+  }
+}
