@@ -1,0 +1,32 @@
+[
+  {
+    "kendra_code": "PMBJK70102",
+    "name": "Jan Aushadhi Kendra (BBD Bagh / Esplanade, Kolkata)",
+    "address": "RN Mukherjee Road, BBD Bagh, Kolkata, West Bengal",
+    "pin": "700001",
+    "lat": 22.5707,
+    "lng": 88.3489,
+    "phone": "18001808080",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK70103",
+    "name": "Jan Aushadhi Kendra (SSKM Hospital, Kolkata)",
+    "address": "244 AJC Bose Road, Bhowanipore, Kolkata, West Bengal",
+    "pin": "700020",
+    "lat": 22.5393,
+    "lng": 88.3436,
+    "phone": "18001808080",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK70101",
+    "name": "Jan Aushadhi Kendra (Medical College Kolkata)",
+    "address": "88 College Street, Bowbazar, Kolkata, West Bengal",
+    "pin": "700073",
+    "lat": 22.5746,
+    "lng": 88.3627,
+    "phone": "18001808080",
+    "state": "West Bengal"
+  }
+]

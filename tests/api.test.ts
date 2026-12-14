@@ -505,4 +505,140 @@ describe('POST /api/extract', () => {
     );
     expect(otherIp.status).toBe(200);
   });
+
+  it('falls back across free-tier models when primary model returns 429 quota error', async () => {
+    generateContentMock
+      .mockRejectedValueOnce(Object.assign(new Error('429 RESOURCE_EXHAUSTED'), { status: 429 }))
+      .mockResolvedValueOnce({
+        text: JSON.stringify({
+          items: [
+            {
+              brandName: 'Telma 40',
+              saltText: 'Telmisartan',
+              strength: '40 mg',
+              releaseType: 'IR',
+              dosageForm: 'tablet',
+              frequency: 'OD',
+              durationDays: 30,
+              legible: true,
+              conf: 0.91,
+            },
+          ],
+        }),
+      });
+
+    const res = await app.request(
+      '/api/extract',
+      {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'CF-Connecting-IP': '198.51.100.11',
+        },
+        body: JSON.stringify({ imageBase64: 'ZmFrZQ==' }),
+      },
+      makeEnv({ ENVIRONMENT: 'local' }),
+    );
+
+    expect(res.status).toBe(200);
+    expect(generateContentMock).toHaveBeenCalledTimes(2);
+    expect(generateContentMock.mock.calls[0][0].model).toBe('gemini-3.5-flash-lite');
+    expect(generateContentMock.mock.calls[1][0].model).toBe('gemini-2.5-flash-lite');
+  });
+
+  it('returns 429 FREE_QUOTA_EXCEEDED with Retry-After when all free-tier models hit 429', async () => {
+    generateContentMock.mockRejectedValue(
+      Object.assign(new Error('429 RESOURCE_EXHAUSTED'), { status: 429 }),
+    );
+
+    const res = await app.request(
+      '/api/extract',
+      {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'CF-Connecting-IP': '198.51.100.12',
+        },
+        body: JSON.stringify({ imageBase64: 'ZmFrZQ==' }),
+      },
+      makeEnv({ ENVIRONMENT: 'local' }),
+    );
+
+    expect(res.status).toBe(429);
+    expect(Number(res.headers.get('retry-after'))).toBeGreaterThan(0);
+    const body = (await res.json()) as { ok: boolean; code?: string };
+    expect(body.ok).toBe(false);
+    expect(body.code).toBe('FREE_QUOTA_EXCEEDED');
+  });
+
+  it('respects GEMINI_MODEL env override and returns 503 KEY_NOT_CONFIGURED for placeholder key', async () => {
+    generateContentMock.mockResolvedValue({ text: JSON.stringify({ items: [] }) });
+
+    const resOverride = await app.request(
+      '/api/extract',
+      {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'CF-Connecting-IP': '198.51.100.13',
+        },
+        body: JSON.stringify({ imageBase64: 'ZmFrZQ==' }),
+      },
+      makeEnv({ ENVIRONMENT: 'local', GEMINI_MODEL: 'gemini-2.5-flash' }),
+    );
+    expect(resOverride.status).toBe(200);
+    expect(generateContentMock.mock.calls[0][0].model).toBe('gemini-2.5-flash');
+
+    const resMissing = await app.request(
+      '/api/extract',
+      {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'CF-Connecting-IP': '198.51.100.14',
+        },
+        body: JSON.stringify({ imageBase64: 'ZmFrZQ==' }),
+      },
+      makeEnv({ ENVIRONMENT: 'local', GEMINI_API_KEY: 'your-gemini-free-tier-api-key' }),
+    );
+    expect(resMissing.status).toBe(503);
+    const bodyMissing = (await resMissing.json()) as { code?: string };
+    expect(bodyMissing.code).toBe('KEY_NOT_CONFIGURED');
+  });
+
+  it('enforces global Free Tier RPM limit across distinct IPs', async () => {
+    generateContentMock.mockResolvedValue({ text: JSON.stringify({ items: [] }) });
+
+    for (let i = 0; i < 12; i++) {
+      const res = await app.request(
+        '/api/extract',
+        {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'CF-Connecting-IP': `198.51.100.${100 + i}`,
+          },
+          body: JSON.stringify({ imageBase64: 'ZmFrZQ==' }),
+        },
+        makeEnv({ ENVIRONMENT: 'local' }),
+      );
+      expect(res.status).toBe(200);
+    }
+
+    const blockedGlobal = await app.request(
+      '/api/extract',
+      {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'CF-Connecting-IP': '198.51.100.250',
+        },
+        body: JSON.stringify({ imageBase64: 'ZmFrZQ==' }),
+      },
+      makeEnv({ ENVIRONMENT: 'local' }),
+    );
+    expect(blockedGlobal.status).toBe(429);
+    const body = (await blockedGlobal.json()) as { code?: string };
+    expect(body.code).toBe('FREE_QUOTA_EXCEEDED');
+  });
 });

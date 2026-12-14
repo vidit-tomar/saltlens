@@ -2,8 +2,16 @@ import { Hono } from 'hono';
 import { z } from 'zod';
 import { findBrandCandidates } from '../lib/db_queries.ts';
 import type { ApiBindings } from '../lib/env.ts';
-import { extractPrescriptionWithGemini, stripDataUrlPrefix } from '../lib/gemini.ts';
-import { checkAndIncrementRateLimit, extractClientIp } from '../lib/ratelimit.ts';
+import {
+  extractPrescriptionWithGemini,
+  GeminiExtractionError,
+  stripDataUrlPrefix,
+} from '../lib/gemini.ts';
+import {
+  checkAndIncrementRateLimit,
+  checkGlobalFreeTierRpm,
+  extractClientIp,
+} from '../lib/ratelimit.ts';
 import { verifyTurnstileToken } from '../lib/turnstile.ts';
 import type { ExtractedMedicineItem } from '../../shared/types.ts';
 
@@ -60,14 +68,42 @@ extractRoutes.post('/', async (c) => {
   if (!rateLimit.allowed) {
     c.header('Retry-After', String(rateLimit.retryAfterSec));
     return c.json(
-      { ok: false, error: 'Rate limit exceeded (8 scans/hour). Please try again later.' },
+      {
+        ok: false,
+        code: 'RATE_LIMIT',
+        error: 'Rate limit exceeded (8 scans/hour). Please try again later.',
+      },
+      429,
+    );
+  }
+
+  const globalRpm = checkGlobalFreeTierRpm();
+  if (!globalRpm.allowed) {
+    c.header('Retry-After', String(globalRpm.retryAfterSec));
+    return c.json(
+      {
+        ok: false,
+        code: 'FREE_QUOTA_EXCEEDED',
+        error: 'Free AI scan traffic is momentarily busy. Search medicines manually or retry in a few seconds.',
+      },
       429,
     );
   }
 
   const apiKey = c.env.GEMINI_API_KEY?.trim();
-  if (!apiKey) {
-    return c.json({ ok: false, error: 'Gemini extraction key is not configured.' }, 503);
+  if (
+    !apiKey ||
+    apiKey === 'your-gemini-api-key' ||
+    apiKey === 'your-gemini-free-tier-api-key'
+  ) {
+    return c.json(
+      {
+        ok: false,
+        code: 'KEY_NOT_CONFIGURED',
+        error: 'Gemini free-tier API key is not configured yet. Search medicines by name manually.',
+      },
+      503,
+    );
   }
 
   const { base64, detectedMimeType } = stripDataUrlPrefix(parsedBody.data.imageBase64);
@@ -82,9 +118,23 @@ extractRoutes.post('/', async (c) => {
       apiKey,
       imageBase64: base64,
       mimeType,
+      model: c.env.GEMINI_MODEL,
     });
-  } catch {
-    return c.json({ ok: false, error: 'Failed to extract medicines from prescription image.' }, 502);
+  } catch (err: unknown) {
+    if (err instanceof GeminiExtractionError) {
+      if (err.status === 429) {
+        c.header('Retry-After', '60');
+      }
+      return c.json({ ok: false, code: err.code, error: err.message }, err.status);
+    }
+    return c.json(
+      {
+        ok: false,
+        code: 'EXTRACTION_FAILED',
+        error: 'Failed to extract medicines from prescription image.',
+      },
+      502,
+    );
   }
 
   const itemsWithCandidates: ExtractedMedicineItem[] = await Promise.all(

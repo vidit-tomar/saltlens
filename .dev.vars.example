@@ -1,3 +1,7 @@
 ENVIRONMENT=local
-GEMINI_API_KEY=your-gemini-api-key
+# Create a zero-cost Google AI Studio Free Tier key (no credit card / billing required):
+# https://aistudio.google.com/apikey
+GEMINI_API_KEY=your-gemini-free-tier-api-key
+# Optional free-tier model override (falls back across flash-lite / flash on 429)
+GEMINI_MODEL=gemini-3.5-flash-lite
 TURNSTILE_SECRET_KEY=1x0000000000000000000000000000000AA

@@ -1,0 +1,32 @@
+[
+  {
+    "kendra_code": "PMBJK30102",
+    "name": "Jan Aushadhi Kendra (MI Road, Jaipur)",
+    "address": "Near Panch Batti, Mirza Ismail Road, Jaipur, Rajasthan",
+    "pin": "302001",
+    "lat": 26.9154,
+    "lng": 75.8056,
+    "phone": "18001808080",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK30101",
+    "name": "Jan Aushadhi Kendra (SMS Hospital Campus, Jaipur)",
+    "address": "Sawai Man Singh Hospital Complex, JLN Marg, Jaipur, Rajasthan",
+    "pin": "302004",
+    "lat": 26.9061,
+    "lng": 75.8152,
+    "phone": "18001808080",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK30103",
+    "name": "Jan Aushadhi Kendra (Malviya Nagar, Jaipur)",
+    "address": "Sector 4 Market, Malviya Nagar, Jaipur, Rajasthan",
+    "pin": "302017",
+    "lat": 26.8549,
+    "lng": 75.8243,
+    "phone": "18001808080",
+    "state": "Rajasthan"
+  }
+]

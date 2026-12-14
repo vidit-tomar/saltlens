@@ -9,7 +9,8 @@
     "preview": "vite preview",
     "dev:pages": "npm run build && wrangler pages dev dist",
     "typecheck": "tsc -p tsconfig.app.json --noEmit && tsc -p tsconfig.functions.json --noEmit && tsc -p tsconfig.node.json --noEmit",
-    "test": "vitest run"
+    "test": "vitest run",
+    "benchmark": "node --no-warnings eval/run_benchmark.ts"
   },
   "dependencies": {
     "@google/genai": "^3.9.0",

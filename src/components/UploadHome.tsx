@@ -1,4 +1,14 @@
-import { Camera, Plus, Search, ShieldCheck, X } from 'lucide-react';
+import {
+  ArrowRight,
+  Camera,
+  Loader2,
+  Lock,
+  Plus,
+  Search,
+  ShieldCheck,
+  UploadCloud,
+  X,
+} from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import type { SearchBrandResult, SearchResponse } from '../../shared/types.ts';
 import { useI18n } from '../i18n/useI18n.ts';
@@ -9,6 +19,8 @@ interface UploadHomeProps {
   onProceedWithSearch: (brands: SearchBrandResult[]) => void;
 }
 
+const QUICK_SAMPLE_QUERIES = ['Telma 40', 'Glycomet 500 SR', 'Thyronorm'] as const;
+
 export function UploadHome({
   dataAsOn,
   onSelectPhoto,
@@ -16,17 +28,38 @@ export function UploadHome({
 }: UploadHomeProps) {
   const { t } = useI18n();
   const [consentChecked, setConsentChecked] = useState(false);
+  const [draggingOver, setDraggingOver] = useState(false);
   const [query, setQuery] = useState('');
   const [searching, setSearching] = useState(false);
   const [results, setResults] = useState<SearchBrandResult[]>([]);
+  const [activeIndex, setActiveIndex] = useState(-1);
   const [searchTouched, setSearchTouched] = useState(false);
   const [queuedBrands, setQueuedBrands] = useState<SearchBrandResult[]>([]);
   const fileInputRef = useRef<HTMLInputElement | null>(null);
+  const searchInputRef = useRef<HTMLInputElement | null>(null);
+
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key !== '/' || e.metaKey || e.ctrlKey || e.altKey) return;
+      const target = e.target as HTMLElement | null;
+      const isTyping =
+        target?.tagName === 'INPUT' ||
+        target?.tagName === 'TEXTAREA' ||
+        target?.isContentEditable;
+      if (!isTyping) {
+        e.preventDefault();
+        searchInputRef.current?.focus();
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, []);
 
   useEffect(() => {
     const trimmed = query.trim();
     if (trimmed.length < 2) {
       setResults([]);
+      setActiveIndex(-1);
       setSearching(false);
       return;
     }
@@ -44,17 +77,20 @@ export function UploadHome({
           return;
         }
         const data = (await res.json()) as SearchResponse;
-        setResults(data.results ?? []);
+        const nextResults = data.results ?? [];
+        setResults(nextResults);
+        setActiveIndex(nextResults.length > 0 ? 0 : -1);
       } catch {
         if (!controller.signal.aborted) {
           setResults([]);
+          setActiveIndex(-1);
         }
       } finally {
         if (!controller.signal.aborted) {
           setSearching(false);
         }
       }
-    }, 200);
+    }, 150);
 
     return () => {
       controller.abort();
@@ -65,10 +101,18 @@ export function UploadHome({
   const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0];
     e.target.value = '';
-    if (!consentChecked || !file) {
-      return;
-    }
+    if (!consentChecked || !file) return;
     onSelectPhoto(file);
+  };
+
+  const handleDrop = (e: React.DragEvent<HTMLDivElement>) => {
+    e.preventDefault();
+    setDraggingOver(false);
+    if (!consentChecked) return;
+    const file = e.dataTransfer.files?.[0];
+    if (file && file.type.startsWith('image/')) {
+      onSelectPhoto(file);
+    }
   };
 
   const addBrand = (brand: SearchBrandResult) => {
@@ -77,6 +121,7 @@ export function UploadHome({
     );
     setQuery('');
     setResults([]);
+    setActiveIndex(-1);
     setSearchTouched(false);
   };
 
@@ -84,171 +129,324 @@ export function UploadHome({
     setQueuedBrands((prev) => prev.filter((b) => b.id !== id));
   };
 
+  const handleSearchKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
+    if (results.length === 0) return;
+    if (e.key === 'ArrowDown') {
+      e.preventDefault();
+      setActiveIndex((prev) => (prev + 1) % results.length);
+    } else if (e.key === 'ArrowUp') {
+      e.preventDefault();
+      setActiveIndex((prev) => (prev <= 0 ? results.length - 1 : prev - 1));
+    } else if (e.key === 'Enter' && activeIndex >= 0 && results[activeIndex]) {
+      e.preventDefault();
+      addBrand(results[activeIndex]);
+    } else if (e.key === 'Escape') {
+      setResults([]);
+      setActiveIndex(-1);
+    }
+  };
+
   return (
-    <div className="space-y-6">
-      <div className="flex items-center justify-center gap-2 rounded-xl border border-teal-200 bg-teal-50 px-3 py-2 text-xs font-semibold text-[#0F766E]">
-        <ShieldCheck className="h-4 w-4 shrink-0" />
-        <span>{t.home.trustBanner}</span>
+    <div className="space-y-4 sm:space-y-5">
+      {/* Top Privacy & Non-Commercial Pill */}
+      <div className="flex justify-center">
+        <div className="inline-flex flex-col items-center justify-center gap-0.5 rounded-2xl border border-[#B8CCC0] bg-[#E3ECE6] px-3.5 py-1.5 text-center text-[11px] font-semibold text-[#1B5E53] sm:flex-row sm:gap-2 sm:rounded-full sm:py-1">
+          <div className="inline-flex items-center gap-1.5">
+            <ShieldCheck className="h-3.5 w-3.5 shrink-0" />
+            <span>{t.home.trustBanner}</span>
+          </div>
+          <span className="text-[10px] font-medium text-[#1B5E53]/85 sm:hidden">
+            {t.app.badge}
+          </span>
+        </div>
       </div>
 
-      <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs sm:p-6">
-        <h1 className="text-xl font-bold tracking-tight text-slate-900 sm:text-2xl">
+      {/* Editorial Hero */}
+      <div className="text-center">
+        <h1 className="text-xl font-extrabold tracking-[-0.03em] text-[#241F19] sm:text-[28px] sm:leading-tight">
           {t.home.heroTitle}
         </h1>
-        <p className="mt-2 text-sm leading-relaxed text-slate-600">
+        <p className="mx-auto mt-1.5 max-w-2xl text-xs leading-relaxed text-[#5A5144] sm:text-sm">
           {t.home.heroSubtitle}
         </p>
-
-        <div className="mt-5 rounded-xl border border-slate-200 bg-slate-50 p-3.5">
-          <label className="flex cursor-pointer items-start gap-3 text-xs leading-relaxed text-slate-700">
-            <input
-              id="dpdp-consent"
-              type="checkbox"
-              checked={consentChecked}
-              onChange={(e) => setConsentChecked(e.target.checked)}
-              className="mt-0.5 h-4 w-4 shrink-0 rounded border-slate-300 accent-[#0F766E]"
-            />
-            <span>{t.home.consentLabel}</span>
-          </label>
-        </div>
-
-        <input
-          ref={fileInputRef}
-          type="file"
-          accept="image/*"
-          capture="environment"
-          disabled={!consentChecked}
-          onChange={handleFileChange}
-          aria-label={t.home.uploadCta}
-          className="sr-only"
-        />
-
-        <button
-          type="button"
-          disabled={!consentChecked}
-          onClick={() => fileInputRef.current?.click()}
-          className={`mt-4 flex w-full items-center justify-center gap-2.5 rounded-xl px-4 py-3.5 text-sm font-semibold transition ${
-            consentChecked
-              ? 'bg-[#0F766E] text-white shadow-sm hover:bg-[#0D655E] active:scale-[0.99]'
-              : 'cursor-not-allowed bg-slate-200 text-slate-500'
-          }`}
-        >
-          <Camera className="h-5 w-5" />
-          <span>{t.home.uploadCta}</span>
-        </button>
-
-        <p className="mt-2 text-center text-xs text-slate-500">
-          {consentChecked ? t.home.uploadSub : t.home.consentRequiredHint}
-        </p>
-      </section>
-
-      <div className="relative flex items-center py-1">
-        <div className="flex-grow border-t border-slate-200" />
-        <span className="mx-3 shrink-0 text-[11px] font-semibold tracking-wider text-slate-400 uppercase">
-          {t.home.orDivider}
-        </span>
-        <div className="flex-grow border-t border-slate-200" />
       </div>
 
-      <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs sm:p-6">
-        <div className="relative">
-          <Search className="pointer-events-none absolute top-3.5 left-3.5 h-4 w-4 text-slate-400" />
-          <input
-            type="search"
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-            placeholder={t.home.searchPlaceholder}
-            aria-label={t.home.searchPlaceholder}
-            className="w-full rounded-xl border border-slate-300 bg-white py-3 pr-4 pl-10 text-sm text-slate-900 placeholder:text-slate-400 focus:border-[#0F766E] focus:ring-2 focus:ring-teal-500/20 focus:outline-none"
-          />
-        </div>
+      {/* Side-by-side 2-column primary section on mobile & desktop */}
+      <div className="grid grid-cols-2 gap-2.5 sm:gap-5">
+        {/* Left Card: Upload Prescription (gated strictly by 18+ DPDP Consent) */}
+        <section className="flex min-w-0 flex-col justify-between rounded-2xl border border-[#DDD0BA] bg-[#FAF5EB] p-3 shadow-[0_1px_3px_rgba(36,31,25,0.05)] transition hover:border-[#CBBBA0] sm:p-5">
+          <div>
+            <div className="flex items-center gap-2">
+              <span className="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-[#E3ECE6] text-[#1B5E53] ring-1 ring-[#B8CCC0] sm:h-8 sm:w-8">
+                <Camera className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
+              </span>
+              <h2 className="text-xs font-bold tracking-[-0.01em] text-[#241F19] sm:text-base">
+                {t.home.uploadTitle}
+              </h2>
+            </div>
 
-        {searching && (
-          <p className="mt-2 text-xs text-slate-500">{t.home.searching}</p>
-        )}
+            <div
+              className={`mt-3 rounded-xl border p-2 transition-colors sm:p-3 ${
+                consentChecked
+                  ? 'border-[#B8CCC0] bg-[#E3ECE6]'
+                  : 'border-[#DDD0BA] bg-[#F1E8D7]'
+              }`}
+            >
+              <label className="flex cursor-pointer items-start gap-2 text-[10px] leading-snug text-[#241F19] sm:text-xs sm:leading-relaxed">
+                <input
+                  id="dpdp-consent"
+                  type="checkbox"
+                  checked={consentChecked}
+                  onChange={(e) => setConsentChecked(e.target.checked)}
+                  className="sl-checkbox mt-0.5 h-3.5 w-3.5 shrink-0 rounded focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1B5E53] sm:h-4 sm:w-4"
+                />
+                <span>{t.home.consentLabel}</span>
+              </label>
+            </div>
+          </div>
 
-        {!searching && searchTouched && query.trim().length >= 2 && results.length === 0 && (
-          <p className="mt-2 text-xs text-slate-500">{t.home.noResults}</p>
-        )}
+          <div
+            onDragOver={(e) => {
+              e.preventDefault();
+              if (consentChecked) setDraggingOver(true);
+            }}
+            onDragLeave={() => setDraggingOver(false)}
+            onDrop={handleDrop}
+            className={`mt-3 rounded-xl border border-dashed p-2 transition sm:p-2.5 ${
+              !consentChecked
+                ? 'border-[#D5C7B0] bg-[#F1E8D7]/80'
+                : draggingOver
+                  ? 'border-[#1B5E53] bg-[#DCE8DF]'
+                  : 'border-[#A2BFB0] bg-[#EBF2ED]'
+            }`}
+          >
+            <input
+              ref={fileInputRef}
+              type="file"
+              accept="image/*"
+              capture="environment"
+              disabled={!consentChecked}
+              onChange={handleFileChange}
+              aria-label={t.home.uploadCta}
+              className="sr-only"
+            />
 
-        {results.length > 0 && (
-          <ul className="mt-2 divide-y divide-slate-100 rounded-xl border border-slate-200 bg-white shadow-sm">
-            {results.map((brand) => (
+            <button
+              type="button"
+              disabled={!consentChecked}
+              onClick={() => fileInputRef.current?.click()}
+              className={`flex w-full items-center justify-center gap-1.5 rounded-lg px-2.5 py-2.5 text-center text-xs font-semibold transition active:scale-[0.99] sm:px-4 sm:py-2.5 sm:text-sm ${
+                consentChecked
+                  ? 'bg-[#1B5E53] text-[#FAF5EB] shadow-xs hover:bg-[#144940]'
+                  : 'cursor-not-allowed bg-[#E1D4BE] text-[#6E6354]'
+              }`}
+            >
+              {consentChecked ? (
+                <UploadCloud className="h-4 w-4 shrink-0" />
+              ) : (
+                <Lock className="h-3.5 w-3.5 shrink-0" />
+              )}
+              <span>{t.home.uploadCta}</span>
+            </button>
+
+            {consentChecked && (
+              <p className="mt-1 hidden text-center text-[10px] font-medium text-[#1B5E53]/85 sm:block">
+                {t.home.dropHint}
+              </p>
+            )}
+
+            <p className="mt-1.5 text-center text-[10px] leading-snug text-[#5A5144] sm:text-[11px]">
+              {consentChecked ? t.home.uploadSub : t.home.consentRequiredHint}
+            </p>
+          </div>
+        </section>
+
+        {/* Right Card: Search Medicine by Name (instant, zero AI quota) */}
+        <section className="flex min-w-0 flex-col justify-between rounded-2xl border border-[#DDD0BA] bg-[#FAF5EB] p-3 shadow-[0_1px_3px_rgba(36,31,25,0.05)] transition hover:border-[#CBBBA0] sm:p-5">
+          <div>
+            <div className="flex items-center gap-2">
+              <span className="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-[#E6DAC4] text-[#241F19] ring-1 ring-[#D5C7B0] sm:h-8 sm:w-8">
+                <Search className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
+              </span>
+              <div className="min-w-0">
+                <h2 className="text-xs font-bold tracking-[-0.01em] text-[#241F19] sm:text-base">
+                  {t.home.searchTitle}
+                </h2>
+              </div>
+            </div>
+            <p className="mt-1.5 text-[10px] leading-snug text-[#5A5144] sm:text-xs">
+              {t.home.searchSubtitle}
+            </p>
+
+            <div className="relative mt-2.5">
+              <Search className="pointer-events-none absolute top-2.5 left-2.5 h-3.5 w-3.5 text-[#857968] sm:top-3 sm:left-3 sm:h-4 sm:w-4" />
+              <input
+                ref={searchInputRef}
+                type="search"
+                value={query}
+                onChange={(e) => setQuery(e.target.value)}
+                onKeyDown={handleSearchKeyDown}
+                placeholder={t.home.searchPlaceholder}
+                aria-label={t.home.searchTitle}
+                className="w-full rounded-xl border border-[#D4C5AC] bg-[#F1E8D7] py-2 pr-8 pl-8 text-xs text-[#241F19] transition placeholder:text-[#857968] focus:border-[#1B5E53] focus:bg-[#FAF5EB] focus:ring-2 focus:ring-[#1B5E53]/15 focus:outline-none sm:py-2.5 sm:pr-10 sm:pl-9 sm:text-sm"
+              />
+              <div className="absolute top-2 right-2 flex items-center sm:top-2.5 sm:right-2.5">
+                {searching ? (
+                  <Loader2 className="h-4 w-4 animate-spin text-[#1B5E53]" />
+                ) : query.length > 0 ? (
+                  <button
+                    type="button"
+                    aria-label={t.home.clearSearch}
+                    onClick={() => {
+                      setQuery('');
+                      setResults([]);
+                      setSearchTouched(false);
+                      searchInputRef.current?.focus();
+                    }}
+                    className="rounded p-0.5 text-[#5A5144] hover:bg-[#E6DAC4] hover:text-[#241F19]"
+                  >
+                    <X className="h-3.5 w-3.5" />
+                  </button>
+                ) : (
+                  <kbd className="hidden rounded border border-[#D4C5AC] bg-[#E6DAC4] px-1.5 py-0.5 font-mono text-[10px] font-medium text-[#5A5144] sm:inline-block">
+                    /
+                  </kbd>
+                )}
+              </div>
+            </div>
+
+            {/* Quick-try instant filter pills */}
+            <div className="mt-2.5 flex flex-wrap items-center gap-1.5">
+              <span className="text-[10px] font-medium text-[#5A5144] sm:text-[11px]">
+                {t.home.quickTry}
+              </span>
+              {QUICK_SAMPLE_QUERIES.map((sample) => (
+                <button
+                  key={sample}
+                  type="button"
+                  onClick={() => {
+                    setQuery(sample);
+                    searchInputRef.current?.focus();
+                  }}
+                  className="rounded-md border border-[#DDD0BA] bg-[#F1E8D7] px-2 py-0.5 text-[10px] font-medium text-[#241F19] transition hover:border-[#B8CCC0] hover:bg-[#E3ECE6] hover:text-[#1B5E53] sm:text-[11px]"
+                >
+                  {sample}
+                </button>
+              ))}
+            </div>
+
+            {searching && (
+              <p className="mt-1.5 text-[11px] text-[#5A5144]">{t.home.searching}</p>
+            )}
+            {!searching && searchTouched && query.trim().length >= 2 && results.length === 0 && (
+              <p className="mt-1.5 text-[11px] text-[#5A5144]">{t.home.noResults}</p>
+            )}
+          </div>
+
+          {queuedBrands.length > 0 && (
+            <button
+              type="button"
+              onClick={() => onProceedWithSearch(queuedBrands)}
+              className="mt-3 inline-flex w-full items-center justify-center gap-1.5 rounded-xl bg-[#1B5E53] px-3 py-2.5 text-xs font-semibold text-[#FAF5EB] shadow-xs transition hover:bg-[#144940] active:scale-[0.99] sm:text-sm"
+            >
+              <span>
+                {t.home.reviewQueueCta} ({queuedBrands.length})
+              </span>
+              <ArrowRight className="h-3.5 w-3.5" />
+            </button>
+          )}
+        </section>
+      </div>
+
+      {/* Full-width Search Results Popover cleanly below the 2 columns */}
+      {results.length > 0 && (
+        <ul className="animate-popover-enter divide-y divide-[#E7DCC8] overflow-hidden rounded-2xl border border-[#DDD0BA] bg-[#FAF5EB] shadow-lg shadow-[#241F19]/8">
+          {results.map((brand, idx) => {
+            const isHighlighted = idx === activeIndex;
+            const alreadyAdded = queuedBrands.some((b) => b.id === brand.id);
+            return (
               <li key={brand.id}>
                 <button
                   type="button"
+                  onMouseEnter={() => setActiveIndex(idx)}
                   onClick={() => addBrand(brand)}
-                  className="flex w-full items-center justify-between gap-3 px-3.5 py-2.5 text-left hover:bg-teal-50/70"
+                  className={`flex w-full items-center justify-between gap-3 px-4 py-3 text-left transition ${
+                    isHighlighted ? 'bg-[#E3ECE6]' : 'hover:bg-[#F1E8D7]'
+                  }`}
                 >
                   <div className="min-w-0">
                     <div className="flex flex-wrap items-center gap-1.5">
-                      <span className="text-sm font-semibold text-slate-900">
+                      <span className="text-sm font-bold text-[#241F19]">
                         {brand.brandName}
                       </span>
-                      <span className="rounded bg-slate-100 px-1.5 py-0.5 text-[10px] font-medium text-slate-600 uppercase">
+                      <span className="rounded-md bg-[#E6DAC4] px-1.5 py-0.5 font-mono text-[10px] font-medium text-[#5A5144] uppercase">
                         {brand.releaseType} · {brand.dosageForm}
                       </span>
                       {brand.isNti && (
-                        <span className="rounded bg-red-100 px-1.5 py-0.5 text-[10px] font-bold text-red-700">
+                        <span className="rounded-md bg-[#F5E2DD] px-1.5 py-0.5 text-[10px] font-bold text-[#7A241B] ring-1 ring-[#DBB0A6]">
                           NTI
                         </span>
                       )}
                     </div>
-                    <p className="truncate text-xs text-slate-500">
+                    <p className="mt-0.5 truncate text-xs text-[#5A5144]">
                       {brand.salts.map((s) => `${s.canonicalSalt} ${s.strength}`).join(' + ')} ·{' '}
                       {brand.manufacturer}
                     </p>
                   </div>
-                  <div className="flex shrink-0 items-center gap-2">
-                    <span className="text-xs font-semibold text-slate-700">
+                  <div className="flex shrink-0 items-center gap-2.5">
+                    <span className="tabular-nums text-xs font-semibold text-[#241F19]">
                       ₹{brand.unitPriceInr.toFixed(2)}
                     </span>
-                    <Plus className="h-4 w-4 text-[#0F766E]" />
+                    <span
+                      className={`inline-flex h-6 w-6 items-center justify-center rounded-lg transition ${
+                        alreadyAdded
+                          ? 'bg-[#DCE8DF] text-[#154735]'
+                          : 'bg-[#E3ECE6] text-[#1B5E53]'
+                      }`}
+                    >
+                      <Plus className="h-3.5 w-3.5" />
+                    </span>
                   </div>
                 </button>
               </li>
-            ))}
-          </ul>
-        )}
+            );
+          })}
+        </ul>
+      )}
 
-        {queuedBrands.length > 0 && (
-          <div className="mt-4 space-y-3 rounded-xl border border-teal-200 bg-teal-50/50 p-3.5">
-            <div className="flex items-center justify-between text-xs font-semibold text-[#0F766E]">
-              <span>
-                {queuedBrands.length} {t.home.selectedCount}
-              </span>
-            </div>
-            <div className="flex flex-wrap gap-2">
-              {queuedBrands.map((b) => (
-                <span
-                  key={b.id}
-                  className="inline-flex items-center gap-1.5 rounded-full border border-teal-300 bg-white px-3 py-1 text-xs font-medium text-slate-800"
-                >
-                  {b.brandName}
-                  <button
-                    type="button"
-                    aria-label={`Remove ${b.brandName}`}
-                    onClick={() => removeQueued(b.id)}
-                    className="text-slate-400 hover:text-slate-700"
-                  >
-                    <X className="h-3.5 w-3.5" />
-                  </button>
-                </span>
-              ))}
-            </div>
-            <button
-              type="button"
-              onClick={() => onProceedWithSearch(queuedBrands)}
-              className="w-full rounded-xl bg-[#0F766E] px-4 py-2.5 text-sm font-semibold text-white hover:bg-[#0D655E]"
+      {/* Selected Medicines Queue Dock */}
+      {queuedBrands.length > 0 && (
+        <div className="animate-popover-enter flex flex-wrap items-center gap-1.5 rounded-2xl border border-[#B8CCC0] bg-[#FAF5EB] px-3.5 py-2.5 shadow-xs">
+          <span className="text-[11px] font-bold tracking-wide text-[#1B5E53] uppercase">
+            {queuedBrands.length} {t.home.selectedCount}
+          </span>
+          {queuedBrands.map((b) => (
+            <span
+              key={b.id}
+              className="inline-flex items-center gap-1.5 rounded-full border border-[#B8CCC0] bg-[#E3ECE6] px-2.5 py-0.5 text-xs font-semibold text-[#241F19]"
             >
-              {t.home.reviewQueueCta}
-            </button>
-          </div>
-        )}
-      </section>
+              {b.brandName}
+              <button
+                type="button"
+                aria-label={`Remove ${b.brandName}`}
+                onClick={() => removeQueued(b.id)}
+                className="text-[#5A5144] transition hover:text-[#241F19]"
+              >
+                <X className="h-3 w-3" />
+              </button>
+            </span>
+          ))}
+        </div>
+      )}
 
-      <footer className="pb-4 text-center text-xs text-slate-500">
-        {t.home.attributionPrefix} | {t.home.asOn} {dataAsOn}
+      {/* Legal Disclaimer (Rule 65) + Public Data Sources Attribution */}
+      <footer className="space-y-2 pt-1">
+        <div className="rounded-xl border border-[#DDD0BA] border-l-[3px] border-l-[#B87A19] bg-[#FAF5EB] px-3.5 py-2.5 text-[11px] leading-relaxed text-[#5A5144] shadow-2xs sm:text-xs">
+          {t.report.rule65Banner}
+        </div>
+        <p className="pb-2 text-center font-mono text-[10px] text-[#5A5144] sm:text-[11px]">
+          {t.home.attributionPrefix} | {t.home.asOn} {dataAsOn}
+        </p>
       </footer>
     </div>
   );

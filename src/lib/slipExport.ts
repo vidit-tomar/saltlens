@@ -14,7 +14,7 @@ export function formatCounterSlipWhatsAppText(
   t: TranslationDict,
 ): string {
   const lines: string[] = [
-    `*SaltLens — ${t.slip.title}*`,
+    `*SaltLens - ${t.slip.title}*`,
     t.slip.subtitle,
     '',
   ];
@@ -78,28 +78,28 @@ export async function renderCounterSlipPngBlob(
     throw new Error('Canvas 2D context unavailable.');
   }
 
-  ctx.fillStyle = '#FFFFFF';
+  ctx.fillStyle = '#FAF5EB';
   ctx.fillRect(0, 0, width, height);
 
-  ctx.fillStyle = '#0F766E';
+  ctx.fillStyle = '#1B5E53';
   ctx.fillRect(0, 0, width, headerHeight);
 
-  ctx.fillStyle = '#FFFFFF';
+  ctx.fillStyle = '#FAF5EB';
   ctx.font = 'bold 28px system-ui, sans-serif';
-  ctx.fillText(`SaltLens — ${t.slip.title}`, 28, 44);
+  ctx.fillText(`SaltLens - ${t.slip.title}`, 28, 44);
   ctx.font = '15px system-ui, sans-serif';
-  ctx.fillStyle = '#CCFBF1';
-  ctx.fillText(t.app.badge, 28, 72);
+  ctx.fillStyle = '#DDEAE3';
+  ctx.fillText(t.slip.subtitle, 28, 72);
 
   let y = headerHeight + 28;
   items.forEach((item, idx) => {
-    ctx.fillStyle = '#F8FAFC';
+    ctx.fillStyle = '#F1E8D7';
     ctx.fillRect(24, y - 16, width - 48, rowHeight - 12);
-    ctx.strokeStyle = '#E2E8F0';
+    ctx.strokeStyle = '#DDD0BA';
     ctx.strokeRect(24, y - 16, width - 48, rowHeight - 12);
 
     const inn = formatSaltsLabel(item);
-    ctx.fillStyle = '#0F172A';
+    ctx.fillStyle = '#241F19';
     ctx.font = 'bold 17px system-ui, sans-serif';
     ctx.fillText(
       `${idx + 1}. ${inn}  [${item.normalized.releaseType} | ${item.normalized.dosageForm}]`,
@@ -107,10 +107,10 @@ export async function renderCounterSlipPngBlob(
       y + 8,
     );
 
-    ctx.fillStyle = item.pmbiMatch ? '#0F766E' : '#64748B';
+    ctx.fillStyle = item.pmbiMatch ? '#1B5E53' : '#5A5144';
     ctx.font = '15px system-ui, sans-serif';
     const pmbiLine = item.pmbiMatch
-      ? `${t.slip.drugCode}: #${item.pmbiMatch.drugCode} — ${item.pmbiMatch.genericName} (MRP ₹${item.pmbiMatch.mrpInr.toFixed(2)})`
+      ? `${t.slip.drugCode}: #${item.pmbiMatch.drugCode} - ${item.pmbiMatch.genericName} (MRP ₹${item.pmbiMatch.mrpInr.toFixed(2)})`
       : t.slip.noPmbiCode;
     ctx.fillText(pmbiLine.slice(0, 88), 38, y + 36);
 
@@ -118,36 +118,36 @@ export async function renderCounterSlipPngBlob(
   });
 
   if (nearestKendra) {
-    ctx.fillStyle = '#0F172A';
+    ctx.fillStyle = '#241F19';
     ctx.font = 'bold 16px system-ui, sans-serif';
     ctx.fillText(
-      `${t.slip.nearestKendra}: ${nearestKendra.kendra_code} — ${nearestKendra.name.slice(0, 48)}`,
+      `${t.slip.nearestKendra}: ${nearestKendra.kendra_code} - ${nearestKendra.name.slice(0, 48)}`,
       28,
       y + 18,
     );
-    ctx.fillStyle = '#475569';
+    ctx.fillStyle = '#5A5144';
     ctx.font = '14px system-ui, sans-serif';
     ctx.fillText(`Tel: ${nearestKendra.phone} | PIN ${nearestKendra.pin}`, 28, y + 40);
     y += 56;
   }
 
   // Genuine counter checklist box
-  ctx.fillStyle = '#F0FDFA';
+  ctx.fillStyle = '#E3ECE6';
   ctx.fillRect(24, y + 8, width - 48, 134);
-  ctx.strokeStyle = '#99F6E4';
+  ctx.strokeStyle = '#B8CCC0';
   ctx.strokeRect(24, y + 8, width - 48, 134);
 
-  ctx.fillStyle = '#0F766E';
+  ctx.fillStyle = '#1B5E53';
   ctx.font = 'bold 16px system-ui, sans-serif';
   ctx.fillText(t.slip.genuineTitle, 38, y + 34);
 
-  ctx.fillStyle = '#1E293B';
+  ctx.fillStyle = '#241F19';
   ctx.font = '14px system-ui, sans-serif';
   [t.slip.genuine1, t.slip.genuine2, t.slip.genuine3, t.slip.genuine4].forEach((line, i) => {
     ctx.fillText(`• ${line}`, 38, y + 60 + i * 21);
   });
 
-  ctx.fillStyle = '#64748B';
+  ctx.fillStyle = '#5A5144';
   ctx.font = '12px system-ui, sans-serif';
   ctx.fillText(t.report.rule65Banner.slice(0, 108), 28, height - 42);
   if (t.report.rule65Banner.length > 108) {

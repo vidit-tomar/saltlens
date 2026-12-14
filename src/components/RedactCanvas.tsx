@@ -1,4 +1,4 @@
-import { ArrowLeft, Eraser, Move, RotateCcw, ScanSearch, Undo2 } from 'lucide-react';
+import { ArrowLeft, Eraser, Loader2, Move, RotateCcw, ScanSearch, ShieldCheck, Undo2 } from 'lucide-react';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import type { ExtractResponse, ExtractedMedicineItem } from '../../shared/types.ts';
 import { useI18n } from '../i18n/useI18n.ts';
@@ -15,6 +15,7 @@ interface RedactCanvasProps {
   turnstileSiteKey: string;
   localMode: boolean;
   onExtracted: (items: ExtractedMedicineItem[]) => void;
+  onManualFallback: () => void;
   onBack: () => void;
 }
 
@@ -28,6 +29,7 @@ export function RedactCanvas({
   turnstileSiteKey,
   localMode,
   onExtracted,
+  onManualFallback,
   onBack,
 }: RedactCanvasProps) {
   const { t } = useI18n();
@@ -145,16 +147,16 @@ export function RedactCanvas({
 
     // Visual guide border & resize grip (not burned into JPEG export)
     ctx.save();
-    ctx.strokeStyle = '#14B8A6';
+    ctx.strokeStyle = '#5C9E89';
     ctx.lineWidth = 3;
     ctx.setLineDash([8, 6]);
     ctx.strokeRect(box.x + 1.5, box.y + 1.5, Math.max(0, box.w - 3), Math.max(0, box.h - 3));
     ctx.setLineDash([]);
 
     const handleSize = Math.max(18, Math.round(dims.width * 0.032));
-    ctx.fillStyle = '#0F766E';
+    ctx.fillStyle = '#1B5E53';
     ctx.fillRect(box.x + box.w - handleSize, box.y + box.h - handleSize, handleSize, handleSize);
-    ctx.fillStyle = '#FFFFFF';
+    ctx.fillStyle = '#FAF5EB';
     ctx.font = `bold ${Math.max(12, Math.round(dims.width * 0.022))}px system-ui, sans-serif`;
     ctx.fillText(t.redact.hintBanner, Math.max(10, box.x + 12), Math.max(24, box.y + 26));
     ctx.restore();
@@ -281,7 +283,16 @@ export function RedactCanvas({
         }),
       });
       if (!res.ok) {
-        const errPayload = (await res.json().catch(() => ({}))) as { error?: string };
+        const errPayload = (await res.json().catch(() => ({}))) as {
+          error?: string;
+          code?: string;
+        };
+        if (res.status === 429 || errPayload.code === 'FREE_QUOTA_EXCEEDED') {
+          throw new Error(t.redact.errorQuota);
+        }
+        if (errPayload.code === 'KEY_NOT_CONFIGURED' || errPayload.code === 'KEY_INVALID') {
+          throw new Error(t.redact.errorKeyMissing);
+        }
         throw new Error(errPayload.error ?? t.redact.errorGeneric);
       }
       const data = (await res.json()) as ExtractResponse;
@@ -301,63 +312,75 @@ export function RedactCanvas({
         <button
           type="button"
           onClick={onBack}
-          className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50"
+          className="inline-flex items-center gap-1.5 rounded-lg border border-[#DDD0BA] bg-[#FAF5EB] px-3 py-1.5 text-xs font-semibold text-[#241F19] shadow-2xs transition hover:border-[#CBBBA0] hover:bg-[#F1E8D7]"
         >
           <ArrowLeft className="h-3.5 w-3.5" />
           <span>{t.app.back}</span>
         </button>
+
+        <span className="inline-flex items-center gap-1.5 rounded-full bg-[#E3ECE6] px-2.5 py-1 text-[11px] font-semibold text-[#1B5E53] ring-1 ring-[#B8CCC0]">
+          <ShieldCheck className="h-3.5 w-3.5" />
+          <span>{t.home.uploadSub}</span>
+        </span>
       </div>
 
-      <section className="rounded-2xl border border-slate-200 bg-white p-4 shadow-xs sm:p-5">
-        <h2 className="text-lg font-bold text-slate-900">{t.redact.title}</h2>
-        <p className="mt-1 text-xs leading-relaxed text-slate-600">{t.redact.subtitle}</p>
+      <section className="rounded-2xl border border-[#DDD0BA] bg-[#FAF5EB] p-4 shadow-[0_1px_3px_rgba(36,31,25,0.05)] sm:p-6">
+        <h2 className="text-lg font-extrabold tracking-[-0.02em] text-[#241F19]">
+          {t.redact.title}
+        </h2>
+        <p className="mt-1 text-xs leading-relaxed text-[#5A5144]">{t.redact.subtitle}</p>
 
-        <div className="mt-3 flex flex-wrap gap-2">
-          <button
-            type="button"
-            onClick={() => setToolMode('box')}
-            className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold transition ${
-              toolMode === 'box'
-                ? 'bg-[#0F766E] text-white'
-                : 'border border-slate-300 bg-white text-slate-700'
-            }`}
-          >
-            <Move className="h-3.5 w-3.5" />
-            <span>{t.redact.modeBox}</span>
-          </button>
-          <button
-            type="button"
-            onClick={() => setToolMode('draw')}
-            className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold transition ${
-              toolMode === 'draw'
-                ? 'bg-[#0F766E] text-white'
-                : 'border border-slate-300 bg-white text-slate-700'
-            }`}
-          >
-            <Eraser className="h-3.5 w-3.5" />
-            <span>{t.redact.modeDraw}</span>
-          </button>
-          <button
-            type="button"
-            disabled={strokes.length === 0}
-            onClick={() => setStrokes((prev) => prev.slice(0, -1))}
-            className="inline-flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 disabled:opacity-40"
-          >
-            <Undo2 className="h-3.5 w-3.5" />
-            <span>{t.redact.undoStroke}</span>
-          </button>
-          <button
-            type="button"
-            onClick={handleReset}
-            className="inline-flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700"
-          >
-            <RotateCcw className="h-3.5 w-3.5" />
-            <span>{t.redact.reset}</span>
-          </button>
+        <div className="mt-4 flex flex-wrap items-center justify-between gap-2">
+          <div className="inline-flex rounded-xl bg-[#E6DAC4] p-1 ring-1 ring-[#DDD0BA]">
+            <button
+              type="button"
+              onClick={() => setToolMode('box')}
+              className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold transition ${
+                toolMode === 'box'
+                  ? 'bg-[#FAF5EB] text-[#1B5E53] shadow-2xs ring-1 ring-[#DDD0BA]'
+                  : 'text-[#5A5144] hover:text-[#241F19]'
+              }`}
+            >
+              <Move className="h-3.5 w-3.5" />
+              <span>{t.redact.modeBox}</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => setToolMode('draw')}
+              className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold transition ${
+                toolMode === 'draw'
+                  ? 'bg-[#FAF5EB] text-[#1B5E53] shadow-2xs ring-1 ring-[#DDD0BA]'
+                  : 'text-[#5A5144] hover:text-[#241F19]'
+              }`}
+            >
+              <Eraser className="h-3.5 w-3.5" />
+              <span>{t.redact.modeDraw}</span>
+            </button>
+          </div>
+
+          <div className="flex items-center gap-2">
+            <button
+              type="button"
+              disabled={strokes.length === 0}
+              onClick={() => setStrokes((prev) => prev.slice(0, -1))}
+              className="inline-flex items-center gap-1.5 rounded-lg border border-[#DDD0BA] bg-[#FAF5EB] px-3 py-1.5 text-xs font-semibold text-[#241F19] transition hover:bg-[#F1E8D7] disabled:opacity-40"
+            >
+              <Undo2 className="h-3.5 w-3.5" />
+              <span>{t.redact.undoStroke}</span>
+            </button>
+            <button
+              type="button"
+              onClick={handleReset}
+              className="inline-flex items-center gap-1.5 rounded-lg border border-[#DDD0BA] bg-[#FAF5EB] px-3 py-1.5 text-xs font-semibold text-[#241F19] transition hover:bg-[#F1E8D7]"
+            >
+              <RotateCcw className="h-3.5 w-3.5" />
+              <span>{t.redact.reset}</span>
+            </button>
+          </div>
         </div>
 
-        <div className="mt-3 overflow-hidden rounded-xl border border-slate-200 bg-slate-900">
-          {dims && (
+        <div className="mt-3 overflow-hidden rounded-xl border border-[#DDD0BA] bg-[#241F19] ring-1 ring-[#241F19]/10">
+          {dims ? (
             <canvas
               ref={canvasRef}
               width={dims.width}
@@ -368,6 +391,10 @@ export function RedactCanvas({
               style={{ touchAction: 'none' }}
               className="mx-auto block max-h-[60vh] w-auto max-w-full cursor-crosshair"
             />
+          ) : (
+            <div className="flex h-64 items-center justify-center text-[#DDD0BA]">
+              <Loader2 className="h-6 w-6 animate-spin" />
+            </div>
           )}
         </div>
 
@@ -375,14 +402,21 @@ export function RedactCanvas({
           <div className="mt-3 flex flex-col items-center gap-1">
             <div ref={turnstileRef} />
             {needsTurnstile && (
-              <p className="text-xs text-slate-500">{t.redact.turnstileWaiting}</p>
+              <p className="text-xs text-[#5A5144]">{t.redact.turnstileWaiting}</p>
             )}
           </div>
         )}
 
         {error && (
-          <div className="mt-3 rounded-xl border border-red-200 bg-red-50 px-3.5 py-2.5 text-xs font-medium text-red-700">
-            {error}
+          <div className="mt-3 space-y-2.5 rounded-xl border border-[#DBB0A6] bg-[#F5E2DD] px-3.5 py-3 text-xs font-medium text-[#7A241B]">
+            <p>{error}</p>
+            <button
+              type="button"
+              onClick={onManualFallback}
+              className="inline-flex items-center justify-center rounded-lg border border-[#C59184] bg-[#FAF5EB] px-3 py-1.5 text-xs font-semibold text-[#7A241B] transition hover:bg-[#F1E8D7]"
+            >
+              {t.redact.manualFallbackCta}
+            </button>
           </div>
         )}
 
@@ -390,11 +424,25 @@ export function RedactCanvas({
           type="button"
           disabled={!dims || submitting || needsTurnstile}
           onClick={handleScan}
-          className="mt-4 flex w-full items-center justify-center gap-2 rounded-xl bg-[#0F766E] px-4 py-3 text-sm font-semibold text-white hover:bg-[#0D655E] disabled:cursor-not-allowed disabled:bg-slate-300"
+          className="mt-4 flex w-full items-center justify-center gap-2 rounded-xl bg-[#1B5E53] px-4 py-3 text-sm font-semibold text-[#FAF5EB] shadow-xs transition hover:bg-[#144940] active:scale-[0.99] disabled:cursor-not-allowed disabled:bg-[#D8CBB6] disabled:text-[#6E6354]"
         >
-          <ScanSearch className="h-4 w-4" />
+          {submitting ? (
+            <Loader2 className="h-4 w-4 animate-spin" />
+          ) : (
+            <ScanSearch className="h-4 w-4" />
+          )}
           <span>{submitting ? t.redact.scanning : t.redact.scanCta}</span>
         </button>
+
+        <div className="mt-2.5 text-center">
+          <button
+            type="button"
+            onClick={onManualFallback}
+            className="text-xs font-semibold text-[#1B5E53] underline-offset-2 hover:underline"
+          >
+            {t.redact.orManualHint}
+          </button>
+        </div>
       </section>
     </div>
   );

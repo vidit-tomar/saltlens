@@ -1,0 +1,32 @@
+[
+  {
+    "kendra_code": "PMBJK60102",
+    "name": "Jan Aushadhi Kendra (Parrys Corner, Chennai)",
+    "address": "NSC Bose Road, George Town, Chennai, Tamil Nadu",
+    "pin": "600001",
+    "lat": 13.0897,
+    "lng": 80.2879,
+    "phone": "18001808080",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK60101",
+    "name": "Jan Aushadhi Kendra (Rajiv Gandhi Govt Hospital, Chennai)",
+    "address": "Park Town, Near Chennai Central, Chennai, Tamil Nadu",
+    "pin": "600003",
+    "lat": 13.0815,
+    "lng": 80.2764,
+    "phone": "18001808080",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK60103",
+    "name": "Jan Aushadhi Kendra (Kilpauk Medical College, Chennai)",
+    "address": "Poonamallee High Road, Kilpauk, Chennai, Tamil Nadu",
+    "pin": "600010",
+    "lat": 13.0785,
+    "lng": 80.2442,
+    "phone": "18001808080",
+    "state": "Tamil Nadu"
+  }
+]

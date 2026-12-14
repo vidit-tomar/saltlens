@@ -1,5 +1,7 @@
 export const RATE_LIMIT_MAX_SCANS = 8;
 export const RATE_LIMIT_WINDOW_MS = 60 * 60 * 1000;
+export const GLOBAL_FREE_TIER_RPM = 12;
+export const GLOBAL_RPM_WINDOW_MS = 60 * 1000;
 const MAX_MEMORY_KEYS = 5000;
 
 export interface RateLimitResult {
@@ -9,9 +11,11 @@ export interface RateLimitResult {
 }
 
 const memoryStore = new Map<string, number[]>();
+let globalRpmTimestamps: number[] = [];
 
 export function resetRateLimitStore(): void {
   memoryStore.clear();
+  globalRpmTimestamps = [];
 }
 
 export function extractClientIp(headers: Headers): string {
@@ -129,6 +133,33 @@ export async function checkAndIncrementRateLimit(
   return {
     allowed: true,
     remaining: Math.max(0, limit - updated.length),
+    retryAfterSec: 0,
+  };
+}
+
+/**
+ * Guard against burst traffic exceeding Gemini Free Tier's 15 RPM project quota.
+ */
+export function checkGlobalFreeTierRpm(options?: {
+  limit?: number;
+  windowMs?: number;
+  nowMs?: number;
+}): RateLimitResult {
+  const limit = options?.limit ?? GLOBAL_FREE_TIER_RPM;
+  const windowMs = options?.windowMs ?? GLOBAL_RPM_WINDOW_MS;
+  const now = options?.nowMs ?? Date.now();
+
+  globalRpmTimestamps = globalRpmTimestamps.filter((ts) => ts > now - windowMs);
+  if (globalRpmTimestamps.length >= limit) {
+    const oldest = globalRpmTimestamps[0] ?? now;
+    const retryAfterSec = Math.max(1, Math.ceil((oldest + windowMs - now) / 1000));
+    return { allowed: false, remaining: 0, retryAfterSec };
+  }
+
+  globalRpmTimestamps.push(now);
+  return {
+    allowed: true,
+    remaining: Math.max(0, limit - globalRpmTimestamps.length),
     retryAfterSec: 0,
   };
 }

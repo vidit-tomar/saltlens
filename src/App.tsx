@@ -1,4 +1,4 @@
-import { Languages, RotateCcw, ShieldCheck } from 'lucide-react';
+import { RotateCcw } from 'lucide-react';
 import { useCallback, useEffect, useState } from 'react';
 import { normalizeMedicine } from '../shared/normalizer.ts';
 import type {
@@ -11,6 +11,7 @@ import { CounterSlipModal } from './components/CounterSlipModal.tsx';
 import { KendraMap } from './components/KendraMap.tsx';
 import { RedactCanvas } from './components/RedactCanvas.tsx';
 import { ReportView } from './components/ReportView.tsx';
+import { SaltLensLogo } from './components/SaltLensLogo.tsx';
 import { UploadHome } from './components/UploadHome.tsx';
 import { VerifyList, type EditableMedicineDraft } from './components/VerifyList.tsx';
 import { I18nProvider, useI18n } from './i18n/useI18n.ts';
@@ -45,7 +46,7 @@ function extractedToDrafts(items: ExtractedMedicineItem[]): EditableMedicineDraf
       salts: parsedSalts,
       releaseType: (item.releaseType || norm?.releaseType || 'IR') as EditableMedicineDraft['releaseType'],
       dosageForm: (item.dosageForm || norm?.dosageForm || 'tablet') as EditableMedicineDraft['dosageForm'],
-      frequency: item.frequency || 'OD',
+      hasExplicitFormMeta: Boolean(item.releaseType || item.dosageForm || norm),
       needsManualCheck: item.needsManualCheck,
       candidates: item.candidates ?? [],
     };
@@ -59,7 +60,7 @@ function searchBrandsToDrafts(brands: SearchBrandResult[]): EditableMedicineDraf
     salts: b.salts.map((s) => ({ salt: s.canonicalSalt, strength: s.strength })),
     releaseType: b.releaseType,
     dosageForm: b.dosageForm,
-    frequency: 'OD',
+    hasExplicitFormMeta: true,
     needsManualCheck: false,
     candidates: [],
     currentUnitPriceInr: b.unitPriceInr,
@@ -69,7 +70,7 @@ function searchBrandsToDrafts(brands: SearchBrandResult[]): EditableMedicineDraf
 }
 
 function SaltLensShell() {
-  const { t, toggleLang } = useI18n();
+  const { lang, setLang, t } = useI18n();
   const [screen, setScreen] = useState<Screen>('home');
   const [config, setConfig] = useState<RuntimeConfig>({
     dataAsOn: '2026-12-13',
@@ -131,75 +132,103 @@ function SaltLensShell() {
     setNearestKendra(nearest);
   }, []);
 
-  const stepOrder: Array<[Screen, string]> = [
-    ['home', t.app.steps.home],
-    ['redact', t.app.steps.redact],
-    ['verify', t.app.steps.verify],
-    ['report', t.app.steps.report],
+  const workflowSteps: Array<{ key: Screen; label: string }> = [
+    ...(selectedFile ? [{ key: 'redact' as const, label: t.app.steps.redact }] : []),
+    { key: 'verify', label: t.app.steps.verify },
+    { key: 'report', label: t.app.steps.report },
   ];
 
   return (
-    <div className="min-h-screen bg-slate-50/70 text-slate-900 flex flex-col">
-      <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/95 backdrop-blur-xs">
-        <div className="mx-auto flex max-w-4xl items-center justify-between gap-2 px-3.5 py-2.5 sm:px-6">
+    <div className="flex min-h-screen flex-col bg-[#EFE6D5] bg-[radial-gradient(ellipse_at_top,_rgba(250,245,235,0.7),_transparent_58%)] text-[#241F19]">
+      <header className="sticky top-0 z-30 border-b border-[#DDD0BA] bg-[#F5EFE3]/88 backdrop-blur-md">
+        <div className="mx-auto flex max-w-5xl items-center justify-between gap-3 px-3.5 py-2.5 sm:px-6">
           <button
             type="button"
             onClick={handleStartOver}
-            className="flex items-center gap-2 text-left"
+            className="group flex items-center gap-2.5 text-left focus:outline-none"
           >
-            <span className="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-[#0F766E] text-white">
-              <ShieldCheck className="h-5 w-5" />
-            </span>
-            <span className="text-base font-bold tracking-tight text-slate-900 sm:text-lg">
+            <SaltLensLogo className="h-8 w-8 shrink-0 rounded-xl shadow-xs transition group-hover:scale-[1.03]" />
+            <span className="text-base font-extrabold tracking-[-0.025em] text-[#241F19]">
               {t.app.name}
             </span>
           </button>
 
+          {screen !== 'home' && (
+            <nav
+              aria-label="Progress"
+              className="hidden items-center gap-1 rounded-full bg-[#E6DAC4] p-1 ring-1 ring-[#D8C9B0] md:flex"
+            >
+              {workflowSteps.map((step, idx) => {
+                const active = screen === step.key;
+                return (
+                  <span
+                    key={step.key}
+                    className={`rounded-full px-3 py-0.5 text-[11px] font-semibold transition ${
+                      active
+                        ? 'bg-[#FAF5EB] text-[#1B5E53] shadow-2xs ring-1 ring-[#DDD0BA]'
+                        : 'text-[#5A5144]'
+                    }`}
+                  >
+                    {idx + 1}. {step.label}
+                  </span>
+                );
+              })}
+            </nav>
+          )}
+
           <div className="flex items-center gap-2">
-            <span className="hidden rounded-full bg-teal-50 px-2.5 py-1 text-[11px] font-medium text-[#0F766E] ring-1 ring-teal-200 sm:inline-block">
+            <span className="hidden items-center gap-1.5 rounded-full bg-[#E6DAC4] px-2.5 py-1 text-[11px] font-medium text-[#5A5144] ring-1 ring-[#DDD0BA] sm:inline-flex">
+              <span className="h-1.5 w-1.5 rounded-full bg-[#256B52]" />
               {t.app.badge}
             </span>
-            <button
-              type="button"
-              onClick={toggleLang}
-              aria-label="Toggle language"
-              className="inline-flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-2.5 py-1.5 text-xs font-semibold text-slate-800 hover:bg-slate-50"
-            >
-              <Languages className="h-3.5 w-3.5 text-[#0F766E]" />
-              <span>{t.app.langToggle}</span>
-            </button>
-          </div>
-        </div>
 
-        <div className="mx-auto flex max-w-4xl items-center justify-between gap-2 border-t border-slate-100 px-3.5 py-1.5 sm:px-6">
-          <div className="flex flex-wrap items-center gap-1.5 text-[11px] font-medium">
-            {stepOrder.map(([key, label]) => (
-              <span
-                key={key}
-                className={`rounded-md px-2 py-0.5 ${
-                  screen === key
-                    ? 'bg-[#0F766E] font-semibold text-white'
-                    : 'text-slate-500'
+            {screen !== 'home' && (
+              <button
+                type="button"
+                onClick={handleStartOver}
+                className="inline-flex items-center gap-1.5 rounded-lg border border-[#DDD0BA] bg-[#FAF5EB] px-2.5 py-1.5 text-xs font-semibold text-[#241F19] shadow-2xs transition hover:border-[#CBBBA0] hover:bg-[#F1E8D7] active:scale-[0.98]"
+              >
+                <RotateCcw className="h-3 w-3 text-[#1B5E53]" />
+                <span>{t.app.startOver}</span>
+              </button>
+            )}
+
+            <div
+              role="group"
+              aria-label="Language selector"
+              className="inline-flex items-center rounded-lg bg-[#E6DAC4] p-0.5 ring-1 ring-[#DDD0BA]"
+            >
+              <button
+                type="button"
+                onClick={() => setLang('en')}
+                aria-pressed={lang === 'en'}
+                className={`rounded-md px-2 py-1 text-[11px] font-semibold transition ${
+                  lang === 'en'
+                    ? 'bg-[#FAF5EB] text-[#241F19] shadow-2xs'
+                    : 'text-[#5A5144] hover:text-[#241F19]'
                 }`}
               >
-                {label}
-              </span>
-            ))}
+                EN
+              </button>
+              <button
+                type="button"
+                onClick={() => setLang('hi')}
+                aria-pressed={lang === 'hi'}
+                className={`rounded-md px-2 py-1 text-[11px] font-semibold transition ${
+                  lang === 'hi'
+                    ? 'bg-[#FAF5EB] text-[#241F19] shadow-2xs'
+                    : 'text-[#5A5144] hover:text-[#241F19]'
+                }`}
+              >
+                हिंदी
+              </button>
+            </div>
           </div>
-          {screen !== 'home' && (
-            <button
-              type="button"
-              onClick={handleStartOver}
-              className="inline-flex shrink-0 items-center gap-1 text-[11px] font-semibold text-[#0F766E] hover:underline"
-            >
-              <RotateCcw className="h-3 w-3" />
-              <span>{t.app.startOver}</span>
-            </button>
-          )}
         </div>
       </header>
 
-      <main className="mx-auto w-full max-w-4xl flex-1 px-3.5 py-5 sm:px-6 sm:py-7">
+      <main className="mx-auto w-full max-w-5xl flex-1 px-3.5 py-4 sm:px-6 sm:py-6">
+        <div key={screen} className="animate-view-enter">
         {screen === 'home' && (
           <UploadHome
             dataAsOn={config.dataAsOn}
@@ -221,6 +250,10 @@ function SaltLensShell() {
             localMode={config.localMode}
             onExtracted={(extracted) => {
               setDrafts(extractedToDrafts(extracted));
+              setScreen('verify');
+            }}
+            onManualFallback={() => {
+              setDrafts([]);
               setScreen('verify');
             }}
             onBack={() => {
@@ -250,15 +283,19 @@ function SaltLensShell() {
               }}
             />
             <KendraMap items={report.items} onNearestChange={handleNearestChange} />
-            <CounterSlipModal
-              open={slipOpen}
-              items={report.items}
-              nearestKendra={nearestKendra}
-              onClose={() => setSlipOpen(false)}
-            />
           </div>
         )}
+        </div>
       </main>
+
+      {report && (
+        <CounterSlipModal
+          open={slipOpen}
+          items={report.items}
+          nearestKendra={nearestKendra}
+          onClose={() => setSlipOpen(false)}
+        />
+      )}
     </div>
   );
 }

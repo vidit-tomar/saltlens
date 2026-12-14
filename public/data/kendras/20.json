@@ -1,0 +1,32 @@
+[
+  {
+    "kendra_code": "PMBJK20101",
+    "name": "Jan Aushadhi Kendra (District Hospital Sector 30, Noida)",
+    "address": "District Combined Hospital Campus, Sector 30, Noida, Uttar Pradesh",
+    "pin": "201301",
+    "lat": 28.5736,
+    "lng": 77.3396,
+    "phone": "18001808080",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK20102",
+    "name": "Jan Aushadhi Kendra (Sector 18 Market, Noida)",
+    "address": "Shop G-14, Pocket J, Sector 18, Noida, Uttar Pradesh",
+    "pin": "201301",
+    "lat": 28.5708,
+    "lng": 77.3261,
+    "phone": "18001808080",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK20103",
+    "name": "Jan Aushadhi Kendra (Sector 62, Noida)",
+    "address": "C-12 Institutional Area, Sector 62, Noida, Uttar Pradesh",
+    "pin": "201309",
+    "lat": 28.6279,
+    "lng": 77.3649,
+    "phone": "18001808080",
+    "state": "Uttar Pradesh"
+  }
+]

@@ -6,5 +6,6 @@ export interface ApiBindings {
   DATA_AS_ON_DATE: string;
   ENVIRONMENT?: string;
   GEMINI_API_KEY?: string;
+  GEMINI_MODEL?: string;
   TURNSTILE_SECRET_KEY?: string;
 }

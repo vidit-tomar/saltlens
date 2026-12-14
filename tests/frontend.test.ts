@@ -14,6 +14,12 @@ import {
   resetGeoCache,
 } from '../src/lib/geo.ts';
 import { computeScaledDimensions } from '../src/lib/imagePrep.ts';
+import {
+  compute30DayPrice,
+  formatCheaperMultiplier,
+  formatInrAmount,
+  SUPPLY_UNITS,
+} from '../src/lib/pricing.ts';
 import { formatCounterSlipWhatsAppText } from '../src/lib/slipExport.ts';
 
 function collectKeys(obj: Record<string, unknown>, prefix = ''): string[] {
@@ -77,8 +83,41 @@ describe('geo.ts local Haversine & PIN shard engine', () => {
   it('loads Gurugram 12.json shard and returns 3 nearest Kendras', async () => {
     const res = await findNearestKendrasByPin('122001', 3, makeStaticKendraFetcher());
     expect(res.shardFound).toBe(true);
+    expect(res.usedFallback).toBe(false);
     expect(res.kendras).toHaveLength(3);
     expect(res.kendras[0].pin).toBe('122001');
+  });
+
+  it('loads Bengaluru 56.json shard directly for PIN 560001', async () => {
+    const res = await findNearestKendrasByPin('560001', 3, makeStaticKendraFetcher());
+    expect(res.shardFound).toBe(true);
+    expect(res.usedFallback).toBe(false);
+    expect(res.kendras).toHaveLength(3);
+    expect(res.kendras[0].pin.startsWith('56')).toBe(true);
+  });
+
+  it('falls back to nearest demo shard cleanly for unseeded PIN 682001', async () => {
+    const res = await findNearestKendrasByPin('682001', 3, makeStaticKendraFetcher());
+    expect(res.usedFallback).toBe(true);
+    expect(res.kendras.length).toBeGreaterThan(0);
+  });
+
+  it('ignores text/html SPA fallback responses and still resolves nearest fallback Kendras', async () => {
+    const staticFetcher = makeStaticKendraFetcher();
+    const htmlFallbackFetcher = (async (input: Parameters<typeof fetch>[0], init?: RequestInit) => {
+      const urlStr = typeof input === 'string' ? input : input.toString();
+      if (urlStr.endsWith('/99.json')) {
+        return new Response('<!doctype html><html><body>SPA</body></html>', {
+          status: 200,
+          headers: { 'Content-Type': 'text/html; charset=utf-8' },
+        });
+      }
+      return staticFetcher(input, init);
+    }) as typeof fetch;
+
+    const res = await findNearestKendrasByPin('990001', 3, htmlFallbackFetcher);
+    expect(res.usedFallback).toBe(true);
+    expect(res.kendras.length).toBeGreaterThan(0);
   });
 
   it('finds 3 nearest Kendras from GPS coordinates without network backend', async () => {
@@ -172,5 +211,27 @@ describe('slipExport.ts WhatsApp formatting', () => {
     expect(textHi).toContain('#300');
     expect(textHi).toContain('1800-180-8080');
     expect(textHi).toContain('नियम 65');
+  });
+});
+
+describe('pricing.ts 30-tab multiplier badges', () => {
+  const labels = {
+    cheaperSuffix: 'cheaper',
+    similarPrice: 'Similar price',
+  };
+
+  it('computes 30-unit prices accurately', () => {
+    expect(SUPPLY_UNITS).toBe(30);
+    expect(compute30DayPrice(10)).toBe(300);
+    expect(compute30DayPrice(1.238)).toBe(37.14);
+    expect(formatInrAmount(500)).toBe('500');
+  });
+
+  it('formats Nx cheaper multipliers, drops .0, and handles <1.2x ratios cleanly', () => {
+    expect(formatCheaperMultiplier(500, 100, labels)?.label).toBe('5x cheaper');
+    expect(formatCheaperMultiplier(250, 100, labels)?.label).toBe('2.5x cheaper');
+    expect(formatCheaperMultiplier(110, 100, labels)?.label).toBe('9% cheaper');
+    expect(formatCheaperMultiplier(100, 100, labels)?.label).toBe('Similar price');
+    expect(formatCheaperMultiplier(null, 100, labels)).toBeNull();
   });
 });

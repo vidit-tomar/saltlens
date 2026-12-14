@@ -1,0 +1,32 @@
+[
+  {
+    "kendra_code": "PMBJK50102",
+    "name": "Jan Aushadhi Kendra (Nampally / Abids, Hyderabad)",
+    "address": "Station Road, Nampally, Hyderabad, Telangana",
+    "pin": "500001",
+    "lat": 17.3908,
+    "lng": 78.4691,
+    "phone": "18001808080",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK50101",
+    "name": "Jan Aushadhi Kendra (Osmania General Hospital, Hyderabad)",
+    "address": "Afzalgunj, Hyderabad, Telangana",
+    "pin": "500012",
+    "lat": 17.3752,
+    "lng": 78.4743,
+    "phone": "18001808080",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK50103",
+    "name": "Jan Aushadhi Kendra (NIMS Panjagutta, Hyderabad)",
+    "address": "Panjagutta Main Road, Hyderabad, Telangana",
+    "pin": "500082",
+    "lat": 17.4239,
+    "lng": 78.4519,
+    "phone": "18001808080",
+    "state": "Telangana"
+  }
+]

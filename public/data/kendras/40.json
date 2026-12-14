@@ -1,0 +1,32 @@
+[
+  {
+    "kendra_code": "PMBJK40102",
+    "name": "Jan Aushadhi Kendra (Fort / CSMT Area, Mumbai)",
+    "address": "Near St. George Hospital, Fort, Mumbai, Maharashtra",
+    "pin": "400001",
+    "lat": 18.9388,
+    "lng": 72.8371,
+    "phone": "18001808080",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK40101",
+    "name": "Jan Aushadhi Kendra (JJ Hospital Campus, Mumbai)",
+    "address": "Sir J.J. Group of Hospitals, Byculla, Mumbai, Maharashtra",
+    "pin": "400008",
+    "lat": 18.9633,
+    "lng": 72.8339,
+    "phone": "18001808080",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK40103",
+    "name": "Jan Aushadhi Kendra (KEM Hospital, Parel, Mumbai)",
+    "address": "Acharya Donde Marg, Parel, Mumbai, Maharashtra",
+    "pin": "400012",
+    "lat": 19.0024,
+    "lng": 72.8419,
+    "phone": "18001808080",
+    "state": "Maharashtra"
+  }
+]
