@@ -1,160 +1,101 @@
 # SaltLens
 
-**Independent, non-commercial, ₹0/month public medicine price transparency PWA for India.**
+Compare Indian private-brand medicine MRPs against Jan Aushadhi (PMBI) generic equivalents and locate nearby Kendras.
 
-SaltLens lets patients upload a doctor's prescription photo (or type a brand name directly) to get an instant **Price Transparency Report** standardized to a 30-unit / 30-day supply:
-
-1. **Jan Aushadhi Exact Match** - Official PMBI Drug Code, generic MRP, and `"Nx cheaper"` savings comparison.
-2. **Cheaper Branded Exact-Salt Fallbacks** - Lower-cost branded equivalents sharing the identical 5-tuple clinical profile.
-3. **NTI Safety Lock** - Automatic high-visibility warning on Narrow Therapeutic Index drugs requiring doctor sign-off before brand switching.
-
-Each report generates a downloadable/WhatsApp-ready **Pharmacist Counter Slip** with a counter-authenticity checklist and plots the **3 nearest Jan Aushadhi Kendras** client-side with 1-tap Call, WhatsApp stock check, and Google Maps directions.
-
-> **Informational Only (Rule 65, Drugs & Cosmetics Rules, 1945):** SaltLens is a strictly informational public-catalog lookup utility. It does not offer clinical advice, dosage recommendations, or symptom checking, and no medicine, strength, or release profile should be switched without doctor or pharmacist confirmation. SaltLens is completely independent and is not affiliated with PMBI or Jan Aushadhi.
+Live App: https://saltlens.pages.dev
 
 ---
 
-## Why SaltLens Exists
+## Overview
 
-Indian retail prescriptions routinely prescribe branded formulations that can cost several multiples of identical generics listed under official PMBI catalogs. However, naive string or fuzzy search creates real patient risk:
-
-- **Immediate vs. Modified Release traps:** Confusing `Metformin 500 mg` (`IR`) with `Metformin 500 mg SR` (`SR`) or `DT` alters absorption timing.
-- **Salt ester & hydration differences:** `Atorvastatin` vs. `Metoprolol Succinate` vs. `Metoprolol Tartrate` or `Amoxicillin` vs. `Co-Amoxiclav` are non-interchangeable without clinician sign-off.
-- **Reversed FDC order & Indian synonyms:** `Metformin 500 + Glimepiride 2` and `Glimepiride 2 mg + Metformin 500 mg` are identical combinations, while `Paracetamol` and `Acetaminophen` or `Thyroxine` and `Levothyroxine` refer to the same INN molecule.
-- **Narrow Therapeutic Index (NTI) risk:** Switching brands blindly on drugs such as `levothyroxine`, `warfarin`, or `phenytoin` carries clinical risk.
+SaltLens is an independent, non-commercial, stateless public medicine price transparency PWA for India. Patients can search medicines by brand name or scan a redacted prescription photo to compare 30-unit retail MRPs against official Pradhan Mantri Bhartiya Janaushadhi Pariyojana (PMBJP / PMBI) generics and cheaper exact-salt branded alternatives, then locate nearby Jan Aushadhi Kendras client-side.
 
 ---
 
-## Deterministic 5-Tuple Matching Engine
+## Key Features
 
-SaltLens rejects fuzzy or embedding-based drug matching. Every medicine query and catalog entry is normalized by mirrored Python (`etl/normalizer.py`) and TypeScript (`shared/normalizer.ts`) engines into a canonical 5-tuple key (`exactMatchKey`):
+- **Privacy-First Prescription OCR:** Client-side EXIF/GPS stripping (`max 1024px` JPEG in browser RAM), interactive Canvas PII blackout before upload, Cloudflare Turnstile verification, and structured extraction via Google Gemini 3.5 Flash-Lite with zero server storage.
+- **Deterministic 5-Tuple Salt Matching:** Exact canonical matching on `(salts, ester, strength, release, form)` across mirrored Python and TypeScript normalizers so immediate-release (`IR`), sustained-release (`SR`), salt esters, and dosage forms are never confused.
+- **Narrow Therapeutic Index (NTI) Alerts:** Automatic high-visibility clinical safety lock across 11 NTI molecules (such as `levothyroxine`, `warfarin`, `phenytoin`, and `carbamazepine`) requiring doctor sign-off before switching brands.
+- **Standardized 30-Unit Cost Comparison & Counter Slip:** Side-by-side 30-tablet/unit price comparisons with `Nx cheaper` multipliers plus an exportable PNG / WhatsApp / printable Pharmacist Counter Slip featuring PMBI drug codes and authenticity checks.
+- **Standalone & Report Jan Aushadhi Kendra Locator:** Client-side 6-digit PIN and browser GPS Haversine lookup across static 2-digit PIN JSON shards (`public/data/kendras/`), prioritizing exact-PIN stores first followed by neighboring stores within 15 km.
+
+---
+
+## Architecture & Tech Stack
+
+| Layer | Technology |
+| :--- | :--- |
+| **Frontend** | React 19, TypeScript, Vite, Tailwind CSS v4, `vite-plugin-pwa` (EN / हिंदी UI) |
+| **Edge API** | Cloudflare Pages Functions + Hono (`/api/search`, `/api/extract`, `/api/lookup`, `/api/config`, `/api/health`) |
+| **Database** | Cloudflare D1 (SQLite) with indexed B-tree lookups across ~2,453 PMBI generics and Indian branded medicines |
+| **Kendra Directory** | Static 2-digit PIN JSON shards (`public/data/kendras/*.json` + `pins/*.json` + `centroids.json`) queried strictly in browser RAM |
+| **Data Pipeline** | Python (`pdfplumber`, `pytest`) for PDF extraction, 5-tuple normalization, D1 SQL batch generation, and PIN sharding |
+
+---
+
+## Project Structure
 
 ```text
-sorted(canonical_salt + salt_form_or_ester + exact_strength) | release_type | dosage_form
+Salt Lens/
+├── db/                     # D1 SQLite schema (schema.sql) and sample seed (seed_sample.sql)
+├── etl/                    # Python PDF parser, 5-tuple normalizer, D1 SQL builder, and Kendra sharder
+├── functions/api/          # Cloudflare Pages Functions Hono API router and handlers
+├── public/data/kendras/    # Tracked static PIN2 Kendra JSON shards, centroids.json, and pins/ lookup
+└── src/                    # React 19 frontend, privacy redaction canvas, i18n, and geo engine
 ```
-
-For example:
-
-```text
-"Metformin 500mg SR + Glimepiride 2mg Tablet"
-  -> "glimepiride:2mg+metformin:500mg|SR|tablet"
-```
-
-### Guardrails Built Into Every Lookup (`/api/lookup`)
-- **Strict 5/5 B-Tree Equality:** Database queries hit indexed columns only (`idx_pmbi_exact`, `idx_brand_exact`, `idx_brand_prefix`) with zero full-table scans.
-- **NTI Safety Lock:** Automatically triggers a high-visibility red banner across **11 NTI drugs** (`levothyroxine`, `warfarin`, `phenytoin`, `carbamazepine`, `lithium`, `digoxin`, `theophylline`, `tacrolimus`, `cyclosporine`, `valproate`, `amiodarone`), including acid/salt variants (`divalproex`, `valproic`, `ciclosporin`).
-- **Human-in-the-Loop Verification:** Photo OCR always stops at a Verify screen before lookup; any item with `legible === false` or `conf < 0.75` is flagged **Needs Manual Check**.
-
----
-
-## Stateless Privacy & ₹0/Month Architecture
-
-```mermaid
-flowchart LR
-  User["User Browser (React 19 PWA)"] -->|"1. Search by brand (zero AI quota)"| PagesAPI["Cloudflare Pages Functions (Hono)"]
-  User -->|"2. Photo -> EXIF Strip, 1024px resize & Patient/Doctor Blackout Canvas"| Redact["Client-Side Privacy Shield"]
-  Redact -->|"Redacted bytes + Turnstile token"| PagesAPI
-  PagesAPI -->|"In-RAM OCR (12 RPM + 8/hr hashed-IP guard)"| Gemini["Gemini API Free Tier (v1 Launch)"]
-  PagesAPI -->|"Indexed 5-tuple lookup (Zero user storage)"| D1["Cloudflare D1 (SQLite)"]
-  User -->|"3. Offline PIN-2 Shard + Haversine in RAM"| Kendra["Static JSON Shards + Leaflet OSM"]
-```
-
-### Tech Stack
-- **Frontend:** React 19, TypeScript, Tailwind CSS v4, `vite-plugin-pwa`, Leaflet + OpenStreetMap, English / Hindi (`en` / `hi`) i18n, synchronized warm linen-beige palette.
-- **Edge API:** Cloudflare Pages Functions + Hono (`functions/api/[[route]].ts`) + Zod validation (`functions/routes/`).
-- **Database:** Cloudflare D1 (`db/schema.sql`), seeded for dev/eval via `db/seed_sample.sql` and scalable via chunked ETL (`etl/build_d1_sql.py`).
-- **OCR Extraction (v1 Free Tier):** `@google/genai` configured for zero-cost Google AI Studio Free Tier keys using `gemini-3.5-flash-lite` as primary model (with single fallback to `gemini-3.1-flash-lite` on 404/429/transient errors, preserving the primary `gemini-3.5-flash-lite` error if fallback also fails), plus immediate 1-click manual entry fallback if free quota is exhausted (`429`) or unconfigured (`503`).
-- **Bot & Quota Defense:** Cloudflare Turnstile (`functions/lib/turnstile.ts`), SHA-256 hashed-IP sliding window (`8 scans/hour`), and global free-tier RPM burst guard (`12 RPM`).
-- **Geospatial Engine:** 2-digit PIN static JSON shards under `public/data/kendras/` + regional centroid fallback (`src/lib/geo.ts`), keeping GPS coordinates and PIN codes strictly in browser RAM.
-
----
-
-## Evaluation Benchmark Scorecard
-
-Evaluated automatically via `npm run benchmark` ([eval/run_benchmark.ts](eval/run_benchmark.ts)) across **76 ground-truth cases** ([eval/benchmark_cases.json](eval/benchmark_cases.json)) executed through `POST /api/lookup` against in-memory SQLite + B-tree indexes:
-
-| Metric | Result | Target | Status |
-| :--- | :--- | :--- | :--- |
-| Benchmark Cases Passed | 76 / 76 (100.0%) | 100.0% | PASS |
-| 5-Tuple Canonical Key Accuracy | 76 / 76 (100.0%) | 100.0% | PASS |
-| **Exact-Match Precision** | 54 / 54 (**100.0%**) | 100.0% | PASS |
-| **Unsafe Substitution Rate** | 0 / 76 (**0.0%**) | **0.0%** | PASS |
-| **NTI Detection Recall** | 18 / 18 (**100.0%**) | 100.0% | PASS |
-
-The CI pipeline ([.github/workflows/ci.yml](.github/workflows/ci.yml)) exits non-zero if `unsafeSubstitutions > 0`, `exactMatchFP > 0`, or NTI recall drops below `100%`.
-
----
-
-## DPDP Act 2023 & Regulatory Compliance Design
-
-- **Zero Server Storage:** Prescription images, OCR outputs, selected medicines, and user GPS/PIN lookups are never persisted to D1, KV, R2, or logs. Client IP addresses are hashed with SHA-256 solely in memory/cache for rate limiting.
-- **Client-Side Redaction First:** Before upload, `imagePrep.ts` strips EXIF/GPS metadata via Canvas re-encoding (`max 1024px` JPEG) and `RedactCanvas.tsx` prompts users to black out patient/doctor identifiers.
-- **Explicit 18+ Free-Tier DPDP Consent:** Photo upload is gated behind an 18+ informational consent checkbox explicitly disclosing that redacted pixels are processed via Google Gemini API Free Tier (where Google's Free Tier terms govern API input handling, while SaltLens servers retain nothing). Searching by brand name works immediately with zero upload and zero AI calls.
-- **Clean Public Data Sourcing:** Built exclusively for official public catalogs (PMBI Product & MRP Catalog, PMBI Kendra Directory) and open Indian brand datasets (`indian_medicine_data.csv`). Contains no e-pharmacy scrapers, ads, trackers, or affiliate links.
 
 ---
 
 ## Local Development
 
 ### Prerequisites
-- Node.js `>= 24` (`node:sqlite` built-in used by tests & benchmark)
-- Python `>= 3.11` with `pytest` (`pip install -r etl/requirements.txt`)
+- **Node.js 20+** (Node 24+ recommended for built-in `node:sqlite` tests)
+- **Python 3.11+** (with `pip install -r etl/requirements.txt`)
+- **Wrangler** (via `npx wrangler` dev dependency)
 
-### 1. Configure Environment (Free Tier v1)
-Copy `.dev.vars.example` to `.dev.vars` and optionally add a zero-cost Google AI Studio key (`https://aistudio.google.com/apikey`):
+### Setup & Run
 
-```ini
-ENVIRONMENT=local
-GEMINI_API_KEY=your-gemini-free-tier-api-key
-GEMINI_MODEL=gemini-3.5-flash-lite
-TURNSTILE_SECRET_KEY=1x0000000000000000000000000000000AA
-```
+1. **Install dependencies:**
+   ```bash
+   npm install
+   pip install -r etl/requirements.txt
+   ```
 
-> **Note:** Even without `GEMINI_API_KEY` set, manual brand search, price reports, Counter Slip export, and Kendra lookup all work end-to-end.
+2. **Configure local environment variables:**
+   Copy `.dev.vars.example` to `.dev.vars` and optionally set a Google AI Studio key (`GEMINI_API_KEY`) for OCR extraction:
+   ```bash
+   cp .dev.vars.example .dev.vars
+   ```
 
-### 2. Install & Verify All Checks
+3. **Initialize local D1 database:**
+   ```bash
+   npx wrangler d1 execute saltlens-db --local --file=db/schema.sql
+   npx wrangler d1 execute saltlens-db --local --file=db/seed_sample.sql
+   ```
 
-```bash
-npm ci
-pip install -r etl/requirements.txt
+4. **Build and serve locally:**
+   ```bash
+   npm run build
+   npx wrangler pages dev dist
+   ```
 
-npm run typecheck
-npm test
-python -m pytest
-npm run benchmark
-npm run build
-```
-
-### 3. Run Local Dev Server
-- Frontend + Vite HMR: `npm run dev`
-- Full Cloudflare Pages Functions preview: `npm run dev:pages`
-
----
-
-## ETL Pipeline (Full Catalog Import)
-
-Place public CSVs (`pmbi_products.csv`, `indian_medicine_data.csv`, `pmbi_kendras.csv`) under `etl/raw/` and run:
-
-```bash
-# Build chunked D1 SQL batches (batch_01.sql prioritizes all PMBI generics + top active brands)
-python -m etl.build_d1_sql --raw-dir etl/raw --out-dir etl/out --kendras-out-dir public/data/kendras
-
-# Shard PMBI Kendras into 2-digit PIN JSON files + centroids.json
-python -m etl.shard_kendras --input etl/raw/pmbi_kendras.csv --out-dir public/data/kendras
-```
+5. **Run automated checks:**
+   ```bash
+   npm test
+   python -m pytest
+   ```
 
 ---
 
-## Deployment Roadmap
+## Data Sources & Disclaimer
 
-### v1 Launch (Free Tier - Current)
-1. **Claim Pages Project:** Create a Cloudflare Pages project (`saltlens` -> `saltlens.pages.dev`).
-2. **Create & Bind D1:** Run `npx wrangler d1 create saltlens-db`, set `database_id` in [wrangler.jsonc](wrangler.jsonc), apply `db/schema.sql` and data SQL chunks, and bind `DB` in Cloudflare Pages Settings -> Functions.
-3. **Configure Secrets:** Add your free Google AI Studio `GEMINI_API_KEY` and Cloudflare Turnstile `TURNSTILE_SECRET_KEY` as **Encrypted Secrets** in Cloudflare Pages Settings -> Environment Variables (and set `TURNSTILE_SITE_KEY` / `DATA_AS_ON_DATE` in `wrangler.jsonc`).
-4. **Deploy:** Run `npm run build && npx wrangler pages deploy dist --project-name=saltlens`.
+- **Data Sources:** Generic compositions, drug codes, MRPs, and store directories are derived from public PMBI (Pharmaceuticals & Medical Devices Bureau of India / Jan Aushadhi) catalogs, paired with open Indian brand datasets and postal PIN coordinates.
+- **Price Estimates:** Branded MRPs shown in catalog results are reference estimates and should be verified against the printed MRP on the physical medicine strip or pharmacy bill.
+- **Medical & Legal Disclaimer (Rule 65, Drugs & Cosmetics Rules, 1945):** SaltLens is an independent, non-commercial informational utility and is not affiliated with PMBI or Jan Aushadhi. It does not provide medical advice, diagnosis, or prescription substitution recommendations. Never switch medicines, strengths, or release profiles without confirmation from a qualified doctor or licensed pharmacist.
 
-### v2 Upgrade (Paid Tier 1 Gemini API)
-When upgrading from Free Tier launch to Paid Tier 1 in v2:
-1. Replace `GEMINI_API_KEY` in Cloudflare Pages Encrypted Secrets with a Paid Tier 1 key (no pipeline changes needed).
-2. Raise or remove `GLOBAL_FREE_TIER_RPM = 12` in `functions/lib/ratelimit.ts`.
-3. Update the Free Tier DPDP disclosure copy in `src/i18n/en.json` and `src/i18n/hi.json` plus error strings in `functions/lib/gemini.ts` / `functions/routes/extract.ts`.
+---
+
+## License
+
+Licensed under the [MIT License](./LICENSE).

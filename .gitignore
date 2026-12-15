@@ -2,10 +2,11 @@ node_modules/
 dist/
 .wrangler/
 .dev.vars
-.env
-.env.*
+.env*
 !.dev.vars.example
 *.tsbuildinfo
 __pycache__/
 .pytest_cache/
 .venv/
+etl/raw/
+etl/out/
