@@ -2,7 +2,9 @@ import {
   ArrowRight,
   Camera,
   Loader2,
+  LocateFixed,
   Lock,
+  MapPin,
   Plus,
   Search,
   ShieldCheck,
@@ -13,10 +15,16 @@ import { useEffect, useRef, useState } from 'react';
 import type { SearchBrandResult, SearchResponse } from '../../shared/types.ts';
 import { useI18n } from '../i18n/useI18n.ts';
 
+export interface OpenKendraParams {
+  initialPin?: string;
+  initialCoords?: [number, number] | null;
+}
+
 interface UploadHomeProps {
   dataAsOn: string;
   onSelectPhoto: (file: File) => void;
   onProceedWithSearch: (brands: SearchBrandResult[]) => void;
+  onOpenKendras: (params?: OpenKendraParams) => void;
 }
 
 const QUICK_SAMPLE_QUERIES = ['Telma 40', 'Glycomet 500 SR', 'Thyronorm'] as const;
@@ -25,6 +33,7 @@ export function UploadHome({
   dataAsOn,
   onSelectPhoto,
   onProceedWithSearch,
+  onOpenKendras,
 }: UploadHomeProps) {
   const { t } = useI18n();
   const [consentChecked, setConsentChecked] = useState(false);
@@ -32,11 +41,16 @@ export function UploadHome({
   const [query, setQuery] = useState('');
   const [searching, setSearching] = useState(false);
   const [results, setResults] = useState<SearchBrandResult[]>([]);
+  const [dropdownOpen, setDropdownOpen] = useState(false);
   const [activeIndex, setActiveIndex] = useState(-1);
   const [searchTouched, setSearchTouched] = useState(false);
   const [queuedBrands, setQueuedBrands] = useState<SearchBrandResult[]>([]);
+  const [kendraPin, setKendraPin] = useState('');
+  const [gpsLocating, setGpsLocating] = useState(false);
+  const [kendraNotice, setKendraNotice] = useState<string | null>(null);
   const fileInputRef = useRef<HTMLInputElement | null>(null);
   const searchInputRef = useRef<HTMLInputElement | null>(null);
+  const searchBoxRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
@@ -56,9 +70,24 @@ export function UploadHome({
   }, []);
 
   useEffect(() => {
+    const onPointerDown = (e: MouseEvent | TouchEvent) => {
+      if (searchBoxRef.current && !searchBoxRef.current.contains(e.target as Node)) {
+        setDropdownOpen(false);
+      }
+    };
+    document.addEventListener('mousedown', onPointerDown);
+    document.addEventListener('touchstart', onPointerDown);
+    return () => {
+      document.removeEventListener('mousedown', onPointerDown);
+      document.removeEventListener('touchstart', onPointerDown);
+    };
+  }, []);
+
+  useEffect(() => {
     const trimmed = query.trim();
     if (trimmed.length < 2) {
       setResults([]);
+      setDropdownOpen(false);
       setActiveIndex(-1);
       setSearching(false);
       return;
@@ -74,15 +103,18 @@ export function UploadHome({
         });
         if (!res.ok) {
           setResults([]);
+          setDropdownOpen(false);
           return;
         }
         const data = (await res.json()) as SearchResponse;
         const nextResults = data.results ?? [];
         setResults(nextResults);
+        setDropdownOpen(nextResults.length > 0);
         setActiveIndex(nextResults.length > 0 ? 0 : -1);
       } catch {
         if (!controller.signal.aborted) {
           setResults([]);
+          setDropdownOpen(false);
           setActiveIndex(-1);
         }
       } finally {
@@ -121,6 +153,7 @@ export function UploadHome({
     );
     setQuery('');
     setResults([]);
+    setDropdownOpen(false);
     setActiveIndex(-1);
     setSearchTouched(false);
   };
@@ -133,17 +166,67 @@ export function UploadHome({
     if (results.length === 0) return;
     if (e.key === 'ArrowDown') {
       e.preventDefault();
+      setDropdownOpen(true);
       setActiveIndex((prev) => (prev + 1) % results.length);
     } else if (e.key === 'ArrowUp') {
       e.preventDefault();
+      setDropdownOpen(true);
       setActiveIndex((prev) => (prev <= 0 ? results.length - 1 : prev - 1));
-    } else if (e.key === 'Enter' && activeIndex >= 0 && results[activeIndex]) {
+    } else if (e.key === 'Enter' && dropdownOpen && activeIndex >= 0 && results[activeIndex]) {
       e.preventDefault();
       addBrand(results[activeIndex]);
     } else if (e.key === 'Escape') {
-      setResults([]);
+      setDropdownOpen(false);
       setActiveIndex(-1);
     }
+  };
+
+  const handleHomeKendraSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    const cleaned = kendraPin.trim();
+    if (!cleaned) {
+      setKendraNotice(null);
+      onOpenKendras({ initialPin: '122001' });
+      return;
+    }
+    if (!/^[1-9]\d{5}$/.test(cleaned)) {
+      setKendraNotice(t.kendra.pinError);
+      return;
+    }
+    setKendraNotice(null);
+    onOpenKendras({ initialPin: cleaned });
+  };
+
+  const handleHomeUseGps = () => {
+    if (typeof window !== 'undefined' && !window.isSecureContext) {
+      setKendraNotice(t.kendra.gpsInsecure);
+      return;
+    }
+    if (typeof navigator === 'undefined' || !('geolocation' in navigator) || !navigator.geolocation) {
+      setKendraNotice(t.kendra.gpsError);
+      return;
+    }
+    setKendraNotice(null);
+    setGpsLocating(true);
+    navigator.geolocation.getCurrentPosition(
+      (pos) => {
+        setGpsLocating(false);
+        onOpenKendras({
+          initialCoords: [pos.coords.latitude, pos.coords.longitude],
+        });
+      },
+      (err) => {
+        setGpsLocating(false);
+        if (err.code === 1) {
+          setKendraNotice(t.kendra.gpsDenied);
+        } else if (err.code === 3) {
+          setKendraNotice(t.kendra.gpsTimeout);
+        } else {
+          setKendraNotice(t.kendra.gpsError);
+        }
+      },
+      { enableHighAccuracy: false, timeout: 10000, maximumAge: 300000 },
+    );
   };
 
   return (
@@ -220,11 +303,11 @@ export function UploadHome({
                   : 'border-[#A2BFB0] bg-[#EBF2ED]'
             }`}
           >
+            {/* Single input without capture attribute so mobile OS natively offers Camera or Files/Gallery */}
             <input
               ref={fileInputRef}
               type="file"
               accept="image/*"
-              capture="environment"
               disabled={!consentChecked}
               onChange={handleFileChange}
               aria-label={t.home.uploadCta}
@@ -261,7 +344,7 @@ export function UploadHome({
           </div>
         </section>
 
-        {/* Right Card: Search Medicine by Name (instant, zero AI quota) */}
+        {/* Right Card: Search Medicine by Name */}
         <section className="flex min-w-0 flex-col justify-between rounded-2xl border border-[#DDD0BA] bg-[#FAF5EB] p-3 shadow-[0_1px_3px_rgba(36,31,25,0.05)] transition hover:border-[#CBBBA0] sm:p-5">
           <div>
             <div className="flex items-center gap-2">
@@ -274,16 +357,16 @@ export function UploadHome({
                 </h2>
               </div>
             </div>
-            <p className="mt-1.5 text-[10px] leading-snug text-[#5A5144] sm:text-xs">
-              {t.home.searchSubtitle}
-            </p>
 
-            <div className="relative mt-2.5">
+            <div ref={searchBoxRef} className="relative mt-2.5">
               <Search className="pointer-events-none absolute top-2.5 left-2.5 h-3.5 w-3.5 text-[#857968] sm:top-3 sm:left-3 sm:h-4 sm:w-4" />
               <input
                 ref={searchInputRef}
                 type="search"
                 value={query}
+                onFocus={() => {
+                  if (results.length > 0) setDropdownOpen(true);
+                }}
                 onChange={(e) => setQuery(e.target.value)}
                 onKeyDown={handleSearchKeyDown}
                 placeholder={t.home.searchPlaceholder}
@@ -300,6 +383,7 @@ export function UploadHome({
                     onClick={() => {
                       setQuery('');
                       setResults([]);
+                      setDropdownOpen(false);
                       setSearchTouched(false);
                       searchInputRef.current?.focus();
                     }}
@@ -313,6 +397,62 @@ export function UploadHome({
                   </kbd>
                 )}
               </div>
+
+              {/* Search Dropdown anchored directly below the search input on mobile & desktop */}
+              {dropdownOpen && results.length > 0 && (
+                <ul className="animate-popover-enter absolute top-full right-0 z-30 mt-1.5 max-h-64 w-[calc(200%+1.75rem)] divide-y divide-[#E7DCC8] overflow-y-auto rounded-2xl border border-[#DDD0BA] bg-[#FAF5EB] shadow-xl shadow-[#241F19]/12 sm:left-0 sm:right-auto sm:w-full">
+                  {results.map((brand, idx) => {
+                    const isHighlighted = idx === activeIndex;
+                    const alreadyAdded = queuedBrands.some((b) => b.id === brand.id);
+                    return (
+                      <li key={brand.id}>
+                        <button
+                          type="button"
+                          onMouseEnter={() => setActiveIndex(idx)}
+                          onClick={() => addBrand(brand)}
+                          className={`flex w-full items-center justify-between gap-3 px-3.5 py-2.5 text-left transition ${
+                            isHighlighted ? 'bg-[#E3ECE6]' : 'hover:bg-[#F1E8D7]'
+                          }`}
+                        >
+                          <div className="min-w-0">
+                            <div className="flex flex-wrap items-center gap-1.5">
+                              <span className="text-xs font-bold text-[#241F19] sm:text-sm">
+                                {brand.brandName}
+                              </span>
+                              <span className="rounded-md bg-[#E6DAC4] px-1.5 py-0.5 font-mono text-[10px] font-medium text-[#5A5144] uppercase">
+                                {brand.releaseType} · {brand.dosageForm}
+                              </span>
+                              {brand.isNti && (
+                                <span className="rounded-md bg-[#F5E2DD] px-1.5 py-0.5 text-[10px] font-bold text-[#7A241B] ring-1 ring-[#DBB0A6]">
+                                  NTI
+                                </span>
+                              )}
+                            </div>
+                            <p className="mt-0.5 truncate text-[11px] text-[#5A5144] sm:text-xs">
+                              {brand.salts.map((s) => `${s.canonicalSalt} ${s.strength}`).join(' + ')} ·{' '}
+                              {brand.manufacturer}
+                            </p>
+                          </div>
+                          <div className="flex shrink-0 items-center gap-2">
+                            <span className="tabular-nums text-xs font-semibold text-[#241F19]">
+                              ₹{brand.unitPriceInr.toFixed(2)}
+                            </span>
+                            <span
+                              className={`inline-flex h-6 w-6 items-center justify-center rounded-lg transition ${
+                                alreadyAdded
+                                  ? 'bg-[#DCE8DF] text-[#154735]'
+                                  : 'bg-[#E3ECE6] text-[#1B5E53]'
+                              }`}
+                            >
+                              <Plus className="h-3.5 w-3.5" />
+                            </span>
+                          </div>
+                        </button>
+                      </li>
+                    );
+                  })}
+                </ul>
+              )}
             </div>
 
             {/* Quick-try instant filter pills */}
@@ -358,62 +498,6 @@ export function UploadHome({
         </section>
       </div>
 
-      {/* Full-width Search Results Popover cleanly below the 2 columns */}
-      {results.length > 0 && (
-        <ul className="animate-popover-enter divide-y divide-[#E7DCC8] overflow-hidden rounded-2xl border border-[#DDD0BA] bg-[#FAF5EB] shadow-lg shadow-[#241F19]/8">
-          {results.map((brand, idx) => {
-            const isHighlighted = idx === activeIndex;
-            const alreadyAdded = queuedBrands.some((b) => b.id === brand.id);
-            return (
-              <li key={brand.id}>
-                <button
-                  type="button"
-                  onMouseEnter={() => setActiveIndex(idx)}
-                  onClick={() => addBrand(brand)}
-                  className={`flex w-full items-center justify-between gap-3 px-4 py-3 text-left transition ${
-                    isHighlighted ? 'bg-[#E3ECE6]' : 'hover:bg-[#F1E8D7]'
-                  }`}
-                >
-                  <div className="min-w-0">
-                    <div className="flex flex-wrap items-center gap-1.5">
-                      <span className="text-sm font-bold text-[#241F19]">
-                        {brand.brandName}
-                      </span>
-                      <span className="rounded-md bg-[#E6DAC4] px-1.5 py-0.5 font-mono text-[10px] font-medium text-[#5A5144] uppercase">
-                        {brand.releaseType} · {brand.dosageForm}
-                      </span>
-                      {brand.isNti && (
-                        <span className="rounded-md bg-[#F5E2DD] px-1.5 py-0.5 text-[10px] font-bold text-[#7A241B] ring-1 ring-[#DBB0A6]">
-                          NTI
-                        </span>
-                      )}
-                    </div>
-                    <p className="mt-0.5 truncate text-xs text-[#5A5144]">
-                      {brand.salts.map((s) => `${s.canonicalSalt} ${s.strength}`).join(' + ')} ·{' '}
-                      {brand.manufacturer}
-                    </p>
-                  </div>
-                  <div className="flex shrink-0 items-center gap-2.5">
-                    <span className="tabular-nums text-xs font-semibold text-[#241F19]">
-                      ₹{brand.unitPriceInr.toFixed(2)}
-                    </span>
-                    <span
-                      className={`inline-flex h-6 w-6 items-center justify-center rounded-lg transition ${
-                        alreadyAdded
-                          ? 'bg-[#DCE8DF] text-[#154735]'
-                          : 'bg-[#E3ECE6] text-[#1B5E53]'
-                      }`}
-                    >
-                      <Plus className="h-3.5 w-3.5" />
-                    </span>
-                  </div>
-                </button>
-              </li>
-            );
-          })}
-        </ul>
-      )}
-
       {/* Selected Medicines Queue Dock */}
       {queuedBrands.length > 0 && (
         <div className="animate-popover-enter flex flex-wrap items-center gap-1.5 rounded-2xl border border-[#B8CCC0] bg-[#FAF5EB] px-3.5 py-2.5 shadow-xs">
@@ -439,14 +523,80 @@ export function UploadHome({
         </div>
       )}
 
+      {/* Standalone Jan Aushadhi Kendra Lookup (directly below Upload & Search cards) */}
+      <section className="rounded-2xl border border-[#DDD0BA] bg-[#FAF5EB] p-3.5 shadow-[0_1px_3px_rgba(36,31,25,0.05)] transition hover:border-[#CBBBA0] sm:p-4">
+        <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
+          <div className="flex items-center gap-2.5">
+            <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#E3ECE6] text-[#1B5E53] ring-1 ring-[#B8CCC0]">
+              <MapPin className="h-4 w-4" />
+            </span>
+            <h2 className="text-sm font-bold tracking-[-0.01em] text-[#241F19] sm:text-base">
+              {t.home.kendraCardTitle}
+            </h2>
+          </div>
+
+          <form
+            onSubmit={handleHomeKendraSubmit}
+            className="flex flex-wrap items-center gap-2 sm:flex-nowrap"
+          >
+            <input
+              type="text"
+              inputMode="numeric"
+              maxLength={6}
+              value={kendraPin}
+              onChange={(e) => {
+                setKendraPin(e.target.value.replace(/\D/g, ''));
+                if (kendraNotice) setKendraNotice(null);
+              }}
+              placeholder={t.kendra.pinPlaceholder}
+              aria-label={t.home.kendraCardTitle}
+              className="w-full rounded-xl border border-[#D4C5AC] bg-[#F1E8D7] px-3 py-2 font-mono text-xs text-[#241F19] transition placeholder:text-[#857968] focus:border-[#1B5E53] focus:bg-[#FAF5EB] focus:ring-2 focus:ring-[#1B5E53]/15 focus:outline-none sm:w-64 md:w-72"
+            />
+            <button
+              type="submit"
+              disabled={gpsLocating}
+              className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-[#1B5E53] px-3.5 py-2 text-xs font-semibold text-[#FAF5EB] shadow-xs transition hover:bg-[#144940] active:scale-[0.98]"
+            >
+              <span>{t.home.kendraPinCta}</span>
+              <ArrowRight className="h-3.5 w-3.5" />
+            </button>
+            <button
+              type="button"
+              disabled={gpsLocating}
+              onClick={handleHomeUseGps}
+              className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-[#DDD0BA] bg-[#F1E8D7] px-3 py-2 text-xs font-semibold text-[#241F19] shadow-2xs transition hover:border-[#CBBBA0] hover:bg-[#E6DAC4] active:scale-[0.98] disabled:opacity-60"
+            >
+              {gpsLocating ? (
+                <Loader2 className="h-3.5 w-3.5 animate-spin text-[#1B5E53]" />
+              ) : (
+                <LocateFixed className="h-3.5 w-3.5 text-[#1B5E53]" />
+              )}
+              <span>{gpsLocating ? t.kendra.locating : t.kendra.useGps}</span>
+            </button>
+          </form>
+        </div>
+
+        {kendraNotice && (
+          <p
+            role="status"
+            className="mt-2.5 rounded-xl border border-[#D9BE8E] bg-[#F3E7CE] px-3 py-1.5 text-xs font-medium text-[#6A460A]"
+          >
+            {kendraNotice}
+          </p>
+        )}
+      </section>
+
       {/* Legal Disclaimer (Rule 65) + Public Data Sources Attribution */}
       <footer className="space-y-2 pt-1">
         <div className="rounded-xl border border-[#DDD0BA] border-l-[3px] border-l-[#B87A19] bg-[#FAF5EB] px-3.5 py-2.5 text-[11px] leading-relaxed text-[#5A5144] shadow-2xs sm:text-xs">
           {t.report.rule65Banner}
         </div>
-        <p className="pb-2 text-center font-mono text-[10px] text-[#5A5144] sm:text-[11px]">
-          {t.home.attributionPrefix} | {t.home.asOn} {dataAsOn}
-        </p>
+        <div className="space-y-0.5 pb-2 text-center font-mono text-[10px] text-[#5A5144] sm:text-[11px]">
+          <p>
+            {t.home.attributionPrefix} | {t.home.asOn} {dataAsOn}
+          </p>
+          <p>{t.home.developedBy}</p>
+        </div>
       </footer>
     </div>
   );

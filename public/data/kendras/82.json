@@ -1,0 +1,1942 @@
+[
+  {
+    "kendra_code": "PMBJK05263",
+    "name": "Mrs. Kiran Devi",
+    "address": "Sadar Hospital Campus, Bhabhua, Tal Bhabhua, Kaimur , Bihar 821101, Kaimur (Bhabua)",
+    "pin": "821101",
+    "lat": 25.036718,
+    "lng": 83.632387,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK07153",
+    "name": "Arun Kumar",
+    "address": "Sub divisional Hospital, Mohania, Kaimur, Kaimur (Bhabua)",
+    "pin": "821101",
+    "lat": 25.037027,
+    "lng": 83.631493,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK21987",
+    "name": "Kiran Devi",
+    "address": "45, Adhaura Kaimur, Kaimur (Bhabua)",
+    "pin": "821102",
+    "lat": 24.920119,
+    "lng": 83.608822,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK13672",
+    "name": "Dipti Tiwari",
+    "address": "H/O- Smt Reeta Devi, Parshuram Katra, Chainpur, In Front of Block, P.S.+ P.O.- chainpur, Kaimur (Bhabua)",
+    "pin": "821103",
+    "lat": 25.057844,
+    "lng": 83.500291,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK06647",
+    "name": "Kiran Devi",
+    "address": "Belaw Batar, Kaimur (Bhabua)",
+    "pin": "821104",
+    "lat": 24.855695,
+    "lng": 83.831668,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK06861",
+    "name": "Manish Pandey",
+    "address": "In Campus of community health center chenari, Rohtas",
+    "pin": "821104",
+    "lat": 24.856335,
+    "lng": 83.831254,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK20900",
+    "name": "Sandeep Kumar Singh (Manager)",
+    "address": "Vill Bijra Chaurasiya Po/ Ps- Sabar, Kaimur (Bhabua)",
+    "pin": "821104",
+    "lat": 24.856667,
+    "lng": 83.831811,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK14540",
+    "name": "Anshu Devi",
+    "address": "H/O- Ram Shringar Singh, Station Road Durgawati, Near, Kaimur (Bhabua)",
+    "pin": "821105",
+    "lat": 25.196201,
+    "lng": 83.538269,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK09791",
+    "name": "Yogendra Nath Choubey",
+    "address": "Primary Health centre, Rohtas",
+    "pin": "821107",
+    "lat": 25.003474,
+    "lng": 83.927035,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK05731",
+    "name": "Mr. Manoj Kumar Singh",
+    "address": "Lalapur, Rajeendarsingh katra, Kudra, Tal Kudra, Kaimur, Bihar 821108, Kaimur (Bhabua)",
+    "pin": "821108",
+    "lat": 24.989685,
+    "lng": 83.666147,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK00210",
+    "name": "Rajendra Chaubey/ Sunil Kumar",
+    "address": "Shop no D 6415 Panchayat Bhawan, Kaimur (Bhabua)",
+    "pin": "821109",
+    "lat": 25.090308,
+    "lng": 83.649004,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK09090",
+    "name": "Arun Kumar Tiwari",
+    "address": "Primary Health Centre Campus, Rohtas",
+    "pin": "821111",
+    "lat": 24.849206,
+    "lng": 83.980611,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK09098",
+    "name": "Sumit Bikram Singh",
+    "address": "Primary Health Centre Campus, Rohtas",
+    "pin": "821112",
+    "lat": 25.249107,
+    "lng": 83.919018,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK05107",
+    "name": "Mr. Chandan Kumar",
+    "address": "Sadar Hospital Campus, Sasaram, Po+Ps Sasaram, Rohtas",
+    "pin": "821115",
+    "lat": 24.949527,
+    "lng": 84.033572,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK09103",
+    "name": "Arun Kumar Tiwari",
+    "address": "Anumandal Hospital Campus, Rohtas",
+    "pin": "821115",
+    "lat": 24.949735,
+    "lng": 84.033603,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK22463",
+    "name": "Asha Devi",
+    "address": "Gaurakshani, Near Durga Mandir, Kuraich, Ara Road, Rohtas",
+    "pin": "821115",
+    "lat": 24.94972,
+    "lng": 84.032937,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK25117",
+    "name": "Priyanka Kumari",
+    "address": "H/O Manoj Kumar Srivastava, First Floor Post Office Road Near Sadar Hospital Gate Po- Sasaram, Rohtas",
+    "pin": "821115",
+    "lat": 24.950346,
+    "lng": 84.033443,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK08290",
+    "name": "Arun Kumar Tiwari",
+    "address": "PHC Campus, Akhorigola, Rohtas",
+    "pin": "821301",
+    "lat": 24.968233,
+    "lng": 84.143261,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK17083",
+    "name": "Gyanti Devi",
+    "address": "Gupta Mart Amra Talab, Rohtas",
+    "pin": "821305",
+    "lat": 24.954486,
+    "lng": 84.095966,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK09575",
+    "name": "Ambika Kumari",
+    "address": "Pali Road, Dehri-On-Sone, Rohtas",
+    "pin": "821307",
+    "lat": 24.901237,
+    "lng": 84.184399,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK07975",
+    "name": "Vijay Kumar",
+    "address": "Dhanav Khalsa,Itimha Bazar, Rohtas",
+    "pin": "821310",
+    "lat": 24.978861,
+    "lng": 84.205007,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK08297",
+    "name": "Arun Kumar Tiwari",
+    "address": "PHC Campus, Tilauthu, Rohtas",
+    "pin": "821312",
+    "lat": 24.794479,
+    "lng": 84.002986,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK02860",
+    "name": "Md Imtiyaz Khan",
+    "address": "Sadar Hospital Chowk Dal Tong822101, Palamu",
+    "pin": "822101",
+    "lat": 24.041141,
+    "lng": 84.051625,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK12706",
+    "name": "Suraj Kumar",
+    "address": "Medninagar Medical College Hospital, Daltonganj Po- Daltonganj, Palamu",
+    "pin": "822101",
+    "lat": 24.041429,
+    "lng": 84.052446,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK18085",
+    "name": "Puspa Kunwar",
+    "address": "Behind Noor Photo State, Palamu",
+    "pin": "822113",
+    "lat": 24.256155,
+    "lng": 83.266559,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK09688",
+    "name": "Sanjay Kumar Agarwal",
+    "address": "Sadar Hospital, Room No-02, Garhwa",
+    "pin": "822114",
+    "lat": 24.160289,
+    "lng": 83.807679,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK12330",
+    "name": "Arti Kumari",
+    "address": "Japla Chatarpur Main Road Po, Ps Japla Palamau, Medninagar, Palamu",
+    "pin": "822116",
+    "lat": 23.905025,
+    "lng": 85.998968,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK18217",
+    "name": "Rajesh Prasad Gupta",
+    "address": "At- CHC Hussainabad, PO+PS- Hussainabad, Palamu",
+    "pin": "822116",
+    "lat": 23.904624,
+    "lng": 85.998122,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK00852",
+    "name": "Chiranjivi Kumar Pandey",
+    "address": "Vill Ranka Kala Aspatal Road Ranka Po Ranka Raj Ps Ranka, Garhwa",
+    "pin": "822125",
+    "lat": 24.011314,
+    "lng": 83.849399,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK05682",
+    "name": "Amit Gupta",
+    "address": "Bhatko, police station -Manika, Latehar",
+    "pin": "822126",
+    "lat": 23.963228,
+    "lng": 84.266312,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK23082",
+    "name": "Ravi Ranjan",
+    "address": "Mandohar Ramna PO+PS-Ramna, Garhwa",
+    "pin": "822128",
+    "lat": 24.219355,
+    "lng": 83.677096,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK10419",
+    "name": "Gita Singh",
+    "address": "At Ararua Khurd, Palamu",
+    "pin": "822131",
+    "lat": 24.037117,
+    "lng": 84.063434,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK10490",
+    "name": "Arti Kumari",
+    "address": "Main Road, Old Bus Stand Hariharganj, P.O. & P.S, Palamu",
+    "pin": "822131",
+    "lat": 24.036955,
+    "lng": 84.063729,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK00203",
+    "name": "Subodh Kumar Bhadani/Ratan Kumar Singh",
+    "address": "FBS Road Gaya POGPO PS Kotwali",
+    "pin": "823001",
+    "lat": 24.79161,
+    "lng": 85.000739,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK05538",
+    "name": "Mr. Vijay Kumar Singh",
+    "address": "Near Hanuman Mandir, A.N.M.M.C.H. Campus, Gaya, Tal Gaya sadar, Bihar 823001",
+    "pin": "823001",
+    "lat": 24.792573,
+    "lng": 85.000188,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK05835",
+    "name": "Mr. Kumar Bhaskar Singh",
+    "address": "Jai Prakash Narayan Hospital, Gaya, Po- HPO, Ps- RS, Block Gaya",
+    "pin": "823001",
+    "lat": 24.792156,
+    "lng": 85.000086,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK07330",
+    "name": "Preety Singh",
+    "address": "Chandchauraha, H.no. 314, Ward no. 4, Near Dr. Manju Mala, Gaya",
+    "pin": "823001",
+    "lat": 24.792746,
+    "lng": 85.000865,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK07497",
+    "name": "Manoj Kumar",
+    "address": "Prabhawati Hospital, Gaya",
+    "pin": "823001",
+    "lat": 24.792659,
+    "lng": 85.000471,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK08802",
+    "name": "Aditi Tomar",
+    "address": "House No. 329, Ram Rati Bhawan Near Meena Devi College, A.P. Colony, Gaya",
+    "pin": "823001",
+    "lat": 24.792413,
+    "lng": 85.000147,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK14168",
+    "name": "Renu Singh",
+    "address": "Ghughri Tand, Near narayani Maa Pul, Gaya",
+    "pin": "823001",
+    "lat": 24.792139,
+    "lng": 85.001253,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK17502",
+    "name": "Sanjika Anand",
+    "address": "Pitamaheshwar, Near Umesh Chandra Sarkar Road, Gaya",
+    "pin": "823001",
+    "lat": 24.791719,
+    "lng": 85.00059,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK19256",
+    "name": "Aakanksha Tomar",
+    "address": "Property No.-71106534, New Holding No.-242/ old holding No.-22a/33, Gewalbigaha, Gaya",
+    "pin": "823001",
+    "lat": 24.791669,
+    "lng": 85.000728,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK19373",
+    "name": "Jyoti Kumari",
+    "address": "Police Line Road Near P H E D Office, Rampur, Gaya, Sardar Gaya",
+    "pin": "823001",
+    "lat": 24.791812,
+    "lng": 85.000628,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK21577",
+    "name": "Rina Gupta",
+    "address": "05 Road No 5, Kaler Road, Gaya",
+    "pin": "823001",
+    "lat": 24.79259,
+    "lng": 85.000349,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK21853",
+    "name": "Archana Mishra",
+    "address": "Sri Tapeshwar Prasad, West Sastrinagar, Opp Mahila Thana, Near Cahndauti Block, Gaya",
+    "pin": "823001",
+    "lat": 24.792385,
+    "lng": 84.999935,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK23897",
+    "name": "Sandhya Singh",
+    "address": "Anugrah Puri Colony, Gaya",
+    "pin": "823001",
+    "lat": 24.792865,
+    "lng": 85.000526,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK03215",
+    "name": "Sanjay Kumar/ Pankaj Kumar",
+    "address": "Powerganj Kumhar Toli, Gaya",
+    "pin": "823002",
+    "lat": 24.847938,
+    "lng": 84.948322,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK09683",
+    "name": "Jitendra Kumar Singh",
+    "address": "Delha, Near Delha Bus Stand, Opp \u2013 Dr Cap Sunil Kumar Sinha, Gaya",
+    "pin": "823002",
+    "lat": 24.848089,
+    "lng": 84.947304,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK08801",
+    "name": "Mamta Kumari",
+    "address": "H-90/114, W-52 Gaurakshini Road, Near HDFC, Gaya",
+    "pin": "823003",
+    "lat": 24.692043,
+    "lng": 84.900479,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK10118",
+    "name": "Sujata Singh",
+    "address": "Khata No.21, Plot No.207/366, Gaya Fatehpur Road, Bhusunda, Ps-Muffasil",
+    "pin": "823003",
+    "lat": 24.692457,
+    "lng": 84.900558,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK10788",
+    "name": "Anita Devi",
+    "address": "Khata No- 469, Manpur Adda, Near Rajkiya Middle School, Plot No-1928, Po- Buniyadganj, Gaya",
+    "pin": "823003",
+    "lat": 24.691923,
+    "lng": 84.900844,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK14554",
+    "name": "Basant Jee Parmar",
+    "address": "Rasalpur pacs, Gaya Patna road, Po-Rasalpur, Ps- Chakand",
+    "pin": "823003",
+    "lat": 24.691437,
+    "lng": 84.900543,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK16313",
+    "name": "Atiya Khatoon",
+    "address": "Khata No-31, Plot No-64, Sikhar, Baragandhar, Near Swati Petrol Pump, Gaya",
+    "pin": "823003",
+    "lat": 24.692378,
+    "lng": 84.90024,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK00205",
+    "name": "Shyama Kumari",
+    "address": "Gurudwara road Gaya Ps Kotwali",
+    "pin": "823004",
+    "lat": 24.713872,
+    "lng": 84.960301,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK09574",
+    "name": "Ambika Kumari",
+    "address": "Ward No-05, Naga Bigha Path, M.G. Road, Aurangabad",
+    "pin": "824101",
+    "lat": 24.770382,
+    "lng": 84.24822,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK10737",
+    "name": "Santosh Kumar",
+    "address": "Khata No-160, Plot No-1166/1363 Kaushalya complex, dharmshala Road, Aurangabad",
+    "pin": "824101",
+    "lat": 24.770234,
+    "lng": 84.248347,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK11118",
+    "name": "Namrata Singh",
+    "address": "Khata No-25, Plot No-510/740, Gayatri Nagar, Near Gayatri Mandir Mission School Road, Aurangabad",
+    "pin": "824101",
+    "lat": 24.770875,
+    "lng": 84.24899,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK22657",
+    "name": "Neha Kumari",
+    "address": "Old G.T Road Ward No 03 Satyendra Nagar, Aurangabad",
+    "pin": "824101",
+    "lat": 24.769739,
+    "lng": 84.248631,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK22845",
+    "name": "Asha Devi",
+    "address": "Nand Bhawan Shop No 03 1st Floor Sinha College More, Aurangabad",
+    "pin": "824101",
+    "lat": 24.77019,
+    "lng": 84.249738,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK23191",
+    "name": "Punam Singh",
+    "address": "Khata No 273 Plot No 215 Sri Krishna Nagar Ward No 7 Near B.L Indo Public School, Aurangabad",
+    "pin": "824101",
+    "lat": 24.77033,
+    "lng": 84.249376,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK24941",
+    "name": "Nitu Kumari",
+    "address": "Rai Bishnu Children Academy Ward No.-22 Near Jagjivan Nagar Nawadih Road Aurangabad",
+    "pin": "824101",
+    "lat": 24.769795,
+    "lng": 84.249082,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK23126",
+    "name": "Goldi Kumari",
+    "address": "Mali Nabinagar, Aurangabad",
+    "pin": "824102",
+    "lat": 19.875412,
+    "lng": 75.343379,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK23991",
+    "name": "Bharti Bhushan",
+    "address": "Khata No 253 Plot No 92/1910 Sundaraganj Main Bazar, Aurangabad",
+    "pin": "824102",
+    "lat": 19.875847,
+    "lng": 75.343544,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK25182",
+    "name": "Shashi Kumar",
+    "address": "Simra Bajar Simra Mansara, Aurangabad",
+    "pin": "824102",
+    "lat": 19.876535,
+    "lng": 75.343736,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK11671",
+    "name": "Randhir Kumar",
+    "address": "Shivganj Bazar, Aurangabad",
+    "pin": "824103",
+    "lat": 19.875689,
+    "lng": 75.34316,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK16195",
+    "name": "Pinki Devi",
+    "address": "Khata No-46; Plot No-67, Near Smart Point, Hariharhganj Road, Aurangabad",
+    "pin": "824111",
+    "lat": 19.876165,
+    "lng": 75.344011,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK18584",
+    "name": "Prity Verma",
+    "address": "Khata no.- 56, Plot No- 164, Main Bazar, Amba, Aurangabad",
+    "pin": "824111",
+    "lat": 19.876754,
+    "lng": 75.343745,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK23371",
+    "name": "Birendra Kumar Pathak",
+    "address": "Keshav Market Dalda Factory Road Sonnagar Barun Aurangabad",
+    "pin": "824112",
+    "lat": 19.875853,
+    "lng": 75.343713,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK11047",
+    "name": "Shailesh Kumar",
+    "address": "03 Tiwari Mohalla, Bhakharuan, Aurangabad",
+    "pin": "824113",
+    "lat": 19.875883,
+    "lng": 75.343659,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK21852",
+    "name": "Gaurav Kumar",
+    "address": "Khata No 65 Plot No 322, Near Bank Of Baroda Guraru, Gaya",
+    "pin": "824118",
+    "lat": 25.194904,
+    "lng": 84.701661,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK23445",
+    "name": "Puja Kumari",
+    "address": "Khata No 223 Plot No 677 Thana No 31 Jamhor, Aurangabad",
+    "pin": "824121",
+    "lat": 19.876189,
+    "lng": 75.34263,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK24942",
+    "name": "Rupam Kumari",
+    "address": "Khata No.-277/228, Plot No.-Thana Road, Kutumba,, Aurangabad",
+    "pin": "824123",
+    "lat": 19.876621,
+    "lng": 75.343679,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK17437",
+    "name": "Khushbu Kumari",
+    "address": "Obra Bazar, Near Kali Mandir, Aurangabad",
+    "pin": "824124",
+    "lat": 19.876481,
+    "lng": 75.34353,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK20343",
+    "name": "Subosh Kumar (Manager)",
+    "address": "Bel Main Road, Aurangabad",
+    "pin": "824124",
+    "lat": 19.875839,
+    "lng": 75.343088,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK13910",
+    "name": "Nandkishor Kumar",
+    "address": "Khata No-45 Plot No- 358 Babuganj Muhalla, Hospital Road, Rafiganj, Aurangabad",
+    "pin": "824125",
+    "lat": 19.876688,
+    "lng": 75.342729,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK14073",
+    "name": "Nitu Kumari",
+    "address": "Khata No-46 Plot No-424 Kasma Bazar, Aurangabad",
+    "pin": "824125",
+    "lat": 19.875543,
+    "lng": 75.343279,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK23813",
+    "name": "Lawkesh kumar",
+    "address": "Khata No 190 Plot No 598 Maharajganj Road, Aurangabad",
+    "pin": "824125",
+    "lat": 19.876377,
+    "lng": 75.343638,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK24938",
+    "name": "Nitish Kumar",
+    "address": "Khata No.-92, Plot no.-326, Brahi Bazar, Rafiganj, Aurangabad",
+    "pin": "824125",
+    "lat": 19.875436,
+    "lng": 75.343588,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK25211",
+    "name": "Swati Kumari",
+    "address": "Sobh K 85, Po Bhadiya Ps- Barachatti, Gaya",
+    "pin": "824201",
+    "lat": 24.456864,
+    "lng": 85.139615,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK12369",
+    "name": "Arun Kumar (Assistant Manager)",
+    "address": "Bedhana PACS, Malhara Deo, Tal: Deo (Aurangabad)",
+    "pin": "824202",
+    "lat": 24.749553,
+    "lng": 84.354608,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK22724",
+    "name": "Barkha Kumari",
+    "address": "Khata No 346, Plot No-4063/4064 Patel Nagar Deo, Aurangabad",
+    "pin": "824202",
+    "lat": 24.75012,
+    "lng": 84.354285,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK22914",
+    "name": "Anju Devi",
+    "address": "Khata No 73/110 Plot No 633/691 Near Madhya Bihar Gramin Bank, Aurangabad",
+    "pin": "824202",
+    "lat": 24.749577,
+    "lng": 84.354795,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK20738",
+    "name": "Mamta Singh",
+    "address": "308, Guraru Road, Gurua Bazar, Gurua, Gayaji",
+    "pin": "824205",
+    "lat": 24.669916,
+    "lng": 84.772509,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK21728",
+    "name": "Uday Kumar",
+    "address": "Singh Maigra Narayanpur, Maigra, Gaya",
+    "pin": "824206",
+    "lat": 24.453357,
+    "lng": 84.58455,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK13577",
+    "name": "Mahendra Yadav",
+    "address": "Khata No-35 Plot No-105 Khiriyawan, Aurangabad",
+    "pin": "824208",
+    "lat": 19.876292,
+    "lng": 75.342643,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK19446",
+    "name": "Neelam Kumari",
+    "address": "Plot No.-1091, Thana Road Near Post Office, Madanpur, Aurangabad",
+    "pin": "824208",
+    "lat": 19.87662,
+    "lng": 75.343596,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK16922",
+    "name": "Supriya Rani",
+    "address": "Paraiya Bazar, Gayatri Market",
+    "pin": "824209",
+    "lat": 24.642423,
+    "lng": 84.950768,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK09988",
+    "name": "Mamta Singh",
+    "address": "Vaishnavi Complex, Near Chandrakanta Hotel Gola Bazar Road, Gaya",
+    "pin": "824211",
+    "lat": 24.551378,
+    "lng": 84.75395,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK22022",
+    "name": "Kanhaiya Kumar",
+    "address": "385, Bankey Bazar, Gayaji",
+    "pin": "824217",
+    "lat": 24.520048,
+    "lng": 84.704927,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK20851",
+    "name": "Rita Singh",
+    "address": "Shop No-1, Main Market, Bahera Mod, GT Road, Po- Amas, Gaya",
+    "pin": "824219",
+    "lat": 24.625477,
+    "lng": 84.657788,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK10177",
+    "name": "Suchi Singh",
+    "address": "Khata no 88, plot no 287, Gaya",
+    "pin": "824220",
+    "lat": 24.487798,
+    "lng": 85.101257,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK07163",
+    "name": "Gunjan Singh",
+    "address": "Sachinand Bihar Colony, Post- Bhalua, Gaya",
+    "pin": "824231",
+    "lat": 24.683127,
+    "lng": 84.879125,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK10854",
+    "name": "Niti Sinha",
+    "address": "Khata No-210, Plot No-2755, Near Shakuntala Guest House, Sujata Bye Pass road, Gaya",
+    "pin": "824231",
+    "lat": 24.683197,
+    "lng": 84.879075,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK21297",
+    "name": "Mitu Priyadarshni",
+    "address": "77, Tekuna Pharma, BMP Tekuna Farm, Gaya Dobhi Road",
+    "pin": "824231",
+    "lat": 24.683499,
+    "lng": 84.879239,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK22344",
+    "name": "Niti Sinha",
+    "address": "The Imperial Buddha, Gaya Dobhi Road (NH 83), Near T.I.C Mall, Dumohan",
+    "pin": "824231",
+    "lat": 24.683695,
+    "lng": 84.878717,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK23447",
+    "name": "Niti Sinha",
+    "address": "Khata No 695 Khesra No 2780 Sujata Bypass Road Beside Hostel Star, Gaya",
+    "pin": "824231",
+    "lat": 24.68452,
+    "lng": 84.879272,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK06193",
+    "name": "Mr. Samarjeet Kumar",
+    "address": "Fatehpur, Po Fatehpur, Gaya",
+    "pin": "824232",
+    "lat": 24.635895,
+    "lng": 84.988324,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK12419",
+    "name": "Anurag Kumar Ranjan",
+    "address": "Khata No-132, Plot No-946, Vill-Bartara Bazar, PO Aropur, Gaya",
+    "pin": "824232",
+    "lat": 24.636566,
+    "lng": 84.988826,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK12587",
+    "name": "Aradhana Kumari",
+    "address": "N/A Kariyadpur Bazar Near MBGB Bank, Gaya",
+    "pin": "824232",
+    "lat": 24.636739,
+    "lng": 84.988554,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK24321",
+    "name": "Rinku Kumari",
+    "address": "Khata No 10, Plot No 55 Vill Bhalua Po- Shahdevkhap Ps- Dobhi, Gaya",
+    "pin": "824234",
+    "lat": 24.686024,
+    "lng": 84.951185,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK22520",
+    "name": "Shubha Singh",
+    "address": "Panchanpur Bazaar, Panchanpur Daudnagar Road, Gaya",
+    "pin": "824236",
+    "lat": 24.65828,
+    "lng": 84.883759,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK23302",
+    "name": "Raushan Kumar",
+    "address": "00,Baheliya Bigha(Tekari Nagr Panchayat), Tekari,Gaya,Bihar",
+    "pin": "824236",
+    "lat": 24.658208,
+    "lng": 84.883493,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK23522",
+    "name": "Rajesh Kumar Prasad",
+    "address": "Tekari College More SNS College Tekari, Gaya",
+    "pin": "824236",
+    "lat": 24.658504,
+    "lng": 84.88391,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK19944",
+    "name": "Mamta Singh",
+    "address": "Cherki Bazaar, Gaya Sherghati Road, Cherki",
+    "pin": "824237",
+    "lat": 24.697354,
+    "lng": 84.898805,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK22723",
+    "name": "Pinki Kumari",
+    "address": "Khata No 89, Plot No- 862,863 Sokha Baba Ward No-07, Aurangabad",
+    "pin": "824301",
+    "lat": 19.876884,
+    "lng": 75.34336,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK23458",
+    "name": "Annu Kumari Singh",
+    "address": "Shop No- 13 NTPC Nabinagar, Aurangabad",
+    "pin": "824303",
+    "lat": 19.875648,
+    "lng": 75.343494,
+    "phone": "",
+    "state": "Bihar"
+  },
+  {
+    "kendra_code": "PMBJK11972",
+    "name": "Rajesh Singh",
+    "address": "Sadar Hospital Campus, Chatarmandu, Ramgarh",
+    "pin": "825101",
+    "lat": 24.372234,
+    "lng": 85.206122,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK18770",
+    "name": "Kumar Keshav",
+    "address": "Near G T Road, Isri Bazar, At+PO- Isri Bazar, Ps- Niumiyaghat, Giridih",
+    "pin": "825167",
+    "lat": 23.998347,
+    "lng": 82.402571,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK00855",
+    "name": "Pradhan Mantri Jan Aushadhi Kendra",
+    "address": "Singhani Nutan Nagar Muffasil, Hazaribagh",
+    "pin": "825301",
+    "lat": 23.993977,
+    "lng": 85.366027,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK22008",
+    "name": "Karishma Kumari",
+    "address": "Rajendra Tower, In front of Barhi Sardar Hospital, PO+P.S- Barhi, Hazaribagh",
+    "pin": "825301",
+    "lat": 23.994345,
+    "lng": 85.365957,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK22774",
+    "name": "Soni Bala",
+    "address": "Noora Ward No.-03 Near Indrapuri Chowk, Hazaribagh",
+    "pin": "825301",
+    "lat": 23.993605,
+    "lng": 85.366531,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK12146",
+    "name": "Rambilas Gope (Chairman)",
+    "address": "Garsula, Near Hanuman Mandir Gosai Balia, Amba Tola, Barkagaon P.O.- Gosaibalia, Hazaribagh",
+    "pin": "825311",
+    "lat": 23.850733,
+    "lng": 85.219561,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK04977",
+    "name": "Pappu Kumar/Kiran Kumari",
+    "address": "palojia, birni, giridih",
+    "pin": "825324",
+    "lat": 24.175463,
+    "lng": 85.825907,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK15430",
+    "name": "Rakhi Sinha",
+    "address": "Akash Ganga Market, Main Road Charhi, Opposite of HP Petrol Pump, P.O-Charhi, P.s- Charhi, Hazaribag, Hazaribagh",
+    "pin": "825336",
+    "lat": 23.966878,
+    "lng": 85.577841,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK19200",
+    "name": "Satyendra Paswan",
+    "address": "Shop No- 02 Charhi Shopping Complex, GM Office Unit CCL, P. + P.S Churchu, Tal: Hazaribagh 1",
+    "pin": "825336",
+    "lat": 23.967181,
+    "lng": 85.576679,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK00843",
+    "name": "Manoj Kumar",
+    "address": "Jan Aushadhi Store sadar Hospital Campus, Chatra",
+    "pin": "825401",
+    "lat": 24.21336,
+    "lng": 84.858949,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK15275",
+    "name": "Sujit Kumar Singh",
+    "address": "Shop No-01, Plot No-8004, Khasara No-480, AT. Gaya Road Barhi, Near Kalali Roadm Barhi, Hazaribagh",
+    "pin": "825405",
+    "lat": 24.262359,
+    "lng": 85.457315,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK18878",
+    "name": "Anu Kumari",
+    "address": "At- 1ST H, Pandeymahua, Barisakhi, PO- Barisakhi, Chatra",
+    "pin": "825408",
+    "lat": 24.259867,
+    "lng": 85.238294,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK23106",
+    "name": "Mamta Kumari Prasad",
+    "address": "Kumaranthan, Near Block Office, Mayurhand P.O- Mayurhand, P.S- Mayurhand, Chatra",
+    "pin": "825408",
+    "lat": 24.260643,
+    "lng": 85.238895,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK13314",
+    "name": "Nita Devi",
+    "address": "Upper Ground Floor, Om Namah Shivay Complex, P.O-Jhumritelaiya,P.S-Jhumritelaiya, Koderma",
+    "pin": "825409",
+    "lat": 24.43203,
+    "lng": 85.480608,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK11752",
+    "name": "Kiran Rana",
+    "address": "Sadar Hospital Campus, Koderma",
+    "pin": "825410",
+    "lat": 24.458917,
+    "lng": 85.539999,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK23810",
+    "name": "Rakhi Kumari",
+    "address": "Post Doranda PS Dhanwar Giridih, Tal: Giridih",
+    "pin": "825412",
+    "lat": 24.288809,
+    "lng": 86.149439,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK00861",
+    "name": "Gurudeo Prasad",
+    "address": "Taxi Stand, Koderma",
+    "pin": "825418",
+    "lat": 24.459414,
+    "lng": 85.64058,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK13107",
+    "name": "Akanksha",
+    "address": "Bartand, Bus Stand, Opposite L.I.C Building, Dhanbad",
+    "pin": "826001",
+    "lat": 23.798678,
+    "lng": 86.430038,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK17490",
+    "name": "Puja Sharma",
+    "address": "Hirapur, Gyan Mukharjee Road, PO+PS- Hirapur, Dhanbad",
+    "pin": "826001",
+    "lat": 23.799679,
+    "lng": 86.430486,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK22283",
+    "name": "Neha Kumari",
+    "address": "Opp. HDFC Bank, Near Shakti Mandir, Jora Phatak Road, Dhanbad-3",
+    "pin": "826001",
+    "lat": 23.798858,
+    "lng": 86.431013,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK22937",
+    "name": "Pammi Kumari",
+    "address": "Near Namdhari Hospital, Naya Bazar, Arya Niwas Hotel Buliding, Po- Dhanbad, PS- Bank More",
+    "pin": "826001",
+    "lat": 23.798495,
+    "lng": 86.430645,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK23354",
+    "name": "Rajdeep Roy Choudhary",
+    "address": "UG-20, Aastha Santosh Plaza, Dhanbad, Jharia Main Road, Bank More P.O- Dhanbad, P.S-Bank More",
+    "pin": "826001",
+    "lat": 23.799653,
+    "lng": 86.430742,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK25149",
+    "name": "Niraj Kumar",
+    "address": "Hirapur Plot No 30, SBI Atm Building Chiragora Po/Ps- Dhanbad",
+    "pin": "826001",
+    "lat": 23.799518,
+    "lng": 86.430104,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK09386",
+    "name": "Sudha Khaitan",
+    "address": "Central Hospital Premises, Jagjivan Nagar (Unit of BCCL), P.O Jagjivan Nagar Saraidhela, Dhanbad",
+    "pin": "826003",
+    "lat": 23.806138,
+    "lng": 86.448304,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK23859",
+    "name": "Khushbu Kumari",
+    "address": "Plot No.1214, 2nd Floor, Susnilewa, Memco More, Opposite Nalanda Cottage, Barwada P.O- Nagnagar, P.S, Dhanbad",
+    "pin": "826004",
+    "lat": 23.793954,
+    "lng": 86.440212,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK23962",
+    "name": "Sunita Agarwal",
+    "address": "CL 160 Bada Jamua Barwadda P.O-Kalyanpur, P.S-Barwada, Dhanbad",
+    "pin": "826004",
+    "lat": 23.79502,
+    "lng": 86.439365,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK24802",
+    "name": "Jully Devi",
+    "address": "SHOP NO. 01, KHANDWA HOUSE, KARMIK NAGAR, PO- SARAIDHELA, PS- SARAIDHELA, Dhanbad",
+    "pin": "826004",
+    "lat": 23.793969,
+    "lng": 86.439983,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK00847",
+    "name": "Arvind Sharma",
+    "address": "Jan Aushadhi Store disrict Hospital pmch saraidhela, Dhanbad",
+    "pin": "826005",
+    "lat": 23.807661,
+    "lng": 86.467376,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK13546",
+    "name": "Anubha Pathak",
+    "address": "Sahid Nirmal Mahato Medical College & Hospital, BCCL Township, PO+PS- Saraidhela, Dhanbad",
+    "pin": "826005",
+    "lat": 23.807328,
+    "lng": 86.467675,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK06353",
+    "name": "Ram Shrestha Choudhary",
+    "address": "Sector 1 Plot No -J/7 Ram Mandir, Bokaro",
+    "pin": "827001",
+    "lat": 23.65299,
+    "lng": 86.237765,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK09762",
+    "name": "Jameni Kumar (Executive Director, Mahila Jan Swast",
+    "address": "Beside Sadar Hospital Main Gate, Sector-1, Bokaro Steel City",
+    "pin": "827001",
+    "lat": 23.653367,
+    "lng": 86.237719,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK13379",
+    "name": "Sudhanshu Kumar Mandal",
+    "address": "Plot No-85, Cooperative Colony, Block- Chas P.O- Sector-1, PS-City Thana, Bokaro",
+    "pin": "827001",
+    "lat": 23.653815,
+    "lng": 86.236734,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK15298",
+    "name": "Ravi Nath",
+    "address": "2D, Plot No-B2, Shopping Centre, Bokaro Steel City, Bokaro, Tal-Bokaro 3",
+    "pin": "827002",
+    "lat": 23.664102,
+    "lng": 86.169213,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK08662",
+    "name": "Puja Pandey",
+    "address": "Plot noGA- 3 City center sector 4 bokaro steel city",
+    "pin": "827004",
+    "lat": 23.674184,
+    "lng": 86.147774,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK23278",
+    "name": "Chandni",
+    "address": "B6, Sector-06 P.O + P.S-Sector 06, Bokaro",
+    "pin": "827006",
+    "lat": 23.677721,
+    "lng": 86.174547,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK11711",
+    "name": "Usha Singh",
+    "address": "Gayatri Shakti Pith, Sector-9/B, Shop No-5, Center Market P.O & P.S- Sector-9, Bokaro",
+    "pin": "827009",
+    "lat": 23.661874,
+    "lng": 86.147254,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK14690",
+    "name": "Arti Kumari",
+    "address": "SHOP NO-5,SECTOR-8/A, SHOPPING CENTRE, BHAGALPUR MORE, P.O-SECTOR-9 P.S-HARLA, Bokaro",
+    "pin": "827009",
+    "lat": 23.661358,
+    "lng": 86.146809,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK19121",
+    "name": "Diwesh Kumar",
+    "address": "Bokaro Steel City Railway Station, P.o. + P.s. Balidih, Bokaro 2",
+    "pin": "827010",
+    "lat": 23.662701,
+    "lng": 86.099655,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK19887",
+    "name": "Soni Kumari",
+    "address": "633-3, shop No.-03, Sukabi Rajendra Nagar, P.O.- Makhdumpur, P.S.- Balidih, Bokaro",
+    "pin": "827010",
+    "lat": 23.662612,
+    "lng": 86.099694,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK12001",
+    "name": "Archana Sinha",
+    "address": "Plot No.315/D, Bari-Cooperative Colony, Post- Sector 12, Bokaro",
+    "pin": "827012",
+    "lat": 23.639922,
+    "lng": 86.144765,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK05681",
+    "name": "Om Prakash",
+    "address": "Main Road, Rahul Hotel, Chas, Bokaro",
+    "pin": "827013",
+    "lat": 23.631416,
+    "lng": 86.171119,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK09957",
+    "name": "Pushpa Kumari",
+    "address": "H. No. 414, Dev Niwas, main Road, Chirachas, Bokaro",
+    "pin": "827013",
+    "lat": 23.631878,
+    "lng": 86.171058,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK10128",
+    "name": "Laxmi Kumari",
+    "address": "Gurudwara Road, Near Petrol Pump, Jodhadia More,, Bokaro",
+    "pin": "827013",
+    "lat": 23.630915,
+    "lng": 86.170482,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK11890",
+    "name": "Raj Kumar Prasad",
+    "address": "Gope Tola, Near-Nehal More Telidih More, Bokaro",
+    "pin": "827013",
+    "lat": 23.631065,
+    "lng": 86.169989,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK13394",
+    "name": "N C Mahto",
+    "address": "Co- Pawan Kumar Mahto Bhawanipur Site, Bokaro",
+    "pin": "827013",
+    "lat": 23.631976,
+    "lng": 86.170145,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK17440",
+    "name": "Laxmi Kumari",
+    "address": "Near Chandra Cinema, Jodhadih More, Main Road, Bokaro",
+    "pin": "827013",
+    "lat": 23.631126,
+    "lng": 86.169873,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK21372",
+    "name": "Shikha Kumari",
+    "address": "38HK, Dhanbad Road, Talgadiya More, P.O+P.S- Chas, Bokaro",
+    "pin": "827013",
+    "lat": 23.630849,
+    "lng": 86.170687,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK23135",
+    "name": "Rano Singh",
+    "address": "Sector 12, P.O+P.S- Sector 12, Bokaro",
+    "pin": "827013",
+    "lat": 23.631972,
+    "lng": 86.16995,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK23264",
+    "name": "Mithlesh Kumar Gupta",
+    "address": "Bhagwanpur, Solegidih, Jodhadih More P.O + P.S.- Chas, Bokaro",
+    "pin": "827013",
+    "lat": 23.631886,
+    "lng": 86.170661,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK23308",
+    "name": "Naresh Kumar",
+    "address": "Plot No.-10, Kamaldih P.O-Pindrajora, P.S- Pindrajora, Bokaro",
+    "pin": "827013",
+    "lat": 23.6315,
+    "lng": 86.170928,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK23592",
+    "name": "Ajay Kumar",
+    "address": "Tola Kanwa More, Buribinor P.O-Batbinor, P.S- Siyaljori, Bokaro",
+    "pin": "827013",
+    "lat": 23.631364,
+    "lng": 86.17117,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK23874",
+    "name": "Jyoti Kumari",
+    "address": "Kura More, Purliya Road, PO- Kura, PS- Pindrajora, Bokaro",
+    "pin": "827013",
+    "lat": 23.631292,
+    "lng": 86.169783,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK25275",
+    "name": "Manu Kumar Dwivedy",
+    "address": "Chandankiyari Road Khamarbendi Po- Khamarbendi Ps- Chas, Bokaro",
+    "pin": "827013",
+    "lat": 23.631221,
+    "lng": 86.16988,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK25387",
+    "name": "Rekha Devi",
+    "address": "At 2931 Nawadih Kalapathar Po- Chikasiya P.s- Chas Mufassil, Bokaro",
+    "pin": "827013",
+    "lat": 23.631667,
+    "lng": 86.17013,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK09806",
+    "name": "Mahesh Prasad Ray",
+    "address": "Village \u2013 Balidih, Ward No. \u2013 5, Bokaro",
+    "pin": "827014",
+    "lat": 23.66639,
+    "lng": 86.067128,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK25219",
+    "name": "Lori Kumari",
+    "address": "H.No Bhuli B Block Road Shakti Market Po- Bhuli Ps- Bank More, Dhanbad",
+    "pin": "828104",
+    "lat": 23.79989,
+    "lng": 86.412974,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK16357",
+    "name": "Annu Bharti",
+    "address": "Plot No.240, Shakti Nikunj, Pal Nagar, Near Binod Bihari Chowk, P.O.+P.S. Dhanbad, Dhanbad-I",
+    "pin": "828106",
+    "lat": 23.787172,
+    "lng": 86.421526,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK04204",
+    "name": "Mr. Nitish Kumar Sah",
+    "address": "At Gosaidih, sabalpur road, Po K.G. Ashram, Ps Saraidhela, Dhanbad, Tal. Dhanbad 1, Jharkhand 828109",
+    "pin": "828109",
+    "lat": 23.813032,
+    "lng": 86.466347,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK24129",
+    "name": "Rashmi Chopra",
+    "address": "169, Sakim Upper Bazar, Near Union Bank , G.T. Road, PO+PS- Govindpur, Dhanbad",
+    "pin": "828109",
+    "lat": 23.813456,
+    "lng": 86.466099,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK20514",
+    "name": "Sarita Sharma",
+    "address": "H. No-55, Near Suraksha Clinc Hetlibandh, Jharia, Dhanbad III,",
+    "pin": "828111",
+    "lat": 23.777845,
+    "lng": 86.450291,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK21194",
+    "name": "Anshika",
+    "address": "New Amla Para, Opposite of Bihar Cinema, PO- Jharia, PS- Jharia, Dhanbad",
+    "pin": "828111",
+    "lat": 23.778682,
+    "lng": 86.449365,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK23327",
+    "name": "Ashok Kumar Choudhary",
+    "address": "Katrasgarh Main Road, Panchgari Bazar P.O- Katrasgarh, P.S- Katrasgarh, Dhanbad",
+    "pin": "828113",
+    "lat": 23.796787,
+    "lng": 86.336128,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK06580",
+    "name": "Diven Tiwary",
+    "address": "Kola Kusma More, Dhanbad",
+    "pin": "828127",
+    "lat": 23.815532,
+    "lng": 86.459528,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK14693",
+    "name": "Jhuma Layak",
+    "address": "SARISAPAHARI, P.O.+P.S.CHIRKUND CHIRKUND, Dhanbad",
+    "pin": "828202",
+    "lat": 23.767347,
+    "lng": 86.577913,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK11855",
+    "name": "Anuradha Roy",
+    "address": "GT Road Egarkund, Opp. Galfabari O.P. P.O. Mugma, P.S. Chirkunda, Dhanbad",
+    "pin": "828203",
+    "lat": 23.771311,
+    "lng": 86.611554,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK23134",
+    "name": "Lata Choudhary",
+    "address": "Chirkunda, Patlabari Road, Near Patlabari More, PO-Benaguria, PS-Chirkunda, Dhanbad",
+    "pin": "828204",
+    "lat": 23.743713,
+    "lng": 86.536795,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK16930",
+    "name": "Nandini Patel",
+    "address": "G.T Road, Nirsa Beside Yamha Showroom, Dhanbad",
+    "pin": "828205",
+    "lat": 23.796146,
+    "lng": 86.457036,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK23802",
+    "name": "Kumari Priti Devi",
+    "address": "126, P.O Bhaga P.S.Jorapokhar Fusbangla, Jamadoba Road Tata Quarter, Dhanbad",
+    "pin": "828301",
+    "lat": 23.772758,
+    "lng": 86.423139,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK22542",
+    "name": "Babita Pandey",
+    "address": "Shop No.-4, BCCL Market Complex, Sector-5, BCCL Township, Karmatand, Po- Karmatand, PS- Baliyapur, Dhanbad",
+    "pin": "828307",
+    "lat": 23.684919,
+    "lng": 86.344156,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK12536",
+    "name": "Sharmistha Dutta",
+    "address": "41, Jeetpur Road, Gomoh, Dhanbad",
+    "pin": "828401",
+    "lat": 23.84102,
+    "lng": 86.249316,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK14965",
+    "name": "Pushplata",
+    "address": "Khata No-3, Plot No-298, Station Road, Chandrapur, Tal-Bokaro",
+    "pin": "828403",
+    "lat": 23.747825,
+    "lng": 86.117483,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK20335",
+    "name": "Uttam Kumar Nayak",
+    "address": "Gomia Bazar, P.O.+ P.S.- Gomia, Bokaro",
+    "pin": "829111",
+    "lat": 23.799271,
+    "lng": 85.899913,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK17656",
+    "name": "Manoj Kumar Tiwari",
+    "address": "Vill+P.O-Jaridih Bazar, P.S- Gandhinagar Bermo, Bokaro",
+    "pin": "829114",
+    "lat": 23.764307,
+    "lng": 85.947575,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK20603",
+    "name": "NIDHI KUMARI",
+    "address": "1C/18 Near SBI ATM, Bodiya Uttari, Bokaro-2",
+    "pin": "829116",
+    "lat": 23.771706,
+    "lng": 85.887724,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK22095",
+    "name": "Sanjay Kumar Singh",
+    "address": "Main Road, Kathra Chowk, P.O. Kathra, P.S - Bokaro Tharmal",
+    "pin": "829116",
+    "lat": 23.771014,
+    "lng": 85.887227,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK15809",
+    "name": "Monika Kumari",
+    "address": "At-Peterwar, PO-Peterwar,PS-Peterwar,Peterwar, Bokaro",
+    "pin": "829121",
+    "lat": 23.600929,
+    "lng": 85.849675,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK15813",
+    "name": "Ranjit Kumar Jaiswal",
+    "address": "123 Mian Chowk Bundu, Petarwar,PO-Petarwar, PS-Petarwar, Bokaro",
+    "pin": "829121",
+    "lat": 23.59953,
+    "lng": 85.85005,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK23325",
+    "name": "Gopal Kumar Dubey",
+    "address": "81, Opposite CHC Peterwar PO + PS- Peterwar, Bokaro",
+    "pin": "829121",
+    "lat": 23.600097,
+    "lng": 85.849494,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK04934",
+    "name": "Nandlal Agarwal",
+    "address": "Gola road, Ramgarh cant, near Vaishno mandir",
+    "pin": "829122",
+    "lat": 23.631706,
+    "lng": 85.513956,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK06650",
+    "name": "Prashant Kumar Pandey",
+    "address": "Central Hospital Naisarai, CCL, Room No. 114, Ramgarh",
+    "pin": "829122",
+    "lat": 23.632111,
+    "lng": 85.513622,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK12761",
+    "name": "Kinnu Kumar",
+    "address": "Near Bank Of Baroda, Sondiha, P.O-Chalnpur, P.S-Mandu, Ramgarh",
+    "pin": "829134",
+    "lat": 23.720391,
+    "lng": 85.659621,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK06504",
+    "name": "Mr. Prashant Kumar Pandey",
+    "address": "Central Hospital Dhori, C.C.L, P.O. Phusro, Bokaro",
+    "pin": "829144",
+    "lat": 23.766962,
+    "lng": 85.987265,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK18943",
+    "name": "Ranjana Devi",
+    "address": "Chandrapura Road Phusro, Bermo, P.O+P.S- Phusro, Bokaro",
+    "pin": "829144",
+    "lat": 23.767701,
+    "lng": 85.987091,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK25147",
+    "name": "Suchitra Kumari",
+    "address": "CH-66 Punarvash Kshetra Tantri Po- Tantri Ps- Jaridih, Bokaro",
+    "pin": "829144",
+    "lat": 23.766867,
+    "lng": 85.987548,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK05349",
+    "name": "Dr. Sheo Pujan Sharma",
+    "address": "Sadar Hospital, PO/PS- Latehar",
+    "pin": "829206",
+    "lat": 23.774886,
+    "lng": 84.488397,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK06820",
+    "name": "Asgar Hussain",
+    "address": "Dipa toli, block road Po,PS- Mahuadanr, Latehar",
+    "pin": "829206",
+    "lat": 23.775775,
+    "lng": 84.487562,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK12815",
+    "name": "Diwesh Kumar",
+    "address": "Jainamore Market, P.O- Jaridih, P.S- Jaridih, Bokaro",
+    "pin": "829301",
+    "lat": 23.672073,
+    "lng": 86.100641,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK14096",
+    "name": "Jyoti Kumari",
+    "address": "Near Refferal Hospital, CHC, Jaina More, P.S- Jaridih, P.O- Jaina More, Jaina More, Bokaro",
+    "pin": "829301",
+    "lat": 23.67227,
+    "lng": 86.100813,
+    "phone": "",
+    "state": "Jharkhand"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "kendra_code": "PMBJK04330",
+    "name": "Mr. Deepu.B",
+    "address": "No.153, 2Nd Main Road, 7Th Cross, K.S Town, Bangalore, Karnataka, Bengaluru Urban",
+    "pin": "540040",
+    "lat": 15.257698,
+    "lng": 75.621943,
+    "phone": "",
+    "state": "Karnataka"
+  },
+  {
+    "kendra_code": "PMBJK19543",
+    "name": "Poojitha V",
+    "address": "Khata no. 176, Shop no.2, NeaR gram Panchayati Purigali, Malavalli, Mandya",
+    "pin": "541421",
+    "lat": 15.288037,
+    "lng": 75.683274,
+    "phone": "",
+    "state": "Karnataka"
+  },
+  {
+    "kendra_code": "PMBJK16804",
+    "name": "Ashwini K",
+    "address": "Door No.2-51/3, Rayee, Rayee Post And Rayee Village, Rayee Panchayath, Dakshina Kannada",
+    "pin": "544211",
+    "lat": 15.35691,
+    "lng": 75.663942,
+    "phone": "",
+    "state": "Karnataka"
+  }
+]

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, asdict
+from functools import lru_cache
 import json
 import re
 import sys
@@ -252,11 +253,15 @@ def preclean_text(raw: str) -> str:
     return _collapse_ws(text)
 
 
-def _strip_token_pattern(text: str, pattern: str) -> tuple[str, bool]:
+@lru_cache(maxsize=256)
+def _compiled_token_regex(pattern: str) -> re.Pattern[str]:
     # Patterns ending with an escaped period (e.g. "tab\.") can abut the drug name ("tab.paracetamol").
     right_boundary = r"" if pattern.endswith(r"\.") else r"(?=$|[\s)\],;:/-])"
-    regex = re.compile(rf"(?:^|(?<=[\s(\[/-]))(?:{pattern}){right_boundary}")
-    new_text, count = regex.subn(" ", text)
+    return re.compile(rf"(?:^|(?<=[\s(\[/-]))(?:{pattern}){right_boundary}")
+
+
+def _strip_token_pattern(text: str, pattern: str) -> tuple[str, bool]:
+    new_text, count = _compiled_token_regex(pattern).subn(" ", text)
     return _collapse_ws(new_text), count > 0
 
 
@@ -433,7 +438,7 @@ def check_nti(canonical_salts: Sequence[str]) -> tuple[bool, tuple[str, ...]]:
 
 
 def get_salt_signature(salts: Sequence[NormalizedSalt]) -> str:
-    """Return '+'-joined sorted unique canonical salt names for CDSCO FDC lookup."""
+    """Return '+'-joined sorted unique canonical salt names in deterministic order."""
     names = sorted({s.canonical_salt for s in salts if s.canonical_salt})
     return "+".join(names)
 

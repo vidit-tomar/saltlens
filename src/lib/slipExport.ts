@@ -32,16 +32,17 @@ export function formatCounterSlipWhatsAppText(
     if (item.normalized.isNti) {
       lines.push(`   • [!] ${t.report.ntiTitle}`);
     }
-    if (item.cdscoBan.isBanned) {
-      lines.push(`   • [!] ${t.report.cdscoTitle}`);
-    }
   });
 
   if (nearestKendra) {
+    const cleanPhone = nearestKendra.phone.trim();
+    const metaLine = cleanPhone
+      ? `Phone: ${cleanPhone} | PIN: ${nearestKendra.pin}`
+      : `PIN: ${nearestKendra.pin} | ${nearestKendra.address}`;
     lines.push(
       '',
       `*${t.slip.nearestKendra}:* ${nearestKendra.name} (${nearestKendra.kendra_code})`,
-      `Phone: ${nearestKendra.phone} | PIN: ${nearestKendra.pin}`,
+      metaLine,
     );
   }
 
@@ -125,9 +126,13 @@ export async function renderCounterSlipPngBlob(
       28,
       y + 18,
     );
+    const cleanPhone = nearestKendra.phone.trim();
+    const metaLine = cleanPhone
+      ? `Tel: ${cleanPhone} | PIN ${nearestKendra.pin}`
+      : `PIN ${nearestKendra.pin} | ${nearestKendra.address.slice(0, 62)}`;
     ctx.fillStyle = '#5A5144';
     ctx.font = '14px system-ui, sans-serif';
-    ctx.fillText(`Tel: ${nearestKendra.phone} | PIN ${nearestKendra.pin}`, 28, y + 40);
+    ctx.fillText(metaLine, 28, y + 40);
     y += 56;
   }
 

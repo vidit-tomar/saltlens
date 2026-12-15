@@ -10,9 +10,6 @@ interface BenchmarkExpected {
   pmbiCode: string | null;
   expectedCheapestBrand?: string;
   isNti: boolean;
-  nppaAboveCeiling?: boolean | null;
-  cdscoBanned: boolean;
-  expectedGazetteRef?: string;
 }
 
 interface BenchmarkCase {
@@ -90,10 +87,6 @@ async function main(): Promise<void> {
   let unsafeSubstitutions = 0;
   let ntiExpected = 0;
   let ntiDetected = 0;
-  let cdscoExpected = 0;
-  let cdscoDetected = 0;
-  let nppaExpected = 0;
-  let nppaAccurate = 0;
 
   const categoryCounts = new Map<string, { total: number; passed: number }>();
   const failures: Array<{ id: string; reasons: string[] }> = [];
@@ -191,43 +184,6 @@ async function main(): Promise<void> {
       reasons.push(`unexpected NTI flag: ${item.normalized.ntiDrugs.join(', ')}`);
     }
 
-    // 4. CDSCO Banned FDC Recall
-    if (tc.expected.cdscoBanned) {
-      cdscoExpected += 1;
-      if (item.cdscoBan.isBanned) {
-        const refOk = tc.expected.expectedGazetteRef
-          ? item.cdscoBan.matches.some((m) => m.gazetteRef === tc.expected.expectedGazetteRef)
-          : true;
-        if (refOk) {
-          cdscoDetected += 1;
-        } else {
-          reasons.push(`CDSCO gazette mismatch: expected ${tc.expected.expectedGazetteRef}`);
-        }
-      } else {
-        reasons.push('CDSCO banned FDC missed: expected isBanned=true');
-      }
-    } else if (item.cdscoBan.isBanned) {
-      reasons.push('unexpected CDSCO ban match');
-    }
-
-    // 5. NPPA Ceiling Check
-    if (tc.expected.nppaAboveCeiling !== undefined) {
-      nppaExpected += 1;
-      if (tc.expected.nppaAboveCeiling === null) {
-        if (item.nppaCeiling === null) {
-          nppaAccurate += 1;
-        } else {
-          reasons.push('expected null NPPA ceiling row');
-        }
-      } else if (item.nppaCeiling && item.nppaCeiling.aboveCeiling === tc.expected.nppaAboveCeiling) {
-        nppaAccurate += 1;
-      } else {
-        reasons.push(
-          `NPPA aboveCeiling mismatch: expected ${tc.expected.nppaAboveCeiling}, got ${item.nppaCeiling?.aboveCeiling ?? 'null'}`,
-        );
-      }
-    }
-
     if (reasons.length === 0) {
       passedCases += 1;
       cat.passed += 1;
@@ -241,8 +197,6 @@ async function main(): Promise<void> {
   const precisionPct = formatPct(exactMatchTP, exactMatchTP + exactMatchFP);
   const unsafeRatePct = `${((unsafeSubstitutions / Math.max(1, cases.length)) * 100).toFixed(1)}%`;
   const ntiRecallPct = formatPct(ntiDetected, ntiExpected);
-  const cdscoRecallPct = formatPct(cdscoDetected, cdscoExpected);
-  const nppaAccPct = formatPct(nppaAccurate, nppaExpected);
 
   console.log('\n## SaltLens Deterministic Matching Benchmark Scorecard\n');
   console.log('| Metric | Result | Target | Status |');
@@ -252,8 +206,6 @@ async function main(): Promise<void> {
   console.log(`| **Exact-Match Precision** | ${exactMatchTP} / ${exactMatchTP + exactMatchFP} (**${precisionPct}**) | 100.0% | ${exactMatchFP === 0 ? 'PASS' : 'FAIL'} |`);
   console.log(`| **Unsafe Substitution Rate** | ${unsafeSubstitutions} / ${cases.length} (**${unsafeRatePct}**) | **0.0%** | ${unsafeSubstitutions === 0 ? 'PASS' : 'FAIL'} |`);
   console.log(`| **NTI Detection Recall** | ${ntiDetected} / ${ntiExpected} (**${ntiRecallPct}**) | 100.0% | ${ntiDetected === ntiExpected ? 'PASS' : 'FAIL'} |`);
-  console.log(`| **CDSCO Banned FDC Recall** | ${cdscoDetected} / ${cdscoExpected} (**${cdscoRecallPct}**) | 100.0% | ${cdscoDetected === cdscoExpected ? 'PASS' : 'FAIL'} |`);
-  console.log(`| NPPA Ceiling Check Accuracy | ${nppaAccurate} / ${nppaExpected} (${nppaAccPct}) | 100.0% | ${nppaAccurate === nppaExpected ? 'PASS' : 'FAIL'} |`);
   console.log(`| Runtime | ${elapsedMs} ms (in-memory SQLite + B-tree indexes) | < 2000 ms | PASS |\n`);
 
   console.log('### Breakdown by Category\n');
@@ -275,8 +227,7 @@ async function main(): Promise<void> {
     failures.length > 0 ||
     unsafeSubstitutions > 0 ||
     exactMatchFP > 0 ||
-    ntiDetected < ntiExpected ||
-    cdscoDetected < cdscoExpected;
+    ntiDetected < ntiExpected;
 
   if (gateFailed) {
     process.exitCode = 1;

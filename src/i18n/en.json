@@ -14,7 +14,7 @@
   "home": {
     "trustBanner": "No Login • No Data Stored • Zero Cost",
     "heroTitle": "Compare Official Generic & Branded Medicine Prices",
-    "heroSubtitle": "Upload a prescription photo or search medicines by brand name for a 4-in-1 transparency check: Jan Aushadhi PMBI match, cheaper branded equivalents, NPPA DPCO ceiling price, and CDSCO banned FDC alerts.",
+    "heroSubtitle": "Upload a prescription photo or search medicines by brand name to compare exact-salt Jan Aushadhi (PMBI) generics and cheaper branded options.",
     "uploadTitle": "Upload Prescription",
     "uploadCta": "Upload Prescription Photo",
     "dropHint": "or drag & drop photo here",
@@ -22,7 +22,6 @@
     "consentLabel": "I confirm I am 18+, using this strictly for informational price lookup, and consent to sending the redacted image to Google Gemini API (Free Tier - Google may log/use inputs per its API terms; zero storage on SaltLens servers).",
     "consentRequiredHint": "Check the 18+ DPDP consent box above to unlock prescription photo upload.",
     "searchTitle": "Search Medicine by Name",
-    "searchSubtitle": "Search without scanning (zero AI quota)",
     "searchPlaceholder": "Brand (e.g., Telma 40, Glycomet)...",
     "quickTry": "Quick try:",
     "clearSearch": "Clear search",
@@ -30,8 +29,11 @@
     "noResults": "No matching brand found.",
     "selectedCount": "selected",
     "reviewQueueCta": "Compare Prices",
-    "attributionPrefix": "Data sources: PMBI, NPPA DPCO 2013, CDSCO Gazettes",
-    "asOn": "As on"
+    "attributionPrefix": "Data sources: PMBI (Jan Aushadhi) & open medicine catalogs",
+    "asOn": "As on",
+    "developedBy": "Developed by: Vidit Tomar",
+    "kendraCardTitle": "Find Jan Aushadhi Kendras",
+    "kendraPinCta": "Find Kendras"
   },
   "redact": {
     "title": "In-Browser Privacy Shield",
@@ -63,8 +65,8 @@
     "addSalt": "+ Add Salt",
     "addMedicine": "+ Add Another Medicine",
     "removeItem": "Remove",
-    "lookupCta": "View 4-in-1 Report (30-Day Supply)",
-    "lookingUp": "Checking PMBI, NPPA & CDSCO records...",
+    "lookupCta": "View Price Report (30-Day Supply)",
+    "lookingUp": "Checking PMBI & brand catalog records...",
     "emptyError": "Add at least one medicine with a salt or brand name."
   },
   "report": {
@@ -78,25 +80,17 @@
     "for30Tabs": "for 30 tabs",
     "cheaperSuffix": "cheaper",
     "similarPrice": "Similar price",
-    "noPriceBaseline": "Baseline MRP unknown",
+    "noPriceBaseline": "Prescribed brand MRP not in catalog",
     "pmbiSection": "Jan Aushadhi Exact Match (PMBI Catalog)",
     "pmbiCode": "PMBI Drug Code",
     "pmbiUnavailable": "No Jan Aushadhi exact match available for this 5-tuple.",
     "cheaperBrandedTitle": "Cheaper Branded Exact-Salt Alternatives",
     "cheaperBrandedEmpty": "No cheaper branded exact-salt alternative found in catalog.",
-    "nppaTitle": "NPPA Legal Ceiling Price (DPCO 2013)",
-    "nppaWithin": "Within NPPA Ceiling",
-    "nppaAbove": "Above NPPA Ceiling",
-    "nppaNone": "Not a scheduled DPCO ceiling item in sample dataset.",
     "ntiTitle": "Narrow Therapeutic Index (NTI) Safety Lock",
-    "ntiBody": "Do NOT switch brands without explicit doctor sign-off. Even small absorption differences in NTI medicines can affect clinical safety.",
-    "cdscoTitle": "CDSCO Section 26A Banned FDC Alert",
-    "cdscoBody": "This salt combination matches a prohibited Fixed-Dose Combination under Section 26A. Consult your prescribing doctor immediately.",
-    "gazetteRef": "Gazette",
-    "banDate": "Dated"
+    "ntiBody": "Do NOT switch brands without explicit doctor sign-off. Even small absorption differences in NTI medicines can affect clinical safety."
   },
   "kendra": {
-    "title": "Nearest 3 Jan Aushadhi Kendras",
+    "title": "Nearby Jan Aushadhi Kendras",
     "privacyNote": "Your GPS coordinates and PIN never leave your browser.",
     "pinPlaceholder": "6-digit PIN (e.g. 122001, 560001)",
     "searchPin": "Find by PIN",
@@ -107,12 +101,9 @@
     "gpsTimeout": "Location timed out. Enter your 6-digit PIN code to locate nearby Kendras.",
     "gpsError": "Could not determine your location. Enter a 6-digit PIN code instead.",
     "pinError": "Please enter a valid 6-digit Indian PIN code.",
-    "demoFallbackBanner": "Showing nearest available Kendras in demo data - full 20,000+ Kendra import runs in deployment.",
-    "tapToFocus": "Select a Kendra card to center it on the map",
-    "distanceKm": "km away",
-    "call": "Call",
-    "whatsapp": "WhatsApp Stock Check",
-    "directions": "Directions"
+    "fetchErrorBanner": "Could not load Kendra directory from server. Check your connection and try again.",
+    "pinSummary": "{exact} in PIN {pin} · {nearby} nearby within {radius} km",
+    "gpsSummary": "{count} nearest Kendras from your location"
   },
   "slip": {
     "title": "Pharmacist Counter Slip",

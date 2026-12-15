@@ -1,7 +1,4 @@
 import {
-  AlertOctagon,
-  AlertTriangle,
-  CheckCircle2,
   ChevronDown,
   ChevronUp,
   FileText,
@@ -36,7 +33,9 @@ function MedicineReportCard({ item }: { item: LookupItemResult }) {
   const prescribed30 =
     item.baselineUnitPriceInr !== null ? compute30DayPrice(item.baselineUnitPriceInr) : null;
 
-  const pmbi30 = item.pmbiMatch ? compute30DayPrice(item.pmbiMatch.unitPriceInr) : null;
+  const pmbi30 = item.pmbiMatch
+    ? item.pmbiMatch.thirtyTabPriceInr ?? compute30DayPrice(item.pmbiMatch.unitPriceInr)
+    : null;
   const pmbiBadge =
     pmbi30 !== null
       ? formatCheaperMultiplier(prescribed30, pmbi30, {
@@ -77,24 +76,6 @@ function MedicineReportCard({ item }: { item: LookupItemResult }) {
           )}
         </div>
       </div>
-
-      {item.cdscoBan.isBanned && (
-        <div className="mt-3 rounded-xl border border-[#DBB0A6] border-l-[3px] border-l-[#A83B2E] bg-[#F5E2DD] p-3.5 text-[#7A241B]">
-          <div className="flex items-start gap-2.5">
-            <AlertOctagon className="mt-0.5 h-4 w-4 shrink-0 text-[#A83B2E]" />
-            <div className="text-xs leading-relaxed">
-              <p className="font-bold text-[#7A241B]">{t.report.cdscoTitle}</p>
-              <p className="mt-0.5 text-[#7A241B]/90">{t.report.cdscoBody}</p>
-              {item.cdscoBan.matches.map((m, idx) => (
-                <p key={idx} className="mt-1 font-mono text-[11px] font-semibold text-[#7A241B]">
-                  {t.report.gazetteRef}: {m.gazetteRef} ({t.report.banDate}: {m.banDate}) -{' '}
-                  {m.officialDescription}
-                </p>
-              ))}
-            </div>
-          </div>
-        </div>
-      )}
 
       {item.normalized.isNti && (
         <div className="mt-3 rounded-xl border border-[#DBB0A6] border-l-[3px] border-l-[#A83B2E] bg-[#F5E2DD] p-3.5 text-[#7A241B]">
@@ -239,42 +220,6 @@ function MedicineReportCard({ item }: { item: LookupItemResult }) {
           </div>
         )}
       </div>
-
-      {/* 3. NPPA Legal Ceiling Price */}
-      <div className="mt-3 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-[#DDD0BA] bg-[#F1E8D7]/60 px-3.5 py-2.5 text-xs">
-        <div>
-          <p className="font-semibold text-[#241F19]">{t.report.nppaTitle}</p>
-          {item.nppaCeiling ? (
-            <p className="mt-0.5 font-mono text-[11px] text-[#5A5144]">
-              ₹{item.nppaCeiling.ceilingPricePerUnit.toFixed(2)} ({item.nppaCeiling.unitDesc}) ·{' '}
-              {item.nppaCeiling.notificationRef}
-            </p>
-          ) : (
-            <p className="mt-0.5 text-[11px] text-[#5A5144]">{t.report.nppaNone}</p>
-          )}
-        </div>
-        {item.nppaCeiling && (
-          <span
-            className={`inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-[11px] font-bold ${
-              item.nppaCeiling.aboveCeiling
-                ? 'bg-[#F3E7CE] text-[#6A460A] ring-1 ring-[#D9BE8E]'
-                : 'bg-[#DCE8DF] text-[#154735] ring-1 ring-[#B5CAB9]'
-            }`}
-          >
-            {item.nppaCeiling.aboveCeiling ? (
-              <>
-                <AlertTriangle className="h-3.5 w-3.5" />
-                <span>{t.report.nppaAbove}</span>
-              </>
-            ) : (
-              <>
-                <CheckCircle2 className="h-3.5 w-3.5" />
-                <span>{t.report.nppaWithin}</span>
-              </>
-            )}
-          </span>
-        )}
-      </div>
     </article>
   );
 }
@@ -299,6 +244,7 @@ export function ReportView({ report, onOpenSlip, onJumpToKendras }: ReportViewPr
     { total30DaySavings: 0, maxRatio: 0 },
   );
 
+  const hasAnyBaseline = report.items.some((item) => item.baselineUnitPriceInr !== null);
   const formattedMaxRatio =
     maxRatio >= 1.2 ? `${Number(maxRatio.toFixed(1))}x ${t.report.cheaperSuffix}` : null;
 
@@ -329,6 +275,11 @@ export function ReportView({ report, onOpenSlip, onJumpToKendras }: ReportViewPr
               <span className="rounded-full bg-[#FAF5EB]/15 px-2.5 py-0.5 font-semibold text-[#FAF5EB]">
                 {report.summary.itemCount} {t.report.itemsAnalyzed}
               </span>
+              {!hasAnyBaseline && (
+                <span className="rounded-full bg-[#FAF5EB]/15 px-2.5 py-0.5 font-medium text-[#FAF5EB]">
+                  {t.report.noPriceBaseline}
+                </span>
+              )}
               {formattedMaxRatio && (
                 <span className="inline-flex items-center gap-1 rounded-full bg-[#89BFA9]/20 px-2.5 py-0.5 font-semibold text-[#FAF5EB] ring-1 ring-[#89BFA9]/35">
                   <Sparkles className="h-3 w-3" />

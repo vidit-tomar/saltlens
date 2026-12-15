@@ -403,7 +403,7 @@ function compareSalts(a: NormalizedSalt, b: NormalizedSalt): number {
   return 0;
 }
 
-/** Return '+'-joined sorted unique canonical salt names for CDSCO FDC lookup. */
+/** Return '+'-joined sorted unique canonical salt names in deterministic order. */
 export function getSaltSignature(salts: readonly NormalizedSalt[]): string {
   const names = Array.from(new Set(salts.map((s) => s.canonicalSalt).filter(Boolean))).sort();
   return names.join('+');

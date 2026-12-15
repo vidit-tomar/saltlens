@@ -37,25 +37,3 @@ CREATE TABLE IF NOT EXISTS branded_drugs (
 
 CREATE INDEX IF NOT EXISTS idx_brand_prefix ON branded_drugs(brand_name_norm);
 CREATE INDEX IF NOT EXISTS idx_brand_exact ON branded_drugs(exact_match_key, unit_price_inr ASC);
-
-CREATE TABLE IF NOT EXISTS nppa_ceilings (
-  id INTEGER PRIMARY KEY,
-  exact_match_key TEXT NOT NULL,
-  formulation_desc TEXT NOT NULL,
-  ceiling_price_per_unit REAL NOT NULL,
-  unit_desc TEXT NOT NULL,
-  notification_ref TEXT NOT NULL,
-  effective_date TEXT NOT NULL
-);
-
-CREATE INDEX IF NOT EXISTS idx_nppa_exact ON nppa_ceilings(exact_match_key);
-
-CREATE TABLE IF NOT EXISTS cdsco_banned_fdcs (
-  id INTEGER PRIMARY KEY,
-  salt_signature TEXT NOT NULL,
-  gazette_ref TEXT NOT NULL,
-  ban_date TEXT NOT NULL,
-  official_description TEXT NOT NULL
-);
-
-CREATE INDEX IF NOT EXISTS idx_cdsco_sig ON cdsco_banned_fdcs(salt_signature);

@@ -2,17 +2,18 @@ import { ArrowLeft, Eraser, Loader2, Move, RotateCcw, ScanSearch, ShieldCheck, U
 import { useCallback, useEffect, useRef, useState } from 'react';
 import type { ExtractResponse, ExtractedMedicineItem } from '../../shared/types.ts';
 import { useI18n } from '../i18n/useI18n.ts';
+import { formatExtractHttpError, type ExtractUiError } from '../lib/extractError.ts';
 import {
   burnRedactionsToJpeg,
   loadAndSanitizeImage,
   type RedactionBox,
   type RedactionStroke,
 } from '../lib/imagePrep.ts';
-import { loadTurnstileScript } from '../lib/turnstileClient.ts';
+import { loadTurnstileScript, resolveTurnstileSiteKey } from '../lib/turnstileClient.ts';
 
 interface RedactCanvasProps {
   file: File;
-  turnstileSiteKey: string;
+  turnstileSiteKey?: string;
   localMode: boolean;
   onExtracted: (items: ExtractedMedicineItem[]) => void;
   onManualFallback: () => void;
@@ -43,7 +44,7 @@ export function RedactCanvas({
   const [strokes, setStrokes] = useState<RedactionStroke[]>([]);
   const [turnstileToken, setTurnstileToken] = useState<string>('');
   const [submitting, setSubmitting] = useState(false);
-  const [error, setError] = useState<string | null>(null);
+  const [error, setError] = useState<ExtractUiError | null>(null);
 
   const dragStateRef = useRef<{
     mode: DragMode;
@@ -75,7 +76,9 @@ export function RedactCanvas({
       })
       .catch((err: unknown) => {
         if (!cancelled) {
-          setError(err instanceof Error ? err.message : t.redact.errorGeneric);
+          setError({
+            summary: err instanceof Error ? err.message : t.redact.errorGeneric,
+          });
         }
       });
     return () => {
@@ -83,8 +86,14 @@ export function RedactCanvas({
     };
   }, [file, t.redact.errorGeneric]);
 
+  const effectiveTurnstileSiteKey = resolveTurnstileSiteKey({
+    viteSiteKey: import.meta.env.VITE_TURNSTILE_SITE_KEY,
+    runtimeSiteKey: turnstileSiteKey,
+    isDev: import.meta.env.DEV,
+  });
+
   useEffect(() => {
-    if (localMode || !turnstileSiteKey || !turnstileRef.current) {
+    if (localMode || !effectiveTurnstileSiteKey || !turnstileRef.current) {
       return;
     }
     let widgetId: string | undefined;
@@ -94,7 +103,7 @@ export function RedactCanvas({
         if (cancelled || !turnstileRef.current) return;
         turnstileRef.current.innerHTML = '';
         widgetId = api.render(turnstileRef.current, {
-          sitekey: turnstileSiteKey,
+          sitekey: effectiveTurnstileSiteKey,
           callback: (token) => setTurnstileToken(token),
           'expired-callback': () => setTurnstileToken(''),
           'error-callback': () => setTurnstileToken(''),
@@ -110,7 +119,7 @@ export function RedactCanvas({
         window.turnstile.remove(widgetId);
       }
     };
-  }, [localMode, turnstileSiteKey]);
+  }, [localMode, effectiveTurnstileSiteKey]);
 
   const redrawPreview = useCallback(() => {
     const canvas = canvasRef.current;
@@ -283,28 +292,29 @@ export function RedactCanvas({
         }),
       });
       if (!res.ok) {
-        const errPayload = (await res.json().catch(() => ({}))) as {
-          error?: string;
-          code?: string;
-        };
-        if (res.status === 429 || errPayload.code === 'FREE_QUOTA_EXCEEDED') {
-          throw new Error(t.redact.errorQuota);
-        }
-        if (errPayload.code === 'KEY_NOT_CONFIGURED' || errPayload.code === 'KEY_INVALID') {
-          throw new Error(t.redact.errorKeyMissing);
-        }
-        throw new Error(errPayload.error ?? t.redact.errorGeneric);
+        const rawText = await res.text().catch(() => '');
+        setError(
+          formatExtractHttpError({
+            status: res.status,
+            statusText: res.statusText,
+            rawText,
+            labels: t.redact,
+          }),
+        );
+        return;
       }
       const data = (await res.json()) as ExtractResponse;
       onExtracted(data.items ?? []);
     } catch (err: unknown) {
-      setError(err instanceof Error ? err.message : t.redact.errorGeneric);
+      setError({
+        summary: err instanceof Error ? err.message : t.redact.errorGeneric,
+      });
     } finally {
       setSubmitting(false);
     }
   };
 
-  const needsTurnstile = !localMode && Boolean(turnstileSiteKey) && !turnstileToken;
+  const needsTurnstile = !localMode && Boolean(effectiveTurnstileSiteKey) && !turnstileToken;
 
   return (
     <div className="space-y-4">
@@ -398,7 +408,7 @@ export function RedactCanvas({
           )}
         </div>
 
-        {!localMode && turnstileSiteKey && (
+        {!localMode && effectiveTurnstileSiteKey && (
           <div className="mt-3 flex flex-col items-center gap-1">
             <div ref={turnstileRef} />
             {needsTurnstile && (
@@ -408,8 +418,16 @@ export function RedactCanvas({
         )}
 
         {error && (
-          <div className="mt-3 space-y-2.5 rounded-xl border border-[#DBB0A6] bg-[#F5E2DD] px-3.5 py-3 text-xs font-medium text-[#7A241B]">
-            <p>{error}</p>
+          <div
+            role="alert"
+            className="mt-3 space-y-2.5 rounded-xl border border-[#DBB0A6] bg-[#F5E2DD] px-3.5 py-3 text-xs text-[#7A241B]"
+          >
+            <p className="font-semibold">{error.summary}</p>
+            {error.detail && (
+              <p className="rounded-lg border border-[#E5BFB5] bg-[#FAF5EB]/80 px-2.5 py-1.5 font-mono text-[11px] leading-relaxed break-words text-[#7A241B]">
+                {error.detail}
+              </p>
+            )}
             <button
               type="button"
               onClick={onManualFallback}

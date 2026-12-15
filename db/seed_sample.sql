@@ -1,10 +1,8 @@
--- SaltLens Sample Seed Data (100+ Indian Medicines, PMBI Generics, NPPA Ceilings, CDSCO Banned FDCs)
+-- SaltLens Sample Seed Data (100+ Indian Medicines & PMBI Generics)
 -- Generated deterministically via etl.normalizer for 100% 5-tuple parity.
 
 DELETE FROM pmbi_generics;
 DELETE FROM branded_drugs;
-DELETE FROM nppa_ceilings;
-DELETE FROM cdsco_banned_fdcs;
 
 -- 1. PMBI Jan Aushadhi Generics
 INSERT INTO pmbi_generics (drug_code, generic_name, exact_match_key, salts_json, release_type, dosage_form, pack_size, pack_unit, mrp_inr, unit_price_inr, is_nti, updated_at) VALUES ('300', 'Telmisartan Tablets IP 40 mg', 'telmisartan:40mg|IR|tablet', '[{"canonicalSalt":"telmisartan","strength":"40mg"}]', 'IR', 'tablet', 10, 'tablets', 12.38, 1.2380, 0, '2026-12-13');
@@ -187,27 +185,3 @@ INSERT INTO branded_drugs (id, brand_name, brand_name_norm, manufacturer, exact_
 INSERT INTO branded_drugs (id, brand_name, brand_name_norm, manufacturer, exact_match_key, salts_json, release_type, dosage_form, pack_size, mrp_inr, unit_price_inr, is_nti, source_dataset, updated_at) VALUES (121, 'Panimun Bioral 50', 'panimun bioral 50', 'Panacea Biotec', 'cyclosporine:50mg|IR|capsule', '[{"canonicalSalt":"cyclosporine","strength":"50mg"}]', 'IR', 'capsule', 10, 520.00, 52.0000, 1, 'sample_curated_2026', '2026-12-13');
 INSERT INTO branded_drugs (id, brand_name, brand_name_norm, manufacturer, exact_match_key, salts_json, release_type, dosage_form, pack_size, mrp_inr, unit_price_inr, is_nti, source_dataset, updated_at) VALUES (122, 'Valparin Chrono 500', 'valparin chrono 500', 'Sanofi India', 'sodium valproate:500mg|CR|tablet', '[{"canonicalSalt":"sodium valproate","strength":"500mg"}]', 'CR', 'tablet', 10, 108.00, 10.8000, 1, 'sample_curated_2026', '2026-12-13');
 INSERT INTO branded_drugs (id, brand_name, brand_name_norm, manufacturer, exact_match_key, salts_json, release_type, dosage_form, pack_size, mrp_inr, unit_price_inr, is_nti, source_dataset, updated_at) VALUES (123, 'Cordarone 200', 'cordarone 200', 'Sanofi India', 'amiodarone hydrochloride:200mg|IR|tablet', '[{"canonicalSalt":"amiodarone hydrochloride","strength":"200mg"}]', 'IR', 'tablet', 10, 118.00, 11.8000, 1, 'sample_curated_2026', '2026-12-13');
-
--- 3. NPPA DPCO Ceiling Prices
-INSERT INTO nppa_ceilings (id, exact_match_key, formulation_desc, ceiling_price_per_unit, unit_desc, notification_ref, effective_date) VALUES (1, 'telmisartan:40mg|IR|tablet', 'Telmisartan 40 mg Tablet', 6.1200, 'per tablet', 'NPPA S.O. 1495(E)', '2024-04-01');
-INSERT INTO nppa_ceilings (id, exact_match_key, formulation_desc, ceiling_price_per_unit, unit_desc, notification_ref, effective_date) VALUES (2, 'telmisartan:80mg|IR|tablet', 'Telmisartan 80 mg Tablet', 9.4000, 'per tablet', 'NPPA S.O. 1495(E)', '2024-04-01');
-INSERT INTO nppa_ceilings (id, exact_match_key, formulation_desc, ceiling_price_per_unit, unit_desc, notification_ref, effective_date) VALUES (3, 'metformin hydrochloride:500mg|IR|tablet', 'Metformin Hydrochloride 500 mg Tablet', 2.0700, 'per tablet', 'NPPA S.O. 1495(E)', '2024-04-01');
-INSERT INTO nppa_ceilings (id, exact_match_key, formulation_desc, ceiling_price_per_unit, unit_desc, notification_ref, effective_date) VALUES (4, 'metformin hydrochloride:500mg|SR|tablet', 'Metformin Hydrochloride 500 mg SR Tablet', 2.3500, 'per tablet', 'NPPA S.O. 1495(E)', '2024-04-01');
-INSERT INTO nppa_ceilings (id, exact_match_key, formulation_desc, ceiling_price_per_unit, unit_desc, notification_ref, effective_date) VALUES (5, 'atorvastatin:10mg|IR|tablet', 'Atorvastatin 10 mg Tablet', 5.0900, 'per tablet', 'NPPA S.O. 1495(E)', '2024-04-01');
-INSERT INTO nppa_ceilings (id, exact_match_key, formulation_desc, ceiling_price_per_unit, unit_desc, notification_ref, effective_date) VALUES (6, 'atorvastatin:20mg|IR|tablet', 'Atorvastatin 20 mg Tablet', 11.2000, 'per tablet', 'NPPA S.O. 1495(E)', '2024-04-01');
-INSERT INTO nppa_ceilings (id, exact_match_key, formulation_desc, ceiling_price_per_unit, unit_desc, notification_ref, effective_date) VALUES (7, 'paracetamol:650mg|IR|tablet', 'Paracetamol 650 mg Tablet', 2.0500, 'per tablet', 'NPPA S.O. 1495(E)', '2024-04-01');
-INSERT INTO nppa_ceilings (id, exact_match_key, formulation_desc, ceiling_price_per_unit, unit_desc, notification_ref, effective_date) VALUES (8, 'paracetamol:500mg|IR|tablet', 'Paracetamol 500 mg Tablet', 1.0500, 'per tablet', 'NPPA S.O. 1495(E)', '2024-04-01');
-INSERT INTO nppa_ceilings (id, exact_match_key, formulation_desc, ceiling_price_per_unit, unit_desc, notification_ref, effective_date) VALUES (9, 'amlodipine:5mg|IR|tablet', 'Amlodipine 5 mg Tablet', 2.6500, 'per tablet', 'NPPA S.O. 1495(E)', '2024-04-01');
-INSERT INTO nppa_ceilings (id, exact_match_key, formulation_desc, ceiling_price_per_unit, unit_desc, notification_ref, effective_date) VALUES (10, 'aspirin:75mg|DR|tablet', 'Aspirin 75 mg Enteric-Coated Tablet', 0.6500, 'per tablet', 'NPPA S.O. 1495(E)', '2024-04-01');
-INSERT INTO nppa_ceilings (id, exact_match_key, formulation_desc, ceiling_price_per_unit, unit_desc, notification_ref, effective_date) VALUES (11, 'levothyroxine:50mcg|IR|tablet', 'Levothyroxine 50 mcg Tablet', 1.6000, 'per tablet', 'NPPA S.O. 1495(E)', '2024-04-01');
-INSERT INTO nppa_ceilings (id, exact_match_key, formulation_desc, ceiling_price_per_unit, unit_desc, notification_ref, effective_date) VALUES (12, 'pantoprazole:40mg|DR|tablet', 'Pantoprazole 40 mg Gastro-resistant Tablet', 4.9500, 'per tablet', 'NPPA S.O. 1495(E)', '2024-04-01');
-INSERT INTO nppa_ceilings (id, exact_match_key, formulation_desc, ceiling_price_per_unit, unit_desc, notification_ref, effective_date) VALUES (13, 'azithromycin:500mg|IR|tablet', 'Azithromycin 500 mg Tablet', 23.7000, 'per tablet', 'NPPA S.O. 1495(E)', '2024-04-01');
-INSERT INTO nppa_ceilings (id, exact_match_key, formulation_desc, ceiling_price_per_unit, unit_desc, notification_ref, effective_date) VALUES (14, 'amoxicillin:500mg+clavulanic acid:125mg|IR|tablet', 'Amoxicillin 500 mg + Clavulanic Acid 125 mg Tablet', 19.8000, 'per tablet', 'NPPA S.O. 1495(E)', '2024-04-01');
-INSERT INTO nppa_ceilings (id, exact_match_key, formulation_desc, ceiling_price_per_unit, unit_desc, notification_ref, effective_date) VALUES (15, 'rosuvastatin:10mg|IR|tablet', 'Rosuvastatin 10 mg Tablet', 9.8000, 'per tablet', 'NPPA S.O. 1495(E)', '2024-04-01');
-
--- 4. CDSCO Section 26A Banned FDCs
-INSERT INTO cdsco_banned_fdcs (id, salt_signature, gazette_ref, ban_date, official_description) VALUES (1, 'cetirizine+nimesulide+paracetamol+phenylephrine', 'S.O. 4530(E)', '2018-09-07', 'Fixed-Dose Combination of Nimesulide + Paracetamol + Cetirizine + Phenylephrine (CDSCO Section 26A Prohibition)');
-INSERT INTO cdsco_banned_fdcs (id, salt_signature, gazette_ref, ban_date, official_description) VALUES (2, 'cetirizine+paracetamol+phenylephrine', 'S.O. 3385(E)', '2024-08-02', 'Fixed-Dose Combination of Cetirizine + Paracetamol + Phenylephrine (CDSCO Section 26A 156 FDCs Notification)');
-INSERT INTO cdsco_banned_fdcs (id, salt_signature, gazette_ref, ban_date, official_description) VALUES (3, 'nimesulide+paracetamol', 'S.O. 2394(E)', '2023-06-02', 'Fixed-Dose Combination of Nimesulide + Paracetamol Dispersible Tablets (CDSCO Section 26A Prohibition)');
-INSERT INTO cdsco_banned_fdcs (id, salt_signature, gazette_ref, ban_date, official_description) VALUES (4, 'mefenamic acid+paracetamol', 'S.O. 3293(E)', '2024-08-02', 'Fixed-Dose Combination of Mefenamic Acid + Paracetamol Injection (CDSCO Section 26A 156 FDCs Notification)');
-INSERT INTO cdsco_banned_fdcs (id, salt_signature, gazette_ref, ban_date, official_description) VALUES (5, 'aceclofenac+paracetamol', 'S.O. 3409(E)', '2024-08-02', 'Fixed-Dose Combination of Aceclofenac 50 mg + Paracetamol 125 mg Tablet (CDSCO Section 26A; verify strength)');

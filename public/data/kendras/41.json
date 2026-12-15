@@ -1,32 +1,2462 @@
 [
   {
-    "kendra_code": "PMBJK41101",
-    "name": "Jan Aushadhi Kendra (Sassoon General Hospital, Pune)",
-    "address": "Station Road, Near Pune Railway Station, Pune, Maharashtra",
+    "kendra_code": "PMBJK24687",
+    "name": "Harmeet Kaur Iminder Singh Khurana",
+    "address": "Harmeet Kaur Iminder Singh Khurana, Raigad",
+    "pin": "410201",
+    "lat": 18.910941,
+    "lng": 73.301143,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK05825",
+    "name": "Kalyani Chirag Jagnade ( Kalyani Moreshwar Kature",
+    "address": "Shop no 12, Ground floor, Indra angan CHS LTD plot no 2, sector no 9 khanda colony , new panvel, Raigad",
+    "pin": "410206",
+    "lat": 18.955428,
+    "lng": 73.12712,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK07822",
+    "name": "Babita Lomare",
+    "address": "Shop no. 12, Yoshonarayan CHS , plot no. 403/A, Near Panvel railway station, Panvel, Raigad",
+    "pin": "410206",
+    "lat": 18.955094,
+    "lng": 73.127083,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK10959",
+    "name": "Shital Nilesh Jagtap",
+    "address": "Shop No.01, Sector Number:6A & Plot Number :50 A/51, GR FL Sheetal Chhaya CHS, At. Kamothe, Raigad",
+    "pin": "410206",
+    "lat": 18.955849,
+    "lng": 73.126631,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK19795",
+    "name": "Preeti Prakash Pawade",
+    "address": "SHOP NO. 2, GRD FLR, PLOT NO. 4, DREAM FA MILY BUILDING, SECTOR NO -R-3,KARANJADE, Raigad",
+    "pin": "410206",
+    "lat": 18.955053,
+    "lng": 73.126908,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK18798",
+    "name": "Ritu Baliram Ade",
+    "address": "SHOP NO.S-06, GR-FLR, BLDG NO.L-01, ASAWARI BLDG, CIDCO MASS HOUSING COMM. PREM., PLOT NO.1, SECTOR, Raigad",
+    "pin": "410208",
+    "lat": 19.052368,
+    "lng": 73.1027,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK04786",
+    "name": "Shital Hari Sapkal, Vikram Anandrao Sakhare\"",
+    "address": "Shop no 19, Gr.FL , Guruvihar Sector no 11, Plot no 20B, Kalamboli, Panvel Raigad Maharashtra.410210",
+    "pin": "410218",
+    "lat": 19.026499,
+    "lng": 73.105313,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK10006",
+    "name": "Rohini Sanjay Yewale (Gunina Commercials Pvt. Ltd.",
+    "address": "Shop No.1, G.F,Narayangaon Bus Stand, Pune",
+    "pin": "410504",
+    "lat": 19.11914,
+    "lng": 74.013921,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK23003",
+    "name": "Tambe Neelam Vilas",
+    "address": "Shop No-01, Milkat No-340, GR Floor, GAT No- 92/2/B, Sharadchandra Pawar Collage, Pune",
+    "pin": "410504",
+    "lat": 19.119044,
+    "lng": 74.013228,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK09823",
+    "name": "Nisha Abhimanyu Sonawane",
+    "address": "Shop No. 6, GRD FLR, Saideep Complex, Mil No. 191/6, Pabal Road, Rajgurunagar, Pune",
+    "pin": "410505",
+    "lat": 18.868858,
+    "lng": 73.833401,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK09226",
+    "name": "Shubhangi Gokul Borse",
+    "address": "Shop No.01, GR, GL, Prop. No. 1958, Gat No. 374, Arthraj Sai Project, Chaurahi Nagar, Somatane Phata, Pune",
+    "pin": "410506",
+    "lat": 18.716415,
+    "lng": 73.541775,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK15057",
+    "name": "Mrs Sujata Anil Agarwal",
+    "address": "Shop No B-1,Gr floor, Plot no116,CTS NO 7139,Opp Mohar Pratima, D P Road, Roa colony,Talegaon Dabhad, Pune",
+    "pin": "410506",
+    "lat": 18.716986,
+    "lng": 73.540818,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK21994",
+    "name": "Prashika Uttam Bhagat",
+    "address": "Shop No.1,Gr Fl, Indraprastha Co Op Hsg Soc Ltd,S No.8 Old 9, Mal No.W12Z2B4000689 Old 3,4,Talegaon, Pune",
+    "pin": "410507",
+    "lat": 18.75746,
+    "lng": 73.614587,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK06435",
+    "name": "Nitin Balmukund Laddha",
+    "address": "Welsle Road, Sasoon Sarvooachar Hospital Area, Sasoon, Pune",
     "pin": "411001",
-    "lat": 18.5246,
-    "lng": 73.8726,
-    "phone": "18001808080",
+    "lat": 18.508356,
+    "lng": 73.868242,
+    "phone": "",
     "state": "Maharashtra"
   },
   {
-    "kendra_code": "PMBJK41102",
-    "name": "Jan Aushadhi Kendra (Shivajinagar, Pune)",
-    "address": "JM Road, Near Sancheti Hospital, Shivajinagar, Pune, Maharashtra",
+    "kendra_code": "PMBJK10900",
+    "name": "Raj Sadashiv Lokhande",
+    "address": "Room No 1 GLRS No 528, Sardar Vallabhbhai Patel, Cantonment General Hospital, Shankar Sheth Road Rig, Pune",
+    "pin": "411001",
+    "lat": 18.508119,
+    "lng": 73.869375,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK06521",
+    "name": "Yogesh Ghan",
+    "address": "Shop No- 4, Orienntal Complex, Shahu Road CTS, Pune",
+    "pin": "411002",
+    "lat": 18.513271,
+    "lng": 73.858928,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK08342",
+    "name": "Mr. Vivek Kirve",
+    "address": "Shop No 879, Ground Floor,Building No 94, s.no 98/1 and 99, Gokhale Nagar, Shivaji Nagar, Pune",
     "pin": "411005",
-    "lat": 18.5292,
-    "lng": 73.8529,
-    "phone": "18001808080",
+    "lat": 18.527722,
+    "lng": 73.851159,
+    "phone": "",
     "state": "Maharashtra"
   },
   {
-    "kendra_code": "PMBJK41103",
-    "name": "Jan Aushadhi Kendra (Kothrud, Pune)",
-    "address": "Paud Road, Near Karve Statue, Kothrud, Pune, Maharashtra",
+    "kendra_code": "PMBJK08762",
+    "name": "Payal Samdariya",
+    "address": "Seth Tarachand Ayurvedic Hospital, Rasta Peth, Pune",
+    "pin": "411011",
+    "lat": 18.521356,
+    "lng": 73.862504,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK10844",
+    "name": "Sunita Zanwar",
+    "address": "Shop No.2,CTS No.350,Sai Appartment,Near KEM Hospital Rasta Peth, Pune",
+    "pin": "411011",
+    "lat": 18.520572,
+    "lng": 73.862163,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK12504",
+    "name": "Deluxe Pharma (Ms. Vimla Kumari)",
+    "address": "Up Side Platform Beside Circulating Area, Diagnolly Opposite to Booking office Pimpri Railway Statio, Pune",
+    "pin": "411017",
+    "lat": 18.616878,
+    "lng": 73.706518,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK18966",
+    "name": "Pooja Anil Rathod",
+    "address": "Shop No. 02, Milkat No. 1040604243, S. No. 84/1/2/3, Near Kalewadi Police Chowki, Adarsh Nagar, Kale, Pune",
+    "pin": "411017",
+    "lat": 18.616951,
+    "lng": 73.706578,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK01600",
+    "name": "Thakur/Kamble",
+    "address": "Jan Aushadhi Store Hindustan Antibiotics Colony's Gate PimpriPune",
+    "pin": "411018",
+    "lat": 18.630166,
+    "lng": 73.814839,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK01606",
+    "name": "Sangita Mohan Chaudhari",
+    "address": "Shop No.1, Sr. No.22/3/3a, Plot No.5, Shree Ram, Near Kapil Zenith Software, LMD Chowk, Bavdhan Khur, Pune",
+    "pin": "411021",
+    "lat": 18.53014,
+    "lng": 73.793682,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK01605",
+    "name": "Yasmin Kannan Nambiyar",
+    "address": "SH. NO. 3,65/1,2,PL NO. 10,AMOLAK RESIDENCY,PIMPLE SAUDAGAR, Pune",
+    "pin": "411027",
+    "lat": 18.576436,
+    "lng": 73.812329,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK15257",
+    "name": "Vaishnavi Hiraman Raut",
+    "address": "Shop no 50, Ground Floor, Wing H, Yashraj Green Castle, S.no-35, Hissa no 4/1, Kalepadal, Hadapsar, Pune",
+    "pin": "411028",
+    "lat": 18.498019,
+    "lng": 73.930385,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK13438",
+    "name": "Vishal Suresh Amritkar",
+    "address": "Shop No.3, Gr Flr,Ganadhipati Housing Soc,H No 819-822A, Prop ID 0/2/24/00783009, Pune",
+    "pin": "411030",
+    "lat": 18.511712,
+    "lng": 73.850539,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK01611",
+    "name": "Jagdish Fularam Choudhary",
+    "address": "Shop No 6 Ground floor A Yashopuram Co OP Housingh Socity SR No 2654 Link Road Chinchwad Pune",
+    "pin": "411033",
+    "lat": 18.520819,
+    "lng": 73.300343,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK11729",
+    "name": "Padmavati Vinod Gujar",
+    "address": "Shop No.2, Gr Floor, Kaushalya Niwas, S.NO.5/4, Prop No.04560, Jaymalhar, Lane No.4, Nakhate Nagar,, Pune",
+    "pin": "411033",
+    "lat": 18.519763,
+    "lng": 73.300544,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK17722",
+    "name": "Savita Prakash Jadhav",
+    "address": "Shop No. 1 & 2, Gr Fl, Pinjan Property, Milkat No. 09/068/5170, Sr. No. 3/1, Hinjawadi Kasarsai Road, Pune",
+    "pin": "411033",
+    "lat": 18.520687,
+    "lng": 73.300509,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK07508",
+    "name": "Balkrushna Navnath Bankar",
+    "address": "Shop No 01, Grfl. Sr. No. B-16/1, Malusare Nivas. Bansal Path Upper Indiranagar Near Vit College Bib, Pune",
+    "pin": "411037",
+    "lat": 18.653213,
+    "lng": 73.867313,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK10066",
+    "name": "Maruti Manohar Shinde (M/S Gunina Commercials Pvt.",
+    "address": "Janaushadhi Kendra, R.No.1, Near Parcel Office BLDG.Pro No-P/3/04/0017100, S.No.22/23/24, Shankarshe, Pune",
+    "pin": "411037",
+    "lat": 18.65331,
+    "lng": 73.867484,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK01610",
+    "name": "Shivprakash Ramgopalji Mandhani",
+    "address": "Cabin No 13 & 14 In flat no D1 & D2 shop no 18 1stFl SRV no 8715B Sakhai Plaza Helth point, Pune",
     "pin": "411038",
-    "lat": 18.5074,
-    "lng": 73.8077,
-    "phone": "18001808080",
+    "lat": 18.507973,
+    "lng": 73.808595,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK01603",
+    "name": "Ms. Sunita Rokhade",
+    "address": "677/2D2, Telco Road, Landewadi, Landewadi Bhosari, Pune",
+    "pin": "411039",
+    "lat": 18.620111,
+    "lng": 73.847774,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK01604",
+    "name": "Pravin Joshi",
+    "address": "Shop No 14 Bhairavnath Apartment Survey No 37 Oppo Bhairavnath Temple Below Axis Bank ATM, Pune",
+    "pin": "411041",
+    "lat": 18.482416,
+    "lng": 73.834029,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK09926",
+    "name": "Gayatri Kalambe",
+    "address": "Shop No.4, Part A,G.F,Kalambe Complex,S.no.39/1A+39/2+35/2/2/2,Prop.No.O/C/0 2/00861005,Nr.Indian Hum, Pune",
+    "pin": "411041",
+    "lat": 18.482633,
+    "lng": 73.834428,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK10466",
+    "name": "Priya Atul Kurhe",
+    "address": "Shop No.1,791/793,Lucky Building ,Prop No.0/2/09/008090,Guruwar Peth, Pune",
+    "pin": "411042",
+    "lat": 18.504328,
+    "lng": 73.862267,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK15373",
+    "name": "Varsha Balkrushna Bankar",
+    "address": "Shop no.1, Ground Floor, PR.No. P/D/22/06073000. S.no.29/1, 2, 3,4,5, Plot 44, H.No-40, Krishna Kama, Pune",
+    "pin": "411043",
+    "lat": 18.465153,
+    "lng": 73.854656,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK18803",
+    "name": "Aditya Amit Pandit",
+    "address": "Shop No. 2, h.No. 835/1, Sr. No. 2, Prop. No. P/D/22/03200000, Ground Gloor, Lodha Complex, Dhankawa, Pune",
+    "pin": "411043",
+    "lat": 18.465112,
+    "lng": 73.855657,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK04359",
+    "name": "Sonal Devendra Patni",
+    "address": "Shop no 5 CTS no 1097 Milkat no 5747/01 Lohegaon Pune Maharashtra.411047",
+    "pin": "411047",
+    "lat": 18.615989,
+    "lng": 73.942271,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK01612",
+    "name": "Suryakant Khanderai Murud",
+    "address": "Office No 8 1st floor Chandra Heights S.N. 54/15/1/1/ Chandra Nursi NG Home Kondhva Road Katraj Pune",
+    "pin": "411048",
+    "lat": 18.520839,
+    "lng": 73.299546,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK08232",
+    "name": "Padmavati Vinod Gujar",
+    "address": "Shop No.3, Laxmi Complex, Near Shrawani Hotel, S.NO.-78/8/1D, Pune",
+    "pin": "411057",
+    "lat": 24.79854,
+    "lng": 73.894806,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK24285",
+    "name": "Vidya Parmeshwar Jadhav",
+    "address": "Shop No. A9, GR. FLR,The EVOQ, Milkat No. 1040715389 SR. No. 129/1/B/11,13,14, Kalakhadak Road, Pune",
+    "pin": "411057",
+    "lat": 24.798484,
+    "lng": 73.894266,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK20207",
+    "name": "SAMEER BALI",
+    "address": "SHOP NO. 11, BLD-A2, VIJAYARASHMI SOCIETY, SR. NO.43/5, OPP. BARATE BOSPITAL, NEAR GANPATI MATHA, WA, Pune",
+    "pin": "411058",
+    "lat": 18.476303,
+    "lng": 73.798015,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK08292",
+    "name": "Komal Kawade",
+    "address": "Nandkumar plaza, shop no.2, Pimple gueav, Pune",
+    "pin": "411061",
+    "lat": 18.520721,
+    "lng": 73.300541,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK01608",
+    "name": "Payaliya Tanaji Adsul/ Chaitali Sanjay Date",
+    "address": "Shop No 16 Groung Floor Deeprachana Complex B wing Pune Nashik RoadMoshi Pune Moshi",
+    "pin": "412105",
+    "lat": 18.727907,
+    "lng": 73.916646,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK05636",
+    "name": "Sandeep Gautamchand Bafna",
+    "address": "Sr. no 615/B Ward no 3 Main Bazar Peth Vadgaon Maval Pune Maharashtra.412106",
+    "pin": "412106",
+    "lat": 18.739016,
+    "lng": 73.526834,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK08663",
+    "name": "Mr. Ravindra Jagade",
+    "address": "Symbiosis Univerisity Hospital & Research Centre , At & Post Lavale, Pune",
+    "pin": "412115",
+    "lat": 18.516448,
+    "lng": 73.708607,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK09850",
+    "name": "Komal Sandip Navale",
+    "address": "Shop No. 01, GF, Prop. No. 0332, Mhangare Building, Kondhanpur Road, Khedsivapur, Post- Shriramnagar, Pune",
+    "pin": "412205",
+    "lat": 18.263453,
+    "lng": 73.881228,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK17217",
+    "name": "Pushpa Jagannath Dhorajkar",
+    "address": "Shop No.1, GR.FLR, Bhadale Complex, Milat No.02515, Fadai Chowk, NR.Grampanchayat Office, Wagholi, Pune",
+    "pin": "412207",
+    "lat": 18.44011,
+    "lng": 74.169682,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK09976",
+    "name": "Dipali Arun Mali",
+    "address": "Shop No.01, Gr.Prop No.2173,Bora Plaza,Revenue colony,Nr.ST Stand Nagar, Pune",
+    "pin": "412210",
+    "lat": 18.752595,
+    "lng": 74.413841,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK12105",
+    "name": "Sachin Gorakh Satpute",
+    "address": "Shop No.4, GR. Floor, Prop 2/5 Shivaji Maharaj Chowk, A/P. Varvand, Pune",
+    "pin": "412215",
+    "lat": 18.960017,
+    "lng": 74.408076,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK06863",
+    "name": "Vidhya Atul Kadam",
+    "address": "Shop no 2, GR Floor, Shitole complex, Milkat no 4060 GAT no .350/A/2, Avhad nagar, Karkhana RD, Kasb, Pune",
+    "pin": "412219",
+    "lat": 18.433433,
+    "lng": 74.462102,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK21467",
+    "name": "KOMAL SANDIP NAVALE",
+    "address": "Shop No.A-28,Gr. Flr, 1/1755, Sahara Gold,M.No.V1L16015925, Taradatta Purva, Saswad, Pune",
+    "pin": "412301",
+    "lat": 18.377878,
+    "lng": 74.011362,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK09246",
+    "name": "Avinash G Navale",
+    "address": "Shop No. 1, GR Floor, Milkat No. 911, Gat .1514, Pariche Bus Stand, Parinche Bus Stand, Pune",
+    "pin": "412311",
+    "lat": 18.221927,
+    "lng": 74.038209,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK07866",
+    "name": "Gunjal Vaishali Anil",
+    "address": "MILKAT NO 1753, ALEPHATA BUS STAND, PUNE NASHIK HIGHWAY, VADGAON ANAND , ALEPHATA, JUNNAR PUNE",
+    "pin": "412411",
+    "lat": 19.157929,
+    "lng": 74.106369,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK12081",
+    "name": "Dinesh Shankar Mule",
+    "address": "East Side Shop No-01, Milkat No-596, Gr Floor, Hande Propert Umbraj Khamundi Road, Gavthan, AP-Umbra, Pune",
+    "pin": "412412",
+    "lat": 18.499482,
+    "lng": 74.123466,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK03278",
+    "name": "Egnecy Santan Fernandes",
+    "address": "City Survey no 712 Shop no ;LG9 Khamkar park basment property no 2567, Satara",
+    "pin": "412803",
+    "lat": 17.959256,
+    "lng": 73.864335,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK01627",
+    "name": "Sunil Margu Gaikwad",
+    "address": "Jan Aushadhi Medical Store61B Gold Finch Peth Navi Peth SolapurMaharashtra413001",
+    "pin": "413001",
+    "lat": 17.670028,
+    "lng": 75.900281,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK06094",
+    "name": "Neelima Ajit Shinde",
+    "address": "579 North Sadar Old B Block room no 1&2 Chatrapati Shivaji Maharaj Sarvopchar Rugnalaya campous, Solapur",
+    "pin": "413001",
+    "lat": 17.670607,
+    "lng": 75.899454,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK06957",
+    "name": "Mohsin Abdul Razak Shaikh",
+    "address": "Shop No 11 Solapur City Bus Stand Budhawar Peth",
+    "pin": "413001",
+    "lat": 17.670414,
+    "lng": 75.900389,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK12740",
+    "name": "Ravi Kumar Phyavula",
+    "address": "Solapur Railway Station",
+    "pin": "413001",
+    "lat": 17.670624,
+    "lng": 75.899929,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK05202",
+    "name": "Rajabhav Baburao Kawale",
+    "address": "557 west Mangalwar peth Solapur",
+    "pin": "413002",
+    "lat": 17.698909,
+    "lng": 75.84396,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK13511",
+    "name": "Dnyaneshwar Vitthal Jadhav",
+    "address": "Shop No.1, Milkat No.526, At/Post- Mardi., Solapur",
+    "pin": "413002",
+    "lat": 17.69879,
+    "lng": 75.845387,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK06486",
+    "name": "Laxman Margu Gaikwad",
+    "address": "Shop No- 3, Ground Floor, H.No- 394, Madhumalti Apt South Sadar Bazar, Solapur",
+    "pin": "413003",
+    "lat": 17.66488,
+    "lng": 75.904431,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK11061",
+    "name": "Sharukh Ayub Shaikh",
+    "address": "Shop No. 1, C.T.S. No. 63/1/K/45, Milkat No. 271156, Block No.45, The Samrat Ashok Soc., Kumtha Naka, Solapur",
+    "pin": "413003",
+    "lat": 17.664589,
+    "lng": 75.904566,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK19364",
+    "name": "Lata Ravikumar Rikkmalle",
+    "address": "GDFL, Shop No. 5, CS No. 180/3B/2, PL No. 120 to 124, PR No. 704494, Kallapanna Nagar, Kasbe, Solapu, Solapur",
+    "pin": "413003",
+    "lat": 17.664461,
+    "lng": 75.903643,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK08189",
+    "name": "Sachin Pandurang Maske, Panchsheela Sachin Maske",
+    "address": "PLOT 5/A, ROHINI NAGAR-1, MAJAREWADI, JULE SOLAPUR, NORTH SOLAPUR, MAHARASHTRA",
+    "pin": "413004",
+    "lat": 17.574001,
+    "lng": 75.675607,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK04308",
+    "name": "Mukund Vitthaldas Gajjam",
+    "address": "Room no 1 first floor CS NO 102 JH.No 33 Mhada Complex Vijay Maruti Chowk Hydrabad Road, Solapur",
+    "pin": "413005",
+    "lat": 17.677718,
+    "lng": 75.91924,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK05740",
+    "name": "Sachin Pandurang Maske, Shraddha Pramod Gujrathi\"",
+    "address": "Ground floor, H.no 218/A-2 Sakhar Peth, Solapur city Maharashtra.413005",
+    "pin": "413005",
+    "lat": 17.677241,
+    "lng": 75.918436,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK09271",
+    "name": "Shraddha Pramod Gujrathi",
+    "address": "GR. FL, Shop No. 3, S.No. 10989/A, Plot No. 35/174/B, H.No. 1016 to 1018, Balaji Complex, New Paccha, Solapur",
+    "pin": "413005",
+    "lat": 17.67664,
+    "lng": 75.918692,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK01628",
+    "name": "Prakash Shrikrishna Harshe",
+    "address": "CS No90 Gala No117 Shivshankar Bazar Shankar Nagar Akluj Malshiras 413101, Solapur",
+    "pin": "413101",
+    "lat": 17.827003,
+    "lng": 75.042029,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK01630",
+    "name": "Amol Balasaheb Mohite",
+    "address": "Shop No 8 & 9, Ground Floor , Milkat No 83/4/2P Pratapsingh Chowk Near Hotel Moon Light,Akluj,, Solapur",
+    "pin": "413101",
+    "lat": 17.826829,
+    "lng": 75.042783,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK04058",
+    "name": "Sarika Namdev Tupe",
+    "address": "Ground Floor Shop no 20 , Ward No 5 Milakat no.1502 Malegaon Karkhana Road Malegaon Tal Baramati Pun, Pune",
+    "pin": "413102",
+    "lat": 18.202129,
+    "lng": 74.544304,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK05495",
+    "name": "Mulani Afroj Ibrahim",
+    "address": "Shop no 2 Ekata nagar, Dhawan patil chowk, Behind hotel nilam Palace kasaba Tal. Baramati Maharashtr, Pune",
+    "pin": "413102",
+    "lat": 18.201396,
+    "lng": 74.544232,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK14459",
+    "name": "Dhanshree Hemant Pondkule",
+    "address": "Shop no.1, Ground Floor, Milkat No.(New)914, Old Prop No 19/2, Sant Savtamali Nagar, Kasba, Pune",
+    "pin": "413102",
+    "lat": 18.201994,
+    "lng": 74.545107,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK12300",
+    "name": "Sunil Maruti Mane",
+    "address": "Shop No.1, Ground Floor, Milkat No.388, BKBN Road At: Kurwali, Tal:Indapur, Pune",
+    "pin": "413104",
+    "lat": 18.117827,
+    "lng": 74.777984,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK20063",
+    "name": "Sarajabai Vidyanand Sagare",
+    "address": "SHOP NO. 05, SECOND FLOOR, MILKAT NO. 1055, SHIVRATNA PLAZA, Dhawale Complex, Madanwadi CHOUK, Pune",
+    "pin": "413105",
+    "lat": 18.362037,
+    "lng": 74.684057,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK12783",
+    "name": "Dipak Ambadhas Malavadakar",
+    "address": "Shop No.1, Milkat No-598,At Post-Velapur, Solapur",
+    "pin": "413113",
+    "lat": 17.794613,
+    "lng": 75.05134,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK15434",
+    "name": "Vishal Babulal Bhosale",
+    "address": "Shop no.1, Ground floor, Milkat no.97/3, Opp PDCC Bank, At Palasdev, Block, Pune",
+    "pin": "413132",
+    "lat": 18.191852,
+    "lng": 74.941757,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK10355",
+    "name": "Anil Eknath Surse (Maharashtra State Co-Operative",
+    "address": "Shop No.1, Ground Floor, Plot No. P-107 Midc, Government Medical College & Hospital Parisar, Pune",
+    "pin": "413133",
+    "lat": 18.203177,
+    "lng": 74.595135,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK01548",
+    "name": "Madhav Madhukar Jadhav",
+    "address": "Todchirkar ComplexPawar ComplexRaghukul MangalKaryalayaShop No 1House No 33747UdgirLatur",
+    "pin": "413157",
+    "lat": 18.02654,
+    "lng": 74.840028,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK05735",
+    "name": "Sangeeta Vishnu Bhange, Vishnu Mahadev Bhange\"",
+    "address": "Ground floor shop no 10, Gut no 435 Nagar Panchayat Shopping Center Madha Solapur Maharashtra.413209",
+    "pin": "413209",
+    "lat": 18.033447,
+    "lng": 75.584792,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK04628",
+    "name": "Sachin Shrishail Shastri",
+    "address": "H.No. 881/1 Nutan Ganpati Chowk , Near Mahatma Phule Bhaji Mandai Mohol Solapur Maharashtra.413213",
+    "pin": "413213",
+    "lat": 17.811513,
+    "lng": 75.649643,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK07319",
+    "name": "Sachin Shastri",
+    "address": "Prop No. 3969, Shop No 1, Gat No 920, MSRTC Stand, Mohol, Solapur",
+    "pin": "413213",
+    "lat": 17.811927,
+    "lng": 75.648286,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK15409",
+    "name": "Dattatray Sumant Gavade",
+    "address": "Shop no-05, Grampanchyat Shoping Complex, Mil no-304, At post-Wadwal, Mohol, Solapur",
+    "pin": "413213",
+    "lat": 17.812481,
+    "lng": 75.648612,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK12570",
+    "name": "Shankar Hanumant Gund",
+    "address": "Gala No.3,Bodke Complex,Prop No-1774,At/Post- Angar, Solapur",
+    "pin": "413214",
+    "lat": 17.87161,
+    "lng": 75.596209,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK10338",
+    "name": "Nilkanth Shivrudrappa Khune",
+    "address": "Shop No.1, Milkat No.40 A/P kini, Solapur",
+    "pin": "413216",
+    "lat": 17.517464,
+    "lng": 76.197323,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK10067",
+    "name": "Chandra Kumar Umesh Kattimani",
+    "address": "Gr.Floor,Shop No.1, Gat No.1001/A1/A2/1001/B1, Plot No.112, H.No.2674, Mandrup-Nimbargi Road., Solapur",
+    "pin": "413221",
+    "lat": 17.493963,
+    "lng": 75.733112,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK10212",
+    "name": "Rahul Ramchandra Jagdale (Gunina Commercials Pvt.",
+    "address": "Shop No.1, Ground Floor, cC S No. 264, Mangalwedha S T Stand, Solapur",
+    "pin": "413305",
+    "lat": 17.51404,
+    "lng": 75.462117,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK08450",
+    "name": "Mr Ahshok Kerappa Bansode",
+    "address": "Shop No 1, MSRTC, Sangola Bus stand, Solapur",
+    "pin": "413307",
+    "lat": 17.405221,
+    "lng": 75.13702,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK12104",
+    "name": "Talekar Sunil Vasant (Secretary)",
+    "address": "Shop No 1, At Post Bhose Tal Pandharpur Dist Solapur",
+    "pin": "413315",
+    "lat": 17.786326,
+    "lng": 75.254255,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK06419",
+    "name": "Ramesh Mahadev Doke",
+    "address": "Shop no 1 ground floor barshi S.T stand premise west side, Solapur",
+    "pin": "413401",
+    "lat": 18.179456,
+    "lng": 75.685182,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK09278",
+    "name": "Dhiraj Manojkumar Jadhav",
+    "address": "Gr. Floor, Shop No. 1, S No. 1730, Milkat No. 1868, S.T. Stand Vairag, Solapur",
+    "pin": "413401",
+    "lat": 18.17896,
+    "lng": 75.684532,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK01481",
+    "name": "Vijaykumarharidasranshinge",
+    "address": "ApShreepurTalMalshiras, Solapur",
+    "pin": "413412",
+    "lat": 17.966058,
+    "lng": 75.41803,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK01590",
+    "name": "Jamdade Nivrutti Trimbak",
+    "address": "Shop No 4 House No 2134 Pathan ComplexNear Khadim ShowroomSawarka Chowk Osmanabad Usmanabad, Dharashiv",
+    "pin": "413501",
+    "lat": 18.287703,
+    "lng": 76.224225,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK04834",
+    "name": "Rahul Ram Gaikwad",
+    "address": "Shop no 1, House no 28/245, Ground floor, Barshi Naka, Osmanabad Usmanabad Maharashtra.413501, Dharashiv",
+    "pin": "413501",
+    "lat": 18.288147,
+    "lng": 76.223649,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK05701",
+    "name": "Prashant Rajendra Magar",
+    "address": "Shop No 01, House no.16/147, new 20/173, CTS no.965,Ground floor, Salunke Niwas, Ingale Galli, Dharashiv",
+    "pin": "413501",
+    "lat": 18.288126,
+    "lng": 76.225037,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK05711",
+    "name": "Saurav Vishwas Dhekane",
+    "address": "Shop no 1, house no 27/2157, CTS no 8829, Ground floor , Near central bulding, Sambhaji Nagar, Osman, Dharashiv",
+    "pin": "413501",
+    "lat": 18.287435,
+    "lng": 76.22426,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK09798",
+    "name": "Shantanu Virendra Ghogare",
+    "address": "SHOP NO 1, CTS NO-315 MSRTC Busstand, Dharashiv",
+    "pin": "413501",
+    "lat": 18.288719,
+    "lng": 76.224476,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK14918",
+    "name": "Mandubai Subhash Nande",
+    "address": "Shop no.1, House no.6/41/1, Ground Floor, Main Road, Chh. Sambhaji Maharaj Chowk, Shiradhon., Dharashiv",
+    "pin": "413501",
+    "lat": 18.287871,
+    "lng": 76.224006,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK03204",
+    "name": "Sachin Sudhakar Fuske ( Penter)",
+    "address": "SHOP NO 01 OLD HOUSE NO 1352 NEW HOUSE NO 1697 MOMIN GALLI AT POST BHOOM TQBHOOM, Dharashiv",
+    "pin": "413504",
+    "lat": 18.435197,
+    "lng": 75.675899,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK01599",
+    "name": "Abhay Naganathrao Jadhav",
+    "address": "Shop no 1 House 2000B67 OLD2788 Near ICICI Bank Dhoki road Kallamd Usmanadad, Dharashiv",
+    "pin": "413507",
+    "lat": 18.571747,
+    "lng": 76.018505,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK05494",
+    "name": "Dnyneshwar Gopinath Bhange",
+    "address": "Shop no 1, House no 1/379B, CTs no 1171, New House no 1000506 near Bank of Maharashtra,, Dharashiv",
+    "pin": "413507",
+    "lat": 18.572443,
+    "lng": 76.01748,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK19937",
+    "name": "MINAKSHI SANJAY DESHKHAIRE",
+    "address": "Shop No. 1, H.No. 2/750, Ground Floor, Bus Stand, Dharashiv",
+    "pin": "413507",
+    "lat": 18.571284,
+    "lng": 76.01802,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK05736",
+    "name": "Guruprasad Basling Chivate",
+    "address": "Shop no 1 House no 1854, Ground floor chivate complex , Saeaswati nagar, Opp. Bus Stand, Tel. Osmana, Dharashiv",
+    "pin": "413509",
+    "lat": 18.192015,
+    "lng": 76.055084,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK01542",
+    "name": "Amol Sudhakar Balwad",
+    "address": "Jan Aushadhi Medical Store R3306 Vanita Tel Udyog Ambajogai Road Near Anjani Hotel Latur",
+    "pin": "413512",
+    "lat": 18.426112,
+    "lng": 76.573747,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK01543",
+    "name": "Ashok B.Chavan",
+    "address": "Shop No2Old Municipal CorporationBOT complexBehind Tata Gold showroomDr Paranjpe MargLatur",
+    "pin": "413512",
+    "lat": 18.42632,
+    "lng": 76.574202,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK01544",
+    "name": "Hari Bhau Gaikwad",
+    "address": "Jan Aushadhi Medical Store Shop No 08 Saraf Lane Ganj Golai Latur",
+    "pin": "413512",
+    "lat": 18.427141,
+    "lng": 76.573713,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK01555",
+    "name": "Rajkumar Baburao Rajarupe",
+    "address": "MNP ComplexShop No 3 Gandhi Chowk Latur",
+    "pin": "413512",
+    "lat": 18.426358,
+    "lng": 76.574391,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK01558",
+    "name": "Ramesh Govindlal Biyani",
+    "address": "Shop No 30 Housing NoR130845 Dayanand Education Society Complex Barshi Road Latur",
+    "pin": "413512",
+    "lat": 18.426895,
+    "lng": 76.573746,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK01559",
+    "name": "Manojkumar Premkumar Agase",
+    "address": "Shop No 01 House No R81848 Ram Nagar Nande Road Latur",
+    "pin": "413512",
+    "lat": 18.426267,
+    "lng": 76.57319,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK01560",
+    "name": "Halkude Ganesh Sudhakarrao",
+    "address": "SNo 3 HNo R825 New 85013362 Near Rajasthan School GMC Road Latur",
+    "pin": "413512",
+    "lat": 18.425853,
+    "lng": 76.57407,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK03797",
+    "name": "Prashant Baburao Chavan",
+    "address": "Shop no 2 Opp to Hanuman Mandir Barshi Road, Latur",
+    "pin": "413512",
+    "lat": 18.426792,
+    "lng": 76.574092,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK04748",
+    "name": "Pramod Patil",
+    "address": "GR.FL.SHOP NO.01,MA. NO.B- 5/784,H.NO.R7/1428/2,MANTHALE COMPLEX,MANTHALE NAGAR,KAVHA ROAD , Tal : LA, Latur",
+    "pin": "413512",
+    "lat": 18.42668,
+    "lng": 76.573164,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK04749",
+    "name": "Pradeep Jhulke",
+    "address": "1ST FLOOR , SHOP NO 6, NEAR CHATE HOSPITAL, VIVEKANAND CHOWK, LATUR",
+    "pin": "413512",
+    "lat": 18.426528,
+    "lng": 76.572956,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK05147",
+    "name": "Vinit Deepakrao Soundargekar",
+    "address": "GR.FL. Shop no 55, House no R-1/481/3 Choinda Complex, Rajiv Gandhi Chowk, Latur",
+    "pin": "413512",
+    "lat": 18.425967,
+    "lng": 76.57393,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK05411",
+    "name": "Prashant Baburao Chavan",
+    "address": "UG.FL. Shop no 1 House no D-1/4545 Reddy complex opposite to police station Shivaji chowk Latur Maha",
+    "pin": "413512",
+    "lat": 18.425722,
+    "lng": 76.573775,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK06667",
+    "name": "Nandkishor Shrinivasrao Jadhav",
+    "address": "PRAKSH NAGAR,NEAR SARASVATI SCHOOL,, Latur",
+    "pin": "413512",
+    "lat": 18.426297,
+    "lng": 76.574183,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK07219",
+    "name": "Ranjeet Bhagwatrao Bellale",
+    "address": "Shop No. 1 , House no. C-5/2377/2 Bellale Complex, Vivekanand Chowk, Latur",
+    "pin": "413512",
+    "lat": 18.426721,
+    "lng": 76.574247,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK09130",
+    "name": "Swati Ramesh Mohate",
+    "address": "Shop No. 01, H.No. B-3/3981 Old R-8/754/5/6, Waychal Building, Suit Mil Road, Latur",
+    "pin": "413512",
+    "lat": 18.427096,
+    "lng": 76.573458,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK09249",
+    "name": "Sapana Manojkumar Agase",
+    "address": "Shop No. 01, House No. (New) A-4/3979/1, (Old) R-2/1465/13 Near Anusaya Garden Function Hall, Mandad, Latur",
+    "pin": "413512",
+    "lat": 18.426875,
+    "lng": 76.573558,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK12868",
+    "name": "Rajlaxmi Pramod Patil",
+    "address": "GR FL, Shop no.01,House No.9/481/2,(New)B- 6/1201 Patil Complex, Near Channabasweshwar college, Latur",
+    "pin": "413512",
+    "lat": 18.426275,
+    "lng": 76.573261,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK13937",
+    "name": "Shobha Govindrao Khatke",
+    "address": "Gr Fl, Shop No.02, House No.D-1/2442 Opp.Anjani Hotel, Near Vanita Tel Udyog, Ambajogai Road, Latur",
+    "pin": "413512",
+    "lat": 18.42621,
+    "lng": 76.574266,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK22951",
+    "name": "Suryawanshi Santosh Tukaram",
+    "address": "S.NO. 2, H.NO. A1-3641 Veer Fakira Chowk, Khadgaon Road, Latur",
+    "pin": "413512",
+    "lat": 18.426361,
+    "lng": 76.57404,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK02894",
+    "name": "Rajeshwar Pundilk Jogdande",
+    "address": "shop no 1 Malmatta no 4 latur Nanded Road Trimurti Chowl Chakur Latur Maharashtra413513",
+    "pin": "413513",
+    "lat": 18.013104,
+    "lng": 76.637839,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK06568",
+    "name": "Amol Shivajirao Jagtap",
+    "address": "Shop no- 1, Main Bus Stand Shirur, Tajband, Latur",
+    "pin": "413514",
+    "lat": 18.826164,
+    "lng": 74.378916,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK01551",
+    "name": "Nitin Sakharam Turewale",
+    "address": "Shop No1 Malmata NoE8225 Phule Nagar near State Bank Of Hyderabad Ahmadpur, Latur",
+    "pin": "413515",
+    "lat": 18.700096,
+    "lng": 76.933996,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK02895",
+    "name": "Prakasha Kishanrao Waghmare",
+    "address": "Shop no 2 Malmatta no 279 opposite to reddy Hospital Thodga Road Ahmadpur Latur Maharashtra413515",
+    "pin": "413515",
+    "lat": 18.699665,
+    "lng": 76.933821,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK06532",
+    "name": "Adiya Dhananjay Joshi",
+    "address": "Shop No- 1 Main Bus Stand Ahmadpur, Latur",
+    "pin": "413515",
+    "lat": 18.69966,
+    "lng": 76.933627,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK13102",
+    "name": "Ashwini Prakash Tongalepatil",
+    "address": "GR FL,Shop No.1, Malmatta No.A-693/1 Patil Complex, Sambhajiraje Chowk, Nagoba Nagar, Latur",
+    "pin": "413515",
+    "lat": 18.69967,
+    "lng": 76.933154,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK13251",
+    "name": "Niteshkumar Ankush Tachale",
+    "address": "Gr Fl, Shop No.01, Milkat No.60/1, Opp to Karkhana Petrol Pump, Main Road, At Killari, Latur",
+    "pin": "413516",
+    "lat": 18.101038,
+    "lng": 76.591228,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK01554",
+    "name": "Raghvendra Govind Kotgire",
+    "address": "Shop No02 Malmata No3319 Nava MondhaMarket YardUdgir Latur",
+    "pin": "413517",
+    "lat": 18.371185,
+    "lng": 77.134586,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK02896",
+    "name": "Maroti Nagorao Chllke",
+    "address": "Shop no 1Malmatta no 5331 Opp UMA Talkies Nanded Bidar Road Udgir Latur Maharashtra413517",
+    "pin": "413517",
+    "lat": 18.370283,
+    "lng": 77.135112,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK07495",
+    "name": "Vandana Kotgire",
+    "address": "Gr.Fl.Shop No.01,Malmatta No.3-2/2104,Jay Hanuman Society,Life Care Hospital Road,Naik Chowk, Latur",
+    "pin": "413517",
+    "lat": 18.370806,
+    "lng": 77.134386,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK01549",
+    "name": "Yogesh Satish Denshatwra",
+    "address": "Jan Aushadhi Medical StoreShop No 1Malmatta No 3131Opp To Buldhana BankDeoniLatur",
+    "pin": "413519",
+    "lat": 18.261865,
+    "lng": 77.08286,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK01556",
+    "name": "Prameshwar Madhukar Surywanshi",
+    "address": "Shop No 4 Milakt No 817 Nagime Gally Main Road Walandi Deoni Latur",
+    "pin": "413519",
+    "lat": 18.261532,
+    "lng": 77.082823,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK03200",
+    "name": "Vaishali Bhagwanrao Patil",
+    "address": "SHOP NO 02 MILKAT NO 205217 NILANGA MAIN ROAD DEVNI ( BK) DIST LATUR MAHARASHTRA413519",
+    "pin": "413519",
+    "lat": 18.262464,
+    "lng": 77.081631,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK17216",
+    "name": "Ashvini Anant Patil",
+    "address": "Gr FL, Shop No.01, Malmatta No.(New)2606, (Old)1620-A, Bhogeshwar Niwas, Nilanga Udgir Main Road, Sh, Latur",
+    "pin": "413519",
+    "lat": 18.26281,
+    "lng": 77.082018,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK05507",
+    "name": "Shivaji Baburao Birajdar",
+    "address": "Gr.FL.Shop no 1, Milkat no 21 Nikanteshwar Mandir Road, Killari Kharkhana Chowk, Kilari Tal Ausa Lat, Latur",
+    "pin": "413520",
+    "lat": 18.257049,
+    "lng": 76.502932,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK05578",
+    "name": "Pramod Dilip These",
+    "address": "Shop no 1 , S.no .299, OLD ma.no1476 & 1477 To Varma jewellers Main Road Ausa Latur",
+    "pin": "413520",
+    "lat": 18.257719,
+    "lng": 76.503439,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK01553",
+    "name": "Shivaji Baburao Birajdar",
+    "address": "Shop No04 House No13738 Londhe Nagar Bank Colony Road Nilanga Latur",
+    "pin": "413521",
+    "lat": 18.142664,
+    "lng": 76.740395,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK04310",
+    "name": "Amar Baburao Tandale",
+    "address": "Shop no 2 Malmatta no 5 Behind post office Anandmuni chowk Nilanga Latur Maharashtra.413521",
+    "pin": "413521",
+    "lat": 18.143165,
+    "lng": 76.74096,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK06559",
+    "name": "Ganesh Madhavarav Jadhav",
+    "address": "Shop No- 01, GF, Main Bus Stand Nilanga, Latur",
+    "pin": "413521",
+    "lat": 18.143763,
+    "lng": 76.7404,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK06599",
+    "name": "Ratan Kashmirsab Shaikh",
+    "address": "Shop no 1 Gat no 1262 Bus Stand, kingoan Ahmadpur, Latur",
+    "pin": "413523",
+    "lat": 18.657667,
+    "lng": 76.879673,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK06520",
+    "name": "Dattatraya Kashinathappa Anargatte",
+    "address": "Shop No- 1, Main Bus Stand, Nalegaon, Latur",
+    "pin": "413524",
+    "lat": 18.417154,
+    "lng": 76.80721,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK01545",
+    "name": "Puja Kakasaheb Survase",
+    "address": "Shop No1Malmatta No653LaturAmbajogai Road Pohregaon TQ RenapurDisttLatur",
+    "pin": "413527",
+    "lat": 18.107307,
+    "lng": 75.776882,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK01550",
+    "name": "Nilesh Diliprao Barure",
+    "address": "Renapur Udgir Raod Gandhi Chowk RenapurLatur",
+    "pin": "413527",
+    "lat": 18.106917,
+    "lng": 75.777895,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK20516",
+    "name": "Ayesha Ejaj Shaikh",
+    "address": "Shop No. 1, Milkat No. 1327, Shivaji Chowk, Pangaon Road, Renapur, Latur",
+    "pin": "413527",
+    "lat": 18.106273,
+    "lng": 75.777397,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK12267",
+    "name": "Pasha Husensab Patel (Chairman)",
+    "address": "Shop No2, Milkat No.785/1,Society Complex Latur Nilanga Road,Lambota",
+    "pin": "413530",
+    "lat": 18.164894,
+    "lng": 76.721291,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK06729",
+    "name": "Mahesh B Sarule",
+    "address": "Shop No 1, Malmatta No 1487, Upper Ground Floor Shivane Complex Shiv Nagar, Nagar Main Road, Latur",
+    "pin": "413544",
+    "lat": 18.825178,
+    "lng": 74.379072,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK12251",
+    "name": "Kalyanrao Chandararao Barge",
+    "address": "Shop No.1, H.NO.1112,At post Sakol, TQ Shirpur Anantpal, Latur",
+    "pin": "413544",
+    "lat": 18.825441,
+    "lng": 74.379465,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK05381",
+    "name": "Sadashiv Suresh Dongare",
+    "address": "shop no 1, old house no 659/4 new house no 4000891, ground floor, salunke complex, behind pushpvihar, Dharashiv",
+    "pin": "413601",
+    "lat": 18.021018,
+    "lng": 76.065557,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK20674",
+    "name": "Ankita Rajendra Bondage",
+    "address": "Gr Fl, Shop No. 02, Milkat No.354, Near Ayushman Arogya Kendra, Near Chandni Chowk, Balsur, Umarga, Dharashiv",
+    "pin": "413604",
+    "lat": 17.863814,
+    "lng": 76.478952,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK01589",
+    "name": "Pravin Kamlakar Harale",
+    "address": "Shop No 6 House No 115 Shikshan Patsansthan Arogya Nagar Omerga Osmanabad, Dharashiv",
+    "pin": "413606",
+    "lat": 17.831666,
+    "lng": 76.632675,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK09701",
+    "name": "Revansidha Suresh Pujari",
+    "address": "Shop No. 2 H N 120 Ward No 120 Omerga Bus Stand, Dharashiv",
+    "pin": "413606",
+    "lat": 17.832364,
+    "lng": 76.632623,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK08291",
+    "name": "Komal Sancheti",
+    "address": "Shop No.1 Ground Floor PR no.W18000194 G.No.412/1 Bus Stand Nagar Manmad Road, Ahmednagar",
+    "pin": "413705",
+    "lat": 19.393856,
+    "lng": 74.653074,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK11844",
+    "name": "Rekha Dattu Nanekar",
+    "address": "Shop No.1, Basement, Prop No.SHRM00029692, Sr. No-31/1TO12/91 Sai Ganesh Complex, Near Sai Temple, S, Ahmednagar",
+    "pin": "413709",
+    "lat": 19.550642,
+    "lng": 74.822879,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK01460",
+    "name": "Dighe",
+    "address": "Jan Aushadhi StorePravara Medical Trust At post Loni bk TalukaRahata DistrictAhmednagar",
+    "pin": "413736",
+    "lat": 19.586315,
+    "lng": 74.429667,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK07543",
+    "name": "Nilesh Madanlal Jangada",
+    "address": "Stand no 3, swastika chowk, nagar pune road ahmednagar",
+    "pin": "414001",
+    "lat": 19.095517,
+    "lng": 74.736853,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK15642",
+    "name": "Renuka Ashok Garje",
+    "address": "Shop No A-113, Basement Floor, GLR Survey no.3, Prerana Archade Prop. No.Z144046361, Opp. Tarakpur B, Ahmednagar",
+    "pin": "414001",
+    "lat": 19.094888,
+    "lng": 74.735897,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK17222",
+    "name": "M/S Vibra Industries (Mr. Raju Bhagwanrao Wagaskar",
+    "address": "Shop No. 1, Gat No 521, Near Exit Gate, Ahmednagar Railway Station",
+    "pin": "414001",
+    "lat": 19.094191,
+    "lng": 74.736708,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK23001",
+    "name": "Vishakha Ganesh Chavan",
+    "address": "Milkat No. 323/1a1/1, Galano. 03, Plot No. 19a Savedi Naka, Savedi, Tal : Ahmednagar",
+    "pin": "414001",
+    "lat": 19.094513,
+    "lng": 74.73714,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK11537",
+    "name": "Jaidip Ramrao Pathak",
+    "address": "Shop No.1, Ground Floor, Prop. No.2304/1, Gat No.338/2, Khata No.29581, Miri Road, At Post Tisgaon, Ahmednagar",
+    "pin": "414106",
+    "lat": 19.221648,
+    "lng": 75.137579,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK07867",
+    "name": "Aditya Dinesh Kalushe",
+    "address": "PROPERTY NO. 2117, SHOP NO. 1,MSRTC BUS STAND, , PATODA,BEED",
+    "pin": "414204",
+    "lat": 18.831742,
+    "lng": 75.516604,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK09886",
+    "name": "Bharati Sukdeo Auti",
+    "address": "Shop No. 1, Ground Floor, Gat No. 4126 S.T.Stand Partner, Supa Road, Ahmednagar",
+    "pin": "414302",
+    "lat": 18.796523,
+    "lng": 74.275485,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK09187",
+    "name": "Aparna Bharat Kumbhar",
+    "address": "Gala No. 1 Basement, Milkat no. 512, Maharaja Complex Warur Road, Ahmednagar",
+    "pin": "414502",
+    "lat": 19.16319,
+    "lng": 75.140259,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK09853",
+    "name": "Aniket Mohan Jadhav",
+    "address": "Shop No. 1 (From East side), Gr. Fl, Bhumapn No. 178/A/2, Near In/Out Gate, Central Bus Stand, Satara",
+    "pin": "415001",
+    "lat": 17.688314,
+    "lng": 74.006357,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK04676",
+    "name": "Shailesh Prabhakar Inamdar",
+    "address": "Shop no 2 Dhumal Heights Gadka Shahupuri Satara Tal and Dist Satara Maharashtra.415002",
+    "pin": "415002",
+    "lat": 17.702498,
+    "lng": 73.963139,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK09885",
+    "name": "Aniket Mohan Jadhav (Gunina Commercials Pvt. Ltd.)",
+    "address": "C.S.No.5/A/2, Rajwada, ST. Stand, Satara",
+    "pin": "415002",
+    "lat": 17.703039,
+    "lng": 73.963036,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK24595",
+    "name": "Ashwini Karnraj Katkar",
+    "address": "Property No. 928, Old Surbey No.85, New Survey No. 50/A/6B, Shop No.1, Ground Floor, A/P. Khed Tal, Satara",
+    "pin": "415003",
+    "lat": 17.698323,
+    "lng": 74.036459,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK13973",
+    "name": "Ananda Shankar Shelkar",
+    "address": "Property No.261 Shop No.1 (From East Side) G.F. AT./PO Kelghar, Satara",
+    "pin": "415012",
+    "lat": 17.824797,
+    "lng": 74.221291,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK22084",
+    "name": "Rajesh Jakappa Pawar (Authorised Signatory)",
+    "address": "SHOP NO.6,GROUND FLOOR,GAT NO.11/6KA/2,MALMATTA NO..822, PATIL COMPLEX,NEAR SHAHALI RIVER BRIDGE , A, Kolhapur",
+    "pin": "415101",
+    "lat": 16.43161,
+    "lng": 74.141763,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK16812",
+    "name": "Vishwasrao Kalyansing Mohite",
+    "address": "GR. FL. Shop (only one shop in this prop) Gr Floor Mil No.1959 Rethare Kharkhana Road, Rethare BK, Satara",
+    "pin": "415108",
+    "lat": 17.136691,
+    "lng": 74.117998,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK15404",
+    "name": "Mohanrao Eknath Mane",
+    "address": "Property no.714/1, Shop no.1&2, Ground Floor, Rayat Complex, PO-Charegaon, Block, Satara",
+    "pin": "415109",
+    "lat": 17.368441,
+    "lng": 74.123103,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK23374",
+    "name": "Manoj Suresh Pol",
+    "address": "Property No. 933, Shop No. 5, Ground Floor AT. /PO. OND, Tal: KARAD (SATARA)",
+    "pin": "415111",
+    "lat": 17.266676,
+    "lng": 74.163214,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK07594",
+    "name": "Vinod Kambale",
+    "address": "Gala No. 1 Near RTO Office, Vijaynagar. Tal-Karad, Satara",
+    "pin": "415114",
+    "lat": 17.334657,
+    "lng": 74.156333,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK01625",
+    "name": "Amol Nivas Jadhav",
+    "address": "Gala No 1 City SNo 3147 Saisdan Gajnam Housing So Saidapur Karda Tal Karad Dist Satara",
+    "pin": "415124",
+    "lat": 17.325238,
+    "lng": 74.165309,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK21295",
+    "name": "Mohit Jeetendra Salunkhe",
+    "address": "Shop No.-11 & 12 ( From East), Gr Flr, M No.- 6373B, S. No.-3745, Vitthal Nagar, Opp. Gramin Ruganaly, Sangli",
+    "pin": "415301",
+    "lat": 17.40704,
+    "lng": 74.947062,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK07220",
+    "name": "Sanket Sampatrao Jadhav",
+    "address": "C.S.No.45 M.No.New 1000529,Old 378, Gala no.1, Ground Floor, Karad Road, Sudyw Building, Gandhi Chow, Sangli",
+    "pin": "415311",
+    "lat": 17.276253,
+    "lng": 74.546716,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK07379",
+    "name": "Sagar Sayaji Jadhav",
+    "address": "104/3/A/9, Shop No.1 St Depot, Khanapur Vita, Sangli",
+    "pin": "415311",
+    "lat": 17.275821,
+    "lng": 74.547221,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK13705",
+    "name": "Hanamantrao Dhondisaheb Deshmukh",
+    "address": "Shop No.1, M.no.1520, C.S.No 1514, Ground Floor, ST Stand Javal, A/P Dighanchi, Sangli",
+    "pin": "415315",
+    "lat": 17.464241,
+    "lng": 74.935179,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK11801",
+    "name": "Sharad Babasaheb Thorat",
+    "address": "M No.851A, Shop No.1, Ground Floor, Near St Stand, Gothkhindi, Tal Walwa, Sangli",
+    "pin": "415403",
+    "lat": 17.276293,
+    "lng": 74.182009,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK13662",
+    "name": "Ashok Rajaram Kambale",
+    "address": "Shop No.1, Ground Floor Mi no 157, Gut no 1219,1221, Pramod Patil Vikas Society Office, Sangli",
+    "pin": "415403",
+    "lat": 17.276312,
+    "lng": 74.182447,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK03683",
+    "name": "Shamrao Ananda Naikawadi",
+    "address": "Milkat no 265 Near Grampanchayat Ground floor main road post Charan., Sangli",
+    "pin": "415405",
+    "lat": 18.970161,
+    "lng": 73.143509,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK07790",
+    "name": "Vinod Ashok Zade",
+    "address": "M.O 1063, GALA NO. 1, GR.FLOOR, NEAR RIYA COLLECTION, ANUSHANKAR COMPUTER, BADHUGALE WADI, A/P ARALA, Sangli",
+    "pin": "415405",
+    "lat": 18.969484,
+    "lng": 73.144212,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK05063",
+    "name": "Ramesh Popat Dhumal",
+    "address": "M.No 2495, Gala no 1, Ground floor Near Bazar Peth, S.T. Stand Road, A/P Kasegaon, Tal - Walwa Dist, Sangli",
+    "pin": "415407",
+    "lat": 17.028398,
+    "lng": 74.226946,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK09289",
+    "name": "Rajaram Kisan Yesale",
+    "address": "M.NO.763, Basement,Gala No.01 Near Ambamata Mandir, Sangli",
+    "pin": "415408",
+    "lat": 17.019625,
+    "lng": 74.098715,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK06956",
+    "name": "Shahanaj Salim Mulla",
+    "address": "Shop No 2 Bahe Road, Near Sai Hardware, A/P Islampur, Sangli",
+    "pin": "415409",
+    "lat": 17.103164,
+    "lng": 74.272914,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK09078",
+    "name": "Shahnaj Salim Mulla",
+    "address": "Shop No. 2, GF, Near Gosawo Hospital Islampur, Sangli",
+    "pin": "415409",
+    "lat": 17.103843,
+    "lng": 74.272456,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK07031",
+    "name": "Karanraj Ashokkumar Aitawadekar",
+    "address": "M NO.2841,Shop no.3,Ground Floor, Near St Stand, Wadegaon, Sangli",
+    "pin": "415410",
+    "lat": 17.090009,
+    "lng": 74.199625,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK01475",
+    "name": "Prashant Bajarang Barge",
+    "address": "MILKAT NO5320GALA NO1GROUND FLOORDATTANAGARKOREGAONTALKOREGA ONDISTSATATAPIN, Satara",
+    "pin": "415501",
+    "lat": 17.707629,
+    "lng": 74.129377,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK01624",
+    "name": "Madane Sunil Anandrao , Borate Suresh Vishnu\"",
+    "address": "Milkat No 6001Shop No G4Ground Floor Near Shivaji Chowk Pusegaon Khatav, Satara",
+    "pin": "415502",
+    "lat": 17.671647,
+    "lng": 74.346736,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK18207",
+    "name": "Mr. Kishor Gorakhanath Madane",
+    "address": "Property No. 13, G. F., Shop No. 1 & 2, Ward No. 3, Prabhg No. 9, Near Khandoba Mandir, Vaduj, Satara",
+    "pin": "415506",
+    "lat": 17.636943,
+    "lng": 74.373905,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK11473",
+    "name": "Dnyaneshwar Atmaram Bhosale",
+    "address": "New Property No.M1W1R1000025, Old No.19,20, Shop No.1, 1st floor, Bazar Peth, Gandhi Chowk, Rahimatp, Satara",
+    "pin": "415511",
+    "lat": 17.642089,
+    "lng": 74.207036,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK12649",
+    "name": "Aniket Mohan Jadhav (Gunina Commercials Pvt. Ltd.)",
+    "address": "C S NO.369/B Property No.2038 Shop No.1 Lonand ST Stand, Satara",
+    "pin": "415521",
+    "lat": 18.039693,
+    "lng": 74.15681,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK05904",
+    "name": "Sonali Rajaram Tambe(Am. Sonali Santoshi Shinde )",
+    "address": "M.no 648A/1/4, Plot no 32, Gala no gf- 03, Citi Center Laxminagar, near ring road phaltan satara",
+    "pin": "415523",
+    "lat": 17.978837,
+    "lng": 74.43499,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK01620",
+    "name": "Dr. Mahadeo Shinde",
+    "address": "Aparna Institute of Nursing Education Campus Chaitanya Vihar Koyana Vasahat TalKarad, Satara",
+    "pin": "415539",
+    "lat": 17.275455,
+    "lng": 74.162746,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK06407",
+    "name": "Ramesh Popat Dhumal",
+    "address": "Shop no 2 ganesh building floor ner atish akshay mangalkaryalaya agashivnagar malkapur, Satara",
+    "pin": "415539",
+    "lat": 17.276065,
+    "lng": 74.162048,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK15415",
+    "name": "Samir Sadanand Gondhali",
+    "address": "Gala No 7, Gr. FL, Prop. No. W5Z1000298, (Old Prop No 840/F) Bhingarde Complex, Near Central Bus sta, Ratnagiri",
+    "pin": "415605",
+    "lat": 17.56649,
+    "lng": 73.497093,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK24280",
+    "name": "Vijay Sakharam Kambli",
+    "address": "Pro. No. 677, GR. FL., At/Post - Ambadas, Opp. Ambadas High School And College, Taluka - Khed, Ratnagiri",
+    "pin": "415605",
+    "lat": 17.566391,
+    "lng": 73.496186,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK10963",
+    "name": "Sneha Vilas Ajgolkar",
+    "address": "Shop No. A/G/1, Upper Gr. Fl, New Prop. No. Z1W3000685, Old Prop No. 2160 A/G/1, Presidency Business, Ratnagiri",
+    "pin": "415612",
+    "lat": 17.012585,
+    "lng": 73.284022,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK15118",
+    "name": "Subodh Sadashiv Karkare",
+    "address": "Shop no.1, Gr. FL, Prop. No.741/A, Near Khadageshwar Mandir Devale Chaphawali Road, A/P. Devale, TA., Ratnagiri",
+    "pin": "415807",
+    "lat": 17.218775,
+    "lng": 73.884165,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK05298",
+    "name": "Rajendra Baburao Patil",
+    "address": "Gat no 751, Milkat no 832, First floor shop no 7 Beed Shed main road, Kasaba beed Tal karveer Kolhap, Kolhapur",
+    "pin": "416001",
+    "lat": 16.421306,
+    "lng": 74.140767,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK05849",
+    "name": "Maruti Sadashiv Patil",
+    "address": "Milkat no 281/1 ground floor shop main road shiroli dumala, Kolhapur",
+    "pin": "416001",
+    "lat": 16.420825,
+    "lng": 74.141349,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK12453",
+    "name": "Pandurang Vishnu Patil",
+    "address": "Shop No.1, Ground FLR, Milkat No.608, Hanuman Galli, Shree Hanuman Vikas Seva Santha At Post Kuditre, Kolhapur",
+    "pin": "416001",
+    "lat": 16.42087,
+    "lng": 74.140587,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK12892",
+    "name": "Vaishnavi Krishnat Dinde",
+    "address": "Shop No.1,Ground Floor, CS NO.356,Milkat No.536,Vatrikadil Galli, Near Ayush Hospital, Kolhapur",
+    "pin": "416001",
+    "lat": 16.421287,
+    "lng": 74.140638,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK07648",
+    "name": "Ganesh",
+    "address": "SHOP NO 1 GR FLR C.S.NO 2945 CPR HOSPITAL,NR M.FULE JANAROGYA YOJANA, (ROOM NO 7) C WARD DASHRA CHOW, Kolhapur",
+    "pin": "416002",
+    "lat": 16.706494,
+    "lng": 74.246546,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK09690",
+    "name": "Vaibhavi Chandrakant Adsule",
+    "address": "Shop No. 1, Ground Floor, Milkat No. 1196, Kabir Nivas, Mane Park Highway Road, Sarnobatwadi, Kolhapur",
+    "pin": "416004",
+    "lat": 16.405806,
+    "lng": 74.152545,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK01536",
+    "name": "P A Dorle",
+    "address": "Jan Aushadhi Medical Store 1899 E 10th Lane Rajarampuri Main Road Kolhapur",
+    "pin": "416008",
+    "lat": 16.689264,
+    "lng": 74.245778,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK19486",
+    "name": "Rahul Suresh Patil",
+    "address": "SHOP NO. 1, GROUND FLOOR, GAT NO. 659, MILKAT NO. 877, KATYAYANI VASAHAT, POST BALINGA, TAL TARVEER, Kolhapur",
+    "pin": "416010",
+    "lat": 16.693036,
+    "lng": 74.197332,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK11474",
+    "name": "Vijaykumar Appaso Karve",
+    "address": "Shop No.2, Ground Floor, Milkat No.1364, Main Road, At Post Udgaon, Kolhapur",
+    "pin": "416101",
+    "lat": 16.77958,
+    "lng": 74.550861,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK18554",
+    "name": "Shital Purshottam Pakhale",
+    "address": "Gala No.1, Ground Floor, C.S.No. 1182, Milkat No.8, Near Grampanchayat, Pise Bol, At Post Nandani, Kolhapur",
+    "pin": "416102",
+    "lat": 16.727032,
+    "lng": 74.544454,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK11496",
+    "name": "Dhiraj Anandrao Naik",
+    "address": "Shop No.2, Ground Floor, Milkat No.649, Khekale Road, A/P Pokhale, Kolhapur",
+    "pin": "416114",
+    "lat": 16.867455,
+    "lng": 74.187548,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK03019",
+    "name": "Bhagatram Daulatram Chhhabada",
+    "address": "CSNo711 & 712 Wno9 Hno925 Ground floor Gala Sona Parvati Seva Sadan Building Talak Road, Kolhapur",
+    "pin": "416115",
+    "lat": 16.630323,
+    "lng": 74.459817,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK03570",
+    "name": "Abhijit Balasaheb Patil",
+    "address": "Gat No. 158/2,Malmatta No.193000096,Ward No 19/82,Ground Floor,Shop No.2,Near ASC Collage,Ichalkaran, Kolhapur",
+    "pin": "416115",
+    "lat": 16.630477,
+    "lng": 74.459797,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK10853",
+    "name": "Asmita Balaso Patil",
+    "address": "Shop No.7, Gf, C.s.No.15854/9, M.No.162000091, Ward No16, Shree Vitthal Nivas Apartment, H. No.85/6,, Kolhapur",
+    "pin": "416115",
+    "lat": 16.630102,
+    "lng": 74.459855,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK24993",
+    "name": "Kapil Vijay Girange",
+    "address": "Shop No.1, GF, W.No.7, C.S. No.6650/9, M.No. 71000411, Vetal Peth, Near Gandhi Camp, Ichalkaranji, Kolhapur",
+    "pin": "416115",
+    "lat": 16.630254,
+    "lng": 74.460901,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK15894",
+    "name": "Bhagatram Daulatram Chhabada(President)",
+    "address": "Shop No.1,Ground Floor,Gat No.195A,Malmatta No.4405,Chandur road,Abhar Phata,Chandur, Kolhapur",
+    "pin": "416116",
+    "lat": 16.280644,
+    "lng": 74.442698,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK10523",
+    "name": "Santosh Dattatray Ghodake (M/S Gunina Commercials",
+    "address": "Shop No.5, Ground Floor, Milkat No.4081, Inside S.T. Bus Stand, Gargoti, A/P. Gargoti, Kolhapur",
+    "pin": "416209",
+    "lat": 16.315267,
+    "lng": 74.137841,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK17556",
+    "name": "Sanket Suresh Metkar",
+    "address": "Shop No. 1, Ground Floor, Milkat No. 1546, C.S. No. 657, Padgaon Road, A/P Gargoti, Kolhapur",
+    "pin": "416209",
+    "lat": 16.315452,
+    "lng": 74.136795,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK09558",
+    "name": "Swapnil Sanjay Dambe",
+    "address": "Shop No. 1, GF, Milkat No. 1004, Bazar Chowk, A/P Sarud, Kolhapur",
+    "pin": "416214",
+    "lat": 16.910536,
+    "lng": 74.044892,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK01539",
+    "name": "Digambar Tukaram Misal , Rohini Maruti Kumbhar\"",
+    "address": "CSNo 3353 Ground Floor Shop No 10032 Near Koulage BazarUttur Ajra Kolhapur",
+    "pin": "416220",
+    "lat": 16.24542,
+    "lng": 74.252509,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK15446",
+    "name": "Sana Sharukh Jamadar",
+    "address": "Shop no.1, CTS No-1252 MI NO ASHTA00003973020015901252, Near Katare Galli, Nanraja Chowk, A/P ASHTA, Sangli",
+    "pin": "416301",
+    "lat": 16.94615,
+    "lng": 74.404494,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK01618",
+    "name": "Shubhangi Satyajeet Mohite",
+    "address": "MNo 477 CS no 1755 Near ST Stand Ap Kundal Tal Palus Dist Sangli",
+    "pin": "416308",
+    "lat": 17.076083,
+    "lng": 74.442125,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK10958",
+    "name": "Akshay Dilip Kamble",
+    "address": "Shop No 1, Ground Floor M. No. 39, Ramanandnagar \u2013 Palus Road, Sangli",
+    "pin": "416308",
+    "lat": 17.075586,
+    "lng": 74.443443,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK01616",
+    "name": "Saranga Dipak Kadam",
+    "address": "M.No. 1329, G.No 4, Bapusaheb Complex Tasgaon-Karad Road At &Post - Palus, Sangli",
+    "pin": "416310",
+    "lat": 17.088577,
+    "lng": 74.478334,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK04770",
+    "name": "Satyajeet Mohite Patil",
+    "address": "C.S. No. 791, M. No. 3042, Gala No. 1, 1st Floor, Hutatma Chowk, Front of Apana Bank, Walwa Tal- Wa, Sangli",
+    "pin": "416313",
+    "lat": 16.490178,
+    "lng": 74.230568,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK07400",
+    "name": "Jitendra Madhukant Moholkar",
+    "address": "St Bus Stand Jat, Sangli",
+    "pin": "416404",
+    "lat": 17.094403,
+    "lng": 75.210631,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK23843",
+    "name": "Vinayak Arun Vajrinkar",
+    "address": "Ground Floor, Shop No 3 (Left Hand Side From M\"IN\" Gate), Property No.304, Gat.No.297/1/B, Sangli",
+    "pin": "416404",
+    "lat": 17.095487,
+    "lng": 75.210535,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK23743",
+    "name": "Jakiya Sikandar Mulani",
+    "address": "Shop No. 2(From East), GR. FL, C.S. No.2627, 2628, M. No.298/1/2 Mangalwar Peth, NR. Radha Krushna M, Sangli",
+    "pin": "416406",
+    "lat": 16.886075,
+    "lng": 74.589463,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK10587",
+    "name": "Vaishali Mahavir Digraje",
+    "address": "C.S.No.220/01/A/2/B/1,Gala No.B- 8,Basement,Marathe Complex,Opp.Shri Siddhivinayak Cancer Hospital, Sangli",
+    "pin": "416410",
+    "lat": 16.857111,
+    "lng": 74.638772,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK11674",
+    "name": "Siddhappa Sangappa Katte",
+    "address": "Shop No.1, Gr.Floor, Property No 13/3, Near Ganpati Mandir, Main Peth, Utagi, Sangli",
+    "pin": "416413",
+    "lat": 17.267026,
+    "lng": 75.599591,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK03202",
+    "name": "Tohid Shaikh",
+    "address": "Aadhar FoundationSangli (MrTohid Nabi Shaikh)Shop No1Sayali Complex Near Damani Highschool",
+    "pin": "416416",
+    "lat": 16.863248,
+    "lng": 74.578409,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK04622",
+    "name": "Shri Dr Anil Narasappa Madake",
+    "address": "C.S No 1600A, Babasaheb Madake Hospital Near Swimming Tank Ganeshnagar, A/P Sangli Tal Miraj Dist Sa",
+    "pin": "416416",
+    "lat": 16.864066,
+    "lng": 74.579037,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK06487",
+    "name": "Nilima Ajit Shinde Ajit Annasaheb Shinde",
+    "address": "Ground Floor P.V.P Shashkiya Rugnalay Compound Civil Hospital, Sangli",
+    "pin": "416416",
+    "lat": 16.863293,
+    "lng": 74.578221,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK11983",
+    "name": "Chavgonda Jaipal Patil",
+    "address": "Shop No. 2, Ground Floor, M. No.378, Near Grampanchayat, A/P Vasagade, Sangli",
+    "pin": "416416",
+    "lat": 16.863355,
+    "lng": 74.578135,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK19587",
+    "name": "Pratik Neminath Bhavare",
+    "address": "C.S. NO. 685/A, SHOP NO. 1 (FROM EAST), M.NO.133202, GROUND FLOOR, CHANDANI CHOWK, Sangli",
+    "pin": "416416",
+    "lat": 16.863875,
+    "lng": 74.577959,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK15403",
+    "name": "Tanaji Nivrutti Kundale",
+    "address": "Shop no.4, Ground Floor, M No.1024/0, C.S.No.810, Near Nehru Chowk, A/p.Salgare, Sangli",
+    "pin": "416418",
+    "lat": 16.890225,
+    "lng": 74.890393,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK01619",
+    "name": "Shri Bramhachaitanya Pratishthan Soni",
+    "address": "MNo482 Kranti Building Kranti chowk Soni Tal Miraj Dist Sangli Dist Sangli Miraj Sangli",
+    "pin": "416420",
+    "lat": 16.860627,
+    "lng": 74.624614,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK12082",
+    "name": "Shripati Shiva Savant (Chairman)",
+    "address": "Shop No.1, Ground Floor, Milkat No.1/2, Near Grampanchyat, Main Road, At Post Aurnal, Kolhapur",
+    "pin": "416501",
+    "lat": 16.243609,
+    "lng": 74.3889,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK12454",
+    "name": "Ashok Ramu Patil",
+    "address": "Gala No.7, Ground FLR, Milkat No.493/1, Kagani Road, Opp. Marathi School, At Post Kalkundri Tal: Cha, Kolhapur",
+    "pin": "416508",
+    "lat": 15.988733,
+    "lng": 74.380116,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK11793",
+    "name": "Gavadu Narayan Patil",
+    "address": "Shop No.2,Ground Floor,Milkat No.831/1,Chandgad Vividh Karyakari Sh.Vikas Santha, Kolhapur",
+    "pin": "416509",
+    "lat": 15.943869,
+    "lng": 74.18598,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK09486",
+    "name": "Umesh Sunder Galwankar",
+    "address": "Room No. 14, Ground Floor, 1st Room from north entrance, Plot No. 4, MIDC, Pinguli, Sindhudurg",
+    "pin": "416520",
+    "lat": 15.994558,
+    "lng": 73.68808,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK08415",
+    "name": "Mr.Upendra Prasad Yadav",
+    "address": "Survey No. 1400 C, 1St Floor, Adjacent To Dr Rooms, Sspm Med. College & Lifetime Hospital, A/P Padve, Sindhudurg",
+    "pin": "416534",
+    "lat": 16.104341,
+    "lng": 73.62583,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK06577",
+    "name": "Raviraj Vijaysingh Purohit",
+    "address": "Shop No- 1, House No- 3504, Chhotubhai Desai Hospital, BLD korle Road, Ratnagiri",
+    "pin": "416701",
+    "lat": 16.852897,
+    "lng": 73.582934,
+    "phone": "",
+    "state": "Maharashtra"
+  },
+  {
+    "kendra_code": "PMBJK12304",
+    "name": "Karle Krushna Damodar",
+    "address": "Gala No.8,Ground Floor,Malmatta No.263-1/8,Near ST Stand, Sindhudurg",
+    "pin": "416703",
+    "lat": 16.555015,
+    "lng": 73.615274,
+    "phone": "",
     "state": "Maharashtra"
   }
 ]

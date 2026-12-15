@@ -1,0 +1,782 @@
+[
+  {
+    "kendra_code": "PMBJK00867",
+    "name": "Dr. Jagat Bhushan Prasad",
+    "address": "Sadar Hospital Khashmahal PO + PS Parsudih, East Singhbum",
+    "pin": "831001",
+    "lat": 22.751982,
+    "lng": 86.239872,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK08481",
+    "name": "Alok Chandra",
+    "address": "Surendra Singh Enclave, Hem Singh Bagan New Kalimati Road Sakchi, Jamshedpur, East Singhbum",
+    "pin": "831001",
+    "lat": 22.752073,
+    "lng": 86.240003,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK20295",
+    "name": "Archana Singh",
+    "address": "70+ 71 Shop Holding, Dhatkdih Market Jamshedpur, PO/PS- Dhatkidm, East Singhbum",
+    "pin": "831001",
+    "lat": 22.751932,
+    "lng": 86.23969,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK23055",
+    "name": "Sanjay Kumar",
+    "address": "H. No-403, Line No-13, Kasidih Sakchi, Jamshedpur, P.O+P.S- Sakchi, East Singhbum",
+    "pin": "831001",
+    "lat": 22.752315,
+    "lng": 86.239357,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK04603",
+    "name": "Dr. Pranay Kr Mishra",
+    "address": "BAGBERA HOUSING COLONY, 24/2/2,ROAD NO- 1 ,, East Singhbum",
+    "pin": "831002",
+    "lat": 22.78156,
+    "lng": 86.19345,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK12000",
+    "name": "Praneet Kumar Mishra",
+    "address": "24/2/1 Bagbera Colony Raod No. 1, Tata Nagar P.O- Tatanagar, P.S-Bagbera, East Singhbum",
+    "pin": "831002",
+    "lat": 22.782239,
+    "lng": 86.194245,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK17458",
+    "name": "Ravi Kumar Phyavula",
+    "address": "PMBJK Outlet, Near PRS Counter, Circulating Area, 2nd Entry, Tatanagar Railway Stn, P.O. - B. Kutung, East Singhbum",
+    "pin": "831002",
+    "lat": 22.781313,
+    "lng": 86.194837,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK15299",
+    "name": "Ran Vijay Singh",
+    "address": "Ward No-10, House No-68, Hurlung, Prakash Nagar, P.O-Telco Works, East Singhbum",
+    "pin": "831004",
+    "lat": 22.789878,
+    "lng": 86.227352,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK21533",
+    "name": "Shobha Rani",
+    "address": "Shop no 8, Dayaljeet Extension Dayal City road, Badagovindpur Gadra P.S- Parsudih East Singhbhum3, East Singhbum",
+    "pin": "831004",
+    "lat": 22.789966,
+    "lng": 86.227221,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK24841",
+    "name": "Neha Singh",
+    "address": "Shop No-4 Shukla Complex Birsanagar Zone No 18 Sadhu Dera Near Loyla B.ED.Collage P.O-Telco P.S-Telc, East Singhbum",
+    "pin": "831004",
+    "lat": 22.790303,
+    "lng": 86.226612,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK25383",
+    "name": "Kabita Mahato",
+    "address": "A1 Uliyan Kadma Laxmi Path Green Park Road Near Ganesh Vatika Po+ Ps- Kadma, East Singhbum",
+    "pin": "831005",
+    "lat": 22.803006,
+    "lng": 86.197081,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK23589",
+    "name": "Pragati Sharma",
+    "address": "5A Jugsalai Gauri Shankar Road Jamshedpur P.O + P.S- Jugsalai, East Singhbum",
+    "pin": "831006",
+    "lat": 22.801959,
+    "lng": 86.197172,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK11082",
+    "name": "Sanjay Kumar",
+    "address": "D/211, Khutadih sonari, P.O+P.S- Sonari, East Singhbum",
+    "pin": "831011",
+    "lat": 22.802344,
+    "lng": 86.196534,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK24590",
+    "name": "ABHISHEK KUMAR AND SURBHI AGARWAL",
+    "address": "Shop No. G1, Nalanda Vinayanand Residency, Rajiv Path,Mango, East Singhbum",
+    "pin": "831012",
+    "lat": 22.839813,
+    "lng": 86.244348,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK16889",
+    "name": "Jyoti Gupta",
+    "address": "Durgawati Singh Shivam Complex, Road Number- 4, NIT Road Adityapur-2, PS- RIT, PO- Adityapur1, Saraikela Kharsawan",
+    "pin": "831013",
+    "lat": 22.801745,
+    "lng": 86.197413,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK22170",
+    "name": "Rajni",
+    "address": "Shop No.-14&15, MP Nagina complex Main Road, Adityapur,PO+PS- Adityapur, Saraikela Kharsawan",
+    "pin": "831013",
+    "lat": 22.802252,
+    "lng": 86.197572,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK23591",
+    "name": "Reeta Singh",
+    "address": "Plot No-477 Tripurari Colony, Near Shiv Mandir, Adityapur-1, PO + PS- Adityapur, Saraikela- Kharsawa, Saraikela Kharsawan",
+    "pin": "831013",
+    "lat": 22.802816,
+    "lng": 86.197327,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK25096",
+    "name": "Ishita Swati",
+    "address": "G4, Holding No 615, Adiyapur, P.O.P.S-Adityapur, Saraikela Kharsawan",
+    "pin": "831013",
+    "lat": 22.803111,
+    "lng": 86.197206,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK16926",
+    "name": "Yuvraj Bharti",
+    "address": "Moharda Basti, Near Primary Sarkari School, P.O- Lohabasa, P.S.- Birsa Nagar, East Singhbum",
+    "pin": "831017",
+    "lat": 22.801888,
+    "lng": 86.196961,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK14966",
+    "name": "Bindu",
+    "address": "G-17, Ground floor, Kalash Dham Krishna Market, Dimna Road Mango, P.O- Mango, P.S-MGM, East Singhbhu, East Singhbum",
+    "pin": "831018",
+    "lat": 22.807612,
+    "lng": 86.203139,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK25058",
+    "name": "Amar Dayal",
+    "address": "At Turiyabera Ward No.10 Mouza Baliguma PO+PS- MGM Mango, East Singhbhum, East Singhbum",
+    "pin": "831018",
+    "lat": 22.806568,
+    "lng": 86.203242,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK16756",
+    "name": "Antara Chatterjee",
+    "address": "Sahu Complex, Pardih Chowk, Pardih, P.O-Pardih, P.S.-Azadnagar, East Singhbum",
+    "pin": "831020",
+    "lat": 22.802093,
+    "lng": 86.197376,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK22725",
+    "name": "Raja Chatterjee",
+    "address": "Group Centre, Central Reserve Police Force, Jamshedpur, Jadugoda, PO- Rakha, PS- Jadugoda, East Singhbum",
+    "pin": "832106",
+    "lat": 22.746871,
+    "lng": 86.270501,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK24720",
+    "name": "Ajit Kumar Singh",
+    "address": "106 B, Sundernagar, P.O.+P.S. Sundarnagar, East Singhbum",
+    "pin": "832107",
+    "lat": 22.812218,
+    "lng": 86.298744,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK10639",
+    "name": "Sonam Devi",
+    "address": "At-Bajrang Tower, Main Road, Saraikela Kharsawan",
+    "pin": "832108",
+    "lat": 22.830979,
+    "lng": 86.124491,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK00882",
+    "name": "Ajit Kumar Singh",
+    "address": "Plot No N 204 Road No 2 Kalpanapuri, Saraikela Kharsawan",
+    "pin": "832109",
+    "lat": 22.803063,
+    "lng": 86.197051,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK14967",
+    "name": "Laxmi Kumari",
+    "address": "Plot No-1299/1460, Opp. Sai Mandir, Bhatiya Basti, Adityapur, P.O& P.S-Adityapur, Saraikela Kharsawa, Saraikela Kharsawan",
+    "pin": "832109",
+    "lat": 22.80229,
+    "lng": 86.196624,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK17629",
+    "name": "Y Jyoti Laxmi",
+    "address": "Ground Floor, Netaji Subhas Medical college & Hospital Campus, P.O+P.S- Adityapur, Saraikela Kharsawan",
+    "pin": "832109",
+    "lat": 22.802075,
+    "lng": 86.197162,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK19976",
+    "name": "Babi Singh",
+    "address": "At- Near Gopalpur Railway Flyover Beside Vehicle Washing Centre Khata No.- 472, PO+PS- Ghatsila,, East Singhbum",
+    "pin": "832303",
+    "lat": 22.606403,
+    "lng": 86.502285,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK23806",
+    "name": "Reshmi Mahto",
+    "address": "Ward No-1 Thana Road, Chakradharpur, PO+PS- Chakradharpur, West Singhbhum",
+    "pin": "833102",
+    "lat": 22.673684,
+    "lng": 85.675503,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK04375",
+    "name": "Abhishek Kumar",
+    "address": "Scott School Complex, Shop No-15, Near Durga Mandr, Chaibasa, West Singhbhum",
+    "pin": "833201",
+    "lat": 22.546489,
+    "lng": 85.807708,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK20741",
+    "name": "Manju Devi Sharma",
+    "address": "Khatu Shyam Tower, Near Bus Stanbd JMP Chowk, P.O.- Chaibasa, P.S- Sadar Chaibasa, West Singhbhum",
+    "pin": "833201",
+    "lat": 22.545754,
+    "lng": 85.808229,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK21184",
+    "name": "Ridhima",
+    "address": "Shop No.-15, Scoot School Market, Near Post Office Chowk, PO+PS-Chaibasa, West Singhbhum",
+    "pin": "833201",
+    "lat": 22.545683,
+    "lng": 85.807567,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK00865",
+    "name": "Chaitanya Raut",
+    "address": "Mnjhagaon Po+PS Manjhgaon Dist West Singhbhum",
+    "pin": "833214",
+    "lat": 22.292848,
+    "lng": 85.784014,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK12154",
+    "name": "Manju Bodra",
+    "address": "Kharsawan Lamps Ltd., Chandni Chowk, Kharsawan, Saraikela Kharsawan",
+    "pin": "833216",
+    "lat": 22.74556,
+    "lng": 85.812391,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK12689",
+    "name": "Prameshwar Choudhary (M/S. Aditya Engineering)",
+    "address": "Railway Station, Sini, P.O. & P.S.-Sini, Saraikela Kharsawan",
+    "pin": "833220",
+    "lat": 22.490191,
+    "lng": 85.601921,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK00880",
+    "name": "Sangita Devi",
+    "address": "Hb Road Kokar Po Kokar, Ranchi",
+    "pin": "834001",
+    "lat": 23.366521,
+    "lng": 85.326197,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK06819",
+    "name": "Vibhor Sinfhania , Amar Anand Goyal",
+    "address": "Sadar Hospital, Near firayala chowk, lower Bazar, Ranchi",
+    "pin": "834001",
+    "lat": 23.365863,
+    "lng": 85.326892,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK19059",
+    "name": "Shantanu Singh",
+    "address": "House No.-1375/C Lake Road, Kishoreganj Chowk, P.O- G.P.O. Ranchi, P.S.- Kotwali",
+    "pin": "834001",
+    "lat": 23.366332,
+    "lng": 85.325836,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK21794",
+    "name": "Poonam Gupta",
+    "address": "House no. 717, Ground Floor, Near Gurudwara Main Road, Ranchi, P.O. Lower Bazar, P.S. Lower Bazar",
+    "pin": "834001",
+    "lat": 23.366157,
+    "lng": 85.326823,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK24213",
+    "name": "Maa Tara Traders (Mr. Mukesh Singh as Proprietor)",
+    "address": "Circulating Area, Ranchi Railway Station, Po- Chutia, Ps-Chutia, Ranchi-8",
+    "pin": "834001",
+    "lat": 23.366304,
+    "lng": 85.326006,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK22776",
+    "name": "Damini Narayan Singh",
+    "address": "Shop No.-02, Saugat Building, Main Road Kadru, Opposite Idgah Maidan(Masjid), Ranchi",
+    "pin": "834002",
+    "lat": 23.341645,
+    "lng": 85.316175,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK24569",
+    "name": "Amritanshu Sinha",
+    "address": "Argora Pundag Road, PO- Doranda PS- Argora, Ranchi",
+    "pin": "834002",
+    "lat": 23.342197,
+    "lng": 85.315457,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK00876",
+    "name": "Pradhan Mantri Bhartya Janaushdhi Kendra",
+    "address": "Param Nirmal Nagar Ring Road Near Satranji Flyover Tupudana Hatia, Ranchi",
+    "pin": "834003",
+    "lat": 23.36259,
+    "lng": 85.197181,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK14014",
+    "name": "Rajesh Kumar Singh",
+    "address": "Shop No. E-2, Sec-Market, H.E.C. Colony, P.O- Dhurwa, P.S- Jagarnathpur, Ranchi",
+    "pin": "834004",
+    "lat": 23.305169,
+    "lng": 85.272218,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK04205",
+    "name": "Mrs. Vijeta Giri",
+    "address": "Devi Mandap road,Ratu road, Po Hehal, Ps Sukhdeonagar, Ranchi , Jharkhand 834005",
+    "pin": "834005",
+    "lat": 23.385151,
+    "lng": 85.287249,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK10983",
+    "name": "Rajnish Pandey",
+    "address": "234, Amrud Bagan Gali Beside, P.o- Hehal, P.S- Sukhdeo Nagar, Ranchi",
+    "pin": "834005",
+    "lat": 23.384193,
+    "lng": 85.286728,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK13011",
+    "name": "Vinay Bihari",
+    "address": "Shop No-01, Near Bajra Govt. School, Bajra Chowk, P.O- Hehal, P.S-Pandra, Ranchi",
+    "pin": "834005",
+    "lat": 23.384553,
+    "lng": 85.286876,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK24688",
+    "name": "Navin Prakash",
+    "address": "Navin Prakash, Ranchi",
+    "pin": "834005",
+    "lat": 23.385096,
+    "lng": 85.287602,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK00879",
+    "name": "Md. Sanjar Alam",
+    "address": "Churi Tola Kanke, Ranchi",
+    "pin": "834006",
+    "lat": 23.463513,
+    "lng": 85.321968,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK14689",
+    "name": "Anjana Jha",
+    "address": "NEAR I.T.B.P. CAMP , RING ROAD, SHUKURHUTOO,P.O.-SHUKURHUTOO,P.S.- KANKE, Ranchi",
+    "pin": "834006",
+    "lat": 23.464057,
+    "lng": 85.323098,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK05802",
+    "name": "Prashant Kumar Pandey",
+    "address": "Gandhinagar hospital, CCL, Kanke road, Ranchi",
+    "pin": "834008",
+    "lat": 23.394688,
+    "lng": 85.322181,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK09471",
+    "name": "Arun Kumar",
+    "address": "Inside RIMS Hospital Campus, Bariatu, Ranchi",
+    "pin": "834009",
+    "lat": 23.409238,
+    "lng": 85.129606,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK19049",
+    "name": "Priya Kumari",
+    "address": "Near RIMS Talab, TunkiTola P.O-Bariatu, P.S- Sadar, Ranchi-VII",
+    "pin": "834009",
+    "lat": 23.40921,
+    "lng": 85.130028,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK13889",
+    "name": "Anita Tiwari",
+    "address": "Maa Anandmai Nagar, Ratu Chatti, P.O + P.S- Ratu, Ranchi",
+    "pin": "834222",
+    "lat": 23.368888,
+    "lng": 85.298331,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK10152",
+    "name": "Shubhalaxmi Pandey",
+    "address": "Tatisilway Chowk, Namkum, P.O. + P.S. \u2013 Tatisilway, Ranchi",
+    "pin": "835103",
+    "lat": 23.386884,
+    "lng": 85.465794,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK13945",
+    "name": "Rohit Karmali",
+    "address": "Gondlipokhar, P>O- Childag, P.S- angara, Ranchi",
+    "pin": "835103",
+    "lat": 23.387618,
+    "lng": 85.464926,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK20720",
+    "name": "Shubhalaxmi Pandey",
+    "address": "Angara, Near Godli Pokhar Chowk, Berwart, Purulia Road, P.O- Angara, P.S.- Angara, Ranchi- VIII",
+    "pin": "835103",
+    "lat": 23.387692,
+    "lng": 85.465123,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK15577",
+    "name": "Maheshwar Sahu",
+    "address": "Orga Lamps Ltd., Vill+P.O- Orga Panchayat, Orga Block, Jldega, South East, Simdega, P.S- Orga OP., T",
+    "pin": "835201",
+    "lat": 22.600308,
+    "lng": 84.848389,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK21982",
+    "name": "Mamta Kumari",
+    "address": "Bazar Tank, Gomeadih, PO- Danadih, PS - Sonahatu, Ranvhi - VIII, Tal: Ranchi 8",
+    "pin": "835204",
+    "lat": 23.299622,
+    "lng": 85.551956,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK06515",
+    "name": "Md. Suhail Alam",
+    "address": "General Hospital Brambe PO- Barambe PS- Mandar, Ranchi",
+    "pin": "835205",
+    "lat": 23.521476,
+    "lng": 85.204896,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK00854",
+    "name": "Shyam",
+    "address": "Jan Aushadhi Store Sadar Hospital Campus hospital Road, Gumla",
+    "pin": "835207",
+    "lat": 23.041086,
+    "lng": 84.548867,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK16931",
+    "name": "Rohit Kumar Pandey",
+    "address": "Sadar Hospital, Gumla",
+    "pin": "835207",
+    "lat": 23.041407,
+    "lng": 84.549199,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK20337",
+    "name": "Priti Choubey",
+    "address": "Sadar Hospital, Campus, P.O. & P.S- Khunti, Khunti",
+    "pin": "835210",
+    "lat": 23.091351,
+    "lng": 85.275262,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK25148",
+    "name": "Anchal Kumari",
+    "address": "Khata No 21 Vill Katchancho Mandar Po/Ps- Mandar, Ranchi",
+    "pin": "835214",
+    "lat": 23.519863,
+    "lng": 85.114699,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK16358",
+    "name": "Vandana Kumari",
+    "address": "Devi Darshan Near BITT Getlatu Po.Neori Vikas, Ps.Mersa, Ranchi",
+    "pin": "835217",
+    "lat": 23.435088,
+    "lng": 85.387955,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK12254",
+    "name": "Pramod Kumar Sahu",
+    "address": "Palkot Lamps Bus Stand Palkot, Po+Ps-Palkot, Tal: Gumla (Gumla)",
+    "pin": "835220",
+    "lat": 22.929475,
+    "lng": 84.590803,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK24803",
+    "name": "YASHIKA SARKHEL",
+    "address": "Vastu Vihar, Ph-2, Shop No.-6, Hardag P.O.Hardag, P.S. Tupudana, Ranchi",
+    "pin": "835221",
+    "lat": 23.303521,
+    "lng": 85.301292,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK00878",
+    "name": "Puja Kumari",
+    "address": "Ravi Steel Chowk Jhiri Road, Ranchi",
+    "pin": "835222",
+    "lat": 23.421666,
+    "lng": 85.237861,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK06620",
+    "name": "Anand Mohan",
+    "address": "Bear ratu C.H Hospital Ratu, Ranchi",
+    "pin": "835222",
+    "lat": 23.421446,
+    "lng": 85.237084,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK08148",
+    "name": "Vibhor Singhania",
+    "address": "SADAR HOSPITAL, SIMDEGA",
+    "pin": "835223",
+    "lat": 22.620088,
+    "lng": 84.436619,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK00883",
+    "name": "Alok Kumar",
+    "address": "Jan Aushadhi Store Sadar Hospital Mahavir Chowk, Simdega",
+    "pin": "835224",
+    "lat": 23.106595,
+    "lng": 84.682175,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK06377",
+    "name": "Mr. Pankaj Patel",
+    "address": "Kalyan Hospital, Beside Arki Police station, Khunti",
+    "pin": "835225",
+    "lat": 23.088029,
+    "lng": 85.651111,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK20316",
+    "name": "Ashish Soy",
+    "address": "1507, Near Torpa Reffral Hospital, P.o. &P.S.- Torpa, Khunti",
+    "pin": "835227",
+    "lat": 22.932893,
+    "lng": 85.115522,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK17953",
+    "name": "Lalkishor Prasad",
+    "address": "Banari Lamps Limited Campus, Vill- Banari, PO- Banari, Gumla",
+    "pin": "835231",
+    "lat": 23.280378,
+    "lng": 84.447051,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK06408",
+    "name": "Bijay Kumar",
+    "address": "Sadar Hospital, Lohardaga",
+    "pin": "835302",
+    "lat": 23.437171,
+    "lng": 84.697827,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK00874",
+    "name": "Junaid Alam",
+    "address": "Rohtas Nagar Saparom Gutwa Bridge POS aparom, Ranchi",
+    "pin": "835303",
+    "lat": 23.325591,
+    "lng": 85.170626,
+    "phone": "",
+    "state": "Jharkhand"
+  },
+  {
+    "kendra_code": "PMBJK10841",
+    "name": "Anand Mohan",
+    "address": "Opposite CHC Nagri, P.O.+ P.S. \u2013 Nagri, Zone 6, Ranchi",
+    "pin": "835303",
+    "lat": 23.325125,
+    "lng": 85.169761,
+    "phone": "",
+    "state": "Jharkhand"
+  }
+]

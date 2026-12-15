@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from collections import defaultdict
 import argparse
 import csv
 from datetime import date
@@ -10,10 +11,17 @@ from pathlib import Path
 import re
 from typing import Iterable, Mapping, Optional, Sequence
 
-from etl.normalizer import NormalizedMedicine, normalize_medicine
+from etl.normalizer import (
+    NormalizedMedicine,
+    normalize_dosage_form,
+    normalize_medicine,
+    normalize_release_type,
+)
+from etl.shard_kendras import load_kendras_csv, shard_records
 
-MAX_STATEMENTS_PER_FILE = 5000
+MAX_STATEMENTS_PER_FILE = 20000
 PACK_NUMBER_RE = re.compile(r"(\d+(?:\.\d+)?)")
+NON_DOSAGE_TYPE_VALUES = {"allopathy", "ayurveda", "homeopathy", "unani", "siddha", ""}
 
 
 def sql_quote(value: str) -> str:
@@ -32,10 +40,13 @@ def salts_to_json(norm: NormalizedMedicine) -> str:
     return json.dumps(payload, separators=(",", ":"))
 
 
-def _pick_col(row: Mapping[str, str], candidates: Sequence[str], default: str = "") -> str:
-    lowered = {k.strip().lower(): (v or "").strip() for k, v in row.items() if k is not None}
+def _lower_row(row: Mapping[str, str]) -> dict[str, str]:
+    return {k.strip().lower(): (v or "").strip() for k, v in row.items() if k is not None}
+
+
+def _pick_lowered(lowered: Mapping[str, str], candidates: Sequence[str], default: str = "") -> str:
     for key in candidates:
-        val = lowered.get(key.lower(), "")
+        val = lowered.get(key, "")
         if val:
             return val
     return default
@@ -60,33 +71,62 @@ def _parse_pack_info(raw_pack: str, default_unit: str = "unit") -> tuple[float, 
 
 def _read_csv_rows(csv_path: Path) -> list[dict[str, str]]:
     with csv_path.open("r", encoding="utf-8-sig", newline="") as handle:
-        return list(csv.DictReader(handle))
+        return [_lower_row(r) for r in csv.DictReader(handle)]
+
+
+def _prioritize_branded_rows(rows: Sequence[dict[str, str]]) -> list[dict[str, str]]:
+    """
+    Interleave active branded rows round-robin across starting letters A-Z so batch_01.sql
+    captures top prescribed Indian brands across the whole alphabet instead of only 'A' brands.
+    """
+    buckets: dict[str, list[dict[str, str]]] = defaultdict(list)
+    for row in rows:
+        if _pick_lowered(row, ("is_discontinued",)).lower() in ("true", "1", "yes"):
+            continue
+        name = _pick_lowered(row, ("brand_name", "brand name", "name"))
+        if not name:
+            continue
+        first_char = name[:1].upper()
+        key = first_char if "A" <= first_char <= "Z" else "#"
+        buckets[key].append(row)
+
+    ordered: list[dict[str, str]] = []
+    letter_keys = sorted(buckets.keys())
+    max_len = max((len(buckets[k]) for k in letter_keys), default=0)
+    for idx in range(max_len):
+        for key in letter_keys:
+            bucket = buckets[key]
+            if idx < len(bucket):
+                ordered.append(bucket[idx])
+    return ordered
 
 
 def build_pmbi_statements(csv_path: Path, updated_at: str) -> list[str]:
     """Generate INSERT OR REPLACE statements for pmbi_generics from PMBI CSV."""
     statements: list[str] = []
     for row in _read_csv_rows(csv_path):
-        drug_code = _pick_col(row, ("drug_code", "drug code", "code"))
-        generic_name = _pick_col(row, ("generic_name", "generic name", "drug_name", "name"))
-        mrp = _parse_positive_float(_pick_col(row, ("mrp_inr", "mrp", "price")))
+        drug_code = _pick_lowered(row, ("drug_code", "drug code", "code"))
+        generic_name = _pick_lowered(row, ("generic_name", "generic name", "drug_name", "name"))
+        mrp = _parse_positive_float(_pick_lowered(row, ("mrp_inr", "mrp (in rs.)", "mrp", "price")))
         if not drug_code or not generic_name or mrp <= 0:
             continue
 
-        raw_pack = _pick_col(row, ("pack_size", "unit_size", "unit size", "pack"), "10")
+        raw_pack = _pick_lowered(row, ("pack_size", "unit_size", "unit size", "pack"), "10")
         pack_size, parsed_unit = _parse_pack_info(raw_pack, default_unit="tablets")
-        pack_unit = _pick_col(row, ("pack_unit", "unit"), parsed_unit)
+        pack_unit = _pick_lowered(row, ("pack_unit", "unit"), parsed_unit)
 
+        explicit_release = _pick_lowered(row, ("release_type",)) or None
+        explicit_form = _pick_lowered(row, ("dosage_form",)) or None
         norm = normalize_medicine(
-            _pick_col(row, ("composition", "salts"), generic_name),
-            release_type=_pick_col(row, ("release_type",)) or None,
-            dosage_form=_pick_col(row, ("dosage_form",)) or None,
+            _pick_lowered(row, ("composition", "salts"), generic_name),
+            release_type=explicit_release,
+            dosage_form=explicit_form,
         )
         if not norm.salts:
             continue
 
         unit_price = round(mrp / pack_size, 4)
-        row_updated = _pick_col(row, ("updated_at",), updated_at)
+        row_updated = _pick_lowered(row, ("updated_at",), updated_at)
         statements.append(
             "INSERT OR REPLACE INTO pmbi_generics "
             "(drug_code, generic_name, exact_match_key, salts_json, release_type, dosage_form, "
@@ -100,34 +140,46 @@ def build_pmbi_statements(csv_path: Path, updated_at: str) -> list[str]:
 
 
 def build_branded_statements(csv_path: Path, updated_at: str) -> list[str]:
-    """Generate INSERT statements for branded_drugs from an open branded CSV."""
+    """Generate prioritized INSERT statements for active rows in indian_medicine_data CSV."""
     statements: list[str] = []
-    for row in _read_csv_rows(csv_path):
-        brand_name = _pick_col(row, ("brand_name", "brand name", "name"))
-        mrp = _parse_positive_float(_pick_col(row, ("mrp_inr", "mrp", "price(₹)", "price")))
+    for row in _prioritize_branded_rows(_read_csv_rows(csv_path)):
+        brand_name = _pick_lowered(row, ("brand_name", "brand name", "name"))
+        mrp = _parse_positive_float(_pick_lowered(row, ("mrp_inr", "mrp", "price(₹)", "price")))
         if not brand_name or mrp <= 0:
             continue
 
-        comp1 = _pick_col(row, ("composition", "salts", "short_composition1"))
-        comp2 = _pick_col(row, ("short_composition2",))
+        comp1 = _pick_lowered(row, ("composition", "salts", "short_composition1"))
+        comp2 = _pick_lowered(row, ("short_composition2",))
         raw_salts = f"{comp1} + {comp2}" if (comp1 and comp2) else comp1
         if not raw_salts:
             continue
 
-        pack_raw = _pick_col(row, ("pack_size", "pack_size_label", "pack"), "10")
+        pack_raw = _pick_lowered(row, ("pack_size", "pack_size_label", "pack"), "10")
         pack_size, _ = _parse_pack_info(pack_raw, default_unit="tablets")
-        dosage_hint = _pick_col(row, ("dosage_form", "type")) or pack_raw
+
+        raw_type = _pick_lowered(row, ("type",))
+        explicit_form = _pick_lowered(row, ("dosage_form",)) or (
+            raw_type if raw_type.lower() not in NON_DOSAGE_TYPE_VALUES else ""
+        )
+        explicit_release = _pick_lowered(row, ("release_type",))
+
+        hint_text = f"{brand_name} {pack_raw}"
+        resolved_release = explicit_release or normalize_release_type(brand_name)
+        if resolved_release == "IR":
+            resolved_release = None
+        resolved_form = explicit_form or normalize_dosage_form(hint_text) or "other"
+
         norm = normalize_medicine(
             raw_salts,
-            release_type=_pick_col(row, ("release_type",)) or None,
-            dosage_form=dosage_hint or None,
+            release_type=resolved_release,
+            dosage_form=resolved_form,
         )
         if not norm.salts:
             continue
 
-        manufacturer = _pick_col(row, ("manufacturer", "manufacturer_name"), "Unknown")
-        source_dataset = _pick_col(row, ("source_dataset", "source"), "open_indian_medicines")
-        row_updated = _pick_col(row, ("updated_at",), updated_at)
+        manufacturer = _pick_lowered(row, ("manufacturer", "manufacturer_name"), "Unknown")
+        source_dataset = _pick_lowered(row, ("source_dataset", "source"), "indian_medicine_data")
+        row_updated = _pick_lowered(row, ("updated_at",), updated_at)
         unit_price = round(mrp / pack_size, 4)
 
         statements.append(
@@ -142,67 +194,14 @@ def build_branded_statements(csv_path: Path, updated_at: str) -> list[str]:
     return statements
 
 
-def build_nppa_statements(csv_path: Path, default_date: str) -> list[str]:
-    """Generate INSERT statements for nppa_ceilings from DPCO ceiling CSV."""
-    statements: list[str] = []
-    for row in _read_csv_rows(csv_path):
-        desc = _pick_col(row, ("formulation_desc", "formulation", "generic_name", "medicine"))
-        ceiling = _parse_positive_float(_pick_col(row, ("ceiling_price_per_unit", "ceiling_price", "ceiling")))
-        if not desc or ceiling <= 0:
-            continue
-
-        norm = normalize_medicine(
-            desc,
-            release_type=_pick_col(row, ("release_type",)) or None,
-            dosage_form=_pick_col(row, ("dosage_form",)) or None,
-        )
-        if not norm.salts:
-            continue
-
-        unit_desc = _pick_col(row, ("unit_desc", "unit"), f"per {norm.dosage_form}")
-        ref = _pick_col(row, ("notification_ref", "so_number", "notification"), "NPPA DPCO 2013")
-        eff_date = _pick_col(row, ("effective_date", "date"), default_date)
-
-        statements.append(
-            "INSERT INTO nppa_ceilings "
-            "(exact_match_key, formulation_desc, ceiling_price_per_unit, unit_desc, notification_ref, effective_date) VALUES ("
-            f"{sql_quote(norm.exact_match_key)}, {sql_quote(desc)}, {ceiling:.4f}, "
-            f"{sql_quote(unit_desc)}, {sql_quote(ref)}, {sql_quote(eff_date)});"
-        )
-    return statements
-
-
-def build_cdsco_statements(csv_path: Path, default_date: str) -> list[str]:
-    """Generate INSERT statements for cdsco_banned_fdcs from Section 26A CSV."""
-    statements: list[str] = []
-    for row in _read_csv_rows(csv_path):
-        desc = _pick_col(row, ("official_description", "salt_description", "composition", "description"))
-        if not desc:
-            continue
-
-        norm = normalize_medicine(desc)
-        if not norm.salt_signature:
-            continue
-
-        gazette_ref = _pick_col(row, ("gazette_ref", "so_number", "notification"), "CDSCO Section 26A")
-        ban_date = _pick_col(row, ("ban_date", "date"), default_date)
-
-        statements.append(
-            "INSERT INTO cdsco_banned_fdcs "
-            "(salt_signature, gazette_ref, ban_date, official_description) VALUES ("
-            f"{sql_quote(norm.salt_signature)}, {sql_quote(gazette_ref)}, {sql_quote(ban_date)}, {sql_quote(desc)});"
-        )
-    return statements
-
-
 def write_sql_chunks(
     statements: Iterable[str],
     out_dir: Path,
-    prefix: str,
+    prefix: str = "batch",
     chunk_size: int = MAX_STATEMENTS_PER_FILE,
     start_index: int = 1,
 ) -> list[Path]:
-    """Write SQL statements into numbered chunk files capped at <= 5,000 statements per file."""
+    """Write SQL statements into batch_01.sql, batch_02.sql, etc. capped at <= 20,000 statements."""
     if chunk_size < 1 or chunk_size > MAX_STATEMENTS_PER_FILE:
         raise ValueError(f"chunk_size must be between 1 and {MAX_STATEMENTS_PER_FILE}")
 
@@ -215,7 +214,7 @@ def write_sql_chunks(
     chunk_idx = start_index
     for offset in range(0, len(stmt_list), chunk_size):
         batch = stmt_list[offset : offset + chunk_size]
-        target = out_dir / f"{chunk_idx:03d}_{prefix}.sql"
+        target = out_dir / f"{prefix}_{chunk_idx:02d}.sql"
         target.write_text("\n".join(batch) + "\n", encoding="utf-8")
         written.append(target)
         chunk_idx += 1
@@ -229,43 +228,44 @@ def run_etl(
     chunk_size: int = MAX_STATEMENTS_PER_FILE,
     updated_at: Optional[str] = None,
 ) -> list[Path]:
-    """Ingest available public CSV files in raw_dir and emit chunked D1 SQL files."""
+    """
+    Ingest pmbi_products.csv and indian_medicine_data.csv from raw_dir into batch_01.sql, batch_02.sql, ...
+
+    Places all PMBI generics first so batch_01.sql contains 100% of Jan Aushadhi generics plus
+    the first ~17,500 active private brands, spilling remaining brands into batch_02.sql+.
+    """
     if not raw_dir.exists():
         raise FileNotFoundError(f"Raw CSV directory does not exist: {raw_dir}")
 
     stamp = updated_at or date.today().isoformat()
-    all_files: list[Path] = []
-    next_idx = 1
+    combined_statements: list[str] = []
 
-    pipelines = (
-        ("pmbi_products.csv", "pmbi_generics", build_pmbi_statements),
-        ("branded_medicines.csv", "branded_drugs", build_branded_statements),
-        ("nppa_ceilings.csv", "nppa_ceilings", build_nppa_statements),
-        ("cdsco_banned_fdcs.csv", "cdsco_banned_fdcs", build_cdsco_statements),
+    pmbi_csv = raw_dir / "pmbi_products.csv"
+    if pmbi_csv.exists():
+        combined_statements.extend(build_pmbi_statements(pmbi_csv, stamp))
+
+    branded_csv = raw_dir / "indian_medicine_data.csv"
+    if not branded_csv.exists():
+        branded_csv = raw_dir / "branded_medicines.csv"
+    if branded_csv.exists():
+        combined_statements.extend(build_branded_statements(branded_csv, stamp))
+
+    return write_sql_chunks(
+        combined_statements,
+        out_dir=out_dir,
+        prefix="batch",
+        chunk_size=chunk_size,
+        start_index=1,
     )
-
-    for filename, table_prefix, builder in pipelines:
-        csv_path = raw_dir / filename
-        if not csv_path.exists():
-            continue
-        stmts = builder(csv_path, stamp)
-        written = write_sql_chunks(
-            stmts,
-            out_dir=out_dir,
-            prefix=table_prefix,
-            chunk_size=chunk_size,
-            start_index=next_idx,
-        )
-        all_files.extend(written)
-        next_idx += len(written)
-
-    return all_files
 
 
 def main(argv: Optional[Sequence[str]] = None) -> int:
-    parser = argparse.ArgumentParser(description="Build chunked Cloudflare D1 SQL files from public CSVs.")
+    parser = argparse.ArgumentParser(
+        description="Build batch_01.sql..batch_NN.sql from pmbi_products, indian_medicine_data, and optional pmbi_kendras CSVs."
+    )
     parser.add_argument("--raw-dir", type=Path, default=Path("etl/raw"))
-    parser.add_argument("--out-dir", type=Path, default=Path("etl/out/sql"))
+    parser.add_argument("--out-dir", type=Path, default=Path("etl/out"))
+    parser.add_argument("--kendras-out-dir", type=Path, default=None)
     parser.add_argument("--chunk-size", type=int, default=MAX_STATEMENTS_PER_FILE)
     parser.add_argument("--updated-at", type=str, default="2026-12-13")
     args = parser.parse_args(argv)
@@ -276,7 +276,13 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         chunk_size=args.chunk_size,
         updated_at=args.updated_at,
     )
-    print(f"Generated {len(written)} SQL chunk file(s) in {args.out_dir}.")
+    print(f"Generated {len(written)} SQL batch file(s) in {args.out_dir}.")
+
+    kendras_csv = args.raw_dir / "pmbi_kendras.csv"
+    if args.kendras_out_dir is not None and kendras_csv.exists():
+        kendra_files = shard_records(load_kendras_csv(kendras_csv), args.kendras_out_dir)
+        print(f"Wrote {len(kendra_files)} Kendra shard file(s) to {args.kendras_out_dir}.")
+
     return 0
 
 

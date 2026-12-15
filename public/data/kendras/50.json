@@ -1,32 +1,2402 @@
 [
   {
-    "kendra_code": "PMBJK50102",
-    "name": "Jan Aushadhi Kendra (Nampally / Abids, Hyderabad)",
-    "address": "Station Road, Nampally, Hyderabad, Telangana",
-    "pin": "500001",
-    "lat": 17.3908,
-    "lng": 78.4691,
-    "phone": "18001808080",
+    "kendra_code": "PMBJK07892",
+    "name": "Syed Khaleeq Ur Rahman",
+    "address": "D. No. 1-3-306/2, Madina Colony, Falaknuma, Hyderabad",
+    "pin": "500003",
+    "lat": 17.737634,
+    "lng": 78.831907,
+    "phone": "",
     "state": "Telangana"
   },
   {
-    "kendra_code": "PMBJK50101",
-    "name": "Jan Aushadhi Kendra (Osmania General Hospital, Hyderabad)",
-    "address": "Afzalgunj, Hyderabad, Telangana",
-    "pin": "500012",
-    "lat": 17.3752,
-    "lng": 78.4743,
-    "phone": "18001808080",
+    "kendra_code": "PMBJK08677",
+    "name": "Gopu Ramana Reddy",
+    "address": "ECHS Poly Clinic, Golden Palm Sainik Bhavan, Near Monda Market, Hyderabad",
+    "pin": "500003",
+    "lat": 17.738142,
+    "lng": 78.83115,
+    "phone": "",
     "state": "Telangana"
   },
   {
-    "kendra_code": "PMBJK50103",
-    "name": "Jan Aushadhi Kendra (NIMS Panjagutta, Hyderabad)",
-    "address": "Panjagutta Main Road, Hyderabad, Telangana",
+    "kendra_code": "PMBJK02180",
+    "name": "K Mallesham",
+    "address": "DNO 260 Old DNo 239 JILLALAGUDA Main Road JILLALAGUDABALAPUR MANDAL Jillelguda(V), Ranga Reddy",
+    "pin": "500005",
+    "lat": 17.314349,
+    "lng": 78.452377,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK07067",
+    "name": "P.Chandra Sekhar",
+    "address": "D.No- 5-13, Shop No.1, Ground floor, SriRam Colony, Jalpally, Ranga Reddy",
+    "pin": "500005",
+    "lat": 17.31465,
+    "lng": 78.45286,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK20118",
+    "name": "Amtul Fatima",
+    "address": "Shop No.10, Shopping Complex, Group Center CRPF, Barkas, Chandraingutta, Barkas(V), Charminar(M), Hyderabad",
+    "pin": "500005",
+    "lat": 17.314534,
+    "lng": 78.451795,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK11717",
+    "name": "Gopu Ramana Reddy (President Of Organisation For P",
+    "address": "ECHS Polyclinic Building, Ground Floor, Near Main Gate, Military Hospital Campus, Maruthi Nagar, Lun, Hyderabad",
+    "pin": "500008",
+    "lat": 17.548653,
+    "lng": 78.574234,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK02185",
+    "name": "Gopu Hari Nadha Reddy",
+    "address": "531254NR YAPRAL YAPRAL(V) ALWAL MANDL MEDCHAL DIST 500010, Medchal Malkajgiri",
+    "pin": "500010",
+    "lat": 17.508297,
+    "lng": 78.516738,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK03022",
+    "name": "Gopu Ramana Reddy",
+    "address": "Shop No 3 Plot No 10 Lal Bahadur Nagar Colony Trimulgherry village and Mandal Marredpally, Hyderabad",
+    "pin": "500010",
+    "lat": 17.509142,
+    "lng": 78.516829,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK07995",
+    "name": "Gopu Ramana Reddy",
+    "address": "H.No.2-4-115/4, Ground Floor, Hanuman Tekdi, Macha Bollaram, Hyderabad",
+    "pin": "500010",
+    "lat": 17.50794,
+    "lng": 78.517022,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK09773",
+    "name": "Gopu Ramana Reddy",
+    "address": "D.No.5-657, Plot No. 7, Sree Nagar Colony, Near VBR Gardens, Old Alwal, Medchal Malkajgiri",
+    "pin": "500010",
+    "lat": 17.509028,
+    "lng": 78.516718,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK15443",
+    "name": "Khemanand Pharma Prop. (Mr. Raj Sadashiv Lokhande)",
+    "address": "Inside Main Gate Sardar Vallabhai Patel Cantonment General Hospital, General Store-1, Macha Bollaram, Medchal Malkajgiri",
+    "pin": "500010",
+    "lat": 17.509301,
+    "lng": 78.516784,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK09667",
+    "name": "Epuri Kalpana",
+    "address": "H. No3-16-91/B/1/NR, Ground Floor Nehru Nagar, Ramanthapur, Medchal Malkajgiri",
+    "pin": "500013",
+    "lat": 17.394555,
+    "lng": 78.526317,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK04105",
+    "name": "Gopu Ramana Reddy",
+    "address": "ECHS Polyclinic, J 79 Medows, Trimulgherry, Hyderabad",
+    "pin": "500015",
+    "lat": 17.579838,
+    "lng": 78.62348,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK09774",
+    "name": "Gopu Ramana Reddy",
+    "address": "Shop No. 1, H.No. 1-24-551/NR, Marurthi Nagar, Lothkunta, Medchal Malkajgiri",
+    "pin": "500015",
+    "lat": 17.579679,
+    "lng": 78.62461,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK11234",
+    "name": "Hanmaneni Sujatha",
+    "address": "D.No.1-29-33/A,Shop No.1,Ground Floor, Subash Nagar, Alwal, Alwal(V), Alwal(M), Medchal Malkajgiri",
+    "pin": "500015",
+    "lat": 17.579238,
+    "lng": 78.623843,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK21611",
+    "name": "Aerla Nirmala Rani",
+    "address": "D.No. 12-7-260 And 261, Ground Floor, Shop No.1, Beside Pochamma Temple, Mettuguda, Hyderabad",
+    "pin": "500017",
+    "lat": 17.436283,
+    "lng": 78.536294,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK24934",
+    "name": "Gopu Ramana Reddy",
+    "address": "12-14-126, Ground Floor, Shop No 1, Vinobha Nagar, Near Pochamma Temple, Lalapet(V), Secunderabad(M), Hyderabad",
+    "pin": "500017",
+    "lat": 17.436263,
+    "lng": 78.535461,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK09401",
+    "name": "Jayanath Sridhar",
+    "address": "H.No. 13-9-1/3/65/1, GF, Shop No. 2, Radhakrishna Nagar, Borabanda, Medchal Malkajgiri",
+    "pin": "500018",
+    "lat": 17.680947,
+    "lng": 78.653518,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK09967",
+    "name": "R V Gayathri Devi",
+    "address": "D.No.8-4-422/1, Shop No. 5, Sri Mahankali Sai Siva Hanuman Devasthanam, Prem Nagar, Erragadda, Venga, Hyderabad",
+    "pin": "500018",
+    "lat": 17.680638,
+    "lng": 78.653535,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK22599",
+    "name": "Subbarao Kattamuri (Trustee)",
+    "address": "7-2-C8 And C8/2, Second Floor, GV Chambers, IDA Sanath Nagar, Sanath Nagar(V), Vengalrao Nagar(M), Hyderabad",
+    "pin": "500018",
+    "lat": 17.680507,
+    "lng": 78.654244,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK15319",
+    "name": "Sri Lakshmi Medical Hall (Mr. Gopu Ramana Reddy As",
+    "address": "Ground Floor, Kachiguda Railway Station, Beside SBI ATM, Near Auto Parking Area, Kachiguda, Hyderabad",
+    "pin": "500024",
+    "lat": 17.61819,
+    "lng": 78.826176,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK11860",
+    "name": "Srirangapuram Siva Kumari",
+    "address": "H.NO.3-6-217/A/Ground Floor,Opp:Mysamma Temple.West, Hyderabad",
+    "pin": "500026",
+    "lat": 17.393716,
+    "lng": 78.476798,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK23306",
+    "name": "Gopu Ramana Reddy",
+    "address": "D.No 2-4-1113/59, Ground Floor, Shop No 1 And 2, Moulana Azad Nagar, Kachiguda, Hyderabad",
+    "pin": "500027",
+    "lat": 17.527741,
+    "lng": 78.664505,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK02129",
+    "name": "A Kailashnath",
+    "address": "Jan Aushadhi Store DNo12-2-823/A/51,Shahzore ResidencySanthoshnagar ColonyMehndipatnam, Hyderabad",
+    "pin": "500028",
+    "lat": 17.652391,
+    "lng": 78.736394,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK19732",
+    "name": "Talari Swathi",
+    "address": "D.No.13-6-460/12, Shop No.4, Ground Floor, Opp Vishal Mart, MaheshNagar Colony, Shiva Bagh X Road,, Hyderabad",
+    "pin": "500028",
+    "lat": 17.652955,
+    "lng": 78.735227,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK20070",
+    "name": "Mamidi Bheemreddy (Chairman)",
+    "address": "H.No.10-5-1, Red Cross Vocational Training Institute, Masab Tank, Asif Nagar(V), Mehdipatnam(M), Hyderabad",
+    "pin": "500028",
+    "lat": 17.651841,
+    "lng": 78.735548,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK21188",
+    "name": "Anugonda L Vasudha",
+    "address": "H No. 12-2-823/A/51/7, Ground Floor, Shahzore Residency, Shop No.6, Opp Aravind Eye Hospital, Santos, Hyderabad",
+    "pin": "500028",
+    "lat": 17.653139,
+    "lng": 78.735395,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK03456",
+    "name": "Mr. Perkar Rajesh",
+    "address": "15-73/1/16, RAJENDRA NAGAR, Medak",
+    "pin": "500030",
+    "lat": 17.474324,
+    "lng": 78.511756,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK15684",
+    "name": "Katika Sangeetha",
+    "address": "D.No. 5-4-29/2/1, Ground Floor, KalpanaNilayam, Bhavani Colony, Premavathipet, Rajendranagar Manda, Ranga Reddy",
+    "pin": "500030",
+    "lat": 17.474108,
+    "lng": 78.512295,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK19576",
+    "name": "Velishetty Shravani",
+    "address": "H.No.8-8-500/2N, Shop No.2, Ground Floor, Sri Ram Nagar, Green Park Colony, Karmanghat, Saroor Nagar, Ranga Reddy",
+    "pin": "500035",
+    "lat": 17.3591,
+    "lng": 78.536939,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK24695",
+    "name": "Gaddam Krishna",
+    "address": "Gaddam Krishna, Ranga Reddy",
+    "pin": "500035",
+    "lat": 17.359164,
+    "lng": 78.537548,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK09796",
+    "name": "Gopu Ramana Reddy (President Of Organisation For P",
+    "address": "Shop No. 3, D.No. 4-20, Road No.1, Sangareddy",
+    "pin": "500037",
+    "lat": 17.488443,
+    "lng": 78.440764,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK09797",
+    "name": "Gopu Ramana Reddy (President Of Organisation For P",
+    "address": "15-31-RTP-CH2, Club House 2, Rain Tree Park, Kukatpally, Medchal Malkajgiri",
+    "pin": "500037",
+    "lat": 17.489162,
+    "lng": 78.441721,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK10942",
+    "name": "Usha Rani Bandari",
+    "address": "28-30, Shop No.1, Gandhi Nagar, Near Hanuman Temple, Chintal, HMT Township, Quthbullapur Mandal, Medchal Malkajgiri",
+    "pin": "500037",
+    "lat": 17.489128,
+    "lng": 78.4414,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK19573",
+    "name": "Pandikonda Sujatha",
+    "address": "DoorNo.4-38-129/2A,Ground Floor, Shop No.1 And 2 , Near Shivalayam Temple, Deena Bandhu Colony, Ku, Medchal Malkajgiri",
+    "pin": "500037",
+    "lat": 17.489182,
+    "lng": 78.441146,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK21682",
+    "name": "Lasya Marupudi",
+    "address": "D.No.4-34-161, Shop No.4, Ground Floor, Bandari Complex, Opp Indira Gandhi Statue, Medchal Malkajgiri",
+    "pin": "500037",
+    "lat": 17.488794,
+    "lng": 78.440897,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK09713",
+    "name": "M. Aruna Kumari",
+    "address": "D. No. 5-3-16/1/A, Shop No. 2, GF Street No. 2, Annapurna Colony, Boduppal, Medchal Malkajgiri",
+    "pin": "500039",
+    "lat": 17.474331,
+    "lng": 78.511762,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK13681",
+    "name": "Poojari Sravanthi",
+    "address": "H.No 8-43/23/C, Near Plot No.29 And 84, Opp PudamiHighSchool, Srinivasa Colony, Boduppal, Medchal Malkajgiri",
+    "pin": "500039",
+    "lat": 17.473527,
+    "lng": 78.512135,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK22912",
+    "name": "Gopu Ramana Reddy",
+    "address": "D.No 5-8-1/285/NR, Ground Floor, Shop No 1, APHB Colony, Meerpet, Uppal Mandal, Meerpet(V), Uppal(M), Medchal Malkajgiri",
+    "pin": "500040",
+    "lat": 17.756408,
+    "lng": 78.92854,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK11639",
+    "name": "Dammagari Vinodha",
+    "address": "D.No.5-60/6, Shop No.6, Near Bus Stop, Bowrampet Village, Bowrampet(V), Medchal Malkajgiri",
+    "pin": "500043",
+    "lat": 17.653044,
+    "lng": 78.396771,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK08539",
+    "name": "Kokala Venkatesh",
+    "address": "H.NO:8-3-228/678/700, Ground Floor Shop No. 2, Karmika Nagar, Yousufguda, Vengalrao nagar, Hyderabad",
+    "pin": "500045",
+    "lat": 17.442369,
+    "lng": 78.427906,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK03558",
+    "name": "Mr. Gopu Ramana Reddy",
+    "address": "H.NO..25-40/3/19, EAST ANANDBAGH, MALKAJGIRI,SECUNDRABAD,TELANGANA, Medchal Malkajgiri",
+    "pin": "500047",
+    "lat": 17.751049,
+    "lng": 78.892812,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK03591",
+    "name": "Mr. Gopu Ramana Reddy",
+    "address": "3-4-768/1, OPP. GEETA CLINIC, BARKATHPURA,, Hyderabad",
+    "pin": "500047",
+    "lat": 17.75209,
+    "lng": 78.892685,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK10210",
+    "name": "Gopu Ramana Reddy (President Of Organisation For P",
+    "address": "D No. 19-115, Shop No. 2, G/F, Gautham Nagar, Medchal Malkajgiri",
+    "pin": "500047",
+    "lat": 17.751324,
+    "lng": 78.893488,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK07490",
+    "name": "M. Lalitha",
+    "address": "3-5-124/2, Shop no-3, GF, Near Hanuman Temple,Attapur(Vill), Hyderguda Road, Rajendra Nagar(MNDL), Ranga Reddy",
+    "pin": "500048",
+    "lat": 17.39659,
+    "lng": 78.481906,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK11238",
+    "name": "Swapna Nandini",
+    "address": "Eswaraiah Nilayam, H. No. 4-1356/2, Shop no. 2, Marthanda Nagar, New Hafeespet, Miyapur, Serilingama, Ranga Reddy",
+    "pin": "500049",
+    "lat": 17.652468,
+    "lng": 78.554869,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK12026",
+    "name": "Sneha Kumari Singh",
+    "address": "4-3-1, Ground floor, Bhagyalaxmi Nagar, Medchal Malkajgiri",
+    "pin": "500054",
+    "lat": 17.502271,
+    "lng": 78.441731,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK04039",
+    "name": "Gopu Ramana Reddy",
+    "address": "D.No.35-66/1/SH No. 2, Prashanthi Nilayam, GK Colony, Neredmet, Medchal Malkajgiri",
+    "pin": "500056",
+    "lat": 17.78676,
+    "lng": 78.893671,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK16499",
+    "name": "Gopu Ramana Reddy",
+    "address": "Assessment No:508/21-22, Shop No:3, Plot No:126, Ground Floor, Near Police Station,Bestavaripeta, Prakasam",
+    "pin": "500056",
+    "lat": 17.786508,
+    "lng": 78.892648,
+    "phone": "",
+    "state": "Andhra Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK18929",
+    "name": "Gopu Ramana Reddy",
+    "address": "ECHS Polyclinic Premises,D.No J 197 And 198, Ground Floor, Mali Lines, Ammuguda-Sainikpuri Cross R, Medchal Malkajgiri",
+    "pin": "500056",
+    "lat": 17.787078,
+    "lng": 78.893811,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK21503",
+    "name": "Gopu Lakshmi Rangamma",
+    "address": "H.No 37-93/154/3, Shop No 4, Plot No 236, Madhura Nagar, Malkajgiri Village Malkajgiri Mandal, Medchal Malkajgiri",
+    "pin": "500056",
+    "lat": 17.787055,
+    "lng": 78.893653,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK19575",
+    "name": "Gopu Ramana Reddy",
+    "address": "Shop No 8, Ground Floor, New Shopping Complex. DRDO Township, Kanchanbagh, Kanchanbagh (V), Charmina, Hyderabad",
+    "pin": "500058",
+    "lat": 17.335448,
+    "lng": 78.502676,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK20847",
+    "name": "Gopu Ramana Reddy",
+    "address": "H.No 1-37, Ground Floor, Almasguda Main Road, Almasguda(V), Balapur(M),, Ranga Reddy",
+    "pin": "500058",
+    "lat": 17.33435,
+    "lng": 78.502028,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK07489",
+    "name": "K. Chandrakala",
+    "address": "11-98, Badangpet Road, Meerpet corporation, Balapur(Mndl), Ranga Reddy",
+    "pin": "500059",
+    "lat": 17.367062,
+    "lng": 78.497284,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK06241",
+    "name": "Gopu Ramana Reddy",
+    "address": "11-2-196 and 197/1, Mylargadda, Chilkalaguda, Hyderabad",
+    "pin": "500061",
+    "lat": 17.68494,
+    "lng": 78.852789,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK04038",
+    "name": "Gopu Hari Nadha Reddy",
+    "address": "H No.4-42, Maruthi Nagar, Malkajgiri,Secunderabad, Malkajgiri(V), Malkajgiri(M), Medchal, Medchal Malkajgiri",
+    "pin": "500062",
+    "lat": 17.784207,
+    "lng": 78.93598,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK09856",
+    "name": "Gopu Ramana Reddy (President Of Organisation For P",
+    "address": "Shop No. 4, D.No. 1-4-220/1/1/NR, Ground Floor, Netaji Nagar, Kapra, Medchal Malkajgiri",
+    "pin": "500062",
+    "lat": 17.784242,
+    "lng": 78.935633,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK02126",
+    "name": "Abdus Samad Siddiqui",
+    "address": "Premises of Sitara Medical Center (A unit of Ahmad Abdulla Charitable Trust, Hyderabad",
+    "pin": "500065",
+    "lat": 17.352497,
+    "lng": 78.479095,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK08305",
+    "name": "Gopu Ramana Reddy",
+    "address": "Shop No.2, Road No.4, MIG-316, Doctors Lane, KPHB, Kukatpally, Hyderabad",
+    "pin": "500072",
+    "lat": 17.565254,
+    "lng": 78.539052,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK08655",
+    "name": "Gunde Sangeetha",
+    "address": "H. No. 15-21-1/M 110/2, New Balaji Nagar Opposite Vijaya Durga Tiffin, Medchal Malkajgiri",
+    "pin": "500072",
+    "lat": 17.566261,
+    "lng": 78.539154,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK09795",
+    "name": "Lasya Marupudi",
+    "address": "SY No. 165,165, Plot No.42/1, Shop No.4, Ground Floor, Sarvodaya Apts, Usha Mullapadi Road, Medchal Malkajgiri",
+    "pin": "500072",
+    "lat": 17.565463,
+    "lng": 78.539127,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK21684",
+    "name": "Sukhavasi Siva Parvati",
+    "address": "D.No. 3-5-83/77/NR, Ground Floor, Shop No.3, Sapthagiri Colony, Survey No. 150 And 151, Medchal Malkajgiri",
+    "pin": "500072",
+    "lat": 17.566468,
+    "lng": 78.538683,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK22024",
+    "name": "Lasya Marupudi",
+    "address": "D.NO.3-6-1/E/NR, Shop No.6, Ground Floor, Yashodha Complex, Near Vivekananda Nagar, Medchal Malkajgiri",
+    "pin": "500072",
+    "lat": 17.56587,
+    "lng": 78.538292,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK23642",
+    "name": "Ravula Bhargav, Mothe Chandra Shekar Reddy",
+    "address": "H.No- 2-22-142/1/A/G4/NR, Ground Floor, Shop No-G4, Vijaya Nagar Colony, Kukatpally, Medchal Malkajgiri",
+    "pin": "500072",
+    "lat": 17.566167,
+    "lng": 78.539286,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK24833",
+    "name": "Munigala Pravalika",
+    "address": "H.No.5-5-81/6/87, Shop No.3, Sai Baba Nagar Colony, Prakash Nagar, Road No.4, Kukatpally Mandal, Medchal Malkajgiri",
+    "pin": "500072",
+    "lat": 17.565638,
+    "lng": 78.539553,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK24263",
+    "name": "Omi Jaiswal",
+    "address": "D No 5-1-152, Shutter No.1, Annapurna Colony, Mallapur, Mallapur(V), Uppal(M), Medchal Malkajgiri",
+    "pin": "500076",
+    "lat": 17.427484,
+    "lng": 78.54975,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK02179",
+    "name": "M Sanjana Reddy",
+    "address": "M49P Near Hanuman Temple Kattedan Rajendra Nagar Mandal Rangareddy_Cir2500077, Ranga Reddy",
+    "pin": "500077",
+    "lat": 17.31544,
+    "lng": 78.434136,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK20333",
+    "name": "Vudiga Sangameshwar",
+    "address": "H.No. CRPF GC, Shop No.4, Jawahar Nagar, Jawaharnagar(V), Kapra(M), Medchal Malkajgiri",
+    "pin": "500078",
+    "lat": 17.562972,
+    "lng": 78.538379,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK02162",
+    "name": "Gopu Hari Nadha Reddy",
+    "address": "HOUSE NO301553A ANANTHA NAGAR COLONY NAREDMET MAIN ROAD MALKAJGIRI HYDERABAD, Medchal Malkajgiri",
+    "pin": "500080",
+    "lat": 17.39358,
+    "lng": 78.475682,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK06140",
+    "name": "Gopu Ramana Reddy",
+    "address": "Municipal No 6-3-456/23/12, Panjagutta Market Main Road, Near NIMS Hospital, Hyderabad",
     "pin": "500082",
-    "lat": 17.4239,
-    "lng": 78.4519,
-    "phone": "18001808080",
+    "lat": 17.421778,
+    "lng": 78.45547,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK21103",
+    "name": "Pilli Vijaya Laxmi",
+    "address": "D.No.2-50/4, Ground Floor, Shop No.1, Raji Reddy Nagar, Dammaiguda, Nagaram(V), Keesara(M), Medchal Malkajgiri",
+    "pin": "500083",
+    "lat": 17.473676,
+    "lng": 78.511352,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK13061",
+    "name": "Akula Suvarna",
+    "address": "H NO.2-2/8, Plot No-08, Ground Floor, Shop No- 02, Balaji Nagar, Grampanchayath Road, Near Amazing, Ranga Reddy",
+    "pin": "500086",
+    "lat": 17.348778,
+    "lng": 78.377347,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK09175",
+    "name": "Gopu Ramana Reddy",
+    "address": "Shop No. 2, D. No. 4-316, Mohanrao Colony, Jawaharnagar, Balaji Nagar, Medchal Malkajgiri",
+    "pin": "500087",
+    "lat": 17.834881,
+    "lng": 78.891831,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK10143",
+    "name": "Gopu Ramana Reddy",
+    "address": "Army College Of Dental Sciences Premises, D. No. 15-2/1, Chennapur, Crpf Road, Jai Jawahar Nagar, Medchal Malkajgiri",
+    "pin": "500087",
+    "lat": 17.834567,
+    "lng": 78.892428,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK24159",
+    "name": "Jyotilaxmi Venkatesh Gonewar",
+    "address": "H.No-33-1479/1/A/1, Ground Floor, Shop No.1, Lepracy Colony, Balaji Nagar, Jawahar Nagar,, Medchal Malkajgiri",
+    "pin": "500087",
+    "lat": 17.835575,
+    "lng": 78.892019,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK22530",
+    "name": "Palakurthi Vinod Kumar",
+    "address": "D. No 2-3, Shop No.1, Hyderabad to Warangal Highway, Near By Nalla Malla Reddy College, Medchal Malkajgiri",
+    "pin": "500088",
+    "lat": 17.439994,
+    "lng": 78.651981,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK12599",
+    "name": "Marupudi Lasya",
+    "address": "D.NO.5-19/1097, Ground Floor, Shop No.3, Near DR Rajasekahar Reddy Statue, Pragathi Nagar, Medchal Malkajgiri",
+    "pin": "500090",
+    "lat": 17.460639,
+    "lng": 78.318045,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK21315",
+    "name": "Lasya Marupudi",
+    "address": "D.No.1-123/3/C/39, Ground Floor, Near Shivalayam Temple, KNR Green Valley Road, Nizampet, Nizampet, Medchal Malkajgiri",
+    "pin": "500090",
+    "lat": 17.45955,
+    "lng": 78.317912,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK23478",
+    "name": "Anuradha Kotapally",
+    "address": "H No 3-147/291, Ground Floor, Shop No 2, Srinivasa Housing Society, Nizampet(V), Bachupally(M), Medchal Malkajgiri",
+    "pin": "500090",
+    "lat": 17.460708,
+    "lng": 78.318115,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK07342",
+    "name": "G.Ravinder",
+    "address": "6-115/4, SY No-85/P, Vishal Nagar Colony, Hydershakote Road, Bandlaguda Jagir(V), Ranga Reddy",
+    "pin": "500091",
+    "lat": 17.498137,
+    "lng": 74.568064,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK21033",
+    "name": "T G Rama Devi",
+    "address": "H.No. 3-13/6, Opposite To Uppal Bus Depot, Mallikarjuna Nagar, Peerzadiguda(V), Medchal Malkajgiri",
+    "pin": "500092",
+    "lat": 17.420432,
+    "lng": 78.584084,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK12377",
+    "name": "Ganganaboina Manjula",
+    "address": "H.No.11-41, Plot No.41, Shop No.1 and 2, Road No.2, Lane No.2, Om Vihar Colony, Near Apex Hospital, Medchal Malkajgiri",
+    "pin": "500098",
+    "lat": 17.408948,
+    "lng": 78.601609,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK16166",
+    "name": "Bolloju Sridevi",
+    "address": "H.No. 10-27/A, Shop -1, Beside Pochamma Temple, Opp-Global Indian Inter National School, Peerzadigud, Medchal Malkajgiri",
+    "pin": "500098",
+    "lat": 17.40839,
+    "lng": 78.602043,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK09775",
+    "name": "Gopu Ramana Reddy",
+    "address": "Shop No. 1, D.No. 11-3-664/393, Sanjeevapuram, Parsigutta, Hyderabad",
+    "pin": "500361",
+    "lat": 17.462408,
+    "lng": 78.530153,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK04873",
+    "name": "Mr. Thakur Rohit Singh",
+    "address": "2-2-254/1A, SHANTI NAGAR COLONY, SAI PUR ROAD, VIKARABAD, TELANGANA",
+    "pin": "501101",
+    "lat": 17.338677,
+    "lng": 77.908879,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK08354",
+    "name": "Nyalam Srikanth",
+    "address": "H.No:4-673/4/3, Ground floor shop no:1 and opp- Reliance Trends Allampally Road, Vikarabad",
+    "pin": "501101",
+    "lat": 17.338874,
+    "lng": 77.909695,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK13999",
+    "name": "Dr Koppula Rajasekhar",
+    "address": "H. No. 3-2-78/1,2ndFloor, Inside Premises Of MaaSharada Hospital, Yennapally, Mahaveer Hospita, Vikarabad",
+    "pin": "501101",
+    "lat": 17.338942,
+    "lng": 77.909877,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK14831",
+    "name": "Gaddam Mounika",
+    "address": "H.NO.4-2-944, Ground Floor, Opp-Janatha Super Market, Ramaiahguda Road, VikarabadVillage, Vikaraba",
+    "pin": "501101",
+    "lat": 17.338012,
+    "lng": 77.909671,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK24959",
+    "name": "Gopu Ramana Reddy",
+    "address": "Shop No.2, Ground Floor, Commercial Shopping Complex,2 BHK Dignity Housing Colony, Issued By Telanga, Medchal Malkajgiri",
+    "pin": "501301",
+    "lat": 17.452507,
+    "lng": 78.682965,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK08593",
+    "name": "Dr. Karunakar Reddy (Managing Partner Swashodhan T",
+    "address": "H. No. 2-30, SR Nagar, Chippalapalle, Ranga Reddy",
+    "pin": "501359",
+    "lat": 17.170796,
+    "lng": 78.455949,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK20001",
+    "name": "Thati Saritha",
+    "address": "H.NO.13-92/C/12, SVS, Estates, Shop No.C-12, Raghavendra Nagar Colony, Medchal (V), Medchal (M), Medchal Malkajgiri",
+    "pin": "501401",
+    "lat": 17.63678,
+    "lng": 78.488035,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK20815",
+    "name": "D Ravali",
+    "address": "H.No.5-39, Ground Floor, Gandhi Chowk, Pargi Municipality, Pargi(V), Pargi(M), Vikarabad",
+    "pin": "501501",
+    "lat": 17.473998,
+    "lng": 78.512586,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK23255",
+    "name": "Bantu Parwathamma",
+    "address": "D.No.11-117, Ground Floor, Shop No.4, Opp Union Bank, Baharpet, Pargi Municipality, Pargi(V), Vikarabad",
+    "pin": "501501",
+    "lat": 17.474517,
+    "lng": 78.512091,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK19208",
+    "name": "Elisetty Sadhan",
+    "address": "H.No.4-9-1/P32SP, Ground Floor, Kolan Shiva Reddy Colony, Kuntloor Road, Haythnagar, Rangareddy, TS,, Ranga Reddy",
+    "pin": "501505",
+    "lat": 17.328757,
+    "lng": 78.642337,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK10848",
+    "name": "Kalva Tejaswini",
+    "address": "H No.4-52/11/B, Ground Floor, Shop No. 02, Road No. 01, Yadagiri Nagar Colony, Munganoor, Ranga Reddy",
+    "pin": "501511",
+    "lat": 17.266933,
+    "lng": 78.677173,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK10946",
+    "name": "Srinivasa Rao Bejugam",
+    "address": "D.No.4-8-92/1/2, Ground Floor, Shop No.1 And 2, Opp ITI College, Ahmed Nagar, Sangareddy",
+    "pin": "502001",
+    "lat": 17.104783,
+    "lng": 78.126687,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK15860",
+    "name": "Kentina Sreedhar",
+    "address": "H.No 23-1684/1/A1, Ground Floor, Jawaharnagar, Kapra, Medchal Malkajgiri, Jawaharnagar",
+    "pin": "502103",
+    "lat": 18.175115,
+    "lng": 78.145347,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK22551",
+    "name": "Sonika S",
+    "address": "D.No-7-8, Ground Floor, Buchnelli(V), Zahirabad(M), Sangareddy",
+    "pin": "502228",
+    "lat": 17.727064,
+    "lng": 77.592468,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK07891",
+    "name": "Gopu Ramana Reddy",
+    "address": "H.No: 7-119, Pidiched Road, Siddipet",
+    "pin": "502278",
+    "lat": 17.849557,
+    "lng": 78.670762,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK16577",
+    "name": "Mahankali Bhavana",
+    "address": "D.No.11-89/1, Opp. Santhoshi Matha Temple, Sangapur Road, Siddipet",
+    "pin": "502278",
+    "lat": 17.849309,
+    "lng": 78.671597,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK11645",
+    "name": "Nylam Vijayalaxmi",
+    "address": "D.No.5-65, Kandi(V), Sangareddy",
+    "pin": "502285",
+    "lat": 17.580406,
+    "lng": 78.107611,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK22275",
+    "name": "Indra Karan Pathakoti",
+    "address": "H.No.5-15, Ground Floor, Shop No-1, Kollur Village, Ramchandrapuram Mandal, Kollur(V), Ramchandrapur, Sangareddy",
+    "pin": "502300",
+    "lat": 17.541565,
+    "lng": 78.228366,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK09559",
+    "name": "Gopu Ramana Reddy",
+    "address": "D.No. 2-192, Gokul Nagar, Near Market Road, Sangareddy",
+    "pin": "502319",
+    "lat": 17.530131,
+    "lng": 78.26611,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK09804",
+    "name": "D. Krishna",
+    "address": "Area Hospital, Sangareddy",
+    "pin": "502319",
+    "lat": 17.530187,
+    "lng": 78.266788,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK09829",
+    "name": "Chippakurthi Venkatesham",
+    "address": "D. No. 18-649, Cellar Shop No. 5, Mukharam Plaza, IB Chowrasta, Garmilla, Mancherial",
+    "pin": "502408",
+    "lat": 17.838943,
+    "lng": 78.226129,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK02170",
+    "name": "Ritesh Patil",
+    "address": "31062 BADA BAZAR OPP NEW MED PLUS NIZAMABAD503001",
+    "pin": "503001",
+    "lat": 18.737904,
+    "lng": 78.10909,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK05673",
+    "name": "Mrs. Desham Sravanthi",
+    "address": "H.NO :5-9-50, GROUND FLOOR , BESIDE VIJAY THEATRE, POLICE LINE ,YELLAMMAGUTTA,, Nizamabad",
+    "pin": "503001",
+    "lat": 18.737922,
+    "lng": 78.109501,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK07766",
+    "name": "Limbagiri. Sampath Kumar",
+    "address": "10-9-177, Ground floor, Beside Valmiki Hanuman Temple , Varni -X-Road,, Nizamabad",
+    "pin": "503001",
+    "lat": 18.738008,
+    "lng": 78.109402,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK15758",
+    "name": "Suvarna Patil",
+    "address": "Door No. 9-11-151/1A, Shop No.1, SingleRoom, Two Shutters, Ground Floor, Opp. Limbra FunctionHal, Nizamabad",
+    "pin": "503001",
+    "lat": 18.736557,
+    "lng": 78.108936,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK20007",
+    "name": "Malepu Rajitha",
+    "address": "Door No.1-11-1, Shop No.2, Single Room, Ground Floor, Near Tirumala Talkies, Pulong, Nizamabad (V)",
+    "pin": "503001",
+    "lat": 18.737643,
+    "lng": 78.108985,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK22424",
+    "name": "Thakur Laxmi Bais",
+    "address": "Door No. 7-1-202, Shop No.1 Single Room With Mezzanine, Ground Floor, Beside Canara Bank, Nizamabad",
+    "pin": "503001",
+    "lat": 18.73783,
+    "lng": 78.109758,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK02169",
+    "name": "Ritesh Patil",
+    "address": "Jan Aushadhi StoreDore No 6138Opp Raoji Sangam High School Namdevwada Nizamabad503002",
+    "pin": "503002",
+    "lat": 18.822511,
+    "lng": 78.131762,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK23214",
+    "name": "Yennawar Sudeshna",
+    "address": "Door No. 11-1-912, Shutter No.2, Single Room, Ground Floor, New NGOs Colony, Nizamabad",
+    "pin": "503002",
+    "lat": 18.823373,
+    "lng": 78.131455,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK21683",
+    "name": "Rathod Asha",
+    "address": "Door No. 1-12-130/1, Shop No.1, Single Room, Ground Floor, Beside Prashanthi Homes, Nizamabad",
+    "pin": "503003",
+    "lat": 18.719066,
+    "lng": 78.131664,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK07427",
+    "name": "B.Tarachand Naik",
+    "address": "6-73/21/2,Shop No-2, Hyd Main Road, Nadepalle(V), Nizamabad",
+    "pin": "503175",
+    "lat": 18.645344,
+    "lng": 78.227943,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK12976",
+    "name": "Deshmukh Umakanth",
+    "address": "Door No. 1-4-767, Shop No.1,Single Room Portion, PACS LTD Building, Beside Police Station, Nizamabad",
+    "pin": "503185",
+    "lat": 18.672403,
+    "lng": 77.838601,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK25110",
+    "name": "Annagouni Rama Devi",
+    "address": "Door No. 8-23/1, Shop No.1, Single Room, Ground Floor, Beside ZPHS, Main Road Now Chandur AS Mandal,, Nizamabad",
+    "pin": "503206",
+    "lat": 18.593239,
+    "lng": 77.961044,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK12058",
+    "name": "Nomula Saya Reddy",
+    "address": "Door No. 5-112/15, Shop No.1, Beside Nagulamma Temple, Mendora(V), Mendora(M), Nizamabad",
+    "pin": "503219",
+    "lat": 18.955859,
+    "lng": 78.385216,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK11201",
+    "name": "Domala Sneha",
+    "address": "Door No. 1-1-29/13, Shop No. G-118, Single Room, G/F R.K. Complex, Near Bus Stand, Armoor, Nizamabad",
+    "pin": "503224",
+    "lat": 18.783593,
+    "lng": 78.296353,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK14219",
+    "name": "Ritesh Patil",
+    "address": "Door NNO. 1-1-29/13, Shop NO. G-118, Single Room, Ground Floor, R.K Complex, Near New Bus- Stand, Nizamabad",
+    "pin": "503224",
+    "lat": 18.783779,
+    "lng": 78.296445,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK24694",
+    "name": "Kotturu Swaroopa Rani",
+    "address": "Kotturu Swaroopa Rani, Nizamabad",
+    "pin": "503224",
+    "lat": 18.783078,
+    "lng": 78.296136,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK10010",
+    "name": "Neeli Yashwanth Sai",
+    "address": "Door No.8-55, shop no. 1 &2, Interconnected, G.F, Opp. Abhaya Veera Hunuman Temple, Arya Nagar, Nizamabad",
+    "pin": "503230",
+    "lat": 18.647264,
+    "lng": 78.133117,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK07024",
+    "name": "G K Prasad",
+    "address": "3-23/4, Shop no-2, Near Basar-X- Road, Satapur(Vill), Renjal(Mndl), Nizamabad",
+    "pin": "503235",
+    "lat": 18.750029,
+    "lng": 77.929144,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK22705",
+    "name": "Mittapelli Krishnaveni",
+    "address": "Door No. 1-1/1/2, Single Room, Ground Floor, Opp Bheemgal Road, Kammar Palle(V), Kammarpally(M), Nizamabad",
+    "pin": "503308",
+    "lat": 18.835048,
+    "lng": 78.510688,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK02125",
+    "name": "A.Sai Chaithanya Goud",
+    "address": "Jan Aushadhi Store HNo1146410 Collector ChowkAdilabadTelangana504001",
+    "pin": "504001",
+    "lat": 19.452478,
+    "lng": 78.671844,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK05341",
+    "name": "Mr. Angala Dhasma Raj Goud",
+    "address": "Adilabad (Urban) (M), ADILABAD(Dist.)",
+    "pin": "504001",
+    "lat": 19.452372,
+    "lng": 78.671777,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK08314",
+    "name": "Rajeshwar Goud",
+    "address": "D.NO:6-5-52/1,Nethaji Chowk, Adilabad",
+    "pin": "504001",
+    "lat": 19.452365,
+    "lng": 78.671789,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK14621",
+    "name": "Akula Jyothi",
+    "address": "D.No. 1-1-29/2, Ground Floor, VinayakChowk, Adilabad",
+    "pin": "504001",
+    "lat": 19.451602,
+    "lng": 78.671922,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK14770",
+    "name": "Veeramalla Srilatha",
+    "address": "D.No.17-498, Ground Floor, KRK Colony, Adilabab (V), Adilabad (Urban) (M)",
+    "pin": "504001",
+    "lat": 19.45267,
+    "lng": 78.672188,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK23603",
+    "name": "Akula Sai Chaithanya Goud",
+    "address": "D.No.6-6-4/1/1, Ground Floor, Bukthapur, Adilabad Village, Adilabad (Urban) Mandal",
+    "pin": "504001",
+    "lat": 19.452017,
+    "lng": 78.672439,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK23289",
+    "name": "Sedmaki Sreelatha",
+    "address": "4-112/9/1, Ground Floor, KCB Garden Road, Mavala(V), Mavala(M), Adilabad",
+    "pin": "504002",
+    "lat": 19.648032,
+    "lng": 78.555639,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK04526",
+    "name": "Mr. Gummadi Sudharshan Goud",
+    "address": "H.No.4-3-70/B/28, SHOP NO. 18, VINAYAK NAGAR COLONY, OPPOSITE TO ICE FACTORY,, Nirmal",
+    "pin": "504103",
+    "lat": 19.172991,
+    "lng": 77.932471,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK02128",
+    "name": "Goud Gummadi Sathyanarayana",
+    "address": "H.No.5-7-100/6Appala Narsaiah Complex, Doctors Lane, Beside SBI, Bhudhawarpet, Nirmal, telanagana",
+    "pin": "504106",
+    "lat": 19.07523,
+    "lng": 78.341613,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK06802",
+    "name": "P.Vijay Kumar",
+    "address": "5-11- 68/2/1,Chintakuntawada,Nirmal(Vill)(Mndl),Nirmal( Dist)",
+    "pin": "504106",
+    "lat": 19.07552,
+    "lng": 78.340207,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK05616",
+    "name": "Mrs. Gudimalla Nandini",
+    "address": "D.NO.5-35/8, SHOP NO.8, NEAR NEW BUS STAND, PADMAVATHI NAGAR, KHANAPUR, NIRMAL, TELANGANA",
+    "pin": "504203",
+    "lat": 19.110661,
+    "lng": 78.663338,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK12999",
+    "name": "Kada Anil",
+    "address": "D.No. 1-467, Shop No.05, Main Road, Opp. Union Bank, Ponaka, Mancherial",
+    "pin": "504205",
+    "lat": 19.11743,
+    "lng": 78.997845,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK04728",
+    "name": "Mr. Boppudi Hemanth Chowdary",
+    "address": "D.NO. 4-509, CELLAR, SHOP NO. 2, KINNERA COMPLEX, STATION ROAD, MANCHERIAL , TELANGANA-504208",
+    "pin": "504208",
+    "lat": 18.873032,
+    "lng": 79.448861,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK05564",
+    "name": "Miss. Parachaki Padmavathi",
+    "address": "13-144/13, BAPU NAGAR, ASIFABAD, MARKET AREA, KUMARBHEEM, TELANGANA-504293, Kumuram Bheem Asifabad",
+    "pin": "504293",
+    "lat": 19.361439,
+    "lng": 79.23267,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK09174",
+    "name": "Vajigi Avinash",
+    "address": "D.No.1-16-247/2, Ground Floor, Shop No. 2, Shutter Facing East, Sri Laxmi Nursing Home Road, Kumuram Bheem Asifabad",
+    "pin": "504296",
+    "lat": 19.34275,
+    "lng": 79.524399,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK14225",
+    "name": "Manthurthi Saritha",
+    "address": "D.No. 1-13-203/4, Ground Floor, Shop No.02, Main Road, KapuwadaKagaznagar, Kumuram Bheem Asifabad",
+    "pin": "504296",
+    "lat": 19.343306,
+    "lng": 79.525479,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK07491",
+    "name": "T. Partha Sarathi Reddy",
+    "address": "5-32/2, Near Bustand, Boath (Viil, Mndl), Adilabad",
+    "pin": "504304",
+    "lat": 19.407592,
+    "lng": 78.311687,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK25064",
+    "name": "Sindheker Ganga Neela",
+    "address": "D .No. Old Shop No.5, Granthalayam, Opp. Market Complex, Boath Buzurg(V), Boath(M), Adilabad",
+    "pin": "504304",
+    "lat": 19.40873,
+    "lng": 78.311674,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK08842",
+    "name": "Aleti Sanil Reddy",
+    "address": "D. No. 8-34/10, Bazarhathnoor Road, Adilabad",
+    "pin": "504307",
+    "lat": 19.422184,
+    "lng": 78.455104,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK14910",
+    "name": "Bonagiri Vamshikrishna",
+    "address": "D.No. 3-122, Ground Floor, Shetter No.1, Gudihathinur (V), Gudihatnoor (M), Adilabad",
+    "pin": "504308",
+    "lat": 19.497297,
+    "lng": 78.465262,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK19608",
+    "name": "Gunnala Manasa",
+    "address": "D.No.10-155, Ground Floor, Angadibazar, Utnoor (V), Utnoor (M), Adilabad",
+    "pin": "504311",
+    "lat": 19.415667,
+    "lng": 78.822802,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK11162",
+    "name": "Adav Kaushik Kumar",
+    "address": "D.NO.8-26,Ground Floor,First Portion,Shetter No.1, Adilabad",
+    "pin": "504346",
+    "lat": 19.509656,
+    "lng": 78.71635,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK17416",
+    "name": "Kohcheda Maruthi",
+    "address": "D.No.1-72,Ground Floor, Muthnur(V), Adilabad",
+    "pin": "504346",
+    "lat": 19.508915,
+    "lng": 78.716458,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK21374",
+    "name": "Gopu Ramana Reddy",
+    "address": "D.No 3-2-106, Shop No 1, Ground Floor, Sarvan Street, Adj Doctors Street, P O Rampur, Karim Nagar, Karimnagar",
+    "pin": "505001",
+    "lat": 18.559332,
+    "lng": 79.147223,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK08520",
+    "name": "Padma Lakkam",
+    "address": "D.No. 21-1-72/3/2/A/1, Shutter No. 1, Sharada Nagar Beside Govt. Area Hospital, Godavarikhani, Janga, Peddapalli",
+    "pin": "505209",
+    "lat": 18.752187,
+    "lng": 79.504366,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK25331",
+    "name": "Koyyada Ramyakrishna",
+    "address": "D.No.19-3-7/1/1, Ground Floor, Main Road, Near Hanuman Temple, Markandeya Colony, Godavarikhani, Jan, Peddapalli",
+    "pin": "505209",
+    "lat": 18.753496,
+    "lng": 79.504488,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK02172",
+    "name": "I. Savthri",
+    "address": "D No 23 Main Shopping Complex PTS NTPC Jyothi Nagar Rama Gundam Mandal Pedapally Dist, Peddapalli",
+    "pin": "505215",
+    "lat": 18.777231,
+    "lng": 79.194031,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK02154",
+    "name": "Ravula Bharagav",
+    "address": "H No 25108 Sanjeevaiah Nagar Kaman Sirisilla(V) & (M)Rajanna Pin Code 505301, Rajanna Sircilla",
+    "pin": "505301",
+    "lat": 18.43194,
+    "lng": 78.770258,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK02141",
+    "name": "Devaraj Morapu",
+    "address": "D No 211015 Main Road Metpally Village andPin code 505325, Jagitial",
+    "pin": "505325",
+    "lat": 18.799896,
+    "lng": 78.621346,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK21724",
+    "name": "Sanke Vaishnavi",
+    "address": "D.No. 1-4-349, Ground Floor, Shutter No.2, Left To Rigth, Near Bus Depo, Metpalli(V), Metpalli(M), Jagitial",
+    "pin": "505325",
+    "lat": 18.79911,
+    "lng": 78.621044,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK02139",
+    "name": "Chiliveri Ramchander Arshanapalli Mahendhar",
+    "address": "D No 211691 IB Road Near Godown Nandi Chowrastha Korutla Vill & Md Jagtial 505326, Jagitial",
+    "pin": "505326",
+    "lat": 18.820725,
+    "lng": 78.710423,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK22903",
+    "name": "Anumalla Shirisha",
+    "address": "D .No.1-1-716, Shutter No.1 And 2, Ground Floor, Near New Bus Stand, Bheemuni, Korutla(V), Korutla(M, Jagitial",
+    "pin": "505326",
+    "lat": 18.821433,
+    "lng": 78.711544,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK02137",
+    "name": "S. Adiumulka Anusha",
+    "address": "192812 Kalanagar Near Govt Civil Hospital Metpally vill and Md Jagtial District 505327, Jagitial",
+    "pin": "505327",
+    "lat": 18.795738,
+    "lng": 78.915602,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK08832",
+    "name": "Vydya Naresh",
+    "address": "2-4-192, Ground Floor, Opp Gajula Shankaraiah Shop, Ram Bazar, Jagitial",
+    "pin": "505327",
+    "lat": 18.79616,
+    "lng": 78.915532,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK14186",
+    "name": "Vemula Shravani",
+    "address": "D.No. 7-3-162/3, Ground Floor, Shutter No.2 Left To Rigth, Dharmapuri Road, Jagitial",
+    "pin": "505327",
+    "lat": 18.796072,
+    "lng": 78.91474,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK14900",
+    "name": "Sandhya Ramesh Gajengi",
+    "address": "D.No. 2-5-10, Ground Floor, Beside HDFC Bank , Near Bus Stand, Jagitial (V), Jagtial (M)",
+    "pin": "505327",
+    "lat": 18.796086,
+    "lng": 78.915586,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK15715",
+    "name": "Domala Ravali",
+    "address": "D.NO.1-2-208/B, Ground Floor,Shutter No.1 Rigth to Left,Opp TapavanHigh School, By Pass Road, Kr, Jagitial",
+    "pin": "505327",
+    "lat": 18.796295,
+    "lng": 78.915079,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK19149",
+    "name": "Gudikandula Sandya",
+    "address": "D.No.7-1-126/3/1, GroundFloor, Shutter No.1 And 2, Old Bus Stand Area, Near Govt Civil Hospital, Jagitial",
+    "pin": "505327",
+    "lat": 18.79594,
+    "lng": 78.914726,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK20832",
+    "name": "Amirishetti Anusha",
+    "address": "D.No. 1-5-190, Shutter No.2, RCC Ground Floor, Near Bus Depot, Road No.1, Ravindernath Tagore Nagar, Jagitial",
+    "pin": "505327",
+    "lat": 18.795344,
+    "lng": 78.915793,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK04525",
+    "name": "Mr. Bajireddy Harikrishna",
+    "address": "H.NO.8-80, NEAR AMBEDKAR STATCHU,, Jagitial",
+    "pin": "505331",
+    "lat": 18.940745,
+    "lng": 78.694745,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK23382",
+    "name": "Thota Rakesh",
+    "address": "D.No.9-47/B, Ground Floor, Shutter No.1 And 2, Near Venkateshwara Swamy Temple, Jagitial",
+    "pin": "505331",
+    "lat": 18.941274,
+    "lng": 78.695968,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK14984",
+    "name": "Kallem Thirupathi Reddy",
+    "address": "D.No. 1-299, Ground Floor Shutter,Main Road, Karimnagar",
+    "pin": "505415",
+    "lat": 18.606506,
+    "lng": 79.156823,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK02138",
+    "name": "Myana Sharath Chandra Kumar",
+    "address": "D No 438 SY No 637 Hanumanwada Dharmapuri Village and Mandals 505425, Jagitial",
+    "pin": "505425",
+    "lat": 18.930198,
+    "lng": 79.093055,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK16204",
+    "name": "Junjuru Soumya",
+    "address": "D.No.5-9, Ground Floor, Shutter No 2, Opp SBI Main Road, Gangadhara Village, Gangadhara Mandal, Karimnagar",
+    "pin": "505445",
+    "lat": 18.54638,
+    "lng": 78.996285,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK22303",
+    "name": "Gosikonda Kavitha",
+    "address": "D.No. 6-46, Ground Floor, Near Ambedkar Chowk, Raikal Road, Medipalle(V), Medipalli(M), Jagitial",
+    "pin": "505453",
+    "lat": 18.806016,
+    "lng": 78.779401,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK25353",
+    "name": "Erra Raviteja, Erra Vinodha, Chiluka Ramesh",
+    "address": "D.No.3-10, Ground Floor, Shutter No.2, Left To Right, Near G.P Chelgal (V), Jagtial Rural (M), Jagitial",
+    "pin": "505455",
+    "lat": 18.797453,
+    "lng": 78.91864,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK09441",
+    "name": "Vijay Ramesh Gajengi",
+    "address": "D.No.11-89, Ground Floor, Opp Bharath Gas Gandhi Chowk, Jagitial",
+    "pin": "505460",
+    "lat": 18.924447,
+    "lng": 78.822322,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK21620",
+    "name": "Bajireddy Ashwini",
+    "address": "D.No.1-15/A, Ground Floor, Near Bus Stop, Chinthakunta Road, Kathlapur(V), Kathlapur(M), Jagitial",
+    "pin": "505462",
+    "lat": 18.749213,
+    "lng": 78.721323,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK23753",
+    "name": "Kasarla Srilekha",
+    "address": "D.NO.14-217/4, Ground Floor, Shutter No.10, RTC Complex, Huzurabad(V), Huzurabad(M), Karimnagar",
+    "pin": "505468",
+    "lat": 18.200393,
+    "lng": 79.397647,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK06801",
+    "name": "Miss.Y.Nandini",
+    "address": "D-NO:12-62,Main Road,Garepalli,Kataram,Jayashankar(Dist), Jayashankar Bhupalapally",
+    "pin": "505503",
+    "lat": 18.625462,
+    "lng": 79.907077,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK02152",
+    "name": "Amirishetti Mallesham",
+    "address": "Opposite to Oriental Bank of Commerce of india Mothe bye pass Jagtital Road505532, Jagitial",
+    "pin": "505532",
+    "lat": 18.76993,
+    "lng": 79.059337,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK02182",
+    "name": "Shriram Aparna",
+    "address": "Jan Aushadhi Store8518 Beside Navatha TransportUnder Bridge RoadNear Head Post Office, Hanumakonda",
+    "pin": "506002",
+    "lat": 17.980668,
+    "lng": 79.596655,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK02184",
+    "name": "P Yadagiri",
+    "address": "CKM Hospital Old Vegetable Market Girmajipet Pin Code506002, Hanumakonda",
+    "pin": "506002",
+    "lat": 17.98125,
+    "lng": 79.597066,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK05168",
+    "name": "Mr. Mandha Raju",
+    "address": "D.NO. 1-61/A, GANGADEVIPALLY, GEESUGONDA, Warangal",
+    "pin": "506002",
+    "lat": 17.981204,
+    "lng": 79.597337,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK11876",
+    "name": "Asra Anjum",
+    "address": "HNo 1-6-167, Bapuji Nagar Kazipet Mandal, Hanumakonda",
+    "pin": "506003",
+    "lat": 17.940185,
+    "lng": 79.510517,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK18102",
+    "name": "Namindla Sravani",
+    "address": "H.No.35-3-390,Ground Floor, Main Road, Gopalpur (V), Hanumakonda",
+    "pin": "506015",
+    "lat": 18.050042,
+    "lng": 79.543369,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK21727",
+    "name": "Kokku Pramodh (Secretary)",
+    "address": "H.No. 6-2-49, Kankarabord Main Road, Mahabubabad(V), Mahabubabad(M)",
+    "pin": "506101",
+    "lat": 17.597842,
+    "lng": 80.001338,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK20291",
+    "name": "Gopala Malla Reddy (Secretary Pacs Dhannasari)",
+    "address": "H.No. 1-612, Ground Floor, Upparapalli Road, Kesamudram(V), Kesamudram(M), Mahabubabad",
+    "pin": "506112",
+    "lat": 17.691261,
+    "lng": 79.888618,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK05021",
+    "name": "Mr. Karre Bharath Kumar",
+    "address": "1-293,ANGADI ROAD,NARSAMPET, Warangal",
+    "pin": "506132",
+    "lat": 17.929989,
+    "lng": 78.89136,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK04298",
+    "name": "Mr. Chilukamari Srinivas",
+    "address": "19-70/B, Nekkonda Road, Gudur, Mahabubabad, Telangana-506134",
+    "pin": "506134",
+    "lat": 17.152822,
+    "lng": 80.004096,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK21502",
+    "name": "Chikkula Rajesh Secretary",
+    "address": "D.No 12-15, Nekonda Main Road, Gudur(V), Gudur(M), Mahabubabad",
+    "pin": "506134",
+    "lat": 17.152782,
+    "lng": 80.004659,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK22361",
+    "name": "Chikkula Rajesh (Secretary)",
+    "address": "D.No 12-15, Nekonda Main Road, Gudur(V),Gudur(M), Mahabubabad",
+    "pin": "506134",
+    "lat": 17.152604,
+    "lng": 80.003856,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK06831",
+    "name": "G.Prasad",
+    "address": "D.No:1-16/1,Ghanpur Station(Viil)(Mandl),Janagoan, Jangoan",
+    "pin": "506143",
+    "lat": 17.835652,
+    "lng": 79.421834,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK21723",
+    "name": "Velugu Murali (Secretary Pacs)",
+    "address": "D.No.15-64, Ground Floor, Main Road, Chinthapalli Road, Thorrur (CT)(V), Mahabubabad",
+    "pin": "506163",
+    "lat": 17.583579,
+    "lng": 79.66142,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK02144",
+    "name": "Shaik Ramzan",
+    "address": "Eturnagaram Bhupalapally Eturnagaram506165, Mulugu",
+    "pin": "506165",
+    "lat": 18.342128,
+    "lng": 80.430746,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK02186",
+    "name": "Gulgulothu Prasad Gayakoti Santhosh",
+    "address": "DNo21111 SKM Road Jangaon Pin Code 506167, Jangoan",
+    "pin": "506167",
+    "lat": 17.724731,
+    "lng": 79.152665,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK03037",
+    "name": "Ms Botla Uma",
+    "address": "H No 000 Government maternity Hospital Pasarmadla Village Jangaon Dist, Jangoan",
+    "pin": "506167",
+    "lat": 17.724813,
+    "lng": 79.152371,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK05102",
+    "name": "Mrs. Banothu Anjali",
+    "address": "H.NO.3-11-3, NEAR JANGAON RAILWAY STATION, JANGAON, Jangoan",
+    "pin": "506167",
+    "lat": 17.724204,
+    "lng": 79.151724,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK05338",
+    "name": "Mr. Mohammad Shabber",
+    "address": "D.NO. 1-10, VILL- VELDANDA, NARMETTA, JANGAON, TELANGANA, Jangoan",
+    "pin": "506167",
+    "lat": 17.724651,
+    "lng": 79.151995,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK22160",
+    "name": "Banothu Anjali",
+    "address": "D No 2-11-26, Jangaon(V), Jangoan(M)",
+    "pin": "506167",
+    "lat": 17.723984,
+    "lng": 79.152869,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK09554",
+    "name": "Padi Srinija",
+    "address": "H.No. 2-95, Gorlavedu, Jayashankar Bhupalapally",
+    "pin": "506168",
+    "lat": 18.23998,
+    "lng": 79.452353,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK19737",
+    "name": "Shahameer Jagannadha Rao",
+    "address": "Door No 3-39, Shutter No.10, Main Road, Mangapet (Podmur) (V), Mangapet (M), Mulugu",
+    "pin": "506172",
+    "lat": 18.22838,
+    "lng": 80.528292,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK20647",
+    "name": "Ettaboina Naresh (MD)",
+    "address": "D.No 7-178, Kodakandla(V), Kodakandla(M), Jangoan",
+    "pin": "506222",
+    "lat": 17.534039,
+    "lng": 79.504608,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK02163",
+    "name": "Surender Arella",
+    "address": "Door No. 23-29/14, Opp: Angadi Bazar.Main Road Cherial (Vill &Mdl), Siddipet",
+    "pin": "506223",
+    "lat": 17.916805,
+    "lng": 78.96406,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK20193",
+    "name": "PANDUGA JYOTHI",
+    "address": "D.No 2-31/1/A, Tharigoppula(V), Tharigoppula(M), Jangoan",
+    "pin": "506224",
+    "lat": 16.624973,
+    "lng": 78.499918,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK18763",
+    "name": "Banoth Ramesh",
+    "address": "4-120/1, Palakurthi (V), Palakurthy (M), Jangoan",
+    "pin": "506252",
+    "lat": 17.743763,
+    "lng": 79.384443,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK21726",
+    "name": "Rachamallu Ramanachary (C.E.O Secretary)",
+    "address": "Door.No, 3-76, Main Road, Gavicherla(V), Sangem(M), Warangal",
+    "pin": "506310",
+    "lat": 17.845916,
+    "lng": 79.603791,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK03071",
+    "name": "Muthyam Rakesh",
+    "address": "H No 5672 Beside Shanthi Theater Maripeda Banglow Dist Mahabubabad Maripeda",
+    "pin": "506315",
+    "lat": 17.392751,
+    "lng": 79.875414,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK02147",
+    "name": "Boinapally Sridhar Rao (Lions Club Of Mulugu)",
+    "address": "31 Gollawada Mulugu Jayashankar",
+    "pin": "506345",
+    "lat": 18.301457,
+    "lng": 79.89808,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK05167",
+    "name": "Mr. Kudikal Ramesh",
+    "address": "2-117, GAVICHERLA, SANGAM MANDAL, Warangal",
+    "pin": "506630",
+    "lat": 17.759822,
+    "lng": 79.456154,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK18698",
+    "name": "Munagapati Subbarao",
+    "address": "D .No. 15-17-48,New MuncipalOffice Road, Utyara Dwaraka Nagar,Khammam (V), Khammam (Urban) (M)",
+    "pin": "507002",
+    "lat": 17.333926,
+    "lng": 80.17987,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK05337",
+    "name": "Mr. Gajelli Bhuvana",
+    "address": "9-4-48/1, SHUTTER NO.3, GROUND FLOOR, MATHURA BASTI,NEAR POST OFFICE AREA, KOTHAGUDEM,BHADRADRI TELA, Bhadradri Kothagudem",
+    "pin": "507101",
+    "lat": 17.55753,
+    "lng": 80.572053,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK15537",
+    "name": "Pilla Rammohan Rao",
+    "address": "2-55, Gandhi Rao, Dummugudem, Bhadradri Kothagudem",
+    "pin": "507137",
+    "lat": 17.832135,
+    "lng": 80.919393,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK05485",
+    "name": "Mr. G. Gopal Reddy",
+    "address": "D.NO. 12-13, CHNC HOSPITAL, MADIHARA, KHAMMAM, TELANGANA-507203",
+    "pin": "507203",
+    "lat": 16.927648,
+    "lng": 80.371546,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK21770",
+    "name": "Vemireddy Sri Lakshmi",
+    "address": "D.No.1-852/A/1/A/1, YSR Circle, Madhira Village, Madhira, Mandal, Khammam",
+    "pin": "507203",
+    "lat": 16.926547,
+    "lng": 80.371237,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK22058",
+    "name": "Salika Sowjanya",
+    "address": "D. No.1-551, Ngos Colony, Madhira(v), Madhira(M), Khammam",
+    "pin": "507203",
+    "lat": 16.927238,
+    "lng": 80.372249,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK25067",
+    "name": "Nalla Bhudevi",
+    "address": "12-221, Mainroad, Alair(V), Alair(M), Yadadri Bhuvanagiri",
+    "pin": "508101",
+    "lat": 17.606621,
+    "lng": 79.143117,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK13439",
+    "name": "Lokesh Kumar",
+    "address": "5-124/1, Shop No.2, Bypass Road, Bibinagar (V), Bibinagar(M), Yadadri Bhuvanagiri",
+    "pin": "508126",
+    "lat": 17.499005,
+    "lng": 78.77222,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK16262",
+    "name": "Ravikumar Phyavula",
+    "address": "Inside All India Institute Of Medical Sciences Room No.1, Part Of Ground Floor, Night Shelter Block,, Yadadri Bhuvanagiri",
+    "pin": "508126",
+    "lat": 17.497744,
+    "lng": 78.771847,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK22056",
+    "name": "Mangalampally Navaneetha",
+    "address": "5-187/10, Shop No.1, 1st Floor, Rangapur(V), Bibinagar(M), Yadadri Bhuvanagiri",
+    "pin": "508126",
+    "lat": 17.49785,
+    "lng": 78.772039,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK09524",
+    "name": "Dasoju Swapna",
+    "address": "10-111/1, Azad Nagar, Suryapet",
+    "pin": "508206",
+    "lat": 17.00338,
+    "lng": 79.982054,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK21822",
+    "name": "Jogu Harisha",
+    "address": "7-197/4/1, Chapala Galli, Tirumalagiri(V), Thirumalagiri(M), Suryapet",
+    "pin": "508223",
+    "lat": 17.482558,
+    "lng": 79.445529,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK02168",
+    "name": "Chamakori Shiv Shankar",
+    "address": "D No 177 Besthagudem Road Narsinghbhatla (Village) & Nalgonda (Mandal) 508244",
+    "pin": "508244",
+    "lat": 17.103158,
+    "lng": 79.129542,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK20574",
+    "name": "Gummitha Venkat Reddy (Secretary)",
+    "address": "H.No 5-250 Chekpost Bazar Near Gramapanchayathi, Mellacheruvu(V), Mellachervu(M), Suryapet",
+    "pin": "508246",
+    "lat": 16.802001,
+    "lng": 79.976145,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK08661",
+    "name": "A. Lalitha",
+    "address": "D. No. 4-4-31, Brahman Wadi, Mahabubnagar",
+    "pin": "509001",
+    "lat": 16.789004,
+    "lng": 77.988718,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK13212",
+    "name": "Radha",
+    "address": "D.NO.14-5-18/1, christianpally, Mahbubnagar (M+OG) (V),Mahabuanagar, Mahabubnagar",
+    "pin": "509001",
+    "lat": 16.788253,
+    "lng": 77.988833,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK20057",
+    "name": "Sri Lakshmi Medical Hall",
+    "address": "Main Entrance Circulating Area, Adjacent to Ambulance Shed, Railway Station Mahbubnagar, Mahabubnagar",
+    "pin": "509001",
+    "lat": 16.788721,
+    "lng": 77.988817,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK21477",
+    "name": "Gopu Ramana Reddy",
+    "address": "6-3-23/11/1, Shop No 1 Bandameedipally X Roads Hanumanpura Mahabubnagar Bandameedipally",
+    "pin": "509001",
+    "lat": 16.788929,
+    "lng": 77.988869,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK22926",
+    "name": "Ravi Kumar Phyavula",
+    "address": "No. 15-4-33/21/C, Shutter No.2, Opp. NCC Cadet Corps, Bandameedipally, Mahbubnagar (M + OG)(V), Mahabubnagar",
+    "pin": "509001",
+    "lat": 16.789121,
+    "lng": 77.988478,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK15535",
+    "name": "A Myna",
+    "address": "Govt GeneralHospital GGH, Wanaparthy",
+    "pin": "509103",
+    "lat": 16.364305,
+    "lng": 78.06417,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK20474",
+    "name": "Ayesha Sulthana",
+    "address": "D.N.No-1-142, Srirangapur(V), Srirangapur(M), Wanaparthy",
+    "pin": "509120",
+    "lat": 17.090607,
+    "lng": 78.084665,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK20648",
+    "name": "Kommuri Shraddha",
+    "address": "D.No-2, 2-207, Atmakur (V), Atmakoor(M), Wanaparthy",
+    "pin": "509131",
+    "lat": 16.33522,
+    "lng": 77.811171,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK02158",
+    "name": "Chevva Ashok Kumar",
+    "address": "3124 Amrabad Amrabad (V) Amrabad (M) Nagarkurnool 509201",
+    "pin": "509201",
+    "lat": 16.376321,
+    "lng": 78.832747,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK02820",
+    "name": "B. Neelamma/Star Mahila Mandali",
+    "address": "61 Peddakothapalle (V) and Mandal Nagar Kurnool 509209, Nagarkurnool",
+    "pin": "509209",
+    "lat": 16.485629,
+    "lng": 78.315531,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK03104",
+    "name": "Rajasekhar",
+    "address": "11124Chowk Bazar Naraynpet (V) Narayanpet (M) Mahabub Nagar",
+    "pin": "509210",
+    "lat": 16.74038,
+    "lng": 77.52507,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK03860",
+    "name": "Mr. Siliveri Bikshapathi",
+    "address": "11-242/1 Shop No. 01, Ram Mandir Road, Bhavani Nagar Colony, Shadnagar, Ranga Reddy",
+    "pin": "509216",
+    "lat": 17.068659,
+    "lng": 78.20847,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK06334",
+    "name": "S. Venkatesham",
+    "address": "7-1-Su0001, Suleman Colony Shadnagar, Ranga Reddy",
+    "pin": "509216",
+    "lat": 17.069079,
+    "lng": 78.208407,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK08315",
+    "name": "N. Ganghadhar Yadav",
+    "address": "D No:5-187/2/1, Shop No.1 T.Anjaiah Colony, Keshampet Road, Shad Nagar, Ranga Reddy",
+    "pin": "509216",
+    "lat": 17.068534,
+    "lng": 78.208675,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK21589",
+    "name": "Chakali Manjula",
+    "address": "H.No. 18-421 To 18-424, Shutter No.3, Thirumala colony, Parigi Road, Shadnagar, Farooqnagar, Ranga Reddy",
+    "pin": "509216",
+    "lat": 17.068247,
+    "lng": 78.207755,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK25111",
+    "name": "Siliveri Srivarshini",
+    "address": "D. No. 4-4/267SP/A/1, Shutter No.1, Ground Floor, Srinilayam, Near Cherry Blossom Public School, Sri, Ranga Reddy",
+    "pin": "509216",
+    "lat": 17.068877,
+    "lng": 78.207694,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK10187",
+    "name": "Bijvar Manjula",
+    "address": "H. No. 3, Parepally Complex, First Floor, Beside Muthoot Finance, Kothur Village, kothur Mandal, Ranga Reddy",
+    "pin": "509228",
+    "lat": 17.148824,
+    "lng": 78.286732,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK15301",
+    "name": "Sarala",
+    "address": "D.No. 13-137/4,Shutter No.4,Ground Floor, Srinivasa NagarColony, Opp. MPDO Office, Badepally R, Mahabubnagar",
+    "pin": "509301",
+    "lat": 16.754755,
+    "lng": 78.144119,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK02160",
+    "name": "Venkatesh",
+    "address": "121 Hanuman Temple Opposite Hanwada (V) Hanwada (M) 509334, Mahabubnagar",
+    "pin": "509334",
+    "lat": 16.825537,
+    "lng": 77.897563,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK04859",
+    "name": "Mr. Edgi Rajender",
+    "address": "6-13, MOHAMMADABAD, GANDID, MAHABUBNAGAR, TELANGANA",
+    "pin": "509337",
+    "lat": 16.90095,
+    "lng": 77.853201,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK10375",
+    "name": "Gopu Ramana Reddy",
+    "address": "H. No. 3-63, Ghattu Village Post, Ghattu Mandal, Jogulamba Gadwal",
+    "pin": "509375",
+    "lat": 16.400344,
+    "lng": 78.639249,
+    "phone": "",
+    "state": "Telangana"
+  },
+  {
+    "kendra_code": "PMBJK03628",
+    "name": "Mr. A. Baswaraj,\"",
+    "address": "5-352, MAIN ROAD,MAKTHAL, Mahabubnagar",
+    "pin": "509407",
+    "lat": 16.844023,
+    "lng": 77.524102,
+    "phone": "",
     "state": "Telangana"
   }
 ]

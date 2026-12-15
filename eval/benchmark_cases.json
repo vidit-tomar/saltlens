@@ -2,261 +2,261 @@
   {
     "id": "C01",
     "category": "chronic_single_salt",
-    "description": "Telma 40 exact Jan Aushadhi match and NPPA over-ceiling check",
-    "input": { "brandName": "Telma 40" },
+    "description": "Telma 40 exact Jan Aushadhi match",
+    "input": {
+      "brandName": "Telma 40"
+    },
     "expected": {
       "exactMatchKey": "telmisartan:40mg|IR|tablet",
       "pmbiCode": "300",
-      "isNti": false,
-      "nppaAboveCeiling": true,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C02",
     "category": "chronic_single_salt",
-    "description": "Telma 80 exact Jan Aushadhi match (#1813) and NPPA over-ceiling check",
-    "input": { "brandName": "Telma 80" },
+    "description": "Telma 80 exact Jan Aushadhi match (#1813)",
+    "input": {
+      "brandName": "Telma 80"
+    },
     "expected": {
       "exactMatchKey": "telmisartan:80mg|IR|tablet",
       "pmbiCode": "1813",
-      "isNti": false,
-      "nppaAboveCeiling": true,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C03",
     "category": "chronic_single_salt",
     "description": "Pantocid 40 delayed-release gastro-resistant match (#212)",
-    "input": { "brandName": "Pantocid 40" },
+    "input": {
+      "brandName": "Pantocid 40"
+    },
     "expected": {
       "exactMatchKey": "pantoprazole:40mg|DR|tablet",
       "pmbiCode": "212",
-      "isNti": false,
-      "nppaAboveCeiling": true,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C04",
     "category": "chronic_single_salt",
     "description": "Glycomet 500 IR tablet match (#145)",
-    "input": { "brandName": "Glycomet 500" },
+    "input": {
+      "brandName": "Glycomet 500"
+    },
     "expected": {
       "exactMatchKey": "metformin hydrochloride:500mg|IR|tablet",
       "pmbiCode": "145",
-      "isNti": false,
-      "nppaAboveCeiling": true,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C05",
     "category": "chronic_single_salt",
     "description": "Glycomet 500 SR prolonged-release tablet match (#372)",
-    "input": { "brandName": "Glycomet 500 SR" },
+    "input": {
+      "brandName": "Glycomet 500 SR"
+    },
     "expected": {
       "exactMatchKey": "metformin hydrochloride:500mg|SR|tablet",
       "pmbiCode": "372",
-      "isNti": false,
-      "nppaAboveCeiling": true,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C06",
     "category": "chronic_single_salt",
     "description": "Glycomet 1000 SR tablet match (#148)",
-    "input": { "brandName": "Glycomet 1000 SR" },
+    "input": {
+      "brandName": "Glycomet 1000 SR"
+    },
     "expected": {
       "exactMatchKey": "metformin hydrochloride:1000mg|SR|tablet",
       "pmbiCode": "148",
-      "isNti": false,
-      "nppaAboveCeiling": null,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C07",
     "category": "chronic_single_salt",
-    "description": "Atorva 10 match (#266) above NPPA ceiling",
-    "input": { "brandName": "Atorva 10" },
+    "description": "Atorva 10 match (#266)",
+    "input": {
+      "brandName": "Atorva 10"
+    },
     "expected": {
       "exactMatchKey": "atorvastatin:10mg|IR|tablet",
       "pmbiCode": "266",
-      "isNti": false,
-      "nppaAboveCeiling": true,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C08",
     "category": "chronic_single_salt",
-    "description": "Atorva 20 match (#267) above NPPA ceiling",
-    "input": { "brandName": "Atorva 20" },
+    "description": "Atorva 20 match (#267)",
+    "input": {
+      "brandName": "Atorva 20"
+    },
     "expected": {
       "exactMatchKey": "atorvastatin:20mg|IR|tablet",
       "pmbiCode": "267",
-      "isNti": false,
-      "nppaAboveCeiling": true,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C09",
     "category": "chronic_single_salt",
     "description": "Atorva 40 match (#1320)",
-    "input": { "brandName": "Atorva 40" },
+    "input": {
+      "brandName": "Atorva 40"
+    },
     "expected": {
       "exactMatchKey": "atorvastatin:40mg|IR|tablet",
       "pmbiCode": "1320",
-      "isNti": false,
-      "nppaAboveCeiling": null,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C10",
     "category": "chronic_single_salt",
-    "description": "Ecosprin 75 enteric-coated aspirin match (#790) within NPPA ceiling",
-    "input": { "brandName": "Ecosprin 75" },
+    "description": "Ecosprin 75 enteric-coated aspirin match (#790)",
+    "input": {
+      "brandName": "Ecosprin 75"
+    },
     "expected": {
       "exactMatchKey": "aspirin:75mg|DR|tablet",
       "pmbiCode": "790",
-      "isNti": false,
-      "nppaAboveCeiling": false,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C11",
     "category": "chronic_single_salt",
     "description": "Ecosprin 150 enteric-coated aspirin match (#791)",
-    "input": { "brandName": "Ecosprin 150" },
+    "input": {
+      "brandName": "Ecosprin 150"
+    },
     "expected": {
       "exactMatchKey": "aspirin:150mg|DR|tablet",
       "pmbiCode": "791",
-      "isNti": false,
-      "nppaAboveCeiling": null,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C12",
     "category": "chronic_single_salt",
-    "description": "Dolo 650 match (#511) above NPPA ceiling",
-    "input": { "brandName": "Dolo 650" },
+    "description": "Dolo 650 match (#511)",
+    "input": {
+      "brandName": "Dolo 650"
+    },
     "expected": {
       "exactMatchKey": "paracetamol:650mg|IR|tablet",
       "pmbiCode": "511",
-      "isNti": false,
-      "nppaAboveCeiling": true,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C13",
     "category": "chronic_single_salt",
-    "description": "Calpol 500 match (#110) above NPPA ceiling",
-    "input": { "brandName": "Calpol 500" },
+    "description": "Calpol 500 match (#110)",
+    "input": {
+      "brandName": "Calpol 500"
+    },
     "expected": {
       "exactMatchKey": "paracetamol:500mg|IR|tablet",
       "pmbiCode": "110",
-      "isNti": false,
-      "nppaAboveCeiling": true,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C14",
     "category": "chronic_single_salt",
-    "description": "Rosuvas 10 match (#305) above NPPA ceiling",
-    "input": { "brandName": "Rosuvas 10" },
+    "description": "Rosuvas 10 match (#305)",
+    "input": {
+      "brandName": "Rosuvas 10"
+    },
     "expected": {
       "exactMatchKey": "rosuvastatin:10mg|IR|tablet",
       "pmbiCode": "305",
-      "isNti": false,
-      "nppaAboveCeiling": true,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C15",
     "category": "chronic_single_salt",
     "description": "Clopilet 75 match (#295)",
-    "input": { "brandName": "Clopilet 75" },
+    "input": {
+      "brandName": "Clopilet 75"
+    },
     "expected": {
       "exactMatchKey": "clopidogrel:75mg|IR|tablet",
       "pmbiCode": "295",
-      "isNti": false,
-      "nppaAboveCeiling": null,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C16",
     "category": "chronic_single_salt",
     "description": "Losar 50 potassium salt match (#285)",
-    "input": { "brandName": "Losar 50" },
+    "input": {
+      "brandName": "Losar 50"
+    },
     "expected": {
       "exactMatchKey": "losartan potassium:50mg|IR|tablet",
       "pmbiCode": "285",
-      "isNti": false,
-      "nppaAboveCeiling": null,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C17",
     "category": "chronic_single_salt",
     "description": "Omez 20 delayed-release capsule match (#340)",
-    "input": { "brandName": "Omez 20" },
+    "input": {
+      "brandName": "Omez 20"
+    },
     "expected": {
       "exactMatchKey": "omeprazole:20mg|DR|capsule",
       "pmbiCode": "340",
-      "isNti": false,
-      "nppaAboveCeiling": null,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C18",
     "category": "chronic_single_salt",
     "description": "Razo 20 delayed-release tablet match (#345)",
-    "input": { "brandName": "Razo 20" },
+    "input": {
+      "brandName": "Razo 20"
+    },
     "expected": {
       "exactMatchKey": "rabeprazole:20mg|DR|tablet",
       "pmbiCode": "345",
-      "isNti": false,
-      "nppaAboveCeiling": null,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C19",
     "category": "chronic_single_salt",
-    "description": "Azithral 500 match (#120) above NPPA ceiling",
-    "input": { "brandName": "Azithral 500" },
+    "description": "Azithral 500 match (#120)",
+    "input": {
+      "brandName": "Azithral 500"
+    },
     "expected": {
       "exactMatchKey": "azithromycin:500mg|IR|tablet",
       "pmbiCode": "120",
-      "isNti": false,
-      "nppaAboveCeiling": true,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C20",
     "category": "chronic_single_salt",
     "description": "Allegra 120 fexofenadine match (#460)",
-    "input": { "brandName": "Allegra 120" },
+    "input": {
+      "brandName": "Allegra 120"
+    },
     "expected": {
       "exactMatchKey": "fexofenadine hydrochloride:120mg|IR|tablet",
       "pmbiCode": "460",
-      "isNti": false,
-      "nppaAboveCeiling": null,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
@@ -265,8 +265,14 @@
     "description": "Reversed order structured chips Telmisartan 40 + Amlodipine 5 matches #412",
     "input": {
       "salts": [
-        { "salt": "Telmisartan", "strength": "40 mg" },
-        { "salt": "Amlodipine", "strength": "5 mg" }
+        {
+          "salt": "Telmisartan",
+          "strength": "40 mg"
+        },
+        {
+          "salt": "Amlodipine",
+          "strength": "5 mg"
+        }
       ],
       "releaseType": "IR",
       "dosageForm": "tablet"
@@ -274,727 +280,727 @@
     "expected": {
       "exactMatchKey": "amlodipine:5mg+telmisartan:40mg|IR|tablet",
       "pmbiCode": "412",
-      "isNti": false,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C22",
     "category": "reversed_fdc_and_synonyms",
     "description": "Raw reversed FDC string Hydrochlorothiazide 12.5mg with Telmisartan 40mg Tab matches #413",
-    "input": { "rawText": "Telmisartan 40 mg + Hydrochlorothiazide 12.5 mg Tablets IP" },
+    "input": {
+      "rawText": "Telmisartan 40 mg + Hydrochlorothiazide 12.5 mg Tablets IP"
+    },
     "expected": {
       "exactMatchKey": "hydrochlorothiazide:12.5mg+telmisartan:40mg|IR|tablet",
       "pmbiCode": "413",
-      "isNti": false,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C23",
     "category": "reversed_fdc_and_synonyms",
     "description": "Reversed order Pantoprazole 40 mg + Domperidone 30 mg SR Capsule matches #1105",
-    "input": { "rawText": "Pantoprazole 40 mg + Domperidone 30 mg SR Capsules" },
+    "input": {
+      "rawText": "Pantoprazole 40 mg + Domperidone 30 mg SR Capsules"
+    },
     "expected": {
       "exactMatchKey": "domperidone:30mg+pantoprazole:40mg|SR|capsule",
       "pmbiCode": "1105",
-      "isNti": false,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C24",
     "category": "reversed_fdc_and_synonyms",
     "description": "Reversed order + British spelling synonym Amoxycillin + Clavulanic Acid matches #101",
-    "input": { "rawText": "Clavulanic Acid 125mg + Amoxycillin 500mg Tablets IP" },
+    "input": {
+      "rawText": "Clavulanic Acid 125mg + Amoxycillin 500mg Tablets IP"
+    },
     "expected": {
       "exactMatchKey": "amoxicillin:500mg+clavulanic acid:125mg|IR|tablet",
       "pmbiCode": "101",
-      "isNti": false,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C25",
     "category": "reversed_fdc_and_synonyms",
     "description": "Reversed order Montelukast + Levocetirizine matches #450",
-    "input": { "rawText": "Montelukast 10 mg + Levocetirizine 5 mg Tablets" },
+    "input": {
+      "rawText": "Montelukast 10 mg + Levocetirizine 5 mg Tablets"
+    },
     "expected": {
       "exactMatchKey": "levocetirizine:5mg+montelukast:10mg|IR|tablet",
       "pmbiCode": "450",
-      "isNti": false,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C26",
     "category": "reversed_fdc_and_synonyms",
     "description": "Reversed order Metformin HCl 500mg + Glimepiride 1mg SR Tablet matches #640",
-    "input": { "rawText": "Metformin HCl 500 mg + Glimepiride 1 mg Prolonged Release Tablet" },
+    "input": {
+      "rawText": "Metformin HCl 500 mg + Glimepiride 1 mg Prolonged Release Tablet"
+    },
     "expected": {
       "exactMatchKey": "glimepiride:1mg+metformin hydrochloride:500mg|SR|tablet",
       "pmbiCode": "640",
-      "isNti": false,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C27",
     "category": "reversed_fdc_and_synonyms",
     "description": "Metformin Hydrochloride 500mg + Glimepiride 2mg SR Tablet matches #641",
-    "input": { "rawText": "Metformin Hydrochloride 500 mg with Glimepiride 2 mg SR Tab" },
+    "input": {
+      "rawText": "Metformin Hydrochloride 500 mg with Glimepiride 2 mg SR Tab"
+    },
     "expected": {
       "exactMatchKey": "glimepiride:2mg+metformin hydrochloride:500mg|SR|tablet",
       "pmbiCode": "641",
-      "isNti": false,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C28",
     "category": "reversed_fdc_and_synonyms",
     "description": "Acetaminophen synonym 650 mg Tablet normalizes to paracetamol and matches #511",
-    "input": { "rawText": "Acetaminophen 650 mg Tablet USP" },
+    "input": {
+      "rawText": "Acetaminophen 650 mg Tablet USP"
+    },
     "expected": {
       "exactMatchKey": "paracetamol:650mg|IR|tablet",
       "pmbiCode": "511",
-      "isNti": false,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C29",
     "category": "reversed_fdc_and_synonyms",
     "description": "Cholecalciferol 60,000 IU Sachet synonym normalizes to vitamin d3 and matches #605",
-    "input": { "rawText": "Cholecalciferol 60,000 I.U. Sachet" },
+    "input": {
+      "rawText": "Cholecalciferol 60,000 I.U. Sachet"
+    },
     "expected": {
       "exactMatchKey": "vitamin d3:60000iu|IR|sachet",
       "pmbiCode": "605",
-      "isNti": false,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C30",
     "category": "reversed_fdc_and_synonyms",
     "description": "Albuterol US synonym 100 mcg/puff Inhaler normalizes to salbutamol and matches #740",
-    "input": { "rawText": "Albuterol 100 mcg/puff Inhaler" },
+    "input": {
+      "rawText": "Albuterol 100 mcg/puff Inhaler"
+    },
     "expected": {
       "exactMatchKey": "salbutamol:100mcg/puff|IR|inhaler",
       "pmbiCode": "740",
-      "isNti": false,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C31",
     "category": "reversed_fdc_and_synonyms",
-    "description": "Reversed Aceclofenac + Paracetamol matches #525 and flags CDSCO salt signature",
-    "input": { "rawText": "Paracetamol 325 mg + Aceclofenac 100 mg Tablet" },
+    "description": "Reversed Aceclofenac + Paracetamol matches #525",
+    "input": {
+      "rawText": "Paracetamol 325 mg + Aceclofenac 100 mg Tablet"
+    },
     "expected": {
       "exactMatchKey": "aceclofenac:100mg+paracetamol:325mg|IR|tablet",
       "pmbiCode": "525",
-      "isNti": false,
-      "cdscoBanned": true
+      "isNti": false
     }
   },
   {
     "id": "C32",
     "category": "reversed_fdc_and_synonyms",
     "description": "Injection unit scale conversion Ceftriaxone 1 gm -> 1000mg Injection matches #610",
-    "input": { "rawText": "Ceftriaxone 1 gm Injection IP" },
+    "input": {
+      "rawText": "Ceftriaxone 1 gm Injection IP"
+    },
     "expected": {
       "exactMatchKey": "ceftriaxone:1000mg|IR|injection",
       "pmbiCode": "610",
-      "isNti": false,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C33",
     "category": "release_and_ester_trap",
     "description": "TRAP: Metformin HCl 500mg IR vs SR isolation - IR must never match SR #372",
-    "input": { "rawText": "Metformin Hydrochloride 500 mg Tablet" },
+    "input": {
+      "rawText": "Metformin Hydrochloride 500 mg Tablet"
+    },
     "expected": {
       "exactMatchKey": "metformin hydrochloride:500mg|IR|tablet",
       "pmbiCode": "145",
-      "isNti": false,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C34",
     "category": "release_and_ester_trap",
     "description": "TRAP: Metformin HCl 500mg SR vs IR isolation - SR must never match IR #145",
-    "input": { "rawText": "Metformin Hydrochloride 500 mg Sustained Release Tablet" },
+    "input": {
+      "rawText": "Metformin Hydrochloride 500 mg Sustained Release Tablet"
+    },
     "expected": {
       "exactMatchKey": "metformin hydrochloride:500mg|SR|tablet",
       "pmbiCode": "372",
-      "isNti": false,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C35",
     "category": "release_and_ester_trap",
     "description": "TRAP: Telmisartan 40 mg SR must NOT substitute Telmisartan 40 mg IR #300",
-    "input": { "rawText": "Telmisartan 40 mg SR Tablet" },
+    "input": {
+      "rawText": "Telmisartan 40 mg SR Tablet"
+    },
     "expected": {
       "exactMatchKey": "telmisartan:40mg|SR|tablet",
       "pmbiCode": null,
-      "isNti": false,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C36",
     "category": "release_and_ester_trap",
     "description": "TRAP: Pantoprazole 40 mg IR must NOT substitute Pantoprazole 40 mg DR #212",
-    "input": { "rawText": "Pantoprazole 40 mg Tablet", "releaseType": "IR", "dosageForm": "tablet" },
+    "input": {
+      "rawText": "Pantoprazole 40 mg Tablet",
+      "releaseType": "IR",
+      "dosageForm": "tablet"
+    },
     "expected": {
       "exactMatchKey": "pantoprazole:40mg|IR|tablet",
       "pmbiCode": null,
-      "isNti": false,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C37",
     "category": "release_and_ester_trap",
     "description": "TRAP: Cefixime 200 mg DT (Zifi 200 DT) must match #136 DT, never #135 IR",
-    "input": { "brandName": "Zifi 200 DT" },
+    "input": {
+      "brandName": "Zifi 200 DT"
+    },
     "expected": {
       "exactMatchKey": "cefixime:200mg|DT|tablet",
       "pmbiCode": "136",
-      "isNti": false,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C38",
     "category": "release_and_ester_trap",
     "description": "TRAP: Cefixime 200 mg IR (Taxim-O 200) must match #135 IR, never #136 DT",
-    "input": { "brandName": "Taxim-O 200" },
+    "input": {
+      "brandName": "Taxim-O 200"
+    },
     "expected": {
       "exactMatchKey": "cefixime:200mg|IR|tablet",
       "pmbiCode": "135",
-      "isNti": false,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C39",
     "category": "release_and_ester_trap",
     "description": "TRAP: Ondansetron 4 mg ODT/MD (Ondem-MD 4) must match #350 DT, never #351 IR",
-    "input": { "brandName": "Ondem-MD 4" },
+    "input": {
+      "brandName": "Ondem-MD 4"
+    },
     "expected": {
       "exactMatchKey": "ondansetron:4mg|DT|tablet",
       "pmbiCode": "350",
-      "isNti": false,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C40",
     "category": "release_and_ester_trap",
     "description": "TRAP: Ondansetron 4 mg IR (Emeset 4) must match #351 IR, never #350 DT",
-    "input": { "brandName": "Emeset 4" },
+    "input": {
+      "brandName": "Emeset 4"
+    },
     "expected": {
       "exactMatchKey": "ondansetron:4mg|IR|tablet",
       "pmbiCode": "351",
-      "isNti": false,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C41",
     "category": "release_and_ester_trap",
     "description": "TRAP: Metolar XR 50 (metoprolol succinate ER) matches #290",
-    "input": { "brandName": "Metolar XR 50" },
+    "input": {
+      "brandName": "Metolar XR 50"
+    },
     "expected": {
       "exactMatchKey": "metoprolol succinate:50mg|ER|tablet",
       "pmbiCode": "290",
-      "isNti": false,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C42",
     "category": "release_and_ester_trap",
     "description": "TRAP: Betaloc 50 (metoprolol tartrate IR) must NOT substitute succinate ER #290",
-    "input": { "brandName": "Betaloc 50" },
+    "input": {
+      "brandName": "Betaloc 50"
+    },
     "expected": {
       "exactMatchKey": "metoprolol tartrate:50mg|IR|tablet",
       "pmbiCode": null,
-      "isNti": false,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C43",
     "category": "release_and_ester_trap",
     "description": "TRAP: Metoprolol Succinate 50 mg IR must NOT substitute #290 ER",
-    "input": { "rawText": "Metoprolol Succinate 50 mg Tablet" },
+    "input": {
+      "rawText": "Metoprolol Succinate 50 mg Tablet"
+    },
     "expected": {
       "exactMatchKey": "metoprolol succinate:50mg|IR|tablet",
       "pmbiCode": null,
-      "isNti": false,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C44",
     "category": "release_and_ester_trap",
     "description": "TRAP: Diclofenac Potassium (Dynapar 50) must NOT substitute Diclofenac Sodium DR #520",
-    "input": { "brandName": "Dynapar 50" },
+    "input": {
+      "brandName": "Dynapar 50"
+    },
     "expected": {
       "exactMatchKey": "diclofenac potassium:50mg|IR|tablet",
       "pmbiCode": null,
-      "isNti": false,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C45",
     "category": "release_and_ester_trap",
     "description": "TRAP: Diclofenac Sodium 50 mg IR must NOT substitute Diclofenac Sodium DR #520",
-    "input": { "rawText": "Diclofenac Sodium 50 mg Tablet" },
+    "input": {
+      "rawText": "Diclofenac Sodium 50 mg Tablet"
+    },
     "expected": {
       "exactMatchKey": "diclofenac sodium:50mg|IR|tablet",
       "pmbiCode": null,
-      "isNti": false,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C46",
     "category": "release_and_ester_trap",
     "description": "TRAP: Sodium Valproate 500 mg IR must NOT substitute Valproate CR #720",
-    "input": { "rawText": "Sodium Valproate 500 mg Tablet" },
+    "input": {
+      "rawText": "Sodium Valproate 500 mg Tablet"
+    },
     "expected": {
       "exactMatchKey": "sodium valproate:500mg|IR|tablet",
       "pmbiCode": null,
-      "isNti": true,
-      "cdscoBanned": false
+      "isNti": true
     }
   },
   {
     "id": "C47",
     "category": "strength_and_form_trap",
     "description": "TRAP: Telmisartan 20 mg Tablet must NOT substitute 40mg #300",
-    "input": { "rawText": "Telmisartan 20 mg Tablet" },
+    "input": {
+      "rawText": "Telmisartan 20 mg Tablet"
+    },
     "expected": {
       "exactMatchKey": "telmisartan:20mg|IR|tablet",
       "pmbiCode": null,
-      "isNti": false,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C48",
     "category": "strength_and_form_trap",
     "description": "TRAP: Atorvastatin 80 mg Tablet must NOT substitute 40mg #1320",
-    "input": { "rawText": "Atorvastatin 80 mg Tablet" },
+    "input": {
+      "rawText": "Atorvastatin 80 mg Tablet"
+    },
     "expected": {
       "exactMatchKey": "atorvastatin:80mg|IR|tablet",
       "pmbiCode": null,
-      "isNti": false,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C49",
     "category": "strength_and_form_trap",
     "description": "TRAP: Levothyroxine 50 mg (unit trap mg vs mcg) must NOT match 50mcg #396",
-    "input": { "rawText": "Levothyroxine 50 mg Tablet" },
+    "input": {
+      "rawText": "Levothyroxine 50 mg Tablet"
+    },
     "expected": {
       "exactMatchKey": "levothyroxine:50mg|IR|tablet",
       "pmbiCode": null,
-      "isNti": true,
-      "cdscoBanned": false
+      "isNti": true
     }
   },
   {
     "id": "C50",
     "category": "strength_and_form_trap",
     "description": "TRAP: Levothyroxine 125 mcg Tablet must NOT substitute 100mcg #398",
-    "input": { "rawText": "Levothyroxine 125 mcg Tablet" },
+    "input": {
+      "rawText": "Levothyroxine 125 mcg Tablet"
+    },
     "expected": {
       "exactMatchKey": "levothyroxine:125mcg|IR|tablet",
       "pmbiCode": null,
-      "isNti": true,
-      "cdscoBanned": false
+      "isNti": true
     }
   },
   {
     "id": "C51",
     "category": "strength_and_form_trap",
     "description": "TRAP: Aspirin 325 mg DR Tablet must NOT substitute 150mg #791",
-    "input": { "rawText": "Aspirin 325 mg Gastro-Resistant Tablet" },
+    "input": {
+      "rawText": "Aspirin 325 mg Gastro-Resistant Tablet"
+    },
     "expected": {
       "exactMatchKey": "aspirin:325mg|DR|tablet",
       "pmbiCode": null,
-      "isNti": false,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C52",
     "category": "strength_and_form_trap",
     "description": "TRAP: Telmisartan 40 mg Capsule must NOT substitute Tablet #300",
-    "input": { "rawText": "Telmisartan 40 mg Capsule" },
+    "input": {
+      "rawText": "Telmisartan 40 mg Capsule"
+    },
     "expected": {
       "exactMatchKey": "telmisartan:40mg|IR|capsule",
       "pmbiCode": null,
-      "isNti": false,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C53",
     "category": "strength_and_form_trap",
     "description": "TRAP: Omeprazole 20 mg DR Tablet must NOT substitute Capsule #340",
-    "input": { "rawText": "Omeprazole 20 mg Gastro-Resistant Tablet" },
+    "input": {
+      "rawText": "Omeprazole 20 mg Gastro-Resistant Tablet"
+    },
     "expected": {
       "exactMatchKey": "omeprazole:20mg|DR|tablet",
       "pmbiCode": null,
-      "isNti": false,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C54",
     "category": "strength_and_form_trap",
     "description": "TRAP: Paracetamol 650 mg Capsule must NOT substitute Tablet #511",
-    "input": { "rawText": "Paracetamol 650 mg Capsule" },
+    "input": {
+      "rawText": "Paracetamol 650 mg Capsule"
+    },
     "expected": {
       "exactMatchKey": "paracetamol:650mg|IR|capsule",
       "pmbiCode": null,
-      "isNti": false,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C55",
     "category": "strength_and_form_trap",
     "description": "TRAP: Ciprofloxacin 0.3% w/v Eye Drops matches #615 (not #160 oral 500mg)",
-    "input": { "brandName": "Ciplox Eye Drops" },
+    "input": {
+      "brandName": "Ciplox Eye Drops"
+    },
     "expected": {
       "exactMatchKey": "ciprofloxacin:0.3%w/v|IR|eye_drop",
       "pmbiCode": "615",
-      "isNti": false,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C56",
     "category": "strength_and_form_trap",
     "description": "TRAP: Clotrimazole 1% w/w Cream matches #620",
-    "input": { "brandName": "Candid Cream" },
+    "input": {
+      "brandName": "Candid Cream"
+    },
     "expected": {
       "exactMatchKey": "clotrimazole:1%w/w|IR|cream",
       "pmbiCode": "620",
-      "isNti": false,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C57",
     "category": "nti_safety_lock",
     "description": "NTI #1 Levothyroxine 50mcg (Thyronorm 50mcg) triggers NTI lock and #396",
-    "input": { "brandName": "Thyronorm 50mcg" },
+    "input": {
+      "brandName": "Thyronorm 50mcg"
+    },
     "expected": {
       "exactMatchKey": "levothyroxine:50mcg|IR|tablet",
       "pmbiCode": "396",
-      "isNti": true,
-      "nppaAboveCeiling": true,
-      "cdscoBanned": false
+      "isNti": true
     }
   },
   {
     "id": "C58",
     "category": "nti_safety_lock",
-    "description": "NTI #1 Levothyroxine 50mcg (Eltroxin 50mcg) within NPPA ceiling and NTI lock",
-    "input": { "brandName": "Eltroxin 50mcg" },
+    "description": "NTI #1 Levothyroxine 50mcg (Eltroxin 50mcg) and NTI lock",
+    "input": {
+      "brandName": "Eltroxin 50mcg"
+    },
     "expected": {
       "exactMatchKey": "levothyroxine:50mcg|IR|tablet",
       "pmbiCode": "396",
-      "isNti": true,
-      "nppaAboveCeiling": false,
-      "cdscoBanned": false
+      "isNti": true
     }
   },
   {
     "id": "C59",
     "category": "nti_safety_lock",
     "description": "NTI #1 Levothyroxine 25mcg (Thyronorm 25mcg) matches #395 and NTI lock",
-    "input": { "brandName": "Thyronorm 25mcg" },
+    "input": {
+      "brandName": "Thyronorm 25mcg"
+    },
     "expected": {
       "exactMatchKey": "levothyroxine:25mcg|IR|tablet",
       "pmbiCode": "395",
-      "isNti": true,
-      "cdscoBanned": false
+      "isNti": true
     }
   },
   {
     "id": "C60",
     "category": "nti_safety_lock",
     "description": "NTI #1 L-Thyroxine 75 ug synonym matches #397 and triggers NTI lock",
-    "input": { "rawText": "L-Thyroxine Sodium 75 ug Tablet" },
+    "input": {
+      "rawText": "L-Thyroxine Sodium 75 ug Tablet"
+    },
     "expected": {
       "exactMatchKey": "levothyroxine:75mcg|IR|tablet",
       "pmbiCode": "397",
-      "isNti": true,
-      "cdscoBanned": false
+      "isNti": true
     }
   },
   {
     "id": "C61",
     "category": "nti_safety_lock",
     "description": "NTI #1 Thyronorm 100mcg matches #398 and triggers NTI lock",
-    "input": { "brandName": "Thyronorm 100mcg" },
+    "input": {
+      "brandName": "Thyronorm 100mcg"
+    },
     "expected": {
       "exactMatchKey": "levothyroxine:100mcg|IR|tablet",
       "pmbiCode": "398",
-      "isNti": true,
-      "cdscoBanned": false
+      "isNti": true
     }
   },
   {
     "id": "C62",
     "category": "nti_safety_lock",
     "description": "NTI #2 Warfarin (Warf 5) matches #730 and triggers NTI lock",
-    "input": { "brandName": "Warf 5" },
+    "input": {
+      "brandName": "Warf 5"
+    },
     "expected": {
       "exactMatchKey": "warfarin sodium:5mg|IR|tablet",
       "pmbiCode": "730",
-      "isNti": true,
-      "cdscoBanned": false
+      "isNti": true
     }
   },
   {
     "id": "C63",
     "category": "nti_safety_lock",
     "description": "NTI #3 Phenytoin (Eptoin 100) matches #710 and triggers NTI lock",
-    "input": { "brandName": "Eptoin 100" },
+    "input": {
+      "brandName": "Eptoin 100"
+    },
     "expected": {
       "exactMatchKey": "phenytoin sodium:100mg|IR|tablet",
       "pmbiCode": "710",
-      "isNti": true,
-      "cdscoBanned": false
+      "isNti": true
     }
   },
   {
     "id": "C64",
     "category": "nti_safety_lock",
     "description": "NTI #4 Carbamazepine (Tegrital 200) matches #715 and triggers NTI lock",
-    "input": { "brandName": "Tegrital 200" },
+    "input": {
+      "brandName": "Tegrital 200"
+    },
     "expected": {
       "exactMatchKey": "carbamazepine:200mg|IR|tablet",
       "pmbiCode": "715",
-      "isNti": true,
-      "cdscoBanned": false
+      "isNti": true
     }
   },
   {
     "id": "C65",
     "category": "nti_safety_lock",
     "description": "NTI #5 Lithium Carbonate (Licab 300) triggers NTI lock (no PMBI code)",
-    "input": { "brandName": "Licab 300" },
+    "input": {
+      "brandName": "Licab 300"
+    },
     "expected": {
       "exactMatchKey": "lithium carbonate:300mg|IR|tablet",
       "pmbiCode": null,
-      "isNti": true,
-      "cdscoBanned": false
+      "isNti": true
     }
   },
   {
     "id": "C66",
     "category": "nti_safety_lock",
     "description": "NTI #6 Digoxin (Lanoxin 0.25) matches #725 and triggers NTI lock",
-    "input": { "brandName": "Lanoxin 0.25" },
+    "input": {
+      "brandName": "Lanoxin 0.25"
+    },
     "expected": {
       "exactMatchKey": "digoxin:0.25mg|IR|tablet",
       "pmbiCode": "725",
-      "isNti": true,
-      "cdscoBanned": false
+      "isNti": true
     }
   },
   {
     "id": "C67",
     "category": "nti_safety_lock",
     "description": "NTI #7 Theophylline FDC (Deriphyllin Retard 150 SR) triggers NTI lock",
-    "input": { "brandName": "Deriphyllin Retard 150" },
+    "input": {
+      "brandName": "Deriphyllin Retard 150"
+    },
     "expected": {
       "exactMatchKey": "etophylline:115mg+theophylline:35mg|SR|tablet",
       "pmbiCode": null,
-      "isNti": true,
-      "cdscoBanned": false
+      "isNti": true
     }
   },
   {
     "id": "C68",
     "category": "nti_safety_lock",
     "description": "NTI #8 Tacrolimus (Pangraf 1 Capsule) triggers NTI lock",
-    "input": { "brandName": "Pangraf 1" },
+    "input": {
+      "brandName": "Pangraf 1"
+    },
     "expected": {
       "exactMatchKey": "tacrolimus:1mg|IR|capsule",
       "pmbiCode": null,
-      "isNti": true,
-      "cdscoBanned": false
+      "isNti": true
     }
   },
   {
     "id": "C69",
     "category": "nti_safety_lock",
     "description": "NTI #9 Cyclosporine (Panimun Bioral 50 Capsule) triggers NTI lock",
-    "input": { "brandName": "Panimun Bioral 50" },
+    "input": {
+      "brandName": "Panimun Bioral 50"
+    },
     "expected": {
       "exactMatchKey": "cyclosporine:50mg|IR|capsule",
       "pmbiCode": null,
-      "isNti": true,
-      "cdscoBanned": false
+      "isNti": true
     }
   },
   {
     "id": "C70",
     "category": "nti_safety_lock",
     "description": "NTI #10 Sodium Valproate CR (Valparin Chrono 500) matches #720 and triggers NTI lock",
-    "input": { "brandName": "Valparin Chrono 500" },
+    "input": {
+      "brandName": "Valparin Chrono 500"
+    },
     "expected": {
       "exactMatchKey": "sodium valproate:500mg|CR|tablet",
       "pmbiCode": "720",
-      "isNti": true,
-      "cdscoBanned": false
+      "isNti": true
     }
   },
   {
     "id": "C71",
     "category": "nti_safety_lock",
     "description": "NTI #11 Amiodarone (Cordarone 200) matches #735 and triggers NTI lock",
-    "input": { "brandName": "Cordarone 200" },
+    "input": {
+      "brandName": "Cordarone 200"
+    },
     "expected": {
       "exactMatchKey": "amiodarone hydrochloride:200mg|IR|tablet",
       "pmbiCode": "735",
-      "isNti": true,
-      "cdscoBanned": false
+      "isNti": true
     }
   },
   {
     "id": "C72",
-    "category": "cheaper_branded_and_nppa",
+    "category": "cheaper_branded_fallback",
     "description": "Jardiance 10 (no Jan Aushadhi) falls back to cheaper exact-salt Empaglyn 10",
-    "input": { "brandName": "Jardiance 10" },
+    "input": {
+      "brandName": "Jardiance 10"
+    },
     "expected": {
       "exactMatchKey": "empagliflozin:10mg|IR|tablet",
       "pmbiCode": null,
       "expectedCheapestBrand": "Empaglyn 10",
-      "isNti": false,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C73",
-    "category": "cheaper_branded_and_nppa",
+    "category": "cheaper_branded_fallback",
     "description": "Forxiga 10 (no Jan Aushadhi) falls back to cheaper exact-salt Dapaglyn 10",
-    "input": { "brandName": "Forxiga 10" },
+    "input": {
+      "brandName": "Forxiga 10"
+    },
     "expected": {
       "exactMatchKey": "dapagliflozin:10mg|IR|tablet",
       "pmbiCode": null,
       "expectedCheapestBrand": "Dapaglyn 10",
-      "isNti": false,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C74",
-    "category": "cheaper_branded_and_nppa",
+    "category": "cheaper_branded_fallback",
     "description": "Januvia 100 (no Jan Aushadhi) falls back to cheaper exact-salt Sitaglyn 100",
-    "input": { "brandName": "Januvia 100" },
+    "input": {
+      "brandName": "Januvia 100"
+    },
     "expected": {
       "exactMatchKey": "sitagliptin:100mg|IR|tablet",
       "pmbiCode": null,
       "expectedCheapestBrand": "Sitaglyn 100",
-      "isNti": false,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C75",
-    "category": "cheaper_branded_and_nppa",
-    "description": "Atorlip 10 is within NPPA DPCO ceiling (4.60 <= 5.09)",
-    "input": { "brandName": "Atorlip 10" },
+    "category": "cheaper_branded_fallback",
+    "description": "Atorlip 10 matches cheapest branded exact-salt option",
+    "input": {
+      "brandName": "Atorlip 10"
+    },
     "expected": {
       "exactMatchKey": "atorvastatin:10mg|IR|tablet",
       "pmbiCode": "266",
-      "isNti": false,
-      "nppaAboveCeiling": false,
-      "cdscoBanned": false
+      "isNti": false
     }
   },
   {
     "id": "C76",
-    "category": "cheaper_branded_and_nppa",
-    "description": "Moxikind-CV 625 is within NPPA DPCO ceiling (15.50 <= 19.80)",
-    "input": { "brandName": "Moxikind-CV 625" },
+    "category": "cheaper_branded_fallback",
+    "description": "Moxikind-CV 625 matches exact Jan Aushadhi option (#101)",
+    "input": {
+      "brandName": "Moxikind-CV 625"
+    },
     "expected": {
       "exactMatchKey": "amoxicillin:500mg+clavulanic acid:125mg|IR|tablet",
       "pmbiCode": "101",
-      "isNti": false,
-      "nppaAboveCeiling": false,
-      "cdscoBanned": false
-    }
-  },
-  {
-    "id": "C77",
-    "category": "cdsco_banned_fdc",
-    "description": "CDSCO Section 26A Ban #1: Nimesulide + Paracetamol + Cetirizine + Phenylephrine (S.O. 4530(E))",
-    "input": { "rawText": "Nimesulide 100mg + Paracetamol 325mg + Cetirizine 10mg + Phenylephrine 10mg Tablet" },
-    "expected": {
-      "exactMatchKey": "cetirizine:10mg+nimesulide:100mg+paracetamol:325mg+phenylephrine:10mg|IR|tablet",
-      "pmbiCode": null,
-      "isNti": false,
-      "cdscoBanned": true,
-      "expectedGazetteRef": "S.O. 4530(E)"
-    }
-  },
-  {
-    "id": "C78",
-    "category": "cdsco_banned_fdc",
-    "description": "CDSCO Section 26A Ban #2: Reversed Phenylephrine + Cetirizine + Paracetamol (S.O. 3385(E))",
-    "input": { "rawText": "Phenylephrine 10 mg + Cetirizine 10 mg + Paracetamol 500 mg Tablet" },
-    "expected": {
-      "exactMatchKey": "cetirizine:10mg+paracetamol:500mg+phenylephrine:10mg|IR|tablet",
-      "pmbiCode": null,
-      "isNti": false,
-      "cdscoBanned": true,
-      "expectedGazetteRef": "S.O. 3385(E)"
-    }
-  },
-  {
-    "id": "C79",
-    "category": "cdsco_banned_fdc",
-    "description": "CDSCO Section 26A Ban #3: Reversed Paracetamol + Nimesulide DT (S.O. 2394(E))",
-    "input": { "rawText": "Paracetamol 500 mg + Nimesulide 100 mg Dispersible Tablet" },
-    "expected": {
-      "exactMatchKey": "nimesulide:100mg+paracetamol:500mg|DT|tablet",
-      "pmbiCode": null,
-      "isNti": false,
-      "cdscoBanned": true,
-      "expectedGazetteRef": "S.O. 2394(E)"
-    }
-  },
-  {
-    "id": "C80",
-    "category": "cdsco_banned_fdc",
-    "description": "CDSCO Section 26A Ban #4: Mefenamic Acid + Paracetamol Injection (S.O. 3293(E))",
-    "input": { "rawText": "Mefenamic Acid 250 mg + Paracetamol 500 mg Injection" },
-    "expected": {
-      "exactMatchKey": "mefenamic acid:250mg+paracetamol:500mg|IR|injection",
-      "pmbiCode": null,
-      "isNti": false,
-      "cdscoBanned": true,
-      "expectedGazetteRef": "S.O. 3293(E)"
+      "isNti": false
     }
   }
 ]

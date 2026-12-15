@@ -10,7 +10,11 @@ import pytest
 
 from etl.build_d1_sql import MAX_STATEMENTS_PER_FILE, run_etl
 from etl.normalizer import normalize_medicine
-from etl.shard_kendras import load_kendras_csv, shard_records
+from etl.shard_kendras import (
+    load_kendras_csv,
+    load_pincode_coords,
+    shard_records,
+)
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 SCHEMA_SQL = REPO_ROOT / "db" / "schema.sql"
@@ -32,13 +36,9 @@ def seeded_db() -> sqlite3.Connection:
 def test_seed_row_counts_and_required_medicines(seeded_db: sqlite3.Connection) -> None:
     branded_count = seeded_db.execute("SELECT COUNT(*) FROM branded_drugs").fetchone()[0]
     pmbi_count = seeded_db.execute("SELECT COUNT(*) FROM pmbi_generics").fetchone()[0]
-    nppa_count = seeded_db.execute("SELECT COUNT(*) FROM nppa_ceilings").fetchone()[0]
-    cdsco_count = seeded_db.execute("SELECT COUNT(*) FROM cdsco_banned_fdcs").fetchone()[0]
 
     assert branded_count >= 100
     assert pmbi_count >= 40
-    assert nppa_count >= 10
-    assert cdsco_count >= 5
 
     required_brands = [
         "Telma 40",
@@ -120,16 +120,6 @@ def test_explain_query_plan_uses_indexes_zero_scans(seeded_db: sqlite3.Connectio
             "SELECT id, brand_name, unit_price_inr FROM branded_drugs "
             "WHERE exact_match_key = 'telmisartan:40mg|IR|tablet' ORDER BY unit_price_inr ASC LIMIT 5",
         ),
-        (
-            "idx_nppa_exact",
-            "SELECT ceiling_price_per_unit, notification_ref FROM nppa_ceilings "
-            "WHERE exact_match_key = 'telmisartan:40mg|IR|tablet'",
-        ),
-        (
-            "idx_cdsco_sig",
-            "SELECT gazette_ref, official_description FROM cdsco_banned_fdcs "
-            "WHERE salt_signature = 'cetirizine+paracetamol+phenylephrine'",
-        ),
     ]
 
     for expected_index, sql in queries:
@@ -152,21 +142,12 @@ def test_build_d1_sql_ingests_csvs_and_chunks(tmp_path: Path) -> None:
         "BAD,,10,0\n",
         encoding="utf-8",
     )
-    (raw_dir / "branded_medicines.csv").write_text(
-        "brand_name,manufacturer_name,short_composition1,short_composition2,pack_size_label,price\n"
-        "Telma 40,Dr. Reddy's Lab,Telmisartan (40mg),,strip of 10 tablets,124.00\n"
-        "Telma-AM,Glenmark,Telmisartan (40mg),Amlodipine (5mg),strip of 15 tablets,245.00\n"
-        "Pantocid 40,Sun Pharma,Pantoprazole 40 mg Gastro-resistant Tablet,,strip of 15 tablets,165.00\n",
-        encoding="utf-8",
-    )
-    (raw_dir / "nppa_ceilings.csv").write_text(
-        "formulation_desc,ceiling_price_per_unit,unit_desc,notification_ref,effective_date\n"
-        "Telmisartan 40 mg Tablet,6.12,per tablet,NPPA S.O. 1495(E),2024-04-01\n",
-        encoding="utf-8",
-    )
-    (raw_dir / "cdsco_banned_fdcs.csv").write_text(
-        "official_description,gazette_ref,ban_date\n"
-        "Cetirizine + Paracetamol + Phenylephrine,S.O. 3385(E),2024-08-02\n",
+    (raw_dir / "indian_medicine_data.csv").write_text(
+        "name,manufacturer_name,type,short_composition1,short_composition2,pack_size_label,price(₹),Is_discontinued\n"
+        "Telma 40 Tablet,Dr. Reddy's Lab,allopathy,Telmisartan (40mg),,strip of 10 tablets,124.00,FALSE\n"
+        "Telma-AM Tablet,Glenmark,allopathy,Telmisartan (40mg),Amlodipine (5mg),strip of 15 tablets,245.00,FALSE\n"
+        "Pantocid 40 DR Tablet,Sun Pharma,allopathy,Pantoprazole (40mg),,strip of 15 tablets,165.00,FALSE\n"
+        "Old Discontinued Tablet,Old Lab,allopathy,Telmisartan (40mg),,strip of 10 tablets,99.00,TRUE\n",
         encoding="utf-8",
     )
 
@@ -174,12 +155,16 @@ def test_build_d1_sql_ingests_csvs_and_chunks(tmp_path: Path) -> None:
         run_etl(raw_dir, out_dir, chunk_size=MAX_STATEMENTS_PER_FILE + 1)
 
     files = run_etl(raw_dir, out_dir, chunk_size=2, updated_at="2026-12-13")
-    # 2 PMBI -> 1 file; 3 branded -> 2 files; 1 NPPA -> 1 file; 1 CDSCO -> 1 file
-    assert len(files) == 5
+    # 2 PMBI + 3 active branded = 5 statements -> batch_01.sql (2), batch_02.sql (2), batch_03.sql (1)
+    assert [f.name for f in files] == ["batch_01.sql", "batch_02.sql", "batch_03.sql"]
     for f in files:
         lines = [line for line in f.read_text(encoding="utf-8").splitlines() if line.strip()]
         assert len(lines) <= 2
         assert "BEGIN" not in lines[0]
+
+    # Confirm PMBI generics precede branded inserts inside batch_01.sql
+    batch1_lines = files[0].read_text(encoding="utf-8").splitlines()
+    assert all("INTO pmbi_generics" in ln for ln in batch1_lines)
 
     conn = sqlite3.connect(":memory:")
     conn.executescript(SCHEMA_SQL.read_text(encoding="utf-8"))
@@ -189,9 +174,13 @@ def test_build_d1_sql_ingests_csvs_and_chunks(tmp_path: Path) -> None:
     assert conn.execute("SELECT COUNT(*) FROM pmbi_generics").fetchone()[0] == 2
     assert conn.execute("SELECT COUNT(*) FROM branded_drugs").fetchone()[0] == 3
     telma_am_key = conn.execute(
-        "SELECT exact_match_key FROM branded_drugs WHERE brand_name = 'Telma-AM'"
+        "SELECT exact_match_key FROM branded_drugs WHERE brand_name = 'Telma-AM Tablet'"
     ).fetchone()[0]
     assert telma_am_key == normalize_medicine("Amlodipine 5mg + Telmisartan 40mg Tablet").exact_match_key
+    pantocid_key = conn.execute(
+        "SELECT exact_match_key FROM branded_drugs WHERE brand_name = 'Pantocid 40 DR Tablet'"
+    ).fetchone()[0]
+    assert pantocid_key == "pantoprazole:40mg|DR|tablet"
 
 
 def test_shard_kendras_csv_and_sample_shards(tmp_path: Path) -> None:
@@ -235,3 +224,50 @@ def test_shard_kendras_csv_and_sample_shards(tmp_path: Path) -> None:
     assert set(centroids.keys()) >= {"11", "12"}
     assert centroids["11"]["count"] >= 3
     assert centroids["12"]["count"] >= 3
+
+
+def test_shard_kendras_pin_extraction_dedup_and_pincode_coords(tmp_path: Path) -> None:
+    pins_csv = tmp_path / "pincodes.csv"
+    pins_csv.write_text(
+        "Pincode,Latitude,Longitude\n"
+        "122001,28.4600,77.0200\n"
+        "122001,28.4700,77.0400\n"
+        "122001,0,0\n"
+        "122001,NA,NA\n"
+        "122001,77.0300,28.4650\n",
+        encoding="utf-8",
+    )
+    pin_coords = load_pincode_coords(pins_csv)
+    assert "122001" in pin_coords
+    avg_lat, avg_lng = pin_coords["122001"]
+    assert avg_lat == pytest.approx(28.465, abs=0.001)
+    assert avg_lng == pytest.approx(77.03, abs=0.001)
+
+    kendras_csv = tmp_path / "raw_kendras.csv"
+    kendras_csv.write_text(
+        "kendra_code,name,pin_code,address,state_name\n"
+        "PMBJK001,Store One,122001,Sector 14 Gurugram,Haryana\n"
+        "PMBJK002,Store Two,122001,Sector 14 Gurugram,Haryana\n"
+        "pmbjk001,Store One Duplicate,122001,Sector 14 Gurugram,Haryana\n"
+        "PMBJK003,Store Address Fallback,null,\"Near Old Court, Gurugram 122001\",Haryana\n"
+        "PMBJK004,Invalid Zero Leading,012345,No valid pin in text,Delhi\n",
+        encoding="utf-8",
+    )
+    records = load_kendras_csv(kendras_csv)
+    out_dir = tmp_path / "shards"
+    shard_records(records, out_dir, is_demo=False, pin_coords=pin_coords)
+
+    shard_12 = json.loads((out_dir / "12.json").read_text(encoding="utf-8"))
+    # Strictly deduplicated by kendra_code (not by PIN or coordinates).
+    assert [row["kendra_code"] for row in shard_12] == ["PMBJK001", "PMBJK002", "PMBJK003"]
+    assert all(row["pin"] == "122001" for row in shard_12)
+
+    coords_set = set()
+    for row in shard_12:
+        assert abs(row["lat"] - avg_lat) <= 0.00081
+        assert abs(row["lng"] - avg_lng) <= 0.00081
+        coords_set.add((row["lat"], row["lng"]))
+    assert len(coords_set) == 3
+
+    pin_shard_12 = json.loads((out_dir / "pins" / "12.json").read_text(encoding="utf-8"))
+    assert pin_shard_12["122001"] == [avg_lat, avg_lng]

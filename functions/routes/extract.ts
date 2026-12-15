@@ -90,17 +90,28 @@ extractRoutes.post('/', async (c) => {
     );
   }
 
-  const apiKey = c.env.GEMINI_API_KEY?.trim();
-  if (
-    !apiKey ||
-    apiKey === 'your-gemini-api-key' ||
-    apiKey === 'your-gemini-free-tier-api-key'
-  ) {
+  const apiKey = (c.env.GEMINI_API_KEY ?? '')
+    .trim()
+    .replace(/^["']|["']$/g, '')
+    .trim();
+  if (!apiKey) {
     return c.json(
       {
         ok: false,
         code: 'KEY_NOT_CONFIGURED',
-        error: 'Gemini free-tier API key is not configured yet. Search medicines by name manually.',
+        error:
+          'Server GEMINI_API_KEY is missing or empty. Set a valid Gemini API key in Cloudflare environment variables or enter medicines manually.',
+      },
+      500,
+    );
+  }
+  if (apiKey === 'your-gemini-api-key' || apiKey === 'your-gemini-free-tier-api-key') {
+    return c.json(
+      {
+        ok: false,
+        code: 'KEY_NOT_CONFIGURED',
+        error:
+          'Gemini free-tier API key is not configured yet (sample placeholder in use). Search medicines by name manually.',
       },
       503,
     );

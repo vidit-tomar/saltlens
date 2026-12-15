@@ -1,0 +1,4922 @@
+[
+  {
+    "kendra_code": "PMBJK05817",
+    "name": "Tarsem Singh",
+    "address": "I/S Civil Hospital, Rupnagar",
+    "pin": "140001",
+    "lat": 30.872222,
+    "lng": 76.584737,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK06770",
+    "name": "Munish Talwar",
+    "address": "1945/46, Street No. 7, Preet Colony, Opp. Civil Hospital, Rupnagar",
+    "pin": "140001",
+    "lat": 30.87165,
+    "lng": 76.58438,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK05964",
+    "name": "Dhruv Garg",
+    "address": "College road, near SBI Bank, Morinda, Chamkur Sahib, Rupnagar",
+    "pin": "140101",
+    "lat": 30.709132,
+    "lng": 76.666181,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK19203",
+    "name": "Satish Kumar (Secretary)",
+    "address": "Shop No. 182, Near Civil Hospital, Chunni Road, Tal: Ropar, Rupnagar",
+    "pin": "140101",
+    "lat": 30.708001,
+    "lng": 76.665344,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK13206",
+    "name": "Davy Goyal (Honorary Secretary)",
+    "address": "Inside Community Health Center Kurali, Tal: Kharar, S.A.S Nagar",
+    "pin": "140103",
+    "lat": 30.938314,
+    "lng": 76.392972,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK16574",
+    "name": "Harmanjit Singh",
+    "address": "VPO Baddi Jhallian PO Chamkaur Sahib., Rupnagar",
+    "pin": "140111",
+    "lat": 30.798103,
+    "lng": 76.549438,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK15632",
+    "name": "Maninder Kaur",
+    "address": "Ward No. 11, Gurudwara Katalgarh Sahib Road Tal: Chamkaur Sahib (Ropar), Rupnagar",
+    "pin": "140112",
+    "lat": 30.951847,
+    "lng": 76.380707,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK11748",
+    "name": "Kesri Devi",
+    "address": "Shop No.2, Near Civil Hospital, Ward No.1, Sri Anandpur Sahib, Rupnagar",
+    "pin": "140118",
+    "lat": 30.963729,
+    "lng": 76.597412,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK06008",
+    "name": "Kesri Devi",
+    "address": "Mani Bhakra road, Nangal Township, Rupnagar",
+    "pin": "140124",
+    "lat": 30.616424,
+    "lng": 76.616479,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK09325",
+    "name": "Parveen Kumar",
+    "address": "Shop No. 65, Main Market, Nangal Township, Rupnagar",
+    "pin": "140124",
+    "lat": 30.615789,
+    "lng": 76.617023,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK06605",
+    "name": "Shanti Malik",
+    "address": "Shop NO. 8, Sec - 2, Near Balmiki Mandir, Naya Nagal, Rupnagar",
+    "pin": "140126",
+    "lat": 31.049342,
+    "lng": 76.369523,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK23424",
+    "name": "Rozy Khan",
+    "address": "Shop No. 8, Balmiki Mandir, Sector-2, Naya Nangal, Rupnagar",
+    "pin": "140126",
+    "lat": 31.049942,
+    "lng": 76.368551,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK15348",
+    "name": "Jatinder Kumar Sharma",
+    "address": "Shop No 13, Krishana Complex, Near Aashirvaad Sweets Village Mubarakpur, S.A.S Nagar",
+    "pin": "140201",
+    "lat": 30.691683,
+    "lng": 76.698086,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK04695",
+    "name": "Amaninder Kaur",
+    "address": "I/S Civil Hospital Kharar, S.A.S Nagar",
+    "pin": "140301",
+    "lat": 30.966651,
+    "lng": 76.396273,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK13187",
+    "name": "Tanu Jain",
+    "address": "Opposite Jain Sanitary & Paint Store Kharar Landran Road, Kharar, S.A.S Nagar",
+    "pin": "140301",
+    "lat": 30.965904,
+    "lng": 76.395947,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK13242",
+    "name": "Gurjinder Singh",
+    "address": "Near Khalsa Sen Sec School Landran Road, Kharar, S.A.S Nagar",
+    "pin": "140301",
+    "lat": 30.96727,
+    "lng": 76.395341,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK14680",
+    "name": "Kiran",
+    "address": "Shop At Nijjar Road, Opposite Motia Harmony City, Tal: Kharar, S.A.S Nagar",
+    "pin": "140301",
+    "lat": 30.966803,
+    "lng": 76.396106,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK21060",
+    "name": "Rahul Mittal",
+    "address": "Sco No. 3, Landran Chowk, Landran, , District Mohali Tal : Kharar, S.A.S Nagar",
+    "pin": "140307",
+    "lat": 30.931976,
+    "lng": 76.408437,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK23397",
+    "name": "Ravinder Kaur",
+    "address": "Shop No. 5, Circular Road, Near New Water Tank, Sector-68, Kumbra, Tal: Ajitgarh (Sas Nagar (1)), S.A.S Nagar",
+    "pin": "140308",
+    "lat": 30.690626,
+    "lng": 76.695408,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK01820",
+    "name": "Ranjit Singh",
+    "address": "Inside AP Jain Civil Hospital Rajpura Town Tal Tajpura Subdivision, Patiala",
+    "pin": "140401",
+    "lat": 30.481585,
+    "lng": 76.26368,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK08109",
+    "name": "Gagandeep Singh",
+    "address": "Kalka Road, Bagha Fa, Patiala",
+    "pin": "140401",
+    "lat": 30.481516,
+    "lng": 76.263506,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK13649",
+    "name": "Purnima Choudhary",
+    "address": "H-2 KSM Road, Rajpura, Tal: Rajpura Subdivision, Patiala",
+    "pin": "140401",
+    "lat": 30.482849,
+    "lng": 76.263568,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK16082",
+    "name": "Anu Sharma",
+    "address": "Peer Colony Saidkheri Tehsil Rajpura, Tal: Rajpura Subdivision, Patiala",
+    "pin": "140401",
+    "lat": 30.482808,
+    "lng": 76.263832,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK23322",
+    "name": "Vikramjeet Singh",
+    "address": "Kalka Road, Opp. PNB Bank, Rajpura, Patiala",
+    "pin": "140401",
+    "lat": 30.481611,
+    "lng": 76.263648,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK05544",
+    "name": "Dr. Tarsem Khurana",
+    "address": "Civil Hospital, Fatehgarh Sahib",
+    "pin": "140406",
+    "lat": 30.612825,
+    "lng": 76.396044,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK09312",
+    "name": "Rajinder Kumar",
+    "address": "Baddi Complex, Opp. Panchayati Gurudwara Sahib Railway Road, Fatehgarh Sahib",
+    "pin": "140406",
+    "lat": 30.612645,
+    "lng": 76.396007,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK09560",
+    "name": "Naveen Kumar Jain",
+    "address": "Village attewali, ward no 1 sirhind chunni road, Fatehgarh Sahib",
+    "pin": "140406",
+    "lat": 30.612507,
+    "lng": 76.395837,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK15350",
+    "name": "Ashwani Kumar Garg",
+    "address": "Near Vankhandi Mandir, Pump Colony Sirhind, Tal: Fatehgarh Sahib",
+    "pin": "140406",
+    "lat": 30.613027,
+    "lng": 76.396589,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK20227",
+    "name": "Antra Gupta",
+    "address": "Moh Gilzian Namdev Mandir Road, Tal: Bassi Pathana, Fatehgarh Sahib",
+    "pin": "140412",
+    "lat": 30.769528,
+    "lng": 76.502403,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK12012",
+    "name": "Chandigarh Educational Trust",
+    "address": "Chandigarh Medical Centre, Chandigarh University Campus, NH-05, Chandigarh-Ludhiana Highway, Gharuan, S.A.S Nagar",
+    "pin": "140413",
+    "lat": 30.934954,
+    "lng": 76.402383,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK17626",
+    "name": "Amrita Rani",
+    "address": "Dharamgarh Road, Near National Public School Saini Market, VPO Lalru Mandi, S.A.S Nagar",
+    "pin": "140501",
+    "lat": 30.679861,
+    "lng": 76.706401,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK00257",
+    "name": "Veenu Kumari Singh/Ravi Kumar",
+    "address": "Behind Police Station, Dera Bassi Govt. College Road, S.A.S Nagar",
+    "pin": "140507",
+    "lat": 30.646086,
+    "lng": 76.733449,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK07611",
+    "name": "Nitin Kumar",
+    "address": "Hawali Bassi Ward No.1 Near TVS Agency Banur Chandigarh-Patiala Highway, Banur, S.A.S Nagar",
+    "pin": "140601",
+    "lat": 30.55533,
+    "lng": 76.739154,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK04380",
+    "name": "Alka Saini",
+    "address": "SCO 475, Green City, Dhakoli, Zirakpur, Dera Bassi, SAS Nagar (2), S.A.S Nagar",
+    "pin": "140603",
+    "lat": 30.683048,
+    "lng": 76.729186,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK06082",
+    "name": "Parvesh Kumar",
+    "address": "Shop No. 1, NRS Square near Chinar Heights, Peermucchalla, Zirakpur, S.A.S Nagar",
+    "pin": "140603",
+    "lat": 30.68202,
+    "lng": 76.728492,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK07027",
+    "name": "Deeksha Jindal",
+    "address": "Shop No. 6, Sarbha Complex, Near Milton Tower, Vip Road, Zirakpur, S.A.S Nagar",
+    "pin": "140603",
+    "lat": 30.68195,
+    "lng": 76.729395,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK07071",
+    "name": "Vinod Kumar Rana",
+    "address": "Shop No. 126, Vasant Vihar, Phase II, Dhakoli, Zirakpur, S.A.S Nagar",
+    "pin": "140603",
+    "lat": 30.682347,
+    "lng": 76.729624,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK09509",
+    "name": "Kriti Sharma",
+    "address": "Shop No. 4, Golden Sand Appartments, Old Ambala- Kalka Road, Gazipur, Zirakpur, S.A.S Nagar",
+    "pin": "140603",
+    "lat": 30.682934,
+    "lng": 76.729391,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK12855",
+    "name": "Shubham Gogia",
+    "address": "Shop No. 16, Lajpat Nagar, Gazipur Road Back Side Mary Land Hotal, Zirakpur, S.A.S Nagar",
+    "pin": "140603",
+    "lat": 30.68221,
+    "lng": 76.728572,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK13184",
+    "name": "Seema Grover",
+    "address": "Shop No. 11, Gill Colony, Pir Baba Road Baltana, Zirakpur, S.A.S Nagar",
+    "pin": "140603",
+    "lat": 30.682325,
+    "lng": 76.729518,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK13607",
+    "name": "Nitasha Bansal",
+    "address": "SCO 74, Shri Balaji Enclave Patiala Road, Near Santosh Hospital, Zirakpur, Tal: Dera Baai, S.A.S Nagar",
+    "pin": "140603",
+    "lat": 30.683083,
+    "lng": 76.728661,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK14681",
+    "name": "Neelam Prasad",
+    "address": "Shop No. 9 (Ground Floor), Astha Niwas Road Shiva Enclave, Bhabat, Zirakpur, District Mohali, S.A.S Nagar",
+    "pin": "140603",
+    "lat": 30.682025,
+    "lng": 76.728934,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK15560",
+    "name": "Mani Singla",
+    "address": "Shop No. 28 & 29, M.S. Enclave Dhakoli, Zirakpur, District Mohali, S.A.S Nagar",
+    "pin": "140603",
+    "lat": 30.682991,
+    "lng": 76.729078,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK25297",
+    "name": "Smakesh Goyal",
+    "address": "Shop No.45, Aero Green-2, Opp. Northview Avenue, Village Dayalpura, Zirakpur, S.A.S Nagar",
+    "pin": "140603",
+    "lat": 30.682766,
+    "lng": 76.728534,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK12795",
+    "name": "Jasvinder Kaur",
+    "address": "Near Bus Stand, Ghanour, Patiala",
+    "pin": "140702",
+    "lat": 30.29573,
+    "lng": 76.534214,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK13415",
+    "name": "Gurpreet Singh",
+    "address": "The Sarala Kalan Multipurpose Cooperative Service VPO Sarala Kalan, Rajpura, Patiala",
+    "pin": "140702",
+    "lat": 30.295998,
+    "lng": 76.534158,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK01799",
+    "name": "Sagar",
+    "address": "24x7 Jan Aushadhi Generic Drug Store Civil HospitalFieldganj Ludhiana Punjab141001",
+    "pin": "141001",
+    "lat": 30.908452,
+    "lng": 75.82724,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK01800",
+    "name": "Shivam Dhingra",
+    "address": "Ms Jan Aushadhi Store Shop No 17 & 18 Ganpati ChowkJamalpur, Ludhiana",
+    "pin": "141001",
+    "lat": 30.90887,
+    "lng": 75.827715,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK01802",
+    "name": "Sunil Kumar/Vineet Beri",
+    "address": "Shop No6 Birdh Ashram Near Police Thana Haibowal Kalan, Ludhiana",
+    "pin": "141001",
+    "lat": 30.908192,
+    "lng": 75.826992,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK04556",
+    "name": "Neha Mehta & Harsh Mehta",
+    "address": "9-E, Tagore Nagar, Opp. New DMC Hospital,, Ludhiana",
+    "pin": "141001",
+    "lat": 30.908426,
+    "lng": 75.82734,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK05041",
+    "name": "Rahul Gupta",
+    "address": "Shop NO. 142, Main road Civil City Chandar Nagar, St No.2, Ludhiana",
+    "pin": "141001",
+    "lat": 30.908071,
+    "lng": 75.828289,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK05878",
+    "name": "Pankaj Soni",
+    "address": "3417, New Togore Nagar, Haibowal Kalan, Ludhiana",
+    "pin": "141001",
+    "lat": 30.907828,
+    "lng": 75.827979,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK05907",
+    "name": "Gurdarshan Kaur Kalsi",
+    "address": "Adjoining Shop St No. 3, Naveen Nagar St No. 3, Main Jassian road, Haibowal Kalan, Ludhiana",
+    "pin": "141001",
+    "lat": 30.907578,
+    "lng": 75.827907,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK06297",
+    "name": "Rajesh Nohria",
+    "address": "Bharat Vikas Parishad Charitable Trust, C-Block, Rishi Nagar, Ludhiana",
+    "pin": "141001",
+    "lat": 30.908834,
+    "lng": 75.82733,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK07447",
+    "name": "Jaipreet Singh",
+    "address": "Shop no. 4, Basant Vihar Market, Chhoti Jawaddi, Ludhiana",
+    "pin": "141001",
+    "lat": 30.908398,
+    "lng": 75.82842,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK09104",
+    "name": "Karnail Singh",
+    "address": "Adj. District Bar Association, Court Complex, Ludhiana",
+    "pin": "141001",
+    "lat": 30.907847,
+    "lng": 75.827486,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK11901",
+    "name": "Waryam Singh Tatla",
+    "address": "The Rurka Multipurpose Cooperative Agri. Service Society Ltd, VPO Rurka, Ludhiana",
+    "pin": "141001",
+    "lat": 30.908191,
+    "lng": 75.828169,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK13067",
+    "name": "Priyanshi Gupta",
+    "address": "Shop No 2, Near Shiv Mandir, Bindraban Road, Ludhiana",
+    "pin": "141001",
+    "lat": 30.907963,
+    "lng": 75.828175,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK13540",
+    "name": "Gulshan Khatoon",
+    "address": "Plot No 11, Daljit Encalve Churpur Road Jassian, Ludhiana",
+    "pin": "141001",
+    "lat": 30.907832,
+    "lng": 75.827272,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK13646",
+    "name": "Manju Choudhary",
+    "address": "Shop No 2, Jassian Road, Friends Colony, Haibowal Kalan, Near Jalandhar Byepass, G.T.Road, Ludhiana",
+    "pin": "141001",
+    "lat": 30.907741,
+    "lng": 75.827552,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK14930",
+    "name": "Ramandeep Kumar",
+    "address": "Shop No 611/1, Sita Nagar Near Bus Stand, Tal: Ludhiana (2)",
+    "pin": "141001",
+    "lat": 30.908322,
+    "lng": 75.827225,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK15668",
+    "name": "Anita Sharma",
+    "address": "519 E, Shop No 2, Chander Nagar Near Dashampita Gurdwara, Ludhiana",
+    "pin": "141001",
+    "lat": 30.90888,
+    "lng": 75.827585,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK18384",
+    "name": "Anita Devi",
+    "address": "Purani Sabzi Mandi, Chawani Muhala, Near White Gurudwara, Near Bhatia Medical Store, Ludhiana",
+    "pin": "141001",
+    "lat": 30.908925,
+    "lng": 75.827703,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK23297",
+    "name": "Arvind Kumar Gautam",
+    "address": "Shop MC No. B-19-227/1, Civil Street Ghumar Mandi Ludhiana, Ludhiana-III",
+    "pin": "141001",
+    "lat": 30.908362,
+    "lng": 75.827214,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK24230",
+    "name": "Seema",
+    "address": "ST No 13, Sant Vihar, Haibowal, Ludhiana",
+    "pin": "141001",
+    "lat": 30.908458,
+    "lng": 75.826965,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK07472",
+    "name": "Deviya Garg",
+    "address": "41/2-B, Atam Nagar, Backside Marry Land Marriage Palace, Durgi Road, Ludhiana",
+    "pin": "141002",
+    "lat": 30.868322,
+    "lng": 75.757132,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK07522",
+    "name": "Gurjot Singh Kapoor",
+    "address": "Near Sidhu Dairy Shastri Nagar, Pakhowal Road, Ludhiana",
+    "pin": "141002",
+    "lat": 30.867818,
+    "lng": 75.756736,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK15556",
+    "name": "Gurjot Singh Kapoor",
+    "address": "Model Town, Near Sodhi Opticals Char Khamba Road, Ludhiana",
+    "pin": "141002",
+    "lat": 30.86793,
+    "lng": 75.757034,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK23039",
+    "name": "Anita Kumari",
+    "address": "B-27, Near GNE College, Saheed Karnail Singh Nagar, Ludhiana II",
+    "pin": "141002",
+    "lat": 30.868869,
+    "lng": 75.756592,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK23577",
+    "name": "Amarjeet Kaur",
+    "address": "Near Shimlapuri Road, Bharat Dharam Kanda, Shimlapuri Road, Ludhiana II",
+    "pin": "141002",
+    "lat": 30.867741,
+    "lng": 75.756412,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK24864",
+    "name": "Nitika Saini",
+    "address": "Threekey Colony Road, Sukhdev Avenue, Jagjit Nagar, Sua Road, Rajguru Nagar, Ludhiana",
+    "pin": "141002",
+    "lat": 30.867884,
+    "lng": 75.756926,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK03784",
+    "name": "Harsimran Singh",
+    "address": "Kotmangal Singh, main road Opp. Street No. 17B,, Ludhiana",
+    "pin": "141003",
+    "lat": 30.88688,
+    "lng": 75.862145,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK04441",
+    "name": "Munish Kumar",
+    "address": "H.No. 2551, St. No. 7, Jammu Colony, Miller Ganj,, Ludhiana",
+    "pin": "141003",
+    "lat": 30.886255,
+    "lng": 75.86188,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK04742",
+    "name": "Gurjot Singh",
+    "address": "Avtar Market, Gali NO. 4, Dugri Phase - 1, Ludhiana",
+    "pin": "141003",
+    "lat": 30.886336,
+    "lng": 75.862037,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK04744",
+    "name": "Ankita Kumari",
+    "address": "H.No. 248, Street No.3, Luxman Nagar, 33ft road, Gaispura, Ludhiana",
+    "pin": "141003",
+    "lat": 30.886309,
+    "lng": 75.861679,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK04995",
+    "name": "Sanjeev Kumar Sharma",
+    "address": "Shop No. 2652, St No. 12 1/2, near Life Line Hospital Gill road, Ludhiana",
+    "pin": "141003",
+    "lat": 30.886616,
+    "lng": 75.861911,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK05228",
+    "name": "Tejinder Garg",
+    "address": "ATI Chowk, St No. 1, Gill road, Ludhiana",
+    "pin": "141003",
+    "lat": 30.88695,
+    "lng": 75.861002,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK06129",
+    "name": "Renu Bala",
+    "address": "Inderjeet Singh Deol, Shine Market Mata Rani Mandir road DAB Near Nirmal Palace Shop No.11, Ludhiana",
+    "pin": "141003",
+    "lat": 30.886718,
+    "lng": 75.860999,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK08408",
+    "name": "Veena Verma",
+    "address": "Opposite Verka Milk Agency, Near Z Mod, Chimney Road, Shimlapuri, Ludhiana",
+    "pin": "141003",
+    "lat": 30.88746,
+    "lng": 75.861952,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK13320",
+    "name": "Renu Bala",
+    "address": "Jujhar Nagar, Zed Morh Barota Road, Shimla Puri, Ludhiana",
+    "pin": "141003",
+    "lat": 30.886274,
+    "lng": 75.861772,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK13791",
+    "name": "Ritu Bala",
+    "address": "Basant Nagar, Jain Da Theka, Shimlapuri, Ludhiana",
+    "pin": "141003",
+    "lat": 30.88702,
+    "lng": 75.861038,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK21009",
+    "name": "Urmila Devi",
+    "address": "3685, Gill Market, Near Daba Road New Janta Nagar Tal : Ludhiana (2)",
+    "pin": "141003",
+    "lat": 30.887061,
+    "lng": 75.861132,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK21173",
+    "name": "Lovepreet Singh",
+    "address": "2652, Dashmesh Nagar, Opp Dyal Sweets, Gill Road, Ludhiana",
+    "pin": "141003",
+    "lat": 30.886542,
+    "lng": 75.86111,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK22654",
+    "name": "Mohit Kumar",
+    "address": "7, Guru Angad Dev Colony, A.T.I road, Near Maghar Di Chakki, Ludhiana",
+    "pin": "141003",
+    "lat": 30.887155,
+    "lng": 75.862256,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK24134",
+    "name": "Manjeet Kaur",
+    "address": "972, Street No 6 1/2, Near Govt Dispensary, Dashmesh Nagar, Opposite Dharamshala, Ludhiana",
+    "pin": "141003",
+    "lat": 30.887183,
+    "lng": 75.862126,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK24502",
+    "name": "Heena Tabassum",
+    "address": "ST No. 38, Gurmukh Singh Road, Near New Rekha Sweets, Preet Nagar, Shimlapuri, Ludhiana, ll",
+    "pin": "141003",
+    "lat": 30.887272,
+    "lng": 75.86127,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK24547",
+    "name": "Nisha",
+    "address": "2174, Jammu Colony , Main Road, Ludhiana,lll",
+    "pin": "141003",
+    "lat": 30.887288,
+    "lng": 75.861826,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK25248",
+    "name": "Sarbhjeet Kaur",
+    "address": "Property UID No. B029-27526, Shop No.1, Main Road, Guru Amardass Colony, Near Bhullar Paint, Ludhiana",
+    "pin": "141003",
+    "lat": 30.887445,
+    "lng": 75.861932,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK08078",
+    "name": "Balbir Kaur",
+    "address": "B-XXI-13190 Vishawa Karma Colony Link Road, Near Pratap Chowk, Ludhiana",
+    "pin": "141005",
+    "lat": 30.899381,
+    "lng": 75.836752,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK01805",
+    "name": "Karandeep Singh",
+    "address": "Shop No 39 GNDE College Market Gill Road, Ludhiana",
+    "pin": "141006",
+    "lat": 30.858981,
+    "lng": 75.862,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK13721",
+    "name": "Anita",
+    "address": "Main Road, Near Gurudwara Sheedan Wala, Begoana, Ludhiana",
+    "pin": "141006",
+    "lat": 30.859008,
+    "lng": 75.86106,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK04196",
+    "name": "Deepti Sharma",
+    "address": "1259/1D, N.K. Timber Store, Guru Nanak Dev Nagar,, Ludhiana",
+    "pin": "141007",
+    "lat": 30.963913,
+    "lng": 75.916497,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK05265",
+    "name": "Mr. Deepak Aggarwal",
+    "address": "G-5, 992 Jagdeep Nagar, Main road, Sekhewal, Ludhiana",
+    "pin": "141007",
+    "lat": 30.963081,
+    "lng": 75.916089,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK05451",
+    "name": "Davinder Singh",
+    "address": "Grewal Market, near Radha Swami Satsung Ghar, Tibba road, Ludhiana",
+    "pin": "141007",
+    "lat": 30.96296,
+    "lng": 75.915735,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK05510",
+    "name": "Narinder Kumar",
+    "address": "Plot No. 8686, 5 No. Tower Line, New Subash Nagar, Ludhiana",
+    "pin": "141007",
+    "lat": 30.963821,
+    "lng": 75.916619,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK05733",
+    "name": "Gurinder Kumar",
+    "address": "Main Kailash Nagar road, Basti Jodhewal, Ludhiana - 141007",
+    "pin": "141007",
+    "lat": 30.962912,
+    "lng": 75.916364,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK05995",
+    "name": "Manju Bala",
+    "address": "LIG 127, Sec\u2013 32, LIG Sec \u2013 32A, Ludhiana",
+    "pin": "141007",
+    "lat": 30.963907,
+    "lng": 75.915843,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK06123",
+    "name": "Alka Yadav",
+    "address": "St No. 1, H.No. 463, Nr Vagmi Model School, Bajra Vill. Kailash Nagar road, Nr. Satsung Bhawan, Bast, Ludhiana",
+    "pin": "141007",
+    "lat": 30.963142,
+    "lng": 75.916335,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK07287",
+    "name": "Manish Kumar",
+    "address": "b-31-36603/002, ST no.4, Main Road, Gopal Nagar, Tibba Road, Ludhiana",
+    "pin": "141007",
+    "lat": 30.96311,
+    "lng": 75.916511,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK07893",
+    "name": "Harjiv Kumar",
+    "address": "Street no. 1, Naginder Nagar Rohan Road, Ludhiana",
+    "pin": "141007",
+    "lat": 30.963231,
+    "lng": 75.916049,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK14025",
+    "name": "Sudeep Kumar",
+    "address": "Shop No 3, Near By Raja General Store Opposite To Bharat Box Factory, Tajpur Road, Ludhiana",
+    "pin": "141007",
+    "lat": 30.962928,
+    "lng": 75.915814,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK23396",
+    "name": "Kiran Bala",
+    "address": "116, Opposite Guru Kirpa Sweet Shop, Kakowal Road, Ludhiana, III,",
+    "pin": "141007",
+    "lat": 30.964081,
+    "lng": 75.916344,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK04611",
+    "name": "Laksh Budhiraja",
+    "address": "B-25E-02355, New Kartar Nagar near Lalpath Lab, Salme Tabri, Ludhiana",
+    "pin": "141008",
+    "lat": 30.906368,
+    "lng": 75.812769,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK04993",
+    "name": "Kamalpreet Singh",
+    "address": "Shop NO. 1498/5/6, Harkrishan Nagar, Matharoo Chwok, Shimlapuri, Ludhiana",
+    "pin": "141008",
+    "lat": 30.907247,
+    "lng": 75.812813,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK05474",
+    "name": "Prem Sagar",
+    "address": "Laddu Enclave, Noor Wala road, near Radha Swami Satsung Ghar, Ludhiana",
+    "pin": "141008",
+    "lat": 30.906436,
+    "lng": 75.812576,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK05488",
+    "name": "Krishma Khosla",
+    "address": "Opp. Mini rose garden, Kidwai Nagar near Atam Devki Jain College, Ludhiana",
+    "pin": "141008",
+    "lat": 30.906704,
+    "lng": 75.812675,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK05602",
+    "name": "Sarover Kumar",
+    "address": "Shop No. 6, Gangai Shoping Complex, E/14-861, ST No.2, Dera Ram Asara, Ward No.1, Ludhiana",
+    "pin": "141008",
+    "lat": 30.90655,
+    "lng": 75.813721,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK06105",
+    "name": "Ashok Kumar Vij",
+    "address": "Shop No. 1, Dhaliwal Market Santok Nagar Chitti Kothi, Bagga Kalan, Ludhiana",
+    "pin": "141008",
+    "lat": 30.906404,
+    "lng": 75.813381,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK06373",
+    "name": "Harjot Singh",
+    "address": "3282/16, Police Post Kochar Market Chowk, Bus Stand to Kochar Market, Ludhiana",
+    "pin": "141008",
+    "lat": 30.907006,
+    "lng": 75.813447,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK07111",
+    "name": "Jaya Bansal/Sidharth Jindal",
+    "address": "BXXIII, Prop. No. 4713, Samrala Road, Opp. Shingar Cinema, Ludhiana",
+    "pin": "141008",
+    "lat": 30.906439,
+    "lng": 75.812463,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK08874",
+    "name": "Sukesha Joshi",
+    "address": "Shop No. 825, Street No. 5, Khud Mohalla Near CMC Hospital, Ludhiana",
+    "pin": "141008",
+    "lat": 30.90641,
+    "lng": 75.812866,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK12077",
+    "name": "Gurmail Singh",
+    "address": "V.P.O. Nurpur Bet Tehsil & Distt, Ludhiana",
+    "pin": "141008",
+    "lat": 30.906202,
+    "lng": 75.81339,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK13606",
+    "name": "Gurmeet Kaur",
+    "address": "Shop No 3, Opposite Ganga Dairy, Tajpur Road, Ludhiana",
+    "pin": "141008",
+    "lat": 30.906265,
+    "lng": 75.812517,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK15935",
+    "name": "Rajat Juneja",
+    "address": "Opposite Pratap College Hambran Road, Pratap Singh Wala, Ludhiana",
+    "pin": "141008",
+    "lat": 30.906533,
+    "lng": 75.812605,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK17073",
+    "name": "Manila Budhiraja",
+    "address": "Aman Nagar NR. Jalandhar Byepass, Ludhiana",
+    "pin": "141008",
+    "lat": 30.90617,
+    "lng": 75.813496,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK20302",
+    "name": "Aviral Malik",
+    "address": "2, Hajuri Bagh Colony, Bhattian Bet, Tal: Ludhiana (2)",
+    "pin": "141008",
+    "lat": 30.906648,
+    "lng": 75.812396,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK23782",
+    "name": "Ashok Kumar Jain (President)",
+    "address": "001, Inside Lok Padma, M.J.S. Hospital (A Unit Of Mahavir Jain Society Regd) Daresi Road, Ludhiana",
+    "pin": "141008",
+    "lat": 30.906267,
+    "lng": 75.813069,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK03878",
+    "name": "Rakesh Kumar",
+    "address": "845, Baba Gajja Jain Colony, Swaran Palace road, Sherpur, Ludhiana -",
+    "pin": "141010",
+    "lat": 30.893738,
+    "lng": 75.900347,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK06059",
+    "name": "Mr. Raju Kumar",
+    "address": "Shop no-3 , Shally Market, NR fashion kind, Sherpur road, Focal point, Ludhiana",
+    "pin": "141010",
+    "lat": 30.893881,
+    "lng": 75.900282,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK14106",
+    "name": "Rakesh Kumar",
+    "address": "New Moti Nagar Focal Point, Tal: Ludhiana",
+    "pin": "141010",
+    "lat": 30.895063,
+    "lng": 75.900131,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK17363",
+    "name": "Ayush Kumar",
+    "address": "Shop No.3, Shally Market, Near Fashion King, Opp A1 Wheel Tyre, Focal Pont, Main Road, Sherpur, Ludhiana",
+    "pin": "141010",
+    "lat": 30.894638,
+    "lng": 75.899828,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK18234",
+    "name": "Rajni Bala",
+    "address": "Amber Garden Road, Opp. Dr Iqbal Singh Grewal Eye Care, Shop No 5, Bhamian Road, Ludhiana",
+    "pin": "141010",
+    "lat": 30.893932,
+    "lng": 75.90067,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK20690",
+    "name": "Meera Devi",
+    "address": "HM1, Urban Estate 1 Chandigarh Road, Chandigarh HM1, Tal: Ludhiana",
+    "pin": "141010",
+    "lat": 30.894692,
+    "lng": 75.899729,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK24373",
+    "name": "Priyanka",
+    "address": "01, Bhamian Road, Opp Shiv Shakti Provision Store, Ludhiana, ll",
+    "pin": "141010",
+    "lat": 30.894953,
+    "lng": 75.899611,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK05503",
+    "name": "Mr. Amit Gupta",
+    "address": "Shop No 2, BXXXV-1701/A/1, Adjoining More Super Market, Adar Barewal Road, Ludhiana",
+    "pin": "141012",
+    "lat": 30.881084,
+    "lng": 75.790748,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK06517",
+    "name": "Mr. Sukhbir Singh",
+    "address": "976-Block-I, BRS Nagar, Ludhiana",
+    "pin": "141012",
+    "lat": 30.880482,
+    "lng": 75.790433,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK23120",
+    "name": "Preet Kaur",
+    "address": "01, Near Brandaholic, BRS Nagar Near Canal Road, Ludhiana",
+    "pin": "141012",
+    "lat": 30.880635,
+    "lng": 75.791269,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK05175",
+    "name": "Shaina Anand",
+    "address": "Plot No. 160, Saheed Karnail Singh Nagar, Ph-2, pakhowal road, Ludhiana",
+    "pin": "141013",
+    "lat": 30.865995,
+    "lng": 75.822876,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK10604",
+    "name": "Sanju Kumari",
+    "address": "Ward No 29, Hero Suman Nagar, Near Satsang Bhawan, Ludhiana",
+    "pin": "141013",
+    "lat": 30.865527,
+    "lng": 75.823289,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK17114",
+    "name": "Vandana Dhir",
+    "address": "Shop No.4, HIG Flats, Near Sat Paul School, Gate No 1, Phase -2, Urban Estate, Dugri, Ludhiana",
+    "pin": "141013",
+    "lat": 30.866542,
+    "lng": 75.823446,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK19223",
+    "name": "Deva Shree Sharma",
+    "address": "275, Ground Floor, Block- G, Shaheed Bhagat Singh Nagar, Pakhowal Road, Tal: Ludhiana (2)",
+    "pin": "141013",
+    "lat": 30.865984,
+    "lng": 75.824051,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK21076",
+    "name": "Harpinder Singh Ahuja",
+    "address": "523, Moti Bagh Colony, Phullanwal, Tal: Ludhiana (4)",
+    "pin": "141013",
+    "lat": 30.866244,
+    "lng": 75.824127,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK21900",
+    "name": "Sonia Sharma",
+    "address": "Saheed Baba Deep Singh Nagar Dhandra Dugri Road , Shop No 1, Street No 4, Tal: Ludhiana",
+    "pin": "141013",
+    "lat": 30.865855,
+    "lng": 75.82407,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK05231",
+    "name": "Ankjali Kumari",
+    "address": "944/1, St No. 1, Guru Ram Dass Nagar, Makkar Colony Dhandari Kalan, Ludhiana",
+    "pin": "141014",
+    "lat": 30.869407,
+    "lng": 75.901003,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK16610",
+    "name": "Manjit Kour",
+    "address": "Shop No 3, Near Kamal Karyana Store, Sua Road, Giaspura., Ludhiana",
+    "pin": "141014",
+    "lat": 30.86879,
+    "lng": 75.900466,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK19356",
+    "name": "Maya Devi",
+    "address": "1060, Langowal Colony Ward No 75, Dhandari Kalan, Tal: Ludhiana (2)",
+    "pin": "141014",
+    "lat": 30.869268,
+    "lng": 75.901402,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK21837",
+    "name": "Jaswinder Kaur",
+    "address": "Shop No 6, Killa Raipur Road Dehlon Chowk, Tal : Ludhiana (2)",
+    "pin": "141014",
+    "lat": 30.868536,
+    "lng": 75.901363,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK24596",
+    "name": "Khushboo Rani",
+    "address": "ST No. 23, Ambedkar Nagar, 33 Futta Road, Giaspura, Ludhiana",
+    "pin": "141014",
+    "lat": 30.868338,
+    "lng": 75.901353,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK04481",
+    "name": "Anjani Kumar Mishra",
+    "address": "61B, New Ram Nagar, Street No. 1,33 Feet Road, Mundian Kalan, Ludhiana",
+    "pin": "141015",
+    "lat": 30.927892,
+    "lng": 75.924451,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK14283",
+    "name": "Anushka Kumari",
+    "address": "Radhaswami Road Near Chandigarh Road, Ludhiana",
+    "pin": "141015",
+    "lat": 30.928203,
+    "lng": 75.924329,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK14932",
+    "name": "Shivani Baliyan",
+    "address": "Shop No.1 66/22 Surjit Colony, Street No.1, Bhamian Kalan, Opposite To Jain Colony, Ludhiana",
+    "pin": "141015",
+    "lat": 30.927262,
+    "lng": 75.925135,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK24970",
+    "name": "Kavita",
+    "address": "5, Gali No.4, 33 FT Road, New Guru Nanak Nagar, Mundian Kalan, Ludhiana, ll",
+    "pin": "141015",
+    "lat": 30.927292,
+    "lng": 75.92511,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK04893",
+    "name": "Mithilesh Kumar",
+    "address": "Shop NO. 32, Pritam Colony 33 Feet Road, Gaispura, Ludhiana",
+    "pin": "141016",
+    "lat": 30.847894,
+    "lng": 75.889983,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK05176",
+    "name": "Gurmukh Singh",
+    "address": "H.No. 2208, Street No. 5, Gurbachan Nagar, Ludhiana",
+    "pin": "141016",
+    "lat": 30.847669,
+    "lng": 75.889815,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK05304",
+    "name": "Lal Chand Gupta",
+    "address": "Dhandari Lohara road, Mahadev Nagar, Opp. G.K. Kharay Kanda, Ludhiana",
+    "pin": "141016",
+    "lat": 30.848367,
+    "lng": 75.890529,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK14903",
+    "name": "Sonia Sharma",
+    "address": "Near Shiv Clinic, Main Gali Ambedkar Nagar, Glaspura, Ludhiana",
+    "pin": "141016",
+    "lat": 30.848504,
+    "lng": 75.890608,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK19033",
+    "name": "Arun Rawat",
+    "address": "St No 2, Mahinder Nagar Kachi Lohara Road, Giaspura, Tal : Ludhiana (4)",
+    "pin": "141016",
+    "lat": 30.847423,
+    "lng": 75.890398,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK20197",
+    "name": "Supriya Shukla",
+    "address": "1, St No 1, 33 Feet Road Pritam Colony, Giaspura , Ludhiana, Tal : Ludhiana (2)",
+    "pin": "141016",
+    "lat": 30.848521,
+    "lng": 75.890423,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK21928",
+    "name": "Rekha Kumari",
+    "address": "Ho 1, New Luxmi Nagar Brisbane Brown World School, Ludhiana Tal: Ludhiana (4)",
+    "pin": "141016",
+    "lat": 30.848331,
+    "lng": 75.891017,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK24070",
+    "name": "Suman Sharma",
+    "address": "Daba - Lohara Main Road, Maha Singh Nagar, Ludhiana -4",
+    "pin": "141016",
+    "lat": 30.847263,
+    "lng": 75.890521,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK06343",
+    "name": "Mr. Shyam Sunder Maury",
+    "address": "Main Kanganwal Road, Kanganwal, Jugiana, Ludhiana",
+    "pin": "141017",
+    "lat": 30.846291,
+    "lng": 75.948427,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK11391",
+    "name": "Suman Kumari",
+    "address": "B.R.S By Pass, Lodhi Club Road Near Keys Hotel, Ludhiana",
+    "pin": "141017",
+    "lat": 30.845327,
+    "lng": 75.948233,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK13703",
+    "name": "Pushpa Yadav",
+    "address": "Uchi Nangli Road Gobindgarh, Tal: Ludhiana (2)",
+    "pin": "141017",
+    "lat": 30.84543,
+    "lng": 75.948239,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK14759",
+    "name": "Sunita Rani",
+    "address": "Near Police Chowki Main Kanganwal Road, Kang, Tal: Ludhiana (2)",
+    "pin": "141017",
+    "lat": 30.845755,
+    "lng": 75.947355,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK18101",
+    "name": "Paravati Devi",
+    "address": "Bihari Chowk Near Bawindara, Jugiana, Ludhiana",
+    "pin": "141017",
+    "lat": 30.846371,
+    "lng": 75.948417,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK07524",
+    "name": "Tejinder Garg",
+    "address": "Green Market Sub Post Office, Mullanpur Dakha, Lludhiana",
+    "pin": "141101",
+    "lat": 30.842356,
+    "lng": 75.653079,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK22624",
+    "name": "Harinder Kaur",
+    "address": "GMKT, Green Market Mullanpur (GMKT), Mullanpur, Ludhiana",
+    "pin": "141101",
+    "lat": 30.84134,
+    "lng": 75.652973,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK03244",
+    "name": "Manika",
+    "address": "at Adjacent Dr Manika Dental Clinic Talwandi Road Raikot Ludhiana141109",
+    "pin": "141109",
+    "lat": 30.646029,
+    "lng": 75.622942,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK01405",
+    "name": "Sarveer Maan",
+    "address": "White enclave Kohara road Sahnewal, Ludhiana",
+    "pin": "141112",
+    "lat": 30.940728,
+    "lng": 75.958554,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK05067",
+    "name": "Ritesh Kumar",
+    "address": "Samrala to Machhiwara road near Municipal Corporation Office, Ludhiana",
+    "pin": "141114",
+    "lat": 30.79966,
+    "lng": 76.229572,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK08838",
+    "name": "Megha",
+    "address": "Near Mangat Filling Station Machhiwara Rahon Road, Ludhiana",
+    "pin": "141115",
+    "lat": 30.936554,
+    "lng": 76.195534,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK08839",
+    "name": "Purva Parashar",
+    "address": "Branch Shop No.1370/1, Gurudwara Charan Kanwal Road, Oppcity Market, Sahib, Ludhiana",
+    "pin": "141115",
+    "lat": 30.936285,
+    "lng": 76.194442,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK14921",
+    "name": "Gagandeep Kaur",
+    "address": "Main Market Nanakwal Road, Dhandra Road, Tal: Ludhiana (4)",
+    "pin": "141116",
+    "lat": 30.9036,
+    "lng": 75.71262,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK20938",
+    "name": "Rashmi Sharma",
+    "address": "1 GF, Palm Heights, Adjoining, D Mart, VPO Jaspal Bangar, Ludhiana",
+    "pin": "141122",
+    "lat": 30.918436,
+    "lng": 75.779058,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK19861",
+    "name": "Salochana Devi",
+    "address": "S 484, Nichhi Mangli, Tal: Ludhiana (2)",
+    "pin": "141123",
+    "lat": 30.868843,
+    "lng": 75.821594,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK07395",
+    "name": "Soniya Gautam",
+    "address": "Shop no.1 Amardas Market G T Road, Khanna, Ludhiana",
+    "pin": "141401",
+    "lat": 30.677135,
+    "lng": 76.251908,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK07779",
+    "name": "Ranjit Kumar Sharma",
+    "address": "Paneser Estate near Cheema Chownk, K. K. road, Khanna, Ludhiana",
+    "pin": "141401",
+    "lat": 30.678197,
+    "lng": 76.25241,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK19095",
+    "name": "Indu Kathuria",
+    "address": "1, Near Sharma Doc Nede Madu Dass, Amloh Road, Tal: Khanna (Ludhiana (5))",
+    "pin": "141401",
+    "lat": 30.677404,
+    "lng": 76.251487,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK21583",
+    "name": "Bipan Kumar",
+    "address": "Shop No 5, Bhardwaj Market V PO Bija Tehsil Khanna, Ludhiana",
+    "pin": "141412",
+    "lat": 30.739223,
+    "lng": 76.144178,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK05183",
+    "name": "Gurwinder Singh",
+    "address": "Ward No. 6, Gobindpura, Mohalla, bhannwali Gali, Doraha, Ludhiana",
+    "pin": "141416",
+    "lat": 30.732077,
+    "lng": 76.044846,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK08791",
+    "name": "Anurag Parasher",
+    "address": "Shop no. 67, Near Cheema Book Centre, Opp Doraha Road, Near Bus Stand, Payal, Ludhiana",
+    "pin": "141416",
+    "lat": 30.732045,
+    "lng": 76.044822,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK10175",
+    "name": "Harkrishan",
+    "address": "Kang Market,Ward No.10,khamano, Fatehgarh Sahib",
+    "pin": "141801",
+    "lat": 30.839608,
+    "lng": 76.295195,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK01812",
+    "name": "Sameer",
+    "address": "24x7 Jan Aushadhi Generic Drug Store Civil HospitalNr Railway Station Moga Punjab142001",
+    "pin": "142001",
+    "lat": 30.813309,
+    "lng": 75.174797,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK09071",
+    "name": "Sandeep Kaur",
+    "address": "Near Civil Hospital, Moga",
+    "pin": "142001",
+    "lat": 30.812968,
+    "lng": 75.176037,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK09696",
+    "name": "Paramjit Kaur",
+    "address": "Shop No. 5, Zira Road, Opposite Church, Moga",
+    "pin": "142001",
+    "lat": 30.813502,
+    "lng": 75.176251,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK12263",
+    "name": "Abhijeet Singh",
+    "address": "GT Main Road, Near Deepak Heart Center Moga-I",
+    "pin": "142001",
+    "lat": 30.814133,
+    "lng": 75.175455,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK17641",
+    "name": "Tasveer Singh",
+    "address": "Main G.T Road, Near Deepak Heart Center, Moga",
+    "pin": "142001",
+    "lat": 30.813777,
+    "lng": 75.175975,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK01804",
+    "name": "Jaspal Singh",
+    "address": "1A Piccadily Park Basant city Road Near Silver Oak Garden Ludhiana142022",
+    "pin": "142022",
+    "lat": 28.415785,
+    "lng": 76.222863,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK11941",
+    "name": "Jasraj Singh (Joint Secretary)",
+    "address": "CT University Campus, Sidhwan Khurd, Ferozepur Road, Ludhiana",
+    "pin": "142024",
+    "lat": 30.903661,
+    "lng": 75.525651,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK07443",
+    "name": "Dilpreet Singh",
+    "address": "Property no.136, H. No.1860/1, near Dr.Aroras Path Lab, Octroi Post no.5, Raikot Road, Ludhiana",
+    "pin": "142026",
+    "lat": 30.796,
+    "lng": 75.473984,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK23578",
+    "name": "Kawalpreet Kaur",
+    "address": "South City Main Road, Phase-1, Ayali Khurd, Ludhiana, III",
+    "pin": "142027",
+    "lat": 30.909602,
+    "lng": 75.750009,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK14841",
+    "name": "Harpreet Singh",
+    "address": "VPO Sidhwan Bet Hambran Road, Near Gurdev Furniture House, Ludhiana",
+    "pin": "142033",
+    "lat": 30.938407,
+    "lng": 75.425424,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK12797",
+    "name": "Shamshad Begum",
+    "address": "Near Police Station, Opp. Vadda Gurudwara, Badhani Kalan, Shop No. 13, Ward No. 7, Moga",
+    "pin": "142037",
+    "lat": 30.739607,
+    "lng": 75.244759,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK09946",
+    "name": "Gurvinder Singh",
+    "address": "Near Bhagat Singh Chowk, Moga",
+    "pin": "142038",
+    "lat": 30.718456,
+    "lng": 75.044598,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK12980",
+    "name": "Jaspreet Singh",
+    "address": "Inside Baghapurana Multipurpose Co-Op Agri Service Society Ltd. Muglu Patti, Kale Ke Road, Moga",
+    "pin": "142038",
+    "lat": 30.718693,
+    "lng": 75.045058,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK15603",
+    "name": "Robin Singh",
+    "address": "Mudki Road, Near Gaushalla, Tehsil Baghapurana, Tal: Nihal Singh Wala, Moga",
+    "pin": "142038",
+    "lat": 30.718702,
+    "lng": 75.045014,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK09814",
+    "name": "Sandeep Kaur",
+    "address": "Near Maharaja Ranjit Singh Chowk, Moga",
+    "pin": "142042",
+    "lat": 30.931557,
+    "lng": 75.228633,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK21757",
+    "name": "Vikramjeet Singh",
+    "address": "Balmek Chowk, Dharamkot, Tal: Dharamkot (Moga (2))",
+    "pin": "142042",
+    "lat": 30.930919,
+    "lng": 75.228369,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK09684",
+    "name": "Prabhjeet Kaur",
+    "address": "Near K.R.B. Trust Marriage Palace, Masitan Road Kot Ise Khan, Moga",
+    "pin": "142043",
+    "lat": 30.882028,
+    "lng": 75.170087,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK09827",
+    "name": "Kamaldeep Kaur",
+    "address": "Shop No.5, Near Singh Sabha Gurudwara, Opposite Main Bazar, Fatehgarh Panjtoor, KOT ISE KHAN, Moga",
+    "pin": "142043",
+    "lat": 30.881788,
+    "lng": 75.169162,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK09844",
+    "name": "Harpinder Kaur",
+    "address": "Near Bus Stand, OPP. Main Chowk, Ferozepur",
+    "pin": "142047",
+    "lat": 30.953672,
+    "lng": 74.957426,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK14591",
+    "name": "Kamal Preet Singh Gill",
+    "address": "Inside The Ghal Kalan M/P. C.A.S.S. Ltd VPO. Ghal Kalan, Tehsil, Moga",
+    "pin": "142048",
+    "lat": 30.83492,
+    "lng": 74.901007,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK10070",
+    "name": "Poonam Sharma",
+    "address": "Shop No.16, Super Market, Near McOffice, Main Bazar, Talwandi Bhai,, Ferozepur",
+    "pin": "142050",
+    "lat": 30.899198,
+    "lng": 74.798862,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK23486",
+    "name": "Tarandeep Singh",
+    "address": "Shop No 16, Super Market, Near Mc Office, Main Bazaar, Talwandi Bhai, Distt - Ferozepur",
+    "pin": "142052",
+    "lat": 30.780389,
+    "lng": 75.307118,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK20281",
+    "name": "Virpal Kaur",
+    "address": "Jalalabad Road, Village Kokri Kalan, Tal: MOGA (2)",
+    "pin": "142054",
+    "lat": 30.839571,
+    "lng": 75.272983,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK09695",
+    "name": "Nihal Singh Wala",
+    "address": "Shop no. 44, Civil hospital road, near karnla nehru school, nihal singh wala, Distt.- moga, State- Punjab, India",
+    "pin": "142055",
+    "lat": 30.604234,
+    "lng": 75.269499,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK16274",
+    "name": "Hardeep Singh",
+    "address": "Ward No. 4, Opp. Bus Stand, Main Road, Mudki, Tal: Ferozpur (Ferozepur)",
+    "pin": "142060",
+    "lat": 30.87763,
+    "lng": 74.620087,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK01774",
+    "name": "Gautam Chhabra",
+    "address": "24 Tagore Colony The Mall Amritsar Zone3 (Amritsar(3))143001",
+    "pin": "143001",
+    "lat": 31.635188,
+    "lng": 74.876234,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK01777",
+    "name": "Kunwar Veer Singh",
+    "address": "Shop no 9 First Floor Gill Market Opp Josan Marketm Hall bazar, Amritsar",
+    "pin": "143001",
+    "lat": 31.635129,
+    "lng": 74.876349,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK02972",
+    "name": "Shubham Mahajan",
+    "address": "12075 New Bharat Nagar Batala Road Amritsar Zone 3 Amritsar143001",
+    "pin": "143001",
+    "lat": 31.635317,
+    "lng": 74.876002,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK03276",
+    "name": "Dish Kumar",
+    "address": "Chabhal Road Near Bedi petrol Pump Amritsar 1",
+    "pin": "143001",
+    "lat": 31.634947,
+    "lng": 74.876092,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK05822",
+    "name": "Harsimran Singh",
+    "address": "Building No. 183/7, Chintpurni Chowk, Amritsar, Tal: Amritsar Zone-1",
+    "pin": "143001",
+    "lat": 31.635818,
+    "lng": 74.876747,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK07064",
+    "name": "Gunjeet Singh",
+    "address": "Plot No. 1-2, Ground Floor, Guru Nanak Nirankari Colony, Near Mata Mandir, Main Sultanwind Road, Amritsar",
+    "pin": "143001",
+    "lat": 31.635667,
+    "lng": 74.875966,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK07387",
+    "name": "Manat Sharma",
+    "address": "Main Bazar Banke bihari vali Gali, Batala Road, Amritsar",
+    "pin": "143001",
+    "lat": 31.635742,
+    "lng": 74.877124,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK08507",
+    "name": "Ravi Puri",
+    "address": "Building No. 607, Gopal Mandir road, near Hari Mandir, Majitha Raod, Amritsar",
+    "pin": "143001",
+    "lat": 31.63552,
+    "lng": 74.876284,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK08760",
+    "name": "Priyanka Goyal",
+    "address": "Shop No. 17, B- Block Main Market, New Amritsar, Near G. T. Road",
+    "pin": "143001",
+    "lat": 31.63505,
+    "lng": 74.877178,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK11017",
+    "name": "Harwinder Kaur",
+    "address": "Building No. 51-F/7, Mata Kaulan marg, Kashmir Avenue, Amritsar",
+    "pin": "143001",
+    "lat": 31.635598,
+    "lng": 74.876956,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK11403",
+    "name": "Dharmender Kumar",
+    "address": "Shop No.1, Gali No.4, Green Field, 27 Feet Road, Amritsar",
+    "pin": "143001",
+    "lat": 31.635912,
+    "lng": 74.877086,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK11773",
+    "name": "Kanwaljit Kaur",
+    "address": "353, Near Shivala Bhaian Tilak Nagar, Urban Circle No.110, Amritsar",
+    "pin": "143001",
+    "lat": 31.635627,
+    "lng": 74.87629,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK14598",
+    "name": "Raj Kumar",
+    "address": "Shop No.12, Durga Market, Opp. Hathi Gate Durgiana Mandir Complex, Tal; Amritsar Zone-1",
+    "pin": "143001",
+    "lat": 31.635928,
+    "lng": 74.876403,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK17208",
+    "name": "Karamjit Singh",
+    "address": "Inside OPD Block, Guru Nanak Dev Hospital, Complex, Majitha Road, Tal: Amritsar Zone-3",
+    "pin": "143001",
+    "lat": 31.635588,
+    "lng": 74.876367,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK17450",
+    "name": "Randip Kaur",
+    "address": "1st Floor, Kulwinder Medicos, Opp. PNB Bank Near, Ice Factory, G.T Road 6, Rayya, Tal: Baba Bakala, Amritsar",
+    "pin": "143001",
+    "lat": 31.635408,
+    "lng": 74.87724,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK19548",
+    "name": "Tania Khanna",
+    "address": "Shop No.1, Kamla Avenue, Main Fatehgarh Churian Road, Tal: Amritsar Zone-5",
+    "pin": "143001",
+    "lat": 31.635698,
+    "lng": 74.877002,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK21584",
+    "name": "Rajesh Vij",
+    "address": "Shop No. 8, Majitha House Opp. BSNL Office, Albert Road, Tal: Amritsar Zone -3",
+    "pin": "143001",
+    "lat": 31.634886,
+    "lng": 74.877258,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK23616",
+    "name": "Harpreet Singh",
+    "address": "Near Civil Hospital, Ajnala, Amritsar",
+    "pin": "143001",
+    "lat": 31.634971,
+    "lng": 74.876286,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK24501",
+    "name": "Chandan Sharma",
+    "address": "Ground Floor Opp Jolly Palace Islamabad Amritsar",
+    "pin": "143001",
+    "lat": 31.635986,
+    "lng": 74.876272,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK01775",
+    "name": "Indu Sharma",
+    "address": "New Mohini Park Near Gurudwara Gurprakash Gali No 8 PO Khalasa College Amritsar Zone 3",
+    "pin": "143002",
+    "lat": 31.634778,
+    "lng": 74.86094,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK24377",
+    "name": "Prabha Kumari",
+    "address": "Building No.1-B, Pioneer Avenue, Nangali, Amritsar",
+    "pin": "143008",
+    "lat": 31.689127,
+    "lng": 74.925057,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK22040",
+    "name": "Resham Singh",
+    "address": "117-BN, BSF Campus, Gate No. 1 Ajnala, Tal: Amritsar Zone-5",
+    "pin": "143102",
+    "lat": 31.837898,
+    "lng": 74.744581,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK05227",
+    "name": "Shamsher Singh",
+    "address": "Shop No. 3, Shaheed Udham Singh Chowk, jandiala guru, Amritsar",
+    "pin": "143115",
+    "lat": 31.558648,
+    "lng": 75.032979,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK17305",
+    "name": "Manjit Kaur",
+    "address": "Shop No. 2 Opposite J.S. Electronics Golden Avenue, Verowal Road, Jandiala Guru, Tal: Baba Bakala, Amritsar",
+    "pin": "143115",
+    "lat": 31.55877,
+    "lng": 75.033155,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK17185",
+    "name": "Gurpreet Singh",
+    "address": "Village Shero Bagha, Amritsar",
+    "pin": "143203",
+    "lat": 31.601032,
+    "lng": 75.308108,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK25381",
+    "name": "Gurbir Singh",
+    "address": "Amritsar Road, Bhikhiwind, Tehsil Patti, Tarn Taran",
+    "pin": "143303",
+    "lat": 31.346295,
+    "lng": 74.697215,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK01831",
+    "name": "Malakdeep",
+    "address": "24x7 Jan Aushadhi Generic Drug store Civil Hospital Amritsar Road Tarantaran Punjab143401, Tarn Taran",
+    "pin": "143401",
+    "lat": 31.457924,
+    "lng": 74.919283,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK13185",
+    "name": "Sandeep Kaur",
+    "address": "Near Civil Hospital Tarn Taran, Tehsil Tarn Taran",
+    "pin": "143401",
+    "lat": 31.457999,
+    "lng": 74.919166,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK13603",
+    "name": "Kuldeep Singh",
+    "address": "Inside \u201cThe Jeobala Multi Purpose Co-Ap, Agri. Society Ltd., Village Jeobala, Tehsil Tarn Taran",
+    "pin": "143401",
+    "lat": 31.457384,
+    "lng": 74.918824,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK19740",
+    "name": "Tasveer Singh",
+    "address": "Jandiala Road, Near Railway Crossing Tehsil & Tal: Tarn Taran",
+    "pin": "143401",
+    "lat": 31.457893,
+    "lng": 74.918209,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK13602",
+    "name": "Mandeep Singh",
+    "address": "V.P.O Bundala, Tal: Baba Bakala, Amritsar",
+    "pin": "143413",
+    "lat": 31.485182,
+    "lng": 74.909325,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK01832",
+    "name": "Sunita Devi",
+    "address": "Near Civil Hospital Patti College Road Teh Patti Dist Tarn Taran",
+    "pin": "143416",
+    "lat": 31.292221,
+    "lng": 74.799942,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK21198",
+    "name": "Shavata Sharma",
+    "address": "269, Ward No-3, Waddi Mandi, Tarn Taran",
+    "pin": "143416",
+    "lat": 31.292269,
+    "lng": 74.799587,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK07444",
+    "name": "Ram Singh",
+    "address": "Shop no-7, Puda Complex Opp. Milk Plant Verka, Amritsar",
+    "pin": "143501",
+    "lat": 31.662973,
+    "lng": 74.956294,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK23576",
+    "name": "Ram Singh Panwar",
+    "address": "Shop No. 7, Puda Complex, Opposite Milk Plant, Verka, Batala Road, Amritsar",
+    "pin": "143501",
+    "lat": 31.663016,
+    "lng": 74.956171,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK07998",
+    "name": "Amit",
+    "address": "B14/11A, City Road, Outside Nehru Gate, Gurdaspur",
+    "pin": "143505",
+    "lat": 31.818088,
+    "lng": 75.203618,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK11420",
+    "name": "Jaynesh Jabalia",
+    "address": "Kahnuwan Road, Near Shastri Nagar, Gurdaspur",
+    "pin": "143505",
+    "lat": 31.816653,
+    "lng": 75.203431,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK21257",
+    "name": "Vikas Sharma",
+    "address": "Diamond Avenue Tehsil Batala, Tal: Batala, Gurdaspur",
+    "pin": "143505",
+    "lat": 31.81696,
+    "lng": 75.203397,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK21927",
+    "name": "Rattan Chand",
+    "address": "139, Mohalla Shukarpura, Near Vaishno Dhaba, Dera Baba Nanak Road, Gurdaspur",
+    "pin": "143505",
+    "lat": 31.817913,
+    "lng": 75.203397,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK13420",
+    "name": "Nirmaljit Singh",
+    "address": "The Dhadiala Nutt MPCASS Limited, Village & P.O. Shankarpura, Tehsil Batala, Gurdaspur",
+    "pin": "143507",
+    "lat": 31.827533,
+    "lng": 75.087276,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK12550",
+    "name": "Baldev Singh",
+    "address": "Run By the Passnawal A Multipurpose Co- Operative Society Limited, Village Passnawal, Gurdaspur",
+    "pin": "143518",
+    "lat": 31.866621,
+    "lng": 75.27613,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK23937",
+    "name": "Roban Kumar",
+    "address": "Near Jio Store, Gurdaspur Road, Dhariwal, Gurdaspur",
+    "pin": "143519",
+    "lat": 31.958281,
+    "lng": 75.300299,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK24534",
+    "name": "Himanshi Sood / Mohit Teja",
+    "address": "Run By Health Fill Pharmacy, Mission Hospital Road, Near Railway Crossing Dhariwal, Tehsil Gurdaspur",
+    "pin": "143519",
+    "lat": 31.957639,
+    "lng": 75.300901,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK01793",
+    "name": "S. Baljinder",
+    "address": "24X7 Jan Aushadhi Generic Drug Store Inside Civil HospitalNr Bus Stand Gurdaspur Punjab143521",
+    "pin": "143521",
+    "lat": 32.043059,
+    "lng": 75.398507,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK14516",
+    "name": "Rajeev Singh",
+    "address": "Near Post Office Chowk, Inside CHC Urban, Gurdaspur Tal: Gurdaspur",
+    "pin": "143521",
+    "lat": 32.042603,
+    "lng": 75.398624,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK17134",
+    "name": "Rupali",
+    "address": "Jail Road Ravi Dass Chowk, Gurdaspur",
+    "pin": "143521",
+    "lat": 32.043402,
+    "lng": 75.398263,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK18093",
+    "name": "Tarmanpreet Singh",
+    "address": "Hardochhani Road, Near Indian Gas Agency Right Side, Gurdaspur",
+    "pin": "143521",
+    "lat": 32.042965,
+    "lng": 75.399185,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK18920",
+    "name": "Kuldeep Kaur",
+    "address": "121, Janjua Colony, Bypass Chowk, Hardochhani Road, Gurdaspur",
+    "pin": "143521",
+    "lat": 32.043043,
+    "lng": 75.399363,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK10069",
+    "name": "Mamta",
+    "address": "Dinanagar- Taragarh Road, Opposite State Bank Of India ,Dinanagar, Gurdaspur",
+    "pin": "143531",
+    "lat": 32.061082,
+    "lng": 75.474757,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK10174",
+    "name": "Anu Saini",
+    "address": "Nanu Nangal Road, Near Tehsil Office, Left Side Post Office, Gurdaspur",
+    "pin": "143531",
+    "lat": 32.060609,
+    "lng": 75.474644,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK20284",
+    "name": "Asha Rani",
+    "address": "5, Taragarh - Dinanagar Road, Shop No. 5, Opp. State Bank of India, Dinanagar, Tal: Gurdaspur (Gurda",
+    "pin": "143531",
+    "lat": 32.061296,
+    "lng": 75.474222,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK20470",
+    "name": "Radhika",
+    "address": "1, Near Radha Swami Satsang Bhawan , Shop No 1 Haripur, G.T. Road Dinanagar, Gurdaspur",
+    "pin": "143531",
+    "lat": 32.060738,
+    "lng": 75.473328,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK21433",
+    "name": "Pawan Kumar",
+    "address": "Near Pankaj Public School, Village Sahowal, Shop No. 3, Main Market, Tal: Gurdaspur",
+    "pin": "143531",
+    "lat": 32.061635,
+    "lng": 75.473737,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK21238",
+    "name": "kavita Devi",
+    "address": "31, Village Bahmani Po Behrampur, Tehsil Dinanagar, Tal: Gurdaspur",
+    "pin": "143532",
+    "lat": 32.134352,
+    "lng": 75.404136,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK18130",
+    "name": "Tripta Devi",
+    "address": "Shop No. 66, Opp. Police Station, Near Bus Stand, Pathankot",
+    "pin": "143533",
+    "lat": 32.117112,
+    "lng": 75.567099,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK15274",
+    "name": "Rishu Bala",
+    "address": "Shop No. 2, Teja Market, Taragarh Begowal, Tal: Pathankot",
+    "pin": "143534",
+    "lat": 32.18378,
+    "lng": 75.460646,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK07602",
+    "name": "Mandeep Singh",
+    "address": "Shop no. 1, Loharka Road, Amritsar",
+    "pin": "143601",
+    "lat": 31.763005,
+    "lng": 74.973842,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK21236",
+    "name": "Rajni Bala",
+    "address": "Ward No 9 Opp kalgidhar Singh Sabha Gurudwara Near Bhatia Ice Factory Dashmesh Nagar Fateh Garh Chur, Gurdaspur",
+    "pin": "143602",
+    "lat": 31.867124,
+    "lng": 74.989834,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK01795",
+    "name": "Sanjeev",
+    "address": "24x7 Jan Aushadhi Generic Drug Store Civil HospitalGT RoadNr Jyoti Chowk Jallandhar, Jalandhar",
+    "pin": "144001",
+    "lat": 31.326743,
+    "lng": 75.587499,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK05193",
+    "name": "Joginder Singh",
+    "address": "Shop No. 10, Royal Market, Deep Magar, Old Phagwara road, Jalandhar Cantt.",
+    "pin": "144001",
+    "lat": 31.327297,
+    "lng": 75.587333,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK06141",
+    "name": "Ranju Arora",
+    "address": "WM 247-C Basti Guzan, Opp. Chawla Karyana, Tal: Jalandhar Zone-2",
+    "pin": "144001",
+    "lat": 31.326939,
+    "lng": 75.587493,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK06165",
+    "name": "Ritpal Singh",
+    "address": "Shop no-3, Cheema Nagar Chowk, Jalandhar",
+    "pin": "144001",
+    "lat": 31.326147,
+    "lng": 75.58698,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK06405",
+    "name": "Rajesh Sharma /Amit Kumar Vasan",
+    "address": "B-1110-779/1, New Gopal Nagar, Gazi Gullah Road, near Dashmesh Bakery, Jalandhar",
+    "pin": "144001",
+    "lat": 31.326508,
+    "lng": 75.587144,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK06818",
+    "name": "Saurav Seth",
+    "address": "Shop No.1, 120Ft road, Ekta Vihar,, Jalandhar",
+    "pin": "144001",
+    "lat": 31.326638,
+    "lng": 75.586484,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK07198",
+    "name": "Deepak Singh",
+    "address": "Gali No 2, Preet Nagar, Near Gobindgardh, Jalandhar",
+    "pin": "144001",
+    "lat": 31.326888,
+    "lng": 75.58633,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK07710",
+    "name": "Maninderpreet Singh",
+    "address": "93, Globe Colony Gujja Peer Road, Jalandhar",
+    "pin": "144001",
+    "lat": 31.327181,
+    "lng": 75.586753,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK08076",
+    "name": "Saruchi",
+    "address": "New Shaheed Babu Labh Singh Nagar Basti Bawa Khel, Jalandhar Zone-1",
+    "pin": "144001",
+    "lat": 31.326671,
+    "lng": 75.586476,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK08140",
+    "name": "Dheeraj Thapar",
+    "address": "Shop No. 13, Jagdambay Market Doaba Chowk, Jalandhar",
+    "pin": "144001",
+    "lat": 31.326175,
+    "lng": 75.586721,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK12003",
+    "name": "Geeta (Medical Superintendent)",
+    "address": "Inside Civil Hospital, Old Gt Road, Near Jyoti Chowk, Jalandhar",
+    "pin": "144001",
+    "lat": 31.326706,
+    "lng": 75.58728,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK14307",
+    "name": "Sahil",
+    "address": "Shop No. 3, Sarabha Nagar, Opp. Capital Hospital Pathankot Road, Jalandhar Tal: Jalandhar Zone-3",
+    "pin": "144001",
+    "lat": 31.326335,
+    "lng": 75.586477,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK14316",
+    "name": "Anjna Nag",
+    "address": "Shop No. 1, Sainik Vihar Dhilwan Road, RamaMandi, Tal: Jalandhar Zone-3 ( Jalandhar (3) )",
+    "pin": "144001",
+    "lat": 31.326598,
+    "lng": 75.587527,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK08080",
+    "name": "Balihar Singh",
+    "address": "Shop No. 2, Kuttia Road Rasila Nagar, Basti Danishmandan, Tal: Jalandhar Zone- 2",
+    "pin": "144002",
+    "lat": 31.356078,
+    "lng": 75.54173,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK17640",
+    "name": "Amarpreet Kaur",
+    "address": "Booth No. 9, Phase-1, Opposite Gita Mandir, Tal: Jalandhar Zone-3",
+    "pin": "144002",
+    "lat": 31.354831,
+    "lng": 75.541879,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK18946",
+    "name": "Hitika",
+    "address": "5, Ghaas Mandi Kala Singha Road, Tal: Jalandhar Zone-2",
+    "pin": "144002",
+    "lat": 31.355728,
+    "lng": 75.541703,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK23423",
+    "name": "Anita Narula",
+    "address": "Shop No: 29, Global Complex Opposite Shubham Palace, Hoshiarpur Road, Jalandhar",
+    "pin": "144002",
+    "lat": 31.354865,
+    "lng": 75.541495,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK09166",
+    "name": "Dheeraj Thapar",
+    "address": "2, New Guru Teg Bahadur Nagar, Opp. Gate No. 2, Friends Colony, Jalandhar",
+    "pin": "144003",
+    "lat": 31.330966,
+    "lng": 75.508216,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK24880",
+    "name": "Yashika Chadha",
+    "address": "Barrac No. 2702, Bhargo Camp, Tehsil ,Jalandhar",
+    "pin": "144003",
+    "lat": 31.330247,
+    "lng": 75.508389,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK20122",
+    "name": "Vandana Sharda",
+    "address": "25, Salempur Musalmana, Palli Hills Appartment , Jalandhar, Tal: Jalandhar Zone-1",
+    "pin": "144004",
+    "lat": 31.326951,
+    "lng": 75.589728,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK06970",
+    "name": "Krishan Gopal",
+    "address": "Outside Mohalla No. 5, Poras road, Jalandhar Cantt.",
+    "pin": "144005",
+    "lat": 31.300804,
+    "lng": 75.630148,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK08606",
+    "name": "Jaspal Singh",
+    "address": "Inside Cantt General Hospital, Mool Raj Road, Jalandhar",
+    "pin": "144005",
+    "lat": 31.300917,
+    "lng": 75.630775,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK16023",
+    "name": "Neer",
+    "address": "Shop No. 4 At Highway Near Baba Attar Singh Colony Front of Cantt Country, Jalandhar",
+    "pin": "144005",
+    "lat": 31.300355,
+    "lng": 75.630886,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK07230",
+    "name": "Pankaj Kumar",
+    "address": "Kamal Vihar, Chugitti Near Bashirpura Phattak, Jalandhar",
+    "pin": "144007",
+    "lat": 31.299953,
+    "lng": 75.631074,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK19352",
+    "name": "Renu Bala",
+    "address": "Shop No: 4, Laddewali Road Near Suman Day Public School, Jalandhar, Tal: Jalandhar Zone-3",
+    "pin": "144007",
+    "lat": 31.300491,
+    "lng": 75.631083,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK13704",
+    "name": "Anoop Kapoor",
+    "address": "Center Mills Compound Old Railway Road, Tal: Jalandhar Zone-1",
+    "pin": "144008",
+    "lat": 31.337888,
+    "lng": 75.564675,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK14187",
+    "name": "Shubham",
+    "address": "B-1 682 Ram Nagar, Jalandhar Tal: Jalandhar Zone-1 ( Jalandhar-1)",
+    "pin": "144008",
+    "lat": 31.337365,
+    "lng": 75.565687,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK15349",
+    "name": "Jagjit Kaur",
+    "address": "146 Banda Bahadur Nagar, Near Tagore Hospital, Bhagwan Mahavir Marg, Tal: Jalandhar Zone-1",
+    "pin": "144008",
+    "lat": 31.338004,
+    "lng": 75.565893,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK20009",
+    "name": "Harkomal Kaur",
+    "address": "Shop No. 1, 48, Guru Amardass Nagar Extension Near Verka Milk Plant, Tal: Jalandhar Zone-2 (Jalandha",
+    "pin": "144008",
+    "lat": 31.337279,
+    "lng": 75.565472,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK07262",
+    "name": "Dharminder",
+    "address": "Nurpur Colony, Nurpur, Reru Jalandhar",
+    "pin": "144012",
+    "lat": 31.1921,
+    "lng": 75.345601,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK06999",
+    "name": "Kiran",
+    "address": "Shop Number 4, Red Gold Market Raj Nagar, Basti Bawa Khel, Jalandhar",
+    "pin": "144021",
+    "lat": 31.269586,
+    "lng": 75.590006,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK07613",
+    "name": "Shiv Prakash Singh",
+    "address": "Shop no. 11, Punjab Avenue, Subhana, Jalandhar",
+    "pin": "144022",
+    "lat": 31.308439,
+    "lng": 75.612706,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK18485",
+    "name": "Taniya",
+    "address": "Shop No: 3 (S12-19469) Near NRI Colony Mithapur Road, Tal: Jalandhar Zone-3",
+    "pin": "144022",
+    "lat": 31.309164,
+    "lng": 75.612994,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK15195",
+    "name": "Manjeet Kaur",
+    "address": "Patti Duniya Mansoor, VPO. Bilga, Tehsil, Jalandhar",
+    "pin": "144036",
+    "lat": 31.28006,
+    "lng": 75.776424,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK07907",
+    "name": "Rachit Ohri",
+    "address": "15 Sidhu Market, Nurmahal, Jalandhar",
+    "pin": "144039",
+    "lat": 31.244987,
+    "lng": 75.614597,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK16202",
+    "name": "Arshleen Kaur",
+    "address": "Shop No. 14, Maari Road, Near Civil Hospital, Jalandhar",
+    "pin": "144040",
+    "lat": 31.183798,
+    "lng": 75.48739,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK06913",
+    "name": "Rupinder Kaur",
+    "address": "Near Khalsa Boys School, Mehatpur, Jalandhar",
+    "pin": "144041",
+    "lat": 31.318451,
+    "lng": 75.629407,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK07994",
+    "name": "Manoj Kumar",
+    "address": "Near Civil Hospital, Adampur Doaba, Jalandhar",
+    "pin": "144102",
+    "lat": 31.381914,
+    "lng": 75.277347,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK08307",
+    "name": "Sahil Kumar Khosla",
+    "address": "894/3, Bhagat Singh Nagar Model House, Kala Singha Road, Jalandhar",
+    "pin": "144102",
+    "lat": 31.38144,
+    "lng": 75.276718,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK19994",
+    "name": "Rajneesh Saini",
+    "address": "305, Near FCI Godown, Ward No: 5, Mill Road, Bhogpur, Tal: Jalandhar Zone-2 (Jalandhar (2))",
+    "pin": "144201",
+    "lat": 31.326489,
+    "lng": 75.578341,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK07255",
+    "name": "Jagdeep Singh Maan",
+    "address": "Near Public Hospital, New Krishna Market, Urmur Tanda, Hoshiarpur",
+    "pin": "144204",
+    "lat": 31.572697,
+    "lng": 75.653376,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK03631",
+    "name": "Rajesh Kumar",
+    "address": "Inside civil Hospital, Hoshiarpur",
+    "pin": "144205",
+    "lat": 31.817436,
+    "lng": 75.657942,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK07011",
+    "name": "Amandeep Singh",
+    "address": "near Pandav Talab, Hoshiarpur road, Dasuya",
+    "pin": "144205",
+    "lat": 31.817984,
+    "lng": 75.657604,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK22103",
+    "name": "Amar Kaur",
+    "address": "Bus Stand Road, Shop No-10 Tanda, Tehsil Dasuya, Tal: Mukerian, Hoshiarpur",
+    "pin": "144205",
+    "lat": 31.81712,
+    "lng": 75.65676,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK22262",
+    "name": "Amarjeet singh",
+    "address": "Main Road Garhdiwala Tehsil Dasuya, Tal: Mukerian (Hoshiarpur (2) )",
+    "pin": "144205",
+    "lat": 31.816613,
+    "lng": 75.65687,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK25021",
+    "name": "RAMAN KUMARI",
+    "address": "Near New Bus Stand ,Hariana Tehsil & Hoshiarpur Taluka Garhshankar",
+    "pin": "144208",
+    "lat": 31.127527,
+    "lng": 75.615476,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK04569",
+    "name": "Amit Singh",
+    "address": "Near Civil Hospital, Opp HDFC Bank Gurdaspur Road Mukerian, Hoshiarpur",
+    "pin": "144211",
+    "lat": 31.547086,
+    "lng": 75.883853,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK07348",
+    "name": "Sapanjeet Kumar Maurya",
+    "address": "Opp. Sucrose Mill Ltd. G.T. Road, Mukerian, Hoshiarpur",
+    "pin": "144211",
+    "lat": 31.547847,
+    "lng": 75.884318,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK11442",
+    "name": "Sunita Kumari",
+    "address": "Shop No-168, Kala Manj Road, Near Kalgidhar Gurudwara, Hoshiarpur",
+    "pin": "144211",
+    "lat": 31.547884,
+    "lng": 75.884284,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK14989",
+    "name": "Dhananjay Chaudhary",
+    "address": "Near BBMB Hospital, Sabji Mandi Road, Maharana Partap Chowk Talwalra, Hoshiarpur",
+    "pin": "144216",
+    "lat": 31.483101,
+    "lng": 75.403519,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK19995",
+    "name": "Megha",
+    "address": "VPO Kishangarh Kishangarh, Tal: Jalandhar Zone- 2",
+    "pin": "144301",
+    "lat": 31.407088,
+    "lng": 75.633686,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK19742",
+    "name": "Sonali",
+    "address": "Shop No. 3, Village Bhangala, Main Bazar Near HDFC Bank ATM, Teh. Mukerian, Tal: Mukerian (Hoshiarpu, Hoshiarpur",
+    "pin": "144306",
+    "lat": 31.878328,
+    "lng": 75.773726,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK01798",
+    "name": "Gurpreet Singh",
+    "address": "B775 Plahi Gate Padhwara Dist Kapurthala",
+    "pin": "144401",
+    "lat": 31.248985,
+    "lng": 75.800194,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK03452",
+    "name": "Ms. Surjit Kumari Sodhi",
+    "address": "Sarai Road, near naiyan wala chowk ., Kapurthala",
+    "pin": "144401",
+    "lat": 31.248862,
+    "lng": 75.799712,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK05971",
+    "name": "Rashi",
+    "address": "Sukhchain road, nmear Gaushala Sai Mandir, Kapurthala",
+    "pin": "144401",
+    "lat": 31.25008,
+    "lng": 75.800567,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK07261",
+    "name": "Pardeep Kumar",
+    "address": "Gobind Pura Khera Road,Swarin Market, Phagwara, Kapurthala",
+    "pin": "144401",
+    "lat": 31.249173,
+    "lng": 75.800703,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK22893",
+    "name": "Ashok Kumar Bhatia",
+    "address": "04, Kirpa Nagar, Khothran Road, Phagwara, Kapurthala",
+    "pin": "144401",
+    "lat": 31.249292,
+    "lng": 75.799686,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK05458",
+    "name": "Yakash Sharma",
+    "address": "Phagwara Nakodar road, Hadiabad Chowk, P.O. Satnampura, Tehsil. Phagwara, Kapurthala",
+    "pin": "144402",
+    "lat": 31.223522,
+    "lng": 75.762101,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK14328",
+    "name": "Gursharan Singh",
+    "address": "VPO Rehana Jattan Tehsil Phagwara, Kapurthala",
+    "pin": "144407",
+    "lat": 31.314116,
+    "lng": 75.790158,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK07328",
+    "name": "Ritu Sharma",
+    "address": "Near INO Printing Press, Post Office Road Goraya, Jalandhar",
+    "pin": "144409",
+    "lat": 31.110368,
+    "lng": 75.756728,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK06128",
+    "name": "Shubham Mehta",
+    "address": "Old Tehsil road, Near Passi News Agency, Jalandhar",
+    "pin": "144410",
+    "lat": 31.11037,
+    "lng": 75.759371,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK06372",
+    "name": "Vashishth Vij",
+    "address": "Shop No.2, near Bank of India Noor Mahal road, Jalandhar",
+    "pin": "144410",
+    "lat": 31.110983,
+    "lng": 75.758742,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK05727",
+    "name": "Komal Chadha",
+    "address": "3A, Level1, LPU, Village Chhehru, Phagwara - 144411, Kapurthala",
+    "pin": "144411",
+    "lat": 31.234657,
+    "lng": 75.7416,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK23369",
+    "name": "Kiran Kumar",
+    "address": "02, Main Bazar, Apra, Jalandhar",
+    "pin": "144416",
+    "lat": 31.155905,
+    "lng": 75.797108,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK10663",
+    "name": "Jagdeep Singh",
+    "address": "Near civil Hospital, Ravidass road, Shahid Bhagat Singh Nagar",
+    "pin": "144505",
+    "lat": 31.210626,
+    "lng": 75.889107,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK01827",
+    "name": "Jaswinder Singh",
+    "address": "Model Town Kulam Road Near City Dental Clinic Nawanshahr, Shahid Bhagat Singh Nagar",
+    "pin": "144514",
+    "lat": 31.065067,
+    "lng": 76.165041,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK08137",
+    "name": "Nivedita Sharma",
+    "address": "B -17, 118, Old Dana Mandi, Near Perfect Smile Dental Clinic, Shahid Bhagat Singh Nagar",
+    "pin": "144514",
+    "lat": 31.064856,
+    "lng": 76.163907,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK15074",
+    "name": "Paramjit Kaur Nigah",
+    "address": "Mohalla Guru Angad Nagar, ST. No. 05, Opp. Life Line Hospital, Nawanshahr, Shahid Bhagat Singh Nagar",
+    "pin": "144514",
+    "lat": 31.06407,
+    "lng": 76.164761,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK13183",
+    "name": "Sonu",
+    "address": "Phillour Road, Nearby Bus Stand, Opp. PNB Bank, Rahon, Teh. Nawanshahr, Shahid Bhagat Singh Nagar",
+    "pin": "144518",
+    "lat": 31.077053,
+    "lng": 76.005415,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK12126",
+    "name": "Raj Kumar (Pradhan)",
+    "address": "Inside \u201cThe Jadli Jadid Multi Purpose Co-Op. Agri. Society Ltd. Vill. Jadli, The, Shahid Bhagat Singh Nagar",
+    "pin": "144526",
+    "lat": 31.259067,
+    "lng": 75.785528,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK05085",
+    "name": "Dr. Rita Bala",
+    "address": "Insisde Civil Hospital Kapurthala",
+    "pin": "144601",
+    "lat": 31.378698,
+    "lng": 75.368656,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK11578",
+    "name": "Sandeep Kaur",
+    "address": "Kotwali Chowk Near Hanuman Mandir, Tal: Kapurthala",
+    "pin": "144601",
+    "lat": 31.378172,
+    "lng": 75.368765,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK20624",
+    "name": "Harpreet Singh",
+    "address": "Markfed Chowk, Preet Nagar Near SBI ATM Tal : Kapurthala",
+    "pin": "144601",
+    "lat": 31.378906,
+    "lng": 75.368389,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK01797",
+    "name": "Rakesh Kumar",
+    "address": "SD Sabha(Regal) Sultanpur Lodhi, Kapurthala",
+    "pin": "144626",
+    "lat": 31.195553,
+    "lng": 75.126978,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK13604",
+    "name": "Nirmaljit Singh",
+    "address": "TheTalwandi Chaudhrian Co-Op, Agri. Sevice Society Ltd., VPO Talwandi Chaudhrian, Kapurthala",
+    "pin": "144626",
+    "lat": 31.195337,
+    "lng": 75.126916,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK13972",
+    "name": "Jatinderpal Singh",
+    "address": "The kang Khurd Agriculture Multipurpose Society limited V.P.O Knag Khurd, Jalandhar",
+    "pin": "144629",
+    "lat": 31.106609,
+    "lng": 75.559491,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK08187",
+    "name": "Harish Chander Goyal",
+    "address": "Slaichan Road, Dherian Musktrka, Jalandhar",
+    "pin": "144702",
+    "lat": 31.172909,
+    "lng": 75.297238,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK01796",
+    "name": "Narinder Kumar",
+    "address": "B014274 Vishwakarma Market Kartarpur Jalandhar Zone2",
+    "pin": "144801",
+    "lat": 31.395439,
+    "lng": 75.420939,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK13725",
+    "name": "Pargat Singh Thind",
+    "address": "The Dyalpur Cooperative Agriculture Multipurpose Society LimitedVPO Dyalpur Village Dyalpur, Kapurthala",
+    "pin": "144803",
+    "lat": 31.272348,
+    "lng": 75.687837,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK01814",
+    "name": "Gaurav",
+    "address": "Jan Aushadhi Store Civil HospitalKhanpur Chowk, Pathankot",
+    "pin": "145001",
+    "lat": 32.272531,
+    "lng": 75.661563,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK09119",
+    "name": "Sushil Kumar Dogra",
+    "address": "Shop No. 37-38, Improvement Trust Market, Peer Baba Chowk, Pathankot",
+    "pin": "145001",
+    "lat": 32.271819,
+    "lng": 75.661453,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK09448",
+    "name": "Pooja Devi",
+    "address": "Opp. SBI ATM, Near Small Power House, Dalhousie Road, Pathankot",
+    "pin": "145001",
+    "lat": 32.271833,
+    "lng": 75.661413,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK10912",
+    "name": "Yogita Sharma",
+    "address": "Nathu Nagar, Dhangu Road, Pathankot",
+    "pin": "145001",
+    "lat": 32.271495,
+    "lng": 75.661243,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK11018",
+    "name": "Shivani",
+    "address": "New Sunder Nagar, Near Gulati Nag House, Pathankot",
+    "pin": "145001",
+    "lat": 32.272322,
+    "lng": 75.662458,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK11192",
+    "name": "Mamta",
+    "address": "Indra Colony Chowk, Near Relience Smart Chowk, Pathankot",
+    "pin": "145001",
+    "lat": 32.272521,
+    "lng": 75.661379,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK13924",
+    "name": "Neelam Saini",
+    "address": "Sabzi Mandi Mor, Near Railway Station, Dhaki Road, Pathankot",
+    "pin": "145001",
+    "lat": 32.271597,
+    "lng": 75.661871,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK14342",
+    "name": "Nidhi",
+    "address": "Inside Salaria Gate, Near Gurudwara Sahib, Mamoon, Tal, Pathankot",
+    "pin": "145001",
+    "lat": 32.272267,
+    "lng": 75.662201,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK15432",
+    "name": "Satinder Kumar",
+    "address": "C/o Managing Committee Sri Sai College Of Enginering And Technology At Sri Sai College Of Pharmacy,, Pathankot",
+    "pin": "145001",
+    "lat": 32.272502,
+    "lng": 75.661895,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK16081",
+    "name": "Ritu Bala",
+    "address": "Near ATM HDFC Bank, Pangoli Chowk, Tal, Pathankot",
+    "pin": "145001",
+    "lat": 32.271936,
+    "lng": 75.662452,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK16576",
+    "name": "(Mr. Ravi Kumar Phyavula As Proprietor)",
+    "address": "PMBJK Outlet, Near Parcel Office, Circulation Area, Pathankot Cantt Railway Station Campus",
+    "pin": "145001",
+    "lat": 32.27255,
+    "lng": 75.661605,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK18157",
+    "name": "Seema Saini",
+    "address": "06, Dalhousie Road, Shop No. 6, BC Block, Pathankot",
+    "pin": "145001",
+    "lat": 32.2722,
+    "lng": 75.662136,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK18810",
+    "name": "Palak Sharma",
+    "address": "10, Hariyal Market, Opp. Petrol Pump, G.T. Road Hariyal, Pathankot",
+    "pin": "145001",
+    "lat": 32.271411,
+    "lng": 75.661593,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK19398",
+    "name": "Sangita Sharma",
+    "address": "Shop No. 5, Near Oberoi Service Station, Jugial Road, Pathankot",
+    "pin": "145001",
+    "lat": 32.27165,
+    "lng": 75.662014,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK22512",
+    "name": "Sarika Sharma",
+    "address": "Shop No 2, Opp. Punjab National Bank Mamoon, Village Mamoon, Pathankot",
+    "pin": "145001",
+    "lat": 32.272633,
+    "lng": 75.661808,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK23749",
+    "name": "Ritika Mahendru",
+    "address": "1261, Lamini, Pathankot",
+    "pin": "145001",
+    "lat": 32.272196,
+    "lng": 75.66251,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK25344",
+    "name": "Vishwas Dogra",
+    "address": "37-38, Opp, Yes Bank, Improvement Trust Market, Patel Chowk, Pathankot",
+    "pin": "145001",
+    "lat": 32.271794,
+    "lng": 75.662217,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK16936",
+    "name": "Komal",
+    "address": "Shop No.4, Main Road, Kasba Dunera, Pathankot",
+    "pin": "145022",
+    "lat": 32.400728,
+    "lng": 75.81297,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK25345",
+    "name": "Sonali",
+    "address": "01, Village Dharkalan Main Pathankot, Dalhousie G.T. Road, Shop No. 1, Pathankot, Teh. Pathankot",
+    "pin": "145022",
+    "lat": 32.400208,
+    "lng": 75.812757,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK10675",
+    "name": "Sarishta Devi",
+    "address": "Mohalla Kashmiri, Opp. Shree Hari Report, Pathankot",
+    "pin": "145023",
+    "lat": 32.280888,
+    "lng": 75.597542,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK16512",
+    "name": "Shivani",
+    "address": "Sop No. 93, Near Punjab National Bank, Canal Road, Sujanpur., Pathankot",
+    "pin": "145023",
+    "lat": 32.280812,
+    "lng": 75.598455,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK18235",
+    "name": "Salwinder Kaur",
+    "address": "Village Bhanwal, P.O. Sujanpur, Pathankot",
+    "pin": "145023",
+    "lat": 32.280119,
+    "lng": 75.598514,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK23459",
+    "name": "Taniya",
+    "address": "Near Punjab Gramin Bank, VPO. Ferozepur Kalan, Tehsil Pathankot",
+    "pin": "145023",
+    "lat": 32.280636,
+    "lng": 75.598507,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK16975",
+    "name": "Anita Vashisht",
+    "address": "Shop No. 2, Tharyal Chowk, Opp. Vonod Karyana Store And Sweet Shop, Village Tharyal, Pathankot",
+    "pin": "145024",
+    "lat": 32.196293,
+    "lng": 75.504319,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK15117",
+    "name": "Kulwinder Singh",
+    "address": "Barth Cooperative Socirty, Village Barth Sahib, P.O. Malikpur Tal, Pathankot",
+    "pin": "145025",
+    "lat": 32.217539,
+    "lng": 75.541202,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK16080",
+    "name": "Shally",
+    "address": "Shop No.3, Adda Lodhi Bani, V.P.O. Sunder Chakk, Tal, Pathankot",
+    "pin": "145025",
+    "lat": 32.217026,
+    "lng": 75.540768,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK16960",
+    "name": "Raman Bhalla",
+    "address": "C/o M/s Aman Bhalla Foundation at Aman Bhalla Foundation Kotli Mughlan, Pathankot- Amritsar Highway,",
+    "pin": "145025",
+    "lat": 32.217504,
+    "lng": 75.541085,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK20447",
+    "name": "Aman Jyoti",
+    "address": "01, G.T Road VPO Sarna , Shop No 1, Pathankot",
+    "pin": "145025",
+    "lat": 32.218008,
+    "lng": 75.541088,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK21655",
+    "name": "Harman Preet Singh Katal",
+    "address": "Sarna, Opp. Flyover, Near Bhatia Clinic, Sarna, Tal :Pathankot",
+    "pin": "145025",
+    "lat": 32.218118,
+    "lng": 75.541264,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK23894",
+    "name": "Isha Rana",
+    "address": "Shop No. 2, Targarh Bhoa road, P.O. Bhoa, Pathankot",
+    "pin": "145025",
+    "lat": 32.217218,
+    "lng": 75.54128,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK18131",
+    "name": "Nirmal Kumari",
+    "address": "Taloor Road, Fatehpur Chowk, Vill. Fatehpur P.O. Narota Jaimal Singh, Pathankot",
+    "pin": "145026",
+    "lat": 32.191132,
+    "lng": 75.420357,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK20560",
+    "name": "Supriya",
+    "address": "VPO Narot Jaimal Singh, Near SBI ATM, Pathankot",
+    "pin": "145026",
+    "lat": 32.191336,
+    "lng": 75.419081,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK21424",
+    "name": "Subash Chander",
+    "address": "10, Near Chandni Chowk , Nagri Road , Bamial , Shop No. 10, Tal: Pathankot",
+    "pin": "145027",
+    "lat": 32.311199,
+    "lng": 75.519374,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK10672",
+    "name": "Suman Lata",
+    "address": "Near Tawi College, Dam Road, Vill.Shahpurkandi, Pathankot",
+    "pin": "145029",
+    "lat": 32.277729,
+    "lng": 75.602377,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK20467",
+    "name": "Mamta",
+    "address": "6, Pathankot Road, Jugial Town Ship, Shop No 6 Near First Dam Barrier",
+    "pin": "145029",
+    "lat": 32.278388,
+    "lng": 75.603136,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK19738",
+    "name": "Palwinder Kaur",
+    "address": "02, Opp. Shri Radhe Krishna Mandir, Kandrori Road, Village Nangal, Tal: Pathankot",
+    "pin": "145101",
+    "lat": 32.123258,
+    "lng": 75.579496,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK01794",
+    "name": "Ms. Navita Sharma",
+    "address": "24x7 Jan Aushadhi Generic Drug store Civil Hospital Hoshiyarpur Punjab146001, Hoshiarpur",
+    "pin": "146001",
+    "lat": 31.515576,
+    "lng": 75.904211,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK02762",
+    "name": "Harish Kumar",
+    "address": "Shri Ram Bhawan Chand Nagar Bahadurpur Hoshiarpur146001",
+    "pin": "146001",
+    "lat": 31.51566,
+    "lng": 75.903703,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK05768",
+    "name": "Amruta Madan",
+    "address": "Shop NO.3, Panchayat Samiti Market, Jodhamal road, Hoshiarpur",
+    "pin": "146001",
+    "lat": 31.515798,
+    "lng": 75.90467,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK06969",
+    "name": "Prashant Tiwari",
+    "address": "Back Side Narad Hospital, Fatehgarh Road, Hoshiarpur",
+    "pin": "146001",
+    "lat": 31.516398,
+    "lng": 75.903454,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK10079",
+    "name": "Surinder Singh",
+    "address": "Rahimpur Chowk, Hoshiarpur, Punjab",
+    "pin": "146001",
+    "lat": 31.515372,
+    "lng": 75.904213,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK11112",
+    "name": "Poonam Sharma",
+    "address": "Govt College Road Near Govt College, Tal: Garhshankar, Hoshiarpur",
+    "pin": "146001",
+    "lat": 31.51542,
+    "lng": 75.904194,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK14863",
+    "name": "Sakshi Mishra",
+    "address": "Adarsh Nagar, Dagana Road Dashmesh Nagar, Hoshiarpur",
+    "pin": "146001",
+    "lat": 31.516083,
+    "lng": 75.903233,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK17498",
+    "name": "Harshdeep Singh",
+    "address": "B-19, New Santokh Nagar, Sutehri Khurd Opp Shivam Hospital, Phagwara Road , Hoshiarpur",
+    "pin": "146001",
+    "lat": 31.515343,
+    "lng": 75.903933,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK22548",
+    "name": "Rajnish Kumar Saini",
+    "address": "B-24, New Fatehgarh Road Near Desh Bhagat Polytechnic College, Hoshiarpur",
+    "pin": "146001",
+    "lat": 31.515902,
+    "lng": 75.904455,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK16719",
+    "name": "Jaswinder Singh Saini",
+    "address": "The Lambra Kangri Multipurpose Co- Operative Service Society Limited At VPO Lambra Kangri, Tehsil Ho, Hoshiarpur",
+    "pin": "146113",
+    "lat": 31.612688,
+    "lng": 75.700874,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK01815",
+    "name": "Arun",
+    "address": "Jan Aushadhi Store Mata Kaushalaya Hospital Near Bus Stand, Patiala",
+    "pin": "147001",
+    "lat": 30.366054,
+    "lng": 76.43377,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK01817",
+    "name": "Mr. Rajwinder Singh",
+    "address": "Jan Aushadi StoreRajindra Hospital, Patiala",
+    "pin": "147001",
+    "lat": 30.367252,
+    "lng": 76.434038,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK05075",
+    "name": "Bharat Bhushan",
+    "address": "Dr. Bhagwan Dass Memroial Clinic, Katra Nauhrian, Gur Mandi, Patiala",
+    "pin": "147001",
+    "lat": 30.367057,
+    "lng": 76.434621,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK06083",
+    "name": "Rajesh Gupta",
+    "address": "at B&R Lease Prop. Near OPD, Rajindra Hospital road, Patiala",
+    "pin": "147001",
+    "lat": 30.366497,
+    "lng": 76.433727,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK06536",
+    "name": "Raj Kumar Bansal",
+    "address": "Deep Nagar, D- Block, Jhill road, Patiala",
+    "pin": "147001",
+    "lat": 30.366747,
+    "lng": 76.43463,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK06683",
+    "name": "Ramesh Kumar",
+    "address": "Main Chowk Gurbax Colony, Patiala, Tal: Rajpura Subdivision",
+    "pin": "147001",
+    "lat": 30.366287,
+    "lng": 76.434587,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK06706",
+    "name": "Preeti Bansal",
+    "address": "Near Tiwana Chowk, Bhadson Road, Patiala",
+    "pin": "147001",
+    "lat": 30.367,
+    "lng": 76.434783,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK07002",
+    "name": "Yatin",
+    "address": "Near Bundela Mandir, Patiala",
+    "pin": "147001",
+    "lat": 30.366399,
+    "lng": 76.433758,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK07054",
+    "name": "Himanshu Aggarwal",
+    "address": "Near Civil Dispensary Tripuri Town, Patiala",
+    "pin": "147001",
+    "lat": 30.367146,
+    "lng": 76.434213,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK07301",
+    "name": "Avinash Kumar Gupta",
+    "address": "3104/2, Mohalla Nodha Misser near Darshani Gate, Patiala",
+    "pin": "147001",
+    "lat": 30.367055,
+    "lng": 76.434777,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK07503",
+    "name": "Taranjeet Sodhi",
+    "address": "Shop No. 5, Hem Bagh Colony, Patiala",
+    "pin": "147001",
+    "lat": 30.36666,
+    "lng": 76.433849,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK07640",
+    "name": "Hardik Dev",
+    "address": "Near Sanauri Adda, Patiala",
+    "pin": "147001",
+    "lat": 30.366714,
+    "lng": 76.434612,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK07996",
+    "name": "Karun Gupta",
+    "address": "Sheran Wala Gate, Patiala",
+    "pin": "147001",
+    "lat": 30.366426,
+    "lng": 76.433859,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK08077",
+    "name": "Ravinderdeep Singh",
+    "address": "Shop no. 2, Near Sadbhawana Hospital, Lehal Market, Patiala",
+    "pin": "147001",
+    "lat": 30.366723,
+    "lng": 76.434865,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK08444",
+    "name": "Reema Rishi",
+    "address": "Shop No. 2, Sular Road, Near Dental Clinic, Patiala",
+    "pin": "147001",
+    "lat": 30.366838,
+    "lng": 76.433738,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK08541",
+    "name": "Satpal Garg",
+    "address": "Majithia Enclave, Near 24 No. Phatak, Patiala",
+    "pin": "147001",
+    "lat": 30.367267,
+    "lng": 76.433995,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK08800",
+    "name": "Samiksha Gaba",
+    "address": "Opp. Shiv Shankar Dairy, Bajwa Colony, Patiala",
+    "pin": "147001",
+    "lat": 30.36703,
+    "lng": 76.433823,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK08977",
+    "name": "Avnika Garg",
+    "address": "Shop No. 4919/5, Patiala",
+    "pin": "147001",
+    "lat": 30.367239,
+    "lng": 76.434315,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK09121",
+    "name": "Kawardeep Singh",
+    "address": "Ground Floor, Near School Alipur Arian, Patiala",
+    "pin": "147001",
+    "lat": 30.365837,
+    "lng": 76.433869,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK09243",
+    "name": "Anthia Gupta",
+    "address": "Opp. Ayurvedic Boys Hostel, Gurudawara Moti Bagh Sahib Road, Patiala",
+    "pin": "147001",
+    "lat": 30.367078,
+    "lng": 76.434314,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK12573",
+    "name": "Ritika Gupta",
+    "address": "Jourian Bhattian Near Beer Ji Ka Mandir P.S Civil Line, Patiala",
+    "pin": "147001",
+    "lat": 30.366903,
+    "lng": 76.433921,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK12591",
+    "name": "Ravi Kumar Phyavula",
+    "address": "Patiala Railway Station, P.S. Civil Line",
+    "pin": "147001",
+    "lat": 30.367215,
+    "lng": 76.433957,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK12750",
+    "name": "Kanika",
+    "address": "Near Chandni Chowk, Patiala",
+    "pin": "147001",
+    "lat": 30.366894,
+    "lng": 76.434765,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK12873",
+    "name": "Anju",
+    "address": "Near Hemkunt Petrol Pump Sirhind Road, Patiala, Tal: P.S Civil Lines",
+    "pin": "147001",
+    "lat": 30.366531,
+    "lng": 76.434628,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK12874",
+    "name": "Kulwant Kaur",
+    "address": "Street No.1 Professor Colony Opp. Punjabi University, Tal: Patiala Subdivision Patiala (2)",
+    "pin": "147001",
+    "lat": 30.366137,
+    "lng": 76.434,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK12952",
+    "name": "Himanshi",
+    "address": "Mathura Colony Kapor Chowk, Tal, Patiala",
+    "pin": "147001",
+    "lat": 30.366493,
+    "lng": 76.434869,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK13015",
+    "name": "Shilpa Rani",
+    "address": "Near Ablowal, Patiala Tal: P.S Civil Line",
+    "pin": "147001",
+    "lat": 30.367178,
+    "lng": 76.433924,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK13605",
+    "name": "Gurpreet Singh",
+    "address": "The Kalyan MPCS, VPO Kalyan Tehsil Patiala, Tal: Nabha (Patiala(3))",
+    "pin": "147001",
+    "lat": 30.366636,
+    "lng": 76.43491,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK13748",
+    "name": "Mandeep Batish",
+    "address": "Khalsa Collage Road Joginder Nagar, Badungar, Patiala",
+    "pin": "147001",
+    "lat": 30.366443,
+    "lng": 76.433447,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK13866",
+    "name": "Taniya",
+    "address": "Grewal Market (Century Enclave) Nabha Road, Near Phull Neuro Hospital, Patiala",
+    "pin": "147001",
+    "lat": 30.366764,
+    "lng": 76.43459,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK14184",
+    "name": "Nitu",
+    "address": "Near Street No 12 Anand Nagar-B, Tal: Patiala Sub Division Except PT1",
+    "pin": "147001",
+    "lat": 30.366151,
+    "lng": 76.434094,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK14185",
+    "name": "Neha Sharma",
+    "address": "Preet Trading Company Guru Nanak Nagar Main Road, Patiala, Tal: Patiala Sub Division (Expect PT1) (P",
+    "pin": "147001",
+    "lat": 30.367263,
+    "lng": 76.434005,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK14501",
+    "name": "Vandana Chandel",
+    "address": "Sharma Sweets Near Bus Stand, Village Dakala Tal: Rajpura Subdivision ( Patiala (2) )",
+    "pin": "147001",
+    "lat": 30.366575,
+    "lng": 76.434753,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK15222",
+    "name": "Rajat Kumar",
+    "address": "Jodiya Sadkan Near Dhillon Fun World Opp Jagdish Atta Chakki, Tal: Rajpura Subdivision, Patiala",
+    "pin": "147001",
+    "lat": 30.366691,
+    "lng": 76.433632,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK15696",
+    "name": "Shobha Rana",
+    "address": "Opposite Police Station Village Sidhuwal Bhadson Road, Tal: Patiala Subdivision",
+    "pin": "147001",
+    "lat": 30.367262,
+    "lng": 76.434275,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK15961",
+    "name": "Pratima Sood",
+    "address": "191, Village Shekhpura Shop No 1 Near Punjabi University Subdivision, Patiala",
+    "pin": "147001",
+    "lat": 30.366248,
+    "lng": 76.433721,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK16500",
+    "name": "Pujan Gupta",
+    "address": "Gobind Bagh Near SM School Rajpura Road., Patiala",
+    "pin": "147001",
+    "lat": 30.366778,
+    "lng": 76.433848,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK18668",
+    "name": "Mehnoor Kaur",
+    "address": "Main Alipur Road, Opp. Gali No. 9, Near Guru Nanak Ashram, Sukhram Colony Tal: Patiala Subdivision",
+    "pin": "147001",
+    "lat": 30.36699,
+    "lng": 76.433992,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK18713",
+    "name": "Harpreet Kaur",
+    "address": "Century Enclave Nabha Road Near Phull Neuro Hospital, Patiala",
+    "pin": "147001",
+    "lat": 30.367081,
+    "lng": 76.433669,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK19509",
+    "name": "Sham Kali",
+    "address": "Village Rouni Jhugia (Bari Rouni) Nabha Road, Patiala, Tal: Patiala (1)",
+    "pin": "147001",
+    "lat": 30.365902,
+    "lng": 76.433836,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK19970",
+    "name": "Shikha Verma",
+    "address": "Near Kabir Ashram, Near Amar Clinic (Backside DMW Workshop) Ekta Nagar, Patiala, Tal: Patiala Subdiv",
+    "pin": "147001",
+    "lat": 30.366717,
+    "lng": 76.433719,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK20331",
+    "name": "Ansh",
+    "address": "Near Navjiwan Medical Clinic Sirhind Road, Vill Jakhwali, Tal: Fatehgarh Sahib",
+    "pin": "147001",
+    "lat": 30.366014,
+    "lng": 76.434356,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK21953",
+    "name": "Vinod kumar",
+    "address": "Shop No 3 Jhill Chowk Sirhind Road, Patiala, Tal: Patiala Subdivision",
+    "pin": "147001",
+    "lat": 30.366898,
+    "lng": 76.434483,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK22602",
+    "name": "Padambir Kaur",
+    "address": "Shop No 1 Village Jhill Chowk Near Detox Club Patiala",
+    "pin": "147001",
+    "lat": 30.366692,
+    "lng": 76.433615,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK23058",
+    "name": "Sunita",
+    "address": "Shop No 325 Tripuri Town Ekta Colony Jhill Patiala",
+    "pin": "147001",
+    "lat": 30.367087,
+    "lng": 76.434031,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK04613",
+    "name": "Arsh Garg",
+    "address": "33, Salaria Vihar Market Urban Estate, Phase - 1, Patiala",
+    "pin": "147002",
+    "lat": 30.350446,
+    "lng": 76.441799,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK12752",
+    "name": "Shanky Chabbra",
+    "address": "Booth No 105 Urban Estate Phase-2, Patiala Tal: Patiala Subdivision",
+    "pin": "147002",
+    "lat": 30.349663,
+    "lng": 76.442647,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK13319",
+    "name": "Ram Singh",
+    "address": "Hira Bagh Chaura Road Main Chowk Near Ramdas Public School, Patiala",
+    "pin": "147002",
+    "lat": 30.349707,
+    "lng": 76.442671,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK14519",
+    "name": "Anuradha",
+    "address": "Booth No 172 Phase-1, Urban Estate, Tal: Patiala Subdivision",
+    "pin": "147002",
+    "lat": 30.35036,
+    "lng": 76.442548,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK08120",
+    "name": "Himanshu",
+    "address": "Aman Nagar Near DMW, Patiala",
+    "pin": "147003",
+    "lat": 30.348794,
+    "lng": 76.416542,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK08990",
+    "name": "Karan",
+    "address": "SST Nagar, Main Market Near Singh Sabha Gurudwara Sahib, Patiala",
+    "pin": "147003",
+    "lat": 30.348894,
+    "lng": 76.416715,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK14001",
+    "name": "Sahil Sharma",
+    "address": "Building No. 191 Backside Community Health Center Tripuri Town, Tal: Patiala Subdivision (Except-PT1",
+    "pin": "147004",
+    "lat": 30.371824,
+    "lng": 76.387066,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK18704",
+    "name": "Preeti",
+    "address": "Assowal Drain Par Near Jashan Palace, Main Road, Bhadson Road, Tal: Patiala (4)",
+    "pin": "147004",
+    "lat": 30.371573,
+    "lng": 76.387097,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK22603",
+    "name": "Arshbir Singh",
+    "address": "Shop No 3, Near Bhai Sahib Shri Gurbaksh Singh Memorial Trust Majri Akali Road, Patiala",
+    "pin": "147004",
+    "lat": 30.371171,
+    "lng": 76.387527,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK23433",
+    "name": "Neetu Kumari",
+    "address": "Shop No 2 Krishna Market Dakala, Patiala",
+    "pin": "147007",
+    "lat": 30.288631,
+    "lng": 76.335326,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK15685",
+    "name": "Jaspreet Kaur",
+    "address": "Seel Road Bahadurgarh, Tal: Rajpura Subdivision, Patiala",
+    "pin": "147021",
+    "lat": 30.364459,
+    "lng": 76.470894,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK01819",
+    "name": "Manisha",
+    "address": "Near Bus StandOpp Krishna Market Tal samana, Patiala",
+    "pin": "147101",
+    "lat": 30.166111,
+    "lng": 76.222635,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK03808",
+    "name": "Pankaj Sharma",
+    "address": "Opp. Civil Hospital, Warraichan road, Samana,, Patiala",
+    "pin": "147101",
+    "lat": 30.164847,
+    "lng": 76.222275,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK07526",
+    "name": "Joginder Pal",
+    "address": "Main Bazaar Near Bus Stand, Town Sanour SUBDIVISION (EXCEPT PT1), Patiala",
+    "pin": "147103",
+    "lat": 30.286124,
+    "lng": 76.488242,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK16443",
+    "name": "Nandini Bhatia",
+    "address": "Opp Aam Adami Clinic, Sanour, Tal: Patiala",
+    "pin": "147103",
+    "lat": 30.28758,
+    "lng": 76.488424,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK23002",
+    "name": "komal rani",
+    "address": "Shop No 2, Jodian Sadak Near Fun World Patiala",
+    "pin": "147103",
+    "lat": 30.286644,
+    "lng": 76.48763,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK01818",
+    "name": "Amandeep Singh",
+    "address": "Inside Community Health Centre Patran, Patiala",
+    "pin": "147105",
+    "lat": 29.957866,
+    "lng": 76.134753,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK02914",
+    "name": "Ravi Gupta",
+    "address": "Opp Old Bus Stand Patiala Road Patran Patiala147105",
+    "pin": "147105",
+    "lat": 29.958794,
+    "lng": 76.134771,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK13069",
+    "name": "Reetu Rani",
+    "address": "Patiala Road, Patran",
+    "pin": "147105",
+    "lat": 29.957906,
+    "lng": 76.13427,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK12751",
+    "name": "Sanjeev Kumar",
+    "address": "Near Bus Stand Devigarh, Patiala",
+    "pin": "147111",
+    "lat": 30.171741,
+    "lng": 76.52939,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK14373",
+    "name": "Vishal Vats",
+    "address": "Bahadurpur Faqiran Uraf Channa Devigarh- Pehowa Road, Tal: Patiala Subdivision (Except PT1)",
+    "pin": "147111",
+    "lat": 30.171583,
+    "lng": 76.529392,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK14872",
+    "name": "Geetanjali",
+    "address": "Near Gopal Hospital, Devigarh Road, Bhunerheri, Tal: Rajpura Subdivision, Patiala",
+    "pin": "147111",
+    "lat": 30.172569,
+    "lng": 76.529675,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK22809",
+    "name": "Jaswinder Kaur",
+    "address": "Near CHC Dudhan Sadhan Distt Patiala, Dudhan Sadhan",
+    "pin": "147111",
+    "lat": 30.172718,
+    "lng": 76.529495,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK01816",
+    "name": "Happy",
+    "address": "Jan Aushadhi StoreCivil HospitalNabha, Patiala",
+    "pin": "147201",
+    "lat": 30.382033,
+    "lng": 76.16386,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK04743",
+    "name": "Harpreet Singh",
+    "address": "Cantt. Road, Moti Bagh Colony, Patiala",
+    "pin": "147201",
+    "lat": 30.382516,
+    "lng": 76.164355,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK05787",
+    "name": "Kanwaljit Singh",
+    "address": "MEHS Gate, Nabha, Patiala",
+    "pin": "147201",
+    "lat": 30.382088,
+    "lng": 76.163116,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK12327",
+    "name": "Tamanna Rani",
+    "address": "Near Trivani Palace, Ouside Patiala Gate, Nabha, South East",
+    "pin": "147201",
+    "lat": 30.382375,
+    "lng": 76.163142,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK20578",
+    "name": "Manpreet Kaur",
+    "address": "Police Station Street Near PSEB Complaint Centre, Bhadson, Tal: Nabha, Patiala",
+    "pin": "147202",
+    "lat": 30.522323,
+    "lng": 76.210721,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK07313",
+    "name": "Tarnjeet Singh",
+    "address": "Shop no.43/1,Main Bazar, Gurudwara Sahib Road, Almoh, Fatehgarh Sahib",
+    "pin": "147203",
+    "lat": 30.602686,
+    "lng": 76.212176,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK13460",
+    "name": "Amritpal Singh",
+    "address": "Inside The Khanyan Multipurpose Coo. Agri. Service Society Ltd. VPO Khanyan, Tehsil Amloh, Fatehgarh Sahib",
+    "pin": "147203",
+    "lat": 30.60283,
+    "lng": 76.212038,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK15913",
+    "name": "Sandeep Kaur",
+    "address": "Chaura Bazar, Mandi Gobindgarh, Fatehgarh Sahib",
+    "pin": "147203",
+    "lat": 30.603485,
+    "lng": 76.213103,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK16669",
+    "name": "Harpreet Singh",
+    "address": "Main Bazar Near Civil Hospital, Mandi Gobindgarh., Fatehgarh Sahib",
+    "pin": "147301",
+    "lat": 30.657893,
+    "lng": 76.25625,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK01822",
+    "name": "Karanveer",
+    "address": "24x7 Jan Aushadhi Generic Drug store Civil HospitalDhuri Road Sangrur Punjab148001",
+    "pin": "148001",
+    "lat": 30.245791,
+    "lng": 75.840265,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK05721",
+    "name": "Ajay Gupta",
+    "address": "Opp Bus Stand Near Patwarkhana, Sangrur",
+    "pin": "148001",
+    "lat": 30.245656,
+    "lng": 75.841113,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK18921",
+    "name": "Sukhdev Singh",
+    "address": "Hargobindpura Basti Near Ranbir College Sangrur",
+    "pin": "148001",
+    "lat": 30.2451,
+    "lng": 75.840938,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK19160",
+    "name": "Prabhsimranjot Singh",
+    "address": "Near Bus Stand, Main Bazar, Amargarh, Distt. Malerkotla , Amargarh",
+    "pin": "148002",
+    "lat": 30.226124,
+    "lng": 75.832989,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK05511",
+    "name": "Harpreet Singh",
+    "address": "Chhapar road, Ahmedgarh, Jugial, Malerkotla",
+    "pin": "148021",
+    "lat": 30.656869,
+    "lng": 75.83024,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK11487",
+    "name": "Urmila Devi",
+    "address": "Purani Chungi, Channa Road Near Public Hospital Ahmedgarh, Sangrur",
+    "pin": "148021",
+    "lat": 30.655841,
+    "lng": 75.830931,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK05303",
+    "name": "Nasrin Parveen",
+    "address": "Outside Delhi Gate, near Canara Bank, Malerkotla",
+    "pin": "148023",
+    "lat": 30.58885,
+    "lng": 75.94904,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK06298",
+    "name": "Senior Medical Officer",
+    "address": "Inside Sub Divisional Hospital, Malerkotla",
+    "pin": "148023",
+    "lat": 30.588194,
+    "lng": 75.948388,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK13071",
+    "name": "Nasreen",
+    "address": "Islam Ganj, Berian Road, Malerkotla, Sangrur",
+    "pin": "148023",
+    "lat": 30.587792,
+    "lng": 75.948847,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK08989",
+    "name": "Ruchika Garg",
+    "address": "Budh Ram Shop, Kaplash Nursing Hospital, Sangrur",
+    "pin": "148024",
+    "lat": 30.423682,
+    "lng": 75.811419,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK11128",
+    "name": "Jaspreet Kaur",
+    "address": "Roxy Road, Near Sahini Cycle Store, Sunami Gate, Sangrur",
+    "pin": "148024",
+    "lat": 30.42341,
+    "lng": 75.811976,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK14218",
+    "name": "Ashish Garg",
+    "address": "M.K Road, Dhuri, Tal: Dhuri, (Sangrur (1))",
+    "pin": "148024",
+    "lat": 30.423981,
+    "lng": 75.81167,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK16007",
+    "name": "Pankaj Singh",
+    "address": "Balwan Wala Bus Adda Near Puli Wala Doctor, Tal: Dhuri ( Sangrur (1) )",
+    "pin": "148024",
+    "lat": 30.42359,
+    "lng": 75.811803,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK16026",
+    "name": "Gurcharan Singh",
+    "address": "Opp. Luminous Immigration, Guru Teg Bahadur Nagar, Barnala Road, Sangrur",
+    "pin": "148024",
+    "lat": 30.423831,
+    "lng": 75.811657,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK10268",
+    "name": "Ravindra Singh",
+    "address": "Near Civil Hospital, Sangrur",
+    "pin": "148026",
+    "lat": 30.2384,
+    "lng": 76.065059,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK13329",
+    "name": "Amandeep Singh (Secretary)",
+    "address": "V.P.O. Bharo, Tehsil Bhawanigarh, Sangrur",
+    "pin": "148026",
+    "lat": 30.239036,
+    "lng": 76.065157,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK21559",
+    "name": "Harpreet Singh",
+    "address": "Near Keshav Sweets, Old Bus Stand, Old Bus Stand, Bhawanigarh, Sangrur",
+    "pin": "148026",
+    "lat": 30.239091,
+    "lng": 76.06554,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK01825",
+    "name": "Kulvir Singh",
+    "address": "Dirba Tehsil Sunam, Sangrur",
+    "pin": "148028",
+    "lat": 30.101051,
+    "lng": 75.788099,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK16501",
+    "name": "Harpreet Kaur",
+    "address": "Geeta Bhawan Road, Near Bus Stand Road., Sangrur",
+    "pin": "148028",
+    "lat": 30.10133,
+    "lng": 75.788324,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK01823",
+    "name": "Lovely",
+    "address": "Master Colony Ward No 05 Lehra Gaga Sangru, Sangrur",
+    "pin": "148031",
+    "lat": 29.900632,
+    "lng": 75.750698,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK21462",
+    "name": "Ashok Pal",
+    "address": "W.No. 7 Near Shiv Durga Mandir, Lehragaga, Tal: Lehra, Sangrur",
+    "pin": "148031",
+    "lat": 29.900486,
+    "lng": 75.75117,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK12960",
+    "name": "Pradeep Kumar (Secretary The Changal Mpcass Ltd.)",
+    "address": "V.P.O. The Changal Co Op Agri Service Society Ltd., Sangrur",
+    "pin": "148034",
+    "lat": 30.222412,
+    "lng": 75.791117,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK01778",
+    "name": "Mandeep",
+    "address": "24x7 Jan Aushadhi Generic Drug store Civil HospitalAgarsen Chowk Barnala Punjab148101",
+    "pin": "148101",
+    "lat": 30.377685,
+    "lng": 75.548948,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK03437",
+    "name": "Vijay Kumar",
+    "address": "Inside new MCH Building Tal Barnala148101",
+    "pin": "148101",
+    "lat": 30.377311,
+    "lng": 75.548965,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK03446",
+    "name": "Rahul Garg/Pawan Kumar",
+    "address": "Shop No-21, Opposite Fedral Bank Ram Bagh, Barnala",
+    "pin": "148101",
+    "lat": 30.378227,
+    "lng": 75.548136,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK13345",
+    "name": "Prem Lata",
+    "address": "Old Cinema Road Near Sekha Fatak, Barnala",
+    "pin": "148101",
+    "lat": 30.377052,
+    "lng": 75.547727,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK17067",
+    "name": "Swati Garg",
+    "address": "Opp. Street No. 3 And 4, K.C. Road, Barnala",
+    "pin": "148101",
+    "lat": 30.378261,
+    "lng": 75.54851,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK06104",
+    "name": "Surinder Kumar",
+    "address": "Tinkoni, Baja khana road, Bhadaur, Barnala",
+    "pin": "148102",
+    "lat": 30.433701,
+    "lng": 75.30777,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK14650",
+    "name": "Preeti Singla",
+    "address": "Near CHC Bhadaur, Barnala",
+    "pin": "148102",
+    "lat": 30.433102,
+    "lng": 75.307101,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK14272",
+    "name": "Narinderjeet Singh (Secretary)",
+    "address": "Village Lohgarh Tehsil Mehal Kalan, Tal: Barnala",
+    "pin": "148104",
+    "lat": 30.52715,
+    "lng": 75.573184,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK14273",
+    "name": "Narinderjeet Singh (Secretary)",
+    "address": "Village Pandori, Tehsil Mehal Kalan, Tal: Barnala",
+    "pin": "148104",
+    "lat": 30.527559,
+    "lng": 75.573105,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK06092",
+    "name": "Gurvinder Singh",
+    "address": "Near Civil Hospital & Nagar Council Office, Main road, NH-64, Dhanaula, Barnala",
+    "pin": "148105",
+    "lat": 30.337343,
+    "lng": 75.507538,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK12491",
+    "name": "Dr. Teavaspreet Kaur (Honorary Secretary)",
+    "address": "C.H.C Dhanaula, Barnala",
+    "pin": "148105",
+    "lat": 30.337248,
+    "lng": 75.50789,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK01779",
+    "name": "Munish Garg",
+    "address": "Near Water Tanky Street No7 Tapa Barnala",
+    "pin": "148108",
+    "lat": 30.289311,
+    "lng": 75.302729,
+    "phone": "",
+    "state": "Punjab"
+  },
+  {
+    "kendra_code": "PMBJK12470",
+    "name": "Dr. Teavaspreet Kaur (Honorary Secretary)",
+    "address": "S.D.H Tapa, Tal: Tapa (Barnala)",
+    "pin": "148108",
+    "lat": 30.288962,
+    "lng": 75.30213,
+    "phone": "",
+    "state": "Punjab"
+  }
+]

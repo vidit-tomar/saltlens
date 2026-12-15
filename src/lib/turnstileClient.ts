@@ -20,6 +20,30 @@ declare global {
 const SCRIPT_ID = 'cf-turnstile-script';
 const SCRIPT_SRC = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';
 
+export const TURNSTILE_TEST_SITE_KEY = '1x00000000000000000000AA';
+
+/**
+ * Prefer build-time VITE_TURNSTILE_SITE_KEY, then non-test runtime config,
+ * and fall back to Cloudflare's dummy test key strictly in Vite DEV mode.
+ */
+export function resolveTurnstileSiteKey(options: {
+  viteSiteKey?: string;
+  runtimeSiteKey?: string;
+  isDev: boolean;
+}): string {
+  const viteKey = options.viteSiteKey?.trim() ?? '';
+  if (viteKey) {
+    return viteKey;
+  }
+
+  const runtimeKey = options.runtimeSiteKey?.trim() ?? '';
+  if (runtimeKey && runtimeKey !== TURNSTILE_TEST_SITE_KEY) {
+    return runtimeKey;
+  }
+
+  return options.isDev ? TURNSTILE_TEST_SITE_KEY : '';
+}
+
 export function loadTurnstileScript(): Promise<TurnstileApi> {
   if (window.turnstile) {
     return Promise.resolve(window.turnstile);

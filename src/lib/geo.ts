@@ -11,6 +11,7 @@ export interface KendraRecord {
 
 export interface KendraWithDistance extends KendraRecord {
   distanceKm: number;
+  isExactPinMatch?: boolean;
 }
 
 export interface CentroidRecord {
@@ -18,20 +19,29 @@ export interface CentroidRecord {
   lng: number;
   count: number;
   state: string;
+  isDemo?: boolean;
 }
 
 export type CentroidsMap = Record<string, CentroidRecord>;
+export type PinCoordsMap = Record<string, [number, number]>;
+export type KendraSearchMode = 'pin' | 'gps';
 
 export interface KendraLookupResult {
   kendras: KendraWithDistance[];
   shardFound: boolean;
   usedFallback: boolean;
+  exactCount?: number;
+  neighborCount?: number;
+  radiusKm?: number;
 }
+
+export const DEFAULT_NEIGHBOR_RADIUS_KM = 15;
 
 type FetchLike = typeof fetch;
 
 let cachedCentroids: CentroidsMap | null = null;
 const shardCache = new Map<string, KendraRecord[]>();
+const pinCoordsCache = new Map<string, PinCoordsMap>();
 
 // Approximate regional centers by 1-digit / 2-digit Indian PIN prefix for graceful fallback.
 const PIN2_APPROX_COORDS: Record<string, [number, number]> = {
@@ -103,6 +113,27 @@ function estimateCoordsForPin(pin: string): [number, number] {
 export function resetGeoCache(): void {
   cachedCentroids = null;
   shardCache.clear();
+  pinCoordsCache.clear();
+}
+
+export function formatKendraDistanceLabel(
+  kendra: Pick<KendraWithDistance, 'pin' | 'distanceKm' | 'isExactPinMatch'>,
+  mode: KendraSearchMode,
+  searchedPin?: string,
+  lang: 'en' | 'hi' = 'en',
+): string {
+  const formattedKm = kendra.distanceKm.toFixed(1);
+  if (mode === 'gps') {
+    return lang === 'hi' ? `~${formattedKm} किमी दूर` : `~${formattedKm} km away`;
+  }
+  const targetPin = searchedPin?.trim() || kendra.pin;
+  const isExact = kendra.isExactPinMatch ?? kendra.pin === targetPin;
+  if (isExact) {
+    return lang === 'hi' ? `पिन ${targetPin} में` : `In PIN ${targetPin}`;
+  }
+  return lang === 'hi'
+    ? `पिन ${targetPin} से ~${formattedKm} किमी`
+    : `~${formattedKm} km from PIN ${targetPin}`;
 }
 
 /** Great-circle Haversine distance in kilometers computed purely in browser RAM. */
@@ -162,144 +193,197 @@ export async function loadPinShard(
   return data;
 }
 
+export async function loadPinCoordsShard(
+  pin2: string,
+  fetcher: FetchLike = fetch,
+): Promise<PinCoordsMap | null> {
+  if (pinCoordsCache.has(pin2)) {
+    return pinCoordsCache.get(pin2)!;
+  }
+  const data = await safeFetchJson<PinCoordsMap>(`/data/kendras/pins/${pin2}.json`, fetcher);
+  if (!data || typeof data !== 'object' || Array.isArray(data)) {
+    return null;
+  }
+  pinCoordsCache.set(pin2, data);
+  return data;
+}
+
+function deduplicateAndMeasure(
+  records: readonly KendraRecord[],
+  refLat: number,
+  refLng: number,
+  exactPin?: string,
+): KendraWithDistance[] {
+  const seen = new Set<string>();
+  const measured: KendraWithDistance[] = [];
+  for (const rec of records) {
+    const codeKey = rec.kendra_code.trim().toUpperCase();
+    if (!codeKey || seen.has(codeKey)) continue;
+    seen.add(codeKey);
+    measured.push({
+      ...rec,
+      distanceKm: haversineKm(refLat, refLng, rec.lat, rec.lng),
+      isExactPinMatch: exactPin ? rec.pin === exactPin : false,
+    });
+  }
+  return measured;
+}
+
 function rankKendras(
   records: readonly KendraRecord[],
   refLat: number,
   refLng: number,
   limit: number,
 ): KendraWithDistance[] {
-  const seen = new Set<string>();
-  const unique: KendraWithDistance[] = [];
-  for (const rec of records) {
-    if (seen.has(rec.kendra_code)) continue;
-    seen.add(rec.kendra_code);
-    unique.push({
-      ...rec,
-      distanceKm: haversineKm(refLat, refLng, rec.lat, rec.lng),
-    });
+  return deduplicateAndMeasure(records, refLat, refLng)
+    .sort((a, b) => a.distanceKm - b.distanceKm || a.kendra_code.localeCompare(b.kendra_code))
+    .slice(0, limit);
+}
+
+function resolvePinReferenceCoords(
+  pin: string,
+  pinCoordsMap: PinCoordsMap | null,
+  primaryShard: readonly KendraRecord[],
+): [number, number] {
+  const exactCoord = pinCoordsMap?.[pin];
+  if (Array.isArray(exactCoord) && exactCoord.length === 2) {
+    return [exactCoord[0], exactCoord[1]];
   }
-  return unique.sort((a, b) => a.distanceKm - b.distanceKm).slice(0, limit);
+
+  const exactKendras = primaryShard.filter((k) => k.pin === pin);
+  if (exactKendras.length > 0) {
+    const refLat = exactKendras.reduce((acc, k) => acc + k.lat, 0) / exactKendras.length;
+    const refLng = exactKendras.reduce((acc, k) => acc + k.lng, 0) / exactKendras.length;
+    return [refLat, refLng];
+  }
+
+  if (pinCoordsMap) {
+    for (const prefixLen of [5, 4, 3]) {
+      const prefix = pin.slice(0, prefixLen);
+      const matches = Object.entries(pinCoordsMap)
+        .filter(([k, coords]) => k.startsWith(prefix) && Array.isArray(coords) && coords.length === 2)
+        .map(([, coords]) => coords);
+      if (matches.length > 0) {
+        const refLat = matches.reduce((acc, c) => acc + c[0], 0) / matches.length;
+        const refLng = matches.reduce((acc, c) => acc + c[1], 0) / matches.length;
+        return [refLat, refLng];
+      }
+    }
+  }
+
+  return estimateCoordsForPin(pin);
 }
 
 export async function findNearestKendrasByCoords(
   lat: number,
   lng: number,
-  limit = 3,
+  limit = 10,
   fetcher: FetchLike = fetch,
 ): Promise<KendraLookupResult> {
   const centroids = await loadCentroids(fetcher);
   const sortedPrefixes = Object.entries(centroids)
+    .filter(([pin2, c]) => /^\d{2}$/.test(pin2) && c && typeof c.lat === 'number' && typeof c.lng === 'number')
     .map(([pin2, c]) => ({
       pin2,
       dist: haversineKm(lat, lng, c.lat, c.lng),
     }))
     .sort((a, b) => a.dist - b.dist)
-    .slice(0, 2);
+    .slice(0, 3);
 
   const shardArrays = await Promise.all(
     sortedPrefixes.map((item) => loadPinShard(item.pin2, fetcher)),
   );
   const combined = shardArrays.flat();
+  if (combined.length === 0) {
+    throw new Error('Could not load Kendra shards.');
+  }
   const kendras = rankKendras(combined, lat, lng, limit);
-  const nearestDist = kendras[0]?.distanceKm ?? 0;
 
   return {
     kendras,
-    shardFound: combined.length > 0,
-    usedFallback: combined.length > 0 && nearestDist > 120,
+    shardFound: true,
+    usedFallback: false,
+    exactCount: 0,
+    neighborCount: kendras.length,
   };
 }
 
 export async function findNearestKendrasByPin(
   pin: string,
-  limit = 3,
+  radiusKm = DEFAULT_NEIGHBOR_RADIUS_KM,
   fetcher: FetchLike = fetch,
 ): Promise<KendraLookupResult> {
   const cleaned = pin.trim();
-  if (!/^\d{6}$/.test(cleaned)) {
+  if (!/^[1-9]\d{5}$/.test(cleaned)) {
     throw new Error('Invalid 6-digit PIN code.');
   }
   const pin2 = cleaned.slice(0, 2);
-  const centroids = await loadCentroids(fetcher);
-  const primaryShard = await loadPinShard(pin2, fetcher);
+  const [centroids, primaryShard, pinCoordsMap] = await Promise.all([
+    loadCentroids(fetcher),
+    loadPinShard(pin2, fetcher),
+    loadPinCoordsShard(pin2, fetcher),
+  ]);
 
-  if (primaryShard.length > 0) {
-    const exactPinMatches = primaryShard.filter((k) => k.pin === cleaned);
-    const anchorPool = exactPinMatches.length > 0 ? exactPinMatches : primaryShard;
-    const refLat = anchorPool.reduce((acc, k) => acc + k.lat, 0) / anchorPool.length;
-    const refLng = anchorPool.reduce((acc, k) => acc + k.lng, 0) / anchorPool.length;
+  const [refLat, refLng] = resolvePinReferenceCoords(cleaned, pinCoordsMap, primaryShard);
 
-    let pool = [...primaryShard];
-    if (pool.length < limit) {
-      const neighbor = Object.entries(centroids)
-        .filter(([key]) => key !== pin2)
-        .map(([key, c]) => ({ key, dist: haversineKm(refLat, refLng, c.lat, c.lng) }))
-        .sort((a, b) => a.dist - b.dist)[0];
-      if (neighbor) {
-        pool = pool.concat(await loadPinShard(neighbor.key, fetcher));
-      }
-    }
+  const nearbyCentroidKeys = Object.entries(centroids)
+    .filter(
+      ([key, c]) =>
+        key !== pin2 &&
+        /^\d{2}$/.test(key) &&
+        c &&
+        typeof c.lat === 'number' &&
+        typeof c.lng === 'number',
+    )
+    .map(([key, c]) => ({ key, dist: haversineKm(refLat, refLng, c.lat, c.lng) }))
+    .sort((a, b) => a.dist - b.dist);
 
+  // Pull nearby border shards (within 200 km, max 4) or nearest 2 shards when primary is absent.
+  const neighborShardKeys =
+    primaryShard.length > 0
+      ? nearbyCentroidKeys.filter((item) => item.dist <= 200).slice(0, 4).map((item) => item.key)
+      : nearbyCentroidKeys.slice(0, 2).map((item) => item.key);
+
+  const neighborShards = await Promise.all(neighborShardKeys.map((key) => loadPinShard(key, fetcher)));
+  const pool = primaryShard.concat(neighborShards.flat());
+
+  if (pool.length === 0) {
+    throw new Error('Could not load Kendra shards.');
+  }
+
+  const measured = deduplicateAndMeasure(pool, refLat, refLng, cleaned);
+  const exactMatches = measured
+    .filter((k) => k.isExactPinMatch)
+    .sort((a, b) => a.distanceKm - b.distanceKm || a.kendra_code.localeCompare(b.kendra_code));
+  const nearbyNeighbors = measured
+    .filter((k) => !k.isExactPinMatch && k.distanceKm <= radiusKm)
+    .sort((a, b) => a.distanceKm - b.distanceKm || a.kendra_code.localeCompare(b.kendra_code));
+
+  const combined = [...exactMatches, ...nearbyNeighbors];
+  const shardFound = primaryShard.length > 0;
+
+  if (combined.length > 0) {
     return {
-      kendras: rankKendras(pool, refLat, refLng, limit),
-      shardFound: true,
-      usedFallback: false,
+      kendras: combined,
+      shardFound,
+      usedFallback: !shardFound,
+      exactCount: exactMatches.length,
+      neighborCount: nearbyNeighbors.length,
+      radiusKm,
     };
   }
 
-  // Graceful fallback: map unseeded 6-digit PIN prefix to nearest available demo shard.
-  const [approxLat, approxLng] = estimateCoordsForPin(cleaned);
-  const nearestShards = Object.entries(centroids)
-    .map(([key, c]) => ({ key, dist: haversineKm(approxLat, approxLng, c.lat, c.lng) }))
-    .sort((a, b) => a.dist - b.dist)
-    .slice(0, 2);
-
-  const fallbackRecords = (
-    await Promise.all(nearestShards.map((item) => loadPinShard(item.key, fetcher)))
-  ).flat();
+  // Sparse rural PIN fallback: nothing matched exact PIN or 15 km radius -> show nearest 3.
+  const nearestFallback = measured
+    .sort((a, b) => a.distanceKm - b.distanceKm || a.kendra_code.localeCompare(b.kendra_code))
+    .slice(0, 3);
 
   return {
-    kendras: rankKendras(fallbackRecords, approxLat, approxLng, limit),
-    shardFound: false,
-    usedFallback: true,
+    kendras: nearestFallback,
+    shardFound,
+    usedFallback: !shardFound,
+    exactCount: 0,
+    neighborCount: nearestFallback.length,
+    radiusKm,
   };
-}
-
-export function buildTelUrl(phone: string): string {
-  const digits = phone.replace(/\D/g, '');
-  if (!digits) return 'tel:18001808080';
-  if (digits.startsWith('1800') || digits.startsWith('1860')) {
-    return `tel:${digits}`;
-  }
-  if (digits.length === 10) {
-    return `tel:+91${digits}`;
-  }
-  if (digits.length === 12 && digits.startsWith('91')) {
-    return `tel:+${digits}`;
-  }
-  return `tel:${digits}`;
-}
-
-export function buildWhatsAppStockUrl(
-  phone: string,
-  drugCode: string,
-  genericDescription: string,
-): string {
-  const digits = phone.replace(/\D/g, '');
-  const codePart = drugCode || 'GENERIC';
-  const descPart = genericDescription || 'required medicine';
-  const text = `Namaste, kya aapke Kendra par PMBI Drug Code ${codePart} (${descPart}) stock mein available hai?`;
-  const encoded = encodeURIComponent(text);
-
-  if (digits.length === 10) {
-    return `https://wa.me/91${digits}?text=${encoded}`;
-  }
-  if (digits.length === 12 && digits.startsWith('91')) {
-    return `https://wa.me/${digits}?text=${encoded}`;
-  }
-  return `https://wa.me/?text=${encoded}`;
-}
-
-export function buildGoogleMapsUrl(lat: number, lng: number): string {
-  return `https://www.google.com/maps/dir/?api=1&destination=${lat},${lng}`;
 }

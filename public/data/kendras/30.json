@@ -1,32 +1,4742 @@
 [
   {
-    "kendra_code": "PMBJK30102",
-    "name": "Jan Aushadhi Kendra (MI Road, Jaipur)",
-    "address": "Near Panch Batti, Mirza Ismail Road, Jaipur, Rajasthan",
+    "kendra_code": "PMBJK01837",
+    "name": "Tarun Kumar Yadav",
+    "address": "155 Rathkhananearpolice line 301001, Alwar",
+    "pin": "301001",
+    "lat": 27.527344,
+    "lng": 76.623368,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK05815",
+    "name": "Mr. Samir Bhargava",
+    "address": "Royal Tower, Near Kashi ram circle, Opp. Taxi Stan, Alwar",
+    "pin": "301001",
+    "lat": 27.527115,
+    "lng": 76.623274,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK10901",
+    "name": "Divya Sharma",
+    "address": "01, C/o Liyakat Khan, Near Itarana Gate, Samola, Alwar",
+    "pin": "301001",
+    "lat": 27.527364,
+    "lng": 76.622819,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK12097",
+    "name": "Preeti",
+    "address": "109, Behind 4 Ka Main Park, Shivaji Park, Alwar",
+    "pin": "301001",
+    "lat": 27.526416,
+    "lng": 76.622749,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK12531",
+    "name": "Deepali",
+    "address": "Saini House, Vision Library Building, Vijay Nagar, Sona Public School, Near Govt Medical College, Alwar",
+    "pin": "301001",
+    "lat": 27.526751,
+    "lng": 76.623733,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK13680",
+    "name": "Kamlesh Kumari",
+    "address": "Opposite Sania Hospital, 60 Feet Road, Neb, Alwar",
+    "pin": "301001",
+    "lat": 27.52644,
+    "lng": 76.623094,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK17382",
+    "name": "Varsha Tripathi",
+    "address": "01, Railway Station, Alwar",
+    "pin": "301001",
+    "lat": 27.526606,
+    "lng": 76.623374,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK18779",
+    "name": "Satish Kaushik",
+    "address": "01, Opp. Thareja Nursing Home, Campany Bag Road, Campus Saraswati Temple, Alwar",
+    "pin": "301001",
+    "lat": 27.526777,
+    "lng": 76.62253,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK19986",
+    "name": "Jyotika",
+    "address": "S.H.N.3, GF, Kh. No. 356/357, Nangla Samavadi, Alwar",
+    "pin": "301001",
+    "lat": 27.527513,
+    "lng": 76.622649,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK19987",
+    "name": "Mathura Prasad",
+    "address": "A-112, Laxmi Nagar, Near Hanuman Circle, Alwar",
+    "pin": "301001",
+    "lat": 27.527425,
+    "lng": 76.623295,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK20463",
+    "name": "Bimla Devi",
+    "address": "Raj Nagar, Jhalak General Store Ke Samne, Chor Dungri, Jaipur Road, Alwar",
+    "pin": "301001",
+    "lat": 27.526198,
+    "lng": 76.623176,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21130",
+    "name": "Anisha",
+    "address": "01, Akbarpur, Alwar",
+    "pin": "301001",
+    "lat": 27.526891,
+    "lng": 76.623403,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22319",
+    "name": "Pooja Khandelwal",
+    "address": "In Front Of Joahad, Khudanpuri, Alwar",
+    "pin": "301001",
+    "lat": 27.526487,
+    "lng": 76.622414,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22989",
+    "name": "Roshan Lal Saini",
+    "address": "B-143, Suryanagar Mod, Parivahan Nagar, Alwar",
+    "pin": "301001",
+    "lat": 27.526726,
+    "lng": 76.623654,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24345",
+    "name": "Shailabh Arora",
+    "address": "Shop No. 01, Ground Floor, 233-C, Opposite HP Petrol Pump, Near Kall Bagichi, Bapu Nagar Phase 1, Bharatpur",
+    "pin": "301001",
+    "lat": 27.52738,
+    "lng": 76.622987,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK25056",
+    "name": "PRAKASH NARAYAN JHA",
+    "address": "06, CAMPUS RAJIV GANDHI GOVT HOSPITAL, ALWAR",
+    "pin": "301001",
+    "lat": 27.527538,
+    "lng": 76.623126,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK25374",
+    "name": "prakash narayan jha",
+    "address": "SHOP NO.5, campus setelite hospital,kala kuan,Alwar,Rajasthan",
+    "pin": "301001",
+    "lat": 27.527319,
+    "lng": 76.623002,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK10559",
+    "name": "Archana Mishra",
+    "address": "3-4, Main Road, Mansha Chowk, Hetram Circle, Bhiwadi, Alwar",
+    "pin": "301019",
+    "lat": 28.209896,
+    "lng": 76.87013,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK10813",
+    "name": "Sulochana Jangir",
+    "address": "Sco- 06, Ground Floor, Cosmos Green, Opp. Konark Oasis, Alwar Bypass Road",
+    "pin": "301019",
+    "lat": 28.209685,
+    "lng": 76.869799,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK14145",
+    "name": "Gunjan Sharma",
+    "address": "3, Near Bachpan School, Opp. Sahil Complex, Thara Road, Thara, Alwar",
+    "pin": "301019",
+    "lat": 28.209278,
+    "lng": 76.869531,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK15015",
+    "name": "Sulochana Jangir",
+    "address": "Campus District Hospital, Bhiwadi, Khairthal-Tijara",
+    "pin": "301019",
+    "lat": 28.208657,
+    "lng": 76.870392,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK16322",
+    "name": "Seenu",
+    "address": "17, Ground Floor, Avalon Plaza, Khijuriwas, Alwar",
+    "pin": "301019",
+    "lat": 28.209682,
+    "lng": 76.869644,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK17614",
+    "name": "Ashish",
+    "address": "shop no -b 82, near vijay hospital, bhagat singh colony, Khairthal-Tijara",
+    "pin": "301019",
+    "lat": 28.209927,
+    "lng": 76.870348,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21940",
+    "name": "Somwati",
+    "address": "G-12, Ground Floor, Tower Spectrum, Sunsine City, Alwar",
+    "pin": "301019",
+    "lat": 28.209577,
+    "lng": 76.869572,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK15284",
+    "name": "Aabida Bano",
+    "address": "Vpo Barodameo, Alwar",
+    "pin": "301021",
+    "lat": 27.459101,
+    "lng": 76.841514,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK16626",
+    "name": "Nidhu Kumari Sharma",
+    "address": "VPO Gudha Churani, Alwar",
+    "pin": "301022",
+    "lat": 27.370367,
+    "lng": 76.27967,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21868",
+    "name": "Uma Sharma",
+    "address": "Near PNB Bank, Pratapgharh Road, Alwar",
+    "pin": "301022",
+    "lat": 27.370509,
+    "lng": 76.280587,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK13512",
+    "name": "Vikash Sharma",
+    "address": "Vpo. Nawgaon, Tehsil Ramgarh, Alwar",
+    "pin": "301025",
+    "lat": 27.656712,
+    "lng": 76.785839,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK25041",
+    "name": "SEETA PRAJAPAT",
+    "address": "NO 02, NEAR BUS STAND,Village- PRATAPGARH, THE- PRATAPGARH(THANAGAZI),ALWAR",
+    "pin": "301027",
+    "lat": 27.298561,
+    "lng": 76.260799,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK10542",
+    "name": "Santosh Bai",
+    "address": "Campus Rajkiya UP Jila Chikitsalya, Alwar",
+    "pin": "301402",
+    "lat": 27.700492,
+    "lng": 76.360318,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK19713",
+    "name": "Manju Devi",
+    "address": "Near ECHS Hospital, Ramnagar, Kotputli-Behror",
+    "pin": "301402",
+    "lat": 27.700139,
+    "lng": 76.361163,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK20221",
+    "name": "Sapna Bhargava",
+    "address": "Opp. Swami Vivekanand Medle School, Ramnagar, Kotputli-Behror",
+    "pin": "301402",
+    "lat": 27.701131,
+    "lng": 76.360082,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK17090",
+    "name": "Paras Bansal",
+    "address": "Agresn Circle, Mator Road, Khairthal-Tijara",
+    "pin": "301404",
+    "lat": 27.788577,
+    "lng": 76.597759,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22764",
+    "name": "Renu Agarwal",
+    "address": "Govt. Setellite Hospital, Khairthal, Khairthal-Tijara",
+    "pin": "301404",
+    "lat": 27.788325,
+    "lng": 76.596733,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23864",
+    "name": "Alpna Arora",
+    "address": "Vashishth Market, Kishangarhbas, Teh- Kishangarhbas, Kishangarhbas, Khairthal- Tijara, Khairthal-Tijara",
+    "pin": "301405",
+    "lat": 27.812405,
+    "lng": 76.744186,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK01835",
+    "name": "Shabbir Ali",
+    "address": "Alwar to Laxmangarh Road Bus Stand Shyamganga Vill+POJamalgadh Malakheda",
+    "pin": "301406",
+    "lat": 27.391517,
+    "lng": 76.641146,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK05464",
+    "name": "Mr. Dipendra Singh",
+    "address": "Laxmangarh road, Malakhera, Alwar, Rajasthan 301406",
+    "pin": "301406",
+    "lat": 27.392444,
+    "lng": 76.641125,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK15606",
+    "name": "Suman Saini",
+    "address": "Mansarowar Colony, Behind New Bus Stand, Alwar",
+    "pin": "301408",
+    "lat": 27.301151,
+    "lng": 76.675855,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22320",
+    "name": "Pinky",
+    "address": "Ward No.07, Holi Tiba, Khairthal-Tijara",
+    "pin": "301411",
+    "lat": 27.911372,
+    "lng": 76.827468,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK15848",
+    "name": "Rajni Saini",
+    "address": "Near Govt, Hospital, Govindgarh (CT) Ward No.001, Alwar",
+    "pin": "301604",
+    "lat": 27.487619,
+    "lng": 77.014834,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK10562",
+    "name": "Sandeep Kumar Yadav",
+    "address": "Near Vetnery Hospital, Hamindpur Road, Alwar",
+    "pin": "301701",
+    "lat": 27.863909,
+    "lng": 76.294659,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK10873",
+    "name": "Santosh Devi",
+    "address": "Drx Pharmaceuticals, Jaguwas Road, Drx Complax, Alwar",
+    "pin": "301701",
+    "lat": 27.86296,
+    "lng": 76.294378,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK17851",
+    "name": "Manju Devi",
+    "address": "Old Power House, Near ECHS Hospital, Kotputli-Behror",
+    "pin": "301701",
+    "lat": 27.863367,
+    "lng": 76.295076,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK19555",
+    "name": "Nitin Sharma",
+    "address": "01, MPRTC CISF Center, Anantpura, Kotputli-Behror",
+    "pin": "301701",
+    "lat": 27.862982,
+    "lng": 76.294656,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK13815",
+    "name": "Mahipal",
+    "address": "In front of Old Police Station, Alwar",
+    "pin": "301702",
+    "lat": 28.079448,
+    "lng": 76.730547,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21535",
+    "name": "Deepika Yadav",
+    "address": "Khasra No. 395, Village Post Majri Kalan, Neemrana, Majari Kalan, Kotputli-Behror",
+    "pin": "301703",
+    "lat": 27.990667,
+    "lng": 76.350421,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK11882",
+    "name": "Sunita Yadav",
+    "address": "A-6, Neemrana City Center, near Satish Hospital, Alwar",
+    "pin": "301705",
+    "lat": 28.008277,
+    "lng": 76.379364,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK12743",
+    "name": "Nikki",
+    "address": "Near Bijli Board, Main Road, Tapookra (CT) Ward No.0001, Alwar",
+    "pin": "301707",
+    "lat": 28.096372,
+    "lng": 76.833184,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK10953",
+    "name": "Chesta Kumari",
+    "address": "Plot No.-3768, Saras Sadan, Near Malpani Nursin Home, Gangori Bazar, Jaipur",
     "pin": "302001",
-    "lat": 26.9154,
-    "lng": 75.8056,
-    "phone": "18001808080",
+    "lat": 26.920965,
+    "lng": 75.808739,
+    "phone": "",
     "state": "Rajasthan"
   },
   {
-    "kendra_code": "PMBJK30101",
-    "name": "Jan Aushadhi Kendra (SMS Hospital Campus, Jaipur)",
-    "address": "Sawai Man Singh Hospital Complex, JLN Marg, Jaipur, Rajasthan",
+    "kendra_code": "PMBJK12915",
+    "name": "Shakuntala Sharma",
+    "address": "Shop No.01, Ground Floor, Plot No. 15 & 16, Laxmi Nagar, Patel Colony Near Govt. Press, Ajmer Road, Jaipur",
+    "pin": "302001",
+    "lat": 26.919935,
+    "lng": 75.80907,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23877",
+    "name": "Radhika Gupta",
+    "address": "Shop No-139, Chandpole Bazar, Jaipur",
+    "pin": "302001",
+    "lat": 26.92117,
+    "lng": 75.809091,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24346",
+    "name": "Shailabh Arora",
+    "address": "Shop No. 01, Basement and Ground Floor, Saint Anslam School Road, Jawahar Nagar, Alwar",
+    "pin": "302001",
+    "lat": 26.920675,
+    "lng": 75.808142,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK25375",
+    "name": "Ravindra singh yadav",
+    "address": "Shop no.09, Nehru Shakar Bhawan Parishar, RRSUS LTD,Jaipur",
+    "pin": "302001",
+    "lat": 26.920999,
+    "lng": 75.808811,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK11089",
+    "name": "Shailabh Arora",
+    "address": "Shop No.04, Plot No.52, Infront of Samrat Cinema, Subhash Chowk, Jaipur",
+    "pin": "302002",
+    "lat": 26.939784,
+    "lng": 75.814274,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK15605",
+    "name": "Meena Sharma",
+    "address": "Plot No.18, Purana Ramgarh Mode, Near Bus Stand, Jaipur",
+    "pin": "302002",
+    "lat": 26.941098,
+    "lng": 75.814389,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK17284",
+    "name": "Hemlata Chouhan",
+    "address": "Plot No. 412, Mangodi Valo ki Bagichi, Brahmpuri Road, Jaipur",
+    "pin": "302002",
+    "lat": 26.940543,
+    "lng": 75.813943,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK19473",
+    "name": "Divya Madaan",
+    "address": "1-A, Bas Badanpura, Murli Manohar Mandir, Jaipur",
+    "pin": "302002",
+    "lat": 26.94071,
+    "lng": 75.814448,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK19681",
+    "name": "Jyoti Sharma",
+    "address": "Shop No. 34, Sameer Nagar, Nai Ki Thadi, Ramgarh Mod, Jaipur",
+    "pin": "302002",
+    "lat": 26.940353,
+    "lng": 75.815065,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21738",
+    "name": "Nitya Sharma",
+    "address": "Govt. Satellite Hospital, Kishanpole Bazar, Jaipur",
+    "pin": "302002",
+    "lat": 26.940723,
+    "lng": 75.814087,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24692",
+    "name": "Savitri Devi",
+    "address": "Savitri Devi, Jaipur",
+    "pin": "302002",
+    "lat": 26.940484,
+    "lng": 75.814978,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK10918",
+    "name": "Shailabh Arora",
+    "address": "Shop No.173, Nehru Bazar, Jaipur",
+    "pin": "302003",
+    "lat": 26.916982,
+    "lng": 75.8328,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK14007",
+    "name": "Pinki Kumari",
+    "address": "Plot No.-4562, Surajpole Bazar, Galta Road, Near By Sawai Singh hoomiya Ji Bagichi, Jaipur",
+    "pin": "302003",
+    "lat": 26.917139,
+    "lng": 75.832621,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK18040",
+    "name": "Mr. Shailabh Arora",
+    "address": "Shop No. 87, Sanjay Bazar, Ghat Gate, Jaipur",
+    "pin": "302003",
+    "lat": 26.917441,
+    "lng": 75.83347,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21136",
+    "name": "Rina Sharma",
+    "address": "Purana Ghat, Near Gulab Vihar, Khaniya Agra Road, Jaipur",
+    "pin": "302003",
+    "lat": 26.916838,
+    "lng": 75.834043,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21690",
+    "name": "Harshita Agarwal",
+    "address": "Shop No. 102, Mandi Khatikaan, Char Darwaza Bahar, Jaipur",
+    "pin": "302003",
+    "lat": 26.916603,
+    "lng": 75.833461,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23925",
+    "name": "Curetino Medicos (Shailabh Arora)",
+    "address": "Shop No.-55, Nehru Bazar, Chokdi Modikhana, Jaipur",
+    "pin": "302003",
+    "lat": 26.916616,
+    "lng": 75.833513,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24847",
+    "name": "Tanu Sharma",
+    "address": "Shop No.167, Ramganj Bazar, Jaipur",
+    "pin": "302003",
+    "lat": 26.916456,
+    "lng": 75.833373,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK25118",
+    "name": "Indian Redcross Society",
+    "address": "INDIAN RED CROSS SJOCIETY,SANGANERI GATE,JAIPUR",
+    "pin": "302003",
+    "lat": 26.916773,
+    "lng": 75.83313,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK25376",
+    "name": "Ravindra singh yadav",
+    "address": "Mahila Chikitsalya parisar,Sanganeri Gate Branch,Jaipur",
+    "pin": "302003",
+    "lat": 26.917076,
+    "lng": 75.832877,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK01870",
+    "name": "Uttam Chand/Karan Singh Shekhawat",
+    "address": "SMS 10 DhanwantriOPD ke pass SMS Parisar, Jaipur",
     "pin": "302004",
-    "lat": 26.9061,
-    "lng": 75.8152,
-    "phone": "18001808080",
+    "lat": 26.895051,
+    "lng": 75.826827,
+    "phone": "",
     "state": "Rajasthan"
   },
   {
-    "kendra_code": "PMBJK30103",
-    "name": "Jan Aushadhi Kendra (Malviya Nagar, Jaipur)",
-    "address": "Sector 4 Market, Malviya Nagar, Jaipur, Rajasthan",
+    "kendra_code": "PMBJK08111",
+    "name": "Shailabh Arora",
+    "address": "Shop No-12, Parnami Mandir, Sri Sri 108 Maharaj, Haridas Trust, Sector-7, Jawahar Nagar, Jaipur",
+    "pin": "302004",
+    "lat": 26.895934,
+    "lng": 75.827248,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK08112",
+    "name": "Shailabh Arora",
+    "address": "Shop No-03, Plot No 642-A, Adarsha Nagar, Jaipur",
+    "pin": "302004",
+    "lat": 26.894997,
+    "lng": 75.827282,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK08285",
+    "name": "Shailabh Arora",
+    "address": "Shop No-01, Plot No-13-B, Ganesh Nagar, New Sanganer Road, Sodala, Jaipur",
+    "pin": "302004",
+    "lat": 26.894692,
+    "lng": 75.827019,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK10917",
+    "name": "Shailabh Arora",
+    "address": "Shop No.3, Plot No 757, Sindhi Colony, Adarsh Nagar, Jaipur",
+    "pin": "302004",
+    "lat": 26.895046,
+    "lng": 75.826489,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK17523",
+    "name": "Manisha Sharma",
+    "address": "Plot No. 09, Ganesh Nagar, Moti Dungari, Jaipur",
+    "pin": "302004",
+    "lat": 26.895624,
+    "lng": 75.827308,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK18777",
+    "name": "Namrata Modi",
+    "address": "Plot No. 12, Amarnath ki Bagichi, Janta Colony, Jaipur",
+    "pin": "302004",
+    "lat": 26.894788,
+    "lng": 75.826613,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21186",
+    "name": "Deepa Sahu",
+    "address": "A - 429, Guru Teghbhahdhur Nagar, Royalty Marg, Jhalana Doongri, Jaipur",
+    "pin": "302004",
+    "lat": 26.895703,
+    "lng": 75.827692,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21565",
+    "name": "Shailabh Arora",
+    "address": "Shop No. 2, Ground Floor and First Floor, Plot No. 687, Sindhi Colony, Adarsh Nagar, Jaipur",
+    "pin": "302004",
+    "lat": 26.895078,
+    "lng": 75.827298,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23360",
+    "name": "Mr. Vijay Pareek",
+    "address": "Charak Bhawan, S.M.S. Hospital Permises, Jaipur",
+    "pin": "302004",
+    "lat": 26.894903,
+    "lng": 75.827184,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK25120",
+    "name": "MOHIT",
+    "address": "B-86,SHIVALAYA MARG,ARJUN LAL SETHI MARG,JAIPUR",
+    "pin": "302004",
+    "lat": 26.894785,
+    "lng": 75.826778,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK11150",
+    "name": "Shailabh Arora",
+    "address": "S No. 1/4, Mittal Colony, In Front of Grand Anukampa, Main Ajmer Road, Sodala, Jaipur",
+    "pin": "302006",
+    "lat": 26.912867,
+    "lng": 75.787108,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK11943",
+    "name": "Renu Kanwar",
+    "address": "P No. D-33, Shop No.01, Shanti Nagar, Opposite N.B.C., Khatipura Road, Hasanpura, Jaipur",
+    "pin": "302006",
+    "lat": 26.912423,
+    "lng": 75.786768,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK14080",
+    "name": "Meena Kanwar",
+    "address": "K-1, Patel Bhawan Patel Nagar, Ram Mandir, 22 Godam, Jaipur",
+    "pin": "302006",
+    "lat": 26.913153,
+    "lng": 75.786084,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK17212",
+    "name": "Arun Kumar Ghiya",
+    "address": "Shop No.7-8, K.V.G. Mandir Samiti, Station Road, Zenana Hospital Ke Samne, Jaipur",
+    "pin": "302006",
+    "lat": 26.913016,
+    "lng": 75.786965,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24180",
+    "name": "Aarav Bhardwaj",
+    "address": "Shop No 2 P No. 9-A-7 & 67, Vigat Lohiya Bhawan, Kanti Nagar Station Road, Jaipur",
+    "pin": "302006",
+    "lat": 26.913667,
+    "lng": 75.786499,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK08808",
+    "name": "Jyotsana",
+    "address": "Shop No-02, 63- Kha Sri Ram Nagar 100 feet road, Karni Chouraha Tara Nagar- C Jhotwara, Jaipur",
+    "pin": "302012",
+    "lat": 26.989,
+    "lng": 75.703541,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK10015",
+    "name": "Saroj Rathore",
+    "address": "G-5, Tirupati tower, Kathipura tiraha,jhotwara, jaipur",
+    "pin": "302012",
+    "lat": 26.989742,
+    "lng": 75.704003,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK10692",
+    "name": "Manita Yadav",
+    "address": "Sirsi Mod Jhotwara, Jaipur",
+    "pin": "302012",
+    "lat": 26.988704,
+    "lng": 75.7043,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK10902",
+    "name": "Nainsi Devi",
+    "address": "Shop No. 12, Plot No. A-1, First Floor, Raghunathpuri, K.K. Mall, Kalwar road, Jaipur",
+    "pin": "302012",
+    "lat": 26.989579,
+    "lng": 75.703456,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK11053",
+    "name": "Babeeta Kanwar",
+    "address": "Shop No.14, Nirmal Nagar Extension, Opp. Benad Railway Station, Benad Road, Jaipur",
+    "pin": "302012",
+    "lat": 26.988981,
+    "lng": 75.703424,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK11595",
+    "name": "Nisha Lalit Agarwal",
+    "address": "Unit No. UG-03-S, Upper Ground Floor, Samyak Lata Nagar, Plot No. C-1, Gram Gokulpura, Kalwar Road, Jaipur",
+    "pin": "302012",
+    "lat": 26.988525,
+    "lng": 75.703901,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK11598",
+    "name": "Diksha Sharma",
+    "address": "100-A, Ground Floor, 80 Feet Road, Ganesh Nagar Main, Bharat Mata Chok Road, Niwaru Road, Jaipur",
+    "pin": "302012",
+    "lat": 26.989908,
+    "lng": 75.703482,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK11599",
+    "name": "Aayushi Goyal",
+    "address": "Opposite HDFC ATM, Near Mal Maleshwar Mahadev Mandir, Laxmi Nagar, Niwaru Road, Jaipur",
+    "pin": "302012",
+    "lat": 26.988905,
+    "lng": 75.703749,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK11883",
+    "name": "Babeeta Kanwar",
+    "address": "Shop No. B-14, Nityananda Nagar, Gandhi Path, Queens Road, Vaishali Nagar, Jaipur",
+    "pin": "302012",
+    "lat": 26.989724,
+    "lng": 75.703984,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK13431",
+    "name": "Shubha Bhatnagar",
+    "address": "Shop No.13, Maruti Nagar, Dadi ka Phatak, Benad Road, Jaipur",
+    "pin": "302012",
+    "lat": 26.989177,
+    "lng": 75.703513,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK13436",
+    "name": "Mahima Shekhawat",
+    "address": "SH No.6, Gopal Vihar Tempo Stand, Opp. Jain Medical, Near Deep Hospital, Khatipura Road, Jaipur",
+    "pin": "302012",
+    "lat": 26.989551,
+    "lng": 75.703194,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK13711",
+    "name": "Saroj Pareek",
+    "address": "Shop No.01, B-10, Chandra Nagar, 9 Dukan, Kalwar Road, Jaipur",
+    "pin": "302012",
+    "lat": 26.988521,
+    "lng": 75.703622,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK14694",
+    "name": "Madhumati Varma",
+    "address": "38-39, Basment Floor, Kadam Vihar, Benard Road, Roop Shree Property ke pass, Near Benard Station, Jaipur",
+    "pin": "302012",
+    "lat": 26.988719,
+    "lng": 75.70386,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK14752",
+    "name": "Mantasha Bano",
+    "address": "Ground-First and Second Floor, Shop No.11, Near Nadi ka Phatak, Benar Road, Jaipur",
+    "pin": "302012",
+    "lat": 26.989194,
+    "lng": 75.703298,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK14925",
+    "name": "Nicky Sankla",
+    "address": "18, Raghunath Colony, Under Jhotwara Flyover, Near Govt. Girls Senior Sec School, Jaipur",
+    "pin": "302012",
+    "lat": 26.989314,
+    "lng": 75.703171,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK15604",
+    "name": "Rekha Gupta",
+    "address": "Khasra No.382/5, Gram Machwa, Kalwar Road, Jaipur",
+    "pin": "302012",
+    "lat": 26.989275,
+    "lng": 75.703291,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK17169",
+    "name": "Pooja Bai Sharma",
+    "address": "Shop No. 37, Mahalaxmi Marketing, Main Bus Stand, Niwaru Road, Niwaroo, Jaipur",
+    "pin": "302012",
+    "lat": 26.989099,
+    "lng": 75.703254,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK17210",
+    "name": "Phoolvati Mandiya",
+    "address": "Shop No.18, Ground Floor, 60-A, Kalwar Road, Near Star City, Arihant Nagar, Hathod, Jaipur",
+    "pin": "302012",
+    "lat": 26.988872,
+    "lng": 75.703973,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK17422",
+    "name": "Saroj Rathore",
+    "address": "Shop No. 29, Ground and First Floor, Pawanpuri, Near Baag ke Balaji, Benad Road, Jaipur",
+    "pin": "302012",
+    "lat": 26.989713,
+    "lng": 75.703359,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK18776",
+    "name": "Krishna Das",
+    "address": "Main Market, Govindpura Bus Stand Kalwar Road Niwaru Link Road, Jaipur",
+    "pin": "302012",
+    "lat": 26.99008,
+    "lng": 75.70392,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK19068",
+    "name": "Vinita Choudhary",
+    "address": "Shop No. 09, Sirsi Road, Sirsi Mod, Near Bhushan ITI, Jaipur",
+    "pin": "302012",
+    "lat": 26.988906,
+    "lng": 75.70363,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK19800",
+    "name": "Vinita Sharma",
+    "address": "2, Plot No. 13-A, Karni Nagar-B, Kherni Phatak, 200 Fit Bay Pass, Jaipur",
+    "pin": "302012",
+    "lat": 26.989442,
+    "lng": 75.704539,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK20139",
+    "name": "Jayada Bano",
+    "address": "Shop No.1, Kardhani Enclave Vistar, Near Anand Dental Hospital, Main 100 Feet Road, Gokulpura, Jaipur",
+    "pin": "302012",
+    "lat": 26.989718,
+    "lng": 75.703601,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK20489",
+    "name": "Gayatri Kanwar",
+    "address": "Shop No. 12, Brajbadi Nangal Jaisa Bohara, Nangal By Pass Road, Jaipur",
+    "pin": "302012",
+    "lat": 26.989398,
+    "lng": 75.703463,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK20664",
+    "name": "Saroj Rathore",
+    "address": "P.No. 68, Jai Bhawani Vihar, 1st Near Hotel Krishnam, Palace Mangalam city Road, Kalwar Road, Govind, Jaipur",
+    "pin": "302012",
+    "lat": 26.989072,
+    "lng": 75.704168,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK20768",
+    "name": "Ashok Choudhary",
+    "address": "Near Balaji Mandir, Neemeda, Jaipur",
+    "pin": "302012",
+    "lat": 26.988822,
+    "lng": 75.703986,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK20924",
+    "name": "Sarita Tiwari",
+    "address": "Shop No. 16, Narsingh Nagar, Mangal Jaisa Bohra, Jaipur",
+    "pin": "302012",
+    "lat": 26.988867,
+    "lng": 75.703782,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21036",
+    "name": "M/s. Curetino Medicos(Mr. Shailabh Arora as Partne",
+    "address": "Shop No. 08, Alankar Vistar Colony, Near Hotel Prince Palace, Niwaru Road, Jaipur",
+    "pin": "302012",
+    "lat": 26.988748,
+    "lng": 75.704109,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21662",
+    "name": "Anjana Sharma",
+    "address": "Shop No. 05, Plot No. C-08, Hathod, Jaipur",
+    "pin": "302012",
+    "lat": 26.989321,
+    "lng": 75.704287,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21941",
+    "name": "Krishna Das",
+    "address": "Shop No. 5, Niwaru Link Road, Narayan Market, Govundpura, Jaipur",
+    "pin": "302012",
+    "lat": 26.98906,
+    "lng": 75.704418,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21966",
+    "name": "Shama Bano",
+    "address": "Shop No.G-6, Rajlaxmi Tower, Naer Hdfc Bank, Niwaru Road, Jaipur",
+    "pin": "302012",
+    "lat": 26.988846,
+    "lng": 75.703842,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22168",
+    "name": "Jaswant Sharma",
+    "address": "Shop No 04, B-1, Govind Nagar, Takiya Ki Chowki, Kalwar Road,, Jaipur",
+    "pin": "302012",
+    "lat": 26.98991,
+    "lng": 75.703836,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22177",
+    "name": "Babita Chouhan",
+    "address": "Shop No. 44, Shyam Nagar, Benar Road, Jaipur",
+    "pin": "302012",
+    "lat": 26.988623,
+    "lng": 75.704046,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22178",
+    "name": "Shakuntla",
+    "address": "Shop No.9, Chitrakoot Vistar, Vaidji Ka Chouraha, Niwaru Road, Jaipur",
+    "pin": "302012",
+    "lat": 26.98935,
+    "lng": 75.703501,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22179",
+    "name": "Rukamanee Devi",
+    "address": "Shop No. 1-2, Govindpura, Kalwar Road, Jaipur",
+    "pin": "302012",
+    "lat": 26.988707,
+    "lng": 75.703592,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22607",
+    "name": "Sumit",
+    "address": "Plot No.190, Ground Floor, Maharana Pratap Nagar, Khatipura, Jaipur",
+    "pin": "302012",
+    "lat": 26.989708,
+    "lng": 75.703425,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22732",
+    "name": "Rita Jat",
+    "address": "Shop No. 7, Shiv Shakti Vihar, Opposite Benar Railway Station, Benar Road, Boytawala, Jaipur",
+    "pin": "302012",
+    "lat": 26.989003,
+    "lng": 75.704476,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23130",
+    "name": "Maya Devi",
+    "address": "Shop No. 4/35, Mansa Market Near Mohan Hospital, Benad Road, Jaipur",
+    "pin": "302012",
+    "lat": 26.989697,
+    "lng": 75.70405,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23817",
+    "name": "Ankita Yadav",
+    "address": "Shop At, Maharana Pratap Marg, Sirsi Kunda Marg, Near Teoler School,, Jaipur",
+    "pin": "302012",
+    "lat": 26.989045,
+    "lng": 75.703362,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24178",
+    "name": "Komal Jangid",
+    "address": "Shop No. 47, Shri Radha Krishna Vihar, Near SBI Atm, Gokulpura, Kalwar Road, Jaipur",
+    "pin": "302012",
+    "lat": 26.988981,
+    "lng": 75.704081,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24179",
+    "name": "Drashti Jain",
+    "address": "Shop No 72, Ground Floor, Chand Bihari Nagar, Khatipura Road, Jaipur",
+    "pin": "302012",
+    "lat": 26.989984,
+    "lng": 75.704177,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24423",
+    "name": "Neha Garg",
+    "address": "01, PLOT NO. 03, NEAR POLICE STATION, MAIN KAMNI ROAD, POLICE THANA JHOTWARA, Jaipur",
+    "pin": "302012",
+    "lat": 26.989395,
+    "lng": 75.703261,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24586",
+    "name": "Manju Sharma",
+    "address": "Plot No.111, Ram Nagar-B, Kanta Ke Pass, Khirni Fatak Road, Jhotwara, Jaipur",
+    "pin": "302012",
+    "lat": 26.989309,
+    "lng": 75.703273,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24655",
+    "name": "Seema Sepat",
+    "address": "Shop AT Plot No-78-79B, Yojna Patel Nagar, Siwar, Sirsi Road, Jaipur",
+    "pin": "302012",
+    "lat": 26.989449,
+    "lng": 75.704331,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK25281",
+    "name": "SAROJ RATHORE",
+    "address": "SHOP NO-1,NEAR HOTEL RADHIKA,DHAKA NAGAR,SIRSI ROAD,SIRSI,JAIPUR",
+    "pin": "302012",
+    "lat": 26.989976,
+    "lng": 75.703748,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK25356",
+    "name": "Pawan Kumar Verma",
+    "address": "Shop No.05, Loha Mandi, vill-Macheda, Jaipur",
+    "pin": "302012",
+    "lat": 26.988529,
+    "lng": 75.703685,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK11669",
+    "name": "Mamta Kumawat",
+    "address": "Khasra No.1754, Jodla, Road No.14, Tejaji Mandir Ke Samne, Sikar Road, Jaipur",
+    "pin": "302013",
+    "lat": 27.008937,
+    "lng": 75.785806,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK11885",
+    "name": "Manju Goenka",
+    "address": "C-1112, Shankar colony, 4-C Scheme, New Loha Mandi Road, Macheda, Jaipur",
+    "pin": "302013",
+    "lat": 27.009152,
+    "lng": 75.78506,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK15214",
+    "name": "Pooja",
+    "address": "A-57, Udyog Vihar, Yadav Market, Road No.17, Jaipur",
+    "pin": "302013",
+    "lat": 27.009768,
+    "lng": 75.784825,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK20534",
+    "name": "Anju Sharma",
+    "address": "25, Govind Nagar, Harmada, Jaipur",
+    "pin": "302013",
+    "lat": 27.008795,
+    "lng": 75.784882,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21669",
+    "name": "Tarun Kumar Parashar",
+    "address": "Shop No. 3 & 4, Near Oasis Resort, Badi Pipali Stand, Nindar, Amer, Jaipur",
+    "pin": "302013",
+    "lat": 27.009779,
+    "lng": 75.785232,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24616",
+    "name": "Deepak Yogi",
+    "address": "PLOT NO. 55 JS COLONY, , VISHWAKARMA INDUSTRIAL AREA ROAD NO. 17 G B, Jaipur",
+    "pin": "302013",
+    "lat": 27.009938,
+    "lng": 75.785497,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24656",
+    "name": "Priyanka Sharma",
+    "address": "Plot No.-A97, Shri Shyam Mitra Mandal Nagar, Road No.-5 Murlipura, Jaipur",
+    "pin": "302013",
+    "lat": 27.00953,
+    "lng": 75.785903,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK25335",
+    "name": "Seema Saini",
+    "address": "Shop No 02, Ground Floor Floor, Plot No A-93, Shri Niwas Nagar, Mahapura, VKI Area Road No.6, Jaipur",
+    "pin": "302013",
+    "lat": 27.009923,
+    "lng": 75.785273,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK08534",
+    "name": "Peeyush Kumar Verma",
+    "address": "Shop No- G8, Krishna Mall near Laxmi Mandir Tiraha,Tonk road, Jaipur",
+    "pin": "302015",
+    "lat": 26.880299,
+    "lng": 75.800173,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK11063",
+    "name": "Prem Lata Sharma",
+    "address": "C-25, Opposite Talwariya Marriage Garden, 60 Feet Road, Mahesh Nagar, Jaipur",
+    "pin": "302015",
+    "lat": 26.880314,
+    "lng": 75.80129,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK12334",
+    "name": "Mahaveer Singh Shekhawat",
+    "address": "A-5, Main Market, IMLI Phatak, Jaipur",
+    "pin": "302015",
+    "lat": 26.87946,
+    "lng": 75.80052,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK12724",
+    "name": "Shailabh Arora",
+    "address": "Shop No. A-13, Janta Store Shopping Centre, Gandhi Nagar Yojana, Bapu Nagar, Jaipur",
+    "pin": "302015",
+    "lat": 26.88051,
+    "lng": 75.800951,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK16462",
+    "name": "Sushila",
+    "address": "Shop No.05, Plot No.511, Surya Nagar, 60 Feet Road, Gopalpura Byepass, Jaipur",
+    "pin": "302015",
+    "lat": 26.87972,
+    "lng": 75.801296,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK16658",
+    "name": "Narendra Thakuria",
+    "address": "18, Shanti Niketan Colony, Barkat Nagar, Jaipur",
+    "pin": "302015",
+    "lat": 26.879987,
+    "lng": 75.800266,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21324",
+    "name": "Poornima Verma",
+    "address": "Shop No. 01, Plot No. E-701, Ground Floor, Nakul Path, Near Yadav Motor Driving School, Lalkothi Sch, Jaipur",
+    "pin": "302015",
+    "lat": 26.880545,
+    "lng": 75.800631,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23412",
+    "name": "Trapti Sharma",
+    "address": "Plot No. B-5, Opposite R.A.S. Club, Opposite Dainik Bhaskar, Vivek Vihar, J.L.N. Marg, Jaipur",
+    "pin": "302015",
+    "lat": 26.879462,
+    "lng": 75.800674,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24467",
+    "name": "Rekha Rajawat",
+    "address": "A-5, Ground Floor, Pratap Nagar 2nd, AdarshBajar Barkat Nagar, Tonk Phatak, Jaipur",
+    "pin": "302015",
+    "lat": 26.879896,
+    "lng": 75.800474,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24618",
+    "name": "Divya",
+    "address": "676, Purani Haveli Ke Pass, Rampura Rupa, J P Marg, Tonk Phatak Jaipur",
+    "pin": "302015",
+    "lat": 26.87989,
+    "lng": 75.800473,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24719",
+    "name": "Dilip kumar Sharma",
+    "address": "A-32, Bal Nagar Kartarpura, Jaipur Station Road",
+    "pin": "302015",
+    "lat": 26.879454,
+    "lng": 75.801285,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK09841",
+    "name": "Sunita Dhaka",
+    "address": "Shop no.5,Plot no-210, Sindhi Colony, Jhotwara, Bani Park , Opp. Chamatkareshwar Mahadev Mandir, Jaipur",
+    "pin": "302016",
+    "lat": 26.937358,
+    "lng": 75.796314,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK11383",
+    "name": "Santosh Sharma",
+    "address": "Shop No.02, Opposite Metro Pillar No.86, Near Civil Line Metro Station, Ajmer Road, Jaipur",
+    "pin": "302016",
+    "lat": 26.937768,
+    "lng": 75.797086,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK13710",
+    "name": "Shipra Sharma",
+    "address": "Plot No-61, Sindhu Nagar, Nahri Ka Naka, Jaipur",
+    "pin": "302016",
+    "lat": 26.938244,
+    "lng": 75.796181,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK15965",
+    "name": "Piyush Kumar Basak",
+    "address": "190, Ram Nagar Shopping Centre, Shastri Nagar, Near Kanwatiya Circle, Jaipur",
+    "pin": "302016",
+    "lat": 26.937468,
+    "lng": 75.796347,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK20274",
+    "name": "Trapti Sharma",
+    "address": "Shop No.02, Ground Floor, 09 Dukan, Pani Pech, Nehru Nagar, Jhotwara Road, Jaipur",
+    "pin": "302016",
+    "lat": 26.938333,
+    "lng": 75.796727,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK20941",
+    "name": "Uma Saraf",
+    "address": "17, Ground Floor, Beriya Meena Colony, Meena Park Ke Pass, Shastri Nagar, Near Pani Ki Tanki, Jaipur",
+    "pin": "302016",
+    "lat": 26.938518,
+    "lng": 75.796604,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21564",
+    "name": "Shailabh Arora",
+    "address": "A-124, subhash Nagar, Shastri Nagar, Jaipur",
+    "pin": "302016",
+    "lat": 26.93818,
+    "lng": 75.796731,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22166",
+    "name": "Meena Karyani",
+    "address": "Harivansh Kanvatiya Hospital, Shastri Nagar, Jaipur",
+    "pin": "302016",
+    "lat": 26.938612,
+    "lng": 75.796579,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22862",
+    "name": "Trapti Sharma",
+    "address": "D 10, Kabir Marg, Banipark, Jaipur",
+    "pin": "302016",
+    "lat": 26.93853,
+    "lng": 75.796111,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24521",
+    "name": "Shabana Bano",
+    "address": "Shop No. G1, Housingh Board, Shastri Nagar, Jaipur",
+    "pin": "302016",
+    "lat": 26.937352,
+    "lng": 75.796956,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK08527",
+    "name": "Shailabh Arora",
+    "address": "Basement and Ground Floor, Plot No. 8, Friends Colony, Calgiri Road, Malviya Nagar, Jaipur",
     "pin": "302017",
-    "lat": 26.8549,
-    "lng": 75.8243,
-    "phone": "18001808080",
+    "lat": 26.871854,
+    "lng": 75.787379,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK10367",
+    "name": "Shailabh Arora",
+    "address": "Basment & Ground Floor, Shop No1-2, P No 278, Near 07 Chauraha, Jagatpura, Jaipur",
+    "pin": "302017",
+    "lat": 26.871531,
+    "lng": 75.788295,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK10872",
+    "name": "Ragini Jadon",
+    "address": "Shop No. S-26, Basement, JagdishPuri Colony, Opp. Vivek Vihar Mode, Jagatpura, Jaipur",
+    "pin": "302017",
+    "lat": 26.872582,
+    "lng": 75.788624,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK11149",
+    "name": "Shailabh Arora",
+    "address": "Shop No.02, Shopping Center, Palika Bazar, Sector \u2013 9, Malviya Nagar, Jaipur",
+    "pin": "302017",
+    "lat": 26.872607,
+    "lng": 75.788091,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK12543",
+    "name": "Nandani Kumari",
+    "address": "P.N.04, Sawai Gator Pani Ki Tanki Ke Pass, Jagatpura Road, Malviya Nagar, Oyo Flagship Shree Shyam, Jaipur",
+    "pin": "302017",
+    "lat": 26.872869,
+    "lng": 75.788254,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK14006",
+    "name": "Vandana Singhal",
+    "address": "S.N.03, Ground Floor, Plot N.11-12, Shree Govindam Market, NE, Skit Gate No.3, Shivam Nagar, Ramnaga, Jaipur",
+    "pin": "302017",
+    "lat": 26.871824,
+    "lng": 75.788174,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK14461",
+    "name": "Jaya Devi Rochwani",
+    "address": "Shop No.3, Durga Vatika, Near Trimurti Apartment, Model Town, Malviya Nagar, Jaipur",
+    "pin": "302017",
+    "lat": 26.872407,
+    "lng": 75.788406,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK16659",
+    "name": "Mr. Shailabh Arora",
+    "address": "Shop No.01, Plot No 16, Near Golden Doom, Gate No.1, Jgat Vihar, Jaipur",
+    "pin": "302017",
+    "lat": 26.872485,
+    "lng": 75.787586,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK17103",
+    "name": "Ramkrisna Meena",
+    "address": "Shop No G-7, Tirupati Nagar, Jagatpura, Jaipur",
+    "pin": "302017",
+    "lat": 26.872638,
+    "lng": 75.788085,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK19146",
+    "name": "Preeti Mittal",
+    "address": "Shop No. LG-31-30, Balaji Tower-5, Plot No. C-2, Mahal Raod, Jagatpura, Jaipur",
+    "pin": "302017",
+    "lat": 26.872143,
+    "lng": 75.787381,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK20365",
+    "name": "Arun Singh Saini",
+    "address": "Near 7 Night Hotel, Vit Road, 60 Feet Road, Gram Chainpura, Jagatpura, Jaipur",
+    "pin": "302017",
+    "lat": 26.872928,
+    "lng": 75.78824,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK20818",
+    "name": "Sudha Asopa",
+    "address": "2/L/282, Indra Gandhi Nagar, Jagatpura, Jaipur",
+    "pin": "302017",
+    "lat": 26.872168,
+    "lng": 75.788347,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21002",
+    "name": "Ram Singh Gurjar",
+    "address": "Gate No.2, Opp. VGU Campus, Main VIT Road, Gram Sisyawas, Post Dantli, Jaipur",
+    "pin": "302017",
+    "lat": 26.87225,
+    "lng": 75.788596,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22573",
+    "name": "Jyoti Sharma",
+    "address": "Shop No. 16, Shopping Centre Sector-6, malviya Nagar, Jaipur",
+    "pin": "302017",
+    "lat": 26.872386,
+    "lng": 75.788714,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22664",
+    "name": "Komal Lalwani",
+    "address": "30, Girdhar Marg, Sector 11, Malviya Nagar, Jaipur",
+    "pin": "302017",
+    "lat": 26.872669,
+    "lng": 75.788033,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23403",
+    "name": "Sumitra Devi",
+    "address": "Plot No. E-9, Shop No. 2, Anand Vihar Scheme, Jagatpura, Jaipur",
+    "pin": "302017",
+    "lat": 26.871806,
+    "lng": 75.78832,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23494",
+    "name": "M/s. Curetino Medicos(Mr. Shailabh Arora as Partne",
+    "address": "Shop No. 04, Ground Floor, Plot No. 5-H-148, Indra Gandhi Nagar, Jagatpura, Jaipur",
+    "pin": "302017",
+    "lat": 26.871583,
+    "lng": 75.787866,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23495",
+    "name": "M/s. Curetino Medicos(Mr. Shailabh Arora as Partne",
+    "address": "Shop No. 04, Ground Floor, Flat No. 13/05, Sector- 13, Malviya Nagar, Jaipur",
+    "pin": "302017",
+    "lat": 26.872855,
+    "lng": 75.788066,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24318",
+    "name": "Ravinder Singh Yadav",
+    "address": "Shop No. 1-2, 20-21, Kardhani Shopping Center, Malviya Nagar, Jaipur",
+    "pin": "302017",
+    "lat": 26.872832,
+    "lng": 75.787896,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24981",
+    "name": "MUKESH DEVI",
+    "address": "SHOP NO.03, PLOT NO.41-B-II, YOJNA VISHNUPURI COLONY, JAGATPURA ROAD, MALVIYA NAGAR, JAIPUR",
+    "pin": "302017",
+    "lat": 26.871574,
+    "lng": 75.787681,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK25057",
+    "name": "RAVINDER SINGH YADAV",
+    "address": "SH-01,GOVT. HOSPITAL,JHALANA DUNGRI,NEAR BAI JI KI KOTHI(RUN BY R.R.SU.S LTD),JAIPUR",
+    "pin": "302017",
+    "lat": 26.871692,
+    "lng": 75.787835,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK25171",
+    "name": "Bhagwati Gurjar",
+    "address": "Shop no.3, Ground Floor,Plot no. 2/681,Malviya Nagar,Jaipur",
+    "pin": "302017",
+    "lat": 26.871664,
+    "lng": 75.787574,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK01864",
+    "name": "Anand Agarwal / Gaurav Mani Gupta",
+    "address": "125 Milap Nagar Tonk Road Jaipur Rajasthan302018",
+    "pin": "302018",
+    "lat": 26.847129,
+    "lng": 75.792904,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK10814",
+    "name": "Bina Devi Sharma",
+    "address": "Plot No.14, Gopal Nagar \u2013 A, Gopalpura Beypass, Jaipur",
+    "pin": "302018",
+    "lat": 26.847026,
+    "lng": 75.793895,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK11763",
+    "name": "Jeetendra Kumar Gurjar",
+    "address": "Daisy Enclave, Shop No.03, Plot No.264, Gayatri Nagar-B, Maharani Farm, Durgapura, Jaipur",
+    "pin": "302018",
+    "lat": 26.847287,
+    "lng": 75.793859,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK14630",
+    "name": "Asha Garg",
+    "address": "16, Basment, Mahaveer Nagar, Durgapura Tonk Road, Jaipur",
+    "pin": "302018",
+    "lat": 26.8465,
+    "lng": 75.7936,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK15753",
+    "name": "Tripti Sharma (Proprietor Of Bhatnagar Pharmacy)",
+    "address": "Main Entry Gate, Durgapura Railway Station, Jaipur Division",
+    "pin": "302018",
+    "lat": 26.847371,
+    "lng": 75.79261,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21460",
+    "name": "Tarang Sharma",
+    "address": "Govt. Jaipuria Hospital Primess, Malviya Nagar",
+    "pin": "302018",
+    "lat": 26.847675,
+    "lng": 75.793245,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24585",
+    "name": "Kusum Chauhan",
+    "address": "Shop No.-15, Kedawat Bhawan, Durgapura, Jaipur",
+    "pin": "302018",
+    "lat": 26.847205,
+    "lng": 75.792705,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK10866",
+    "name": "Urmila Sharma",
+    "address": "306, Ground Floor, Janpath Road, Rani Sati Nagar, Nirman Nagar, Jaipur",
+    "pin": "302019",
+    "lat": 26.919957,
+    "lng": 75.719565,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK10916",
+    "name": "Shailabh Arora",
+    "address": "Shop No 23/3, Padmavati Colony First, Kings Road, Jaipur",
+    "pin": "302019",
+    "lat": 26.919721,
+    "lng": 75.719346,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK11026",
+    "name": "Kakoli Basak",
+    "address": "61, Ground Floor, Gopi Vihar, In Front of Sidheshwar Han, Swej Farm Sodala, Jaipur",
+    "pin": "302019",
+    "lat": 26.919047,
+    "lng": 75.718969,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK11052",
+    "name": "Chand Kanwar",
+    "address": "Shop No.07, Opposite P.L. Bajaj, Purani Chungi, Ajmer Road, Jaipur",
+    "pin": "302019",
+    "lat": 26.919491,
+    "lng": 75.719139,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK11088",
+    "name": "Shailabh Arora",
+    "address": "Shop No. D-132, Jagdamba Nagar, Heerapura, Ajmer Road, Jaipur",
+    "pin": "302019",
+    "lat": 26.919532,
+    "lng": 75.720316,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK13362",
+    "name": "Charu Airan",
+    "address": "Shop No.3, Plot No.01/26, Purani Abadi, Laxman Colony, Shyam Nagar, Jaipur",
+    "pin": "302019",
+    "lat": 26.919576,
+    "lng": 75.718939,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK15211",
+    "name": "Reena Goyal",
+    "address": "181, Vardahaman Nagar B, Near Puno, Ajmer Road, Jaipur",
+    "pin": "302019",
+    "lat": 26.919688,
+    "lng": 75.719277,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK20278",
+    "name": "Sonu Dadarwal",
+    "address": "Shop No.7, Shri Krishna Shopping Center, Sodala, Ajmer Road, Jaipur",
+    "pin": "302019",
+    "lat": 26.919633,
+    "lng": 75.720228,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21054",
+    "name": "Alka Choudhary",
+    "address": "B-8, Marwa House New Colony, Indira Bazar, Jaipur",
+    "pin": "302019",
+    "lat": 26.91853,
+    "lng": 75.719402,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23213",
+    "name": "Pinki Kanwar",
+    "address": "26, S.B. Vihar Swej Farm, Sodala, Jaipur",
+    "pin": "302019",
+    "lat": 26.919022,
+    "lng": 75.720206,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24798",
+    "name": "Suman Lata",
+    "address": "495, Katewa Nagar New Sanganer Road, Shyam Nagar, Jaipur",
+    "pin": "302019",
+    "lat": 26.918764,
+    "lng": 75.719585,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK08733",
+    "name": "Shardul Shinde",
+    "address": "Shop 93/S-18,, Shiprapath Shopping Centre, Vijaypath Shiprapath Crossing, Mansarover, Jaipur",
+    "pin": "302020",
+    "lat": 26.85504,
+    "lng": 75.764282,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK10415",
+    "name": "Shailabh Arora",
+    "address": "Shop No-01 and 02, Plot No 69/396, Madhyam Marg, Mansarovar, Jaipur",
+    "pin": "302020",
+    "lat": 26.855489,
+    "lng": 75.765106,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK10593",
+    "name": "Ranu Mathuria",
+    "address": "Plot No.24, Shiv Vihar Golyawas, Tehsil Sanganer, Jaipur",
+    "pin": "302020",
+    "lat": 26.855201,
+    "lng": 75.764303,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK10975",
+    "name": "Kiran Soni",
+    "address": "Shop No.S-09,SE 4,Shopping Centre,Swaran Path,Mansarover, Jaipur",
+    "pin": "302020",
+    "lat": 26.855317,
+    "lng": 75.764565,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK11387",
+    "name": "Hemlata Swami",
+    "address": "Plot No. R.C-61, Narayan Vihar, R Block, Village \u2013 Shringpura, Sanganer, Jaipur",
+    "pin": "302020",
+    "lat": 26.854553,
+    "lng": 75.764505,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK12537",
+    "name": "Veenesh Kumari",
+    "address": "Shop No.43, Ground Floor, Vishveshvariya Nagar Ext, Near Union Bank, Gopalpura Bye Pass, Jaipur",
+    "pin": "302020",
+    "lat": 26.854567,
+    "lng": 75.764764,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK12725",
+    "name": "Shailabh Arora",
+    "address": "Shop No. 42, Sukhvihar, Gopalpura Byepass, Gurjar Ki Thadi, Jaipur",
+    "pin": "302020",
+    "lat": 26.854254,
+    "lng": 75.764543,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK12983",
+    "name": "Sarita Mourya",
+    "address": "Shop No.1, Raja Persdise Marriage Garden Ke Pass, Kejodo Ka B, Sanganer, Mansarovar, Jaipur",
+    "pin": "302020",
+    "lat": 26.855584,
+    "lng": 75.76505,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK12986",
+    "name": "Amit Sharma",
+    "address": "Plot No.115 K, Shop No.3, Sumer Nagar, G Block, Mansarover, Jaipur",
+    "pin": "302020",
+    "lat": 26.854815,
+    "lng": 75.76512,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK14347",
+    "name": "Mobina Bai Meena",
+    "address": "Shop No.03, Radha Swami Nagar, Khejdo Ka Bass, Muhana Mandi Road, Mansarovar, Jaipur",
+    "pin": "302020",
+    "lat": 26.854334,
+    "lng": 75.764803,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK16157",
+    "name": "Sandhya Rajawat",
+    "address": "74/156, Shipra Path, Mansarovar, Jaipur",
+    "pin": "302020",
+    "lat": 26.854584,
+    "lng": 75.764877,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK16877",
+    "name": "Nikita Choudhary",
+    "address": "06, Plot No. N-5, 80 Feet Road, Geetanjali Colony, Narayan Vihar, Mansarovar, Jaipur",
+    "pin": "302020",
+    "lat": 26.855408,
+    "lng": 75.765256,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK17281",
+    "name": "Hemlata Swami",
+    "address": "Shop No. 50/208 A, Shipra Path, Mansarovar, Jaipur",
+    "pin": "302020",
+    "lat": 26.855703,
+    "lng": 75.764863,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK19067",
+    "name": "Pinky Choudhary",
+    "address": "Shop no.1, Muhana Mandi Road, Mohan Nagar Second, Baad Mohanpura, Isckon Road, Jaipur",
+    "pin": "302020",
+    "lat": 26.854769,
+    "lng": 75.765101,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK19672",
+    "name": "Radhika Tailor",
+    "address": "CBC-2, Shop No. CBC-2, Vikramaditya Marg, Mansarovar, Jaipur",
+    "pin": "302020",
+    "lat": 26.855526,
+    "lng": 75.76462,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK20220",
+    "name": "Pooja Bhadu",
+    "address": "03, Sachivalaya Vihar, Aaykar Nagar, Kalyanpura, Jaipur",
+    "pin": "302020",
+    "lat": 26.855518,
+    "lng": 75.764246,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK20464",
+    "name": "M/s. Curetino Medicos Mr. Shailabh Arora",
+    "address": "A 7C, Basement and Ground Floor, Monika Vihar, Gram Manyawas, Jaipur",
+    "pin": "302020",
+    "lat": 26.854905,
+    "lng": 75.765362,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK20925",
+    "name": "Sadhana Singh",
+    "address": "Shop no. 02, S-23, Bhaskar Enclave, Patrakar Colony, Mansarover, Jaipur",
+    "pin": "302020",
+    "lat": 26.855043,
+    "lng": 75.765155,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21149",
+    "name": "Hari Shankar meena",
+    "address": "34/30-B, Shipra Path, Mansarovar, Jaipur",
+    "pin": "302020",
+    "lat": 26.855453,
+    "lng": 75.764264,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21600",
+    "name": "Sheela Saini",
+    "address": "Shop No. 43, Sector 55, Rajguru Marg, Rajat Path, Mansarovar, Jaipur",
+    "pin": "302020",
+    "lat": 26.854486,
+    "lng": 75.765096,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22858",
+    "name": "Rakhi Sharma",
+    "address": "A-39, Shop No.06, Bahubali Nagar, Near VT Road Chouraha, Patrakar Colony Road, Golyawas Mansarovar, Jaipur",
+    "pin": "302020",
+    "lat": 26.855113,
+    "lng": 75.763993,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23084",
+    "name": "Seema Joshi",
+    "address": "Shop No. 1, Plot No. 124/263, Agarwal Farm, Mansarovar, Jaipur",
+    "pin": "302020",
+    "lat": 26.854514,
+    "lng": 75.764814,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23131",
+    "name": "Madhu",
+    "address": "71/80, Sector 07, Block 71, Madhyam Marg, Agarwal Farm, Mansarovar, Jaipur",
+    "pin": "302020",
+    "lat": 26.854291,
+    "lng": 75.76441,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24775",
+    "name": "Sharwan Kumar Ujjawal",
+    "address": "Shop No. 6, Ramsinghpura, Near U.D.B Eco Homes, Dholai, Sanganer, Jaipur",
+    "pin": "302020",
+    "lat": 26.85562,
+    "lng": 75.764409,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK01863",
+    "name": "Hariom Singh Rajawat",
+    "address": "Shop No2Govind Market Maharana Pratap Marg Near Rangoli Garden Panchyawala Vaishali nagar, Jaipur",
+    "pin": "302021",
+    "lat": 26.911146,
+    "lng": 75.740428,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK08835",
+    "name": "Shailabh Arora",
+    "address": "Shop No-9/90, Shalimar Bagh, Chitrakoot Road, Tagore Nagar, Near Godara Farm Ajmer Road, Jaipur",
+    "pin": "302021",
+    "lat": 26.912044,
+    "lng": 75.739593,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK11151",
+    "name": "Bhawna Gwalani",
+    "address": "P.No. 105, Jagdamba Colony, Nursery Circle, Vaishali Nagar, Jaipur",
+    "pin": "302021",
+    "lat": 26.911262,
+    "lng": 75.740305,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK11988",
+    "name": "Rashmi Baweja",
+    "address": "Shop No.6, Plot No. E-13, Maa Karni Nagar Bypass, Sirsi Road, Gandhi Path (West), Jaipur",
+    "pin": "302021",
+    "lat": 26.911754,
+    "lng": 75.740761,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK13547",
+    "name": "Jayendra Rajpurohit",
+    "address": "Shop No.4, Plot No.217, Ganpati Market, Kanak Vihar, Near Kamla Nehru Nagar, Ajmer Road, Jaipur",
+    "pin": "302021",
+    "lat": 26.911104,
+    "lng": 75.740147,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK14002",
+    "name": "Jiroj Jajra",
+    "address": "Plot No.27, Shop No.04, Jai Shree Tower, Lalarpura, Maa, Hinglaj Nagar Ext, Gandhi Path- West Vaishal, Jaipur",
+    "pin": "302021",
+    "lat": 26.911925,
+    "lng": 75.739658,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21035",
+    "name": "M/s. Curetino Medicos(Mr. Shailabh Arora as Partne",
+    "address": "Shop No. 03, B - 54, Gandhi Path West, Opposite Pink City Garden, Maa Hinglaj Nagar, Jaipur",
+    "pin": "302021",
+    "lat": 26.911547,
+    "lng": 75.740683,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21131",
+    "name": "Deepa Lawaniya",
+    "address": "Shop No. 04, Ground Floor, A-8, Yojana-Nemi Nagar, Beed Khatipura, Jaipur",
+    "pin": "302021",
+    "lat": 26.911452,
+    "lng": 75.740472,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21561",
+    "name": "Shailabh Arora",
+    "address": "10, Ground Floor, Chitrakoot Marg, Swami Narayan Chowk, Vidhyut Nagar-C, Vaishali Nagar, Jaipur",
+    "pin": "302021",
+    "lat": 26.911905,
+    "lng": 75.739518,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22099",
+    "name": "Laxmi Sharma",
+    "address": "Shop No. G-3, G-4, Ground Floor, Plot No.70, Nand Vihar, Vishali Nagar, Jaipur",
+    "pin": "302021",
+    "lat": 26.911131,
+    "lng": 75.740518,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22100",
+    "name": "Pooja Yadav",
+    "address": "E-668, Vaishali Nagar, Jaipur",
+    "pin": "302021",
+    "lat": 26.910994,
+    "lng": 75.739903,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22904",
+    "name": "Babita Baberwal",
+    "address": "Shop No. 07, Vaedhman King's Court, Avadhpuri, Dhawas Road, Jaipur",
+    "pin": "302021",
+    "lat": 26.91137,
+    "lng": 75.739656,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23352",
+    "name": "Sushila",
+    "address": "Shop No. 02, A-22, Doctor Colony, Ajmer Road, Jaipur",
+    "pin": "302021",
+    "lat": 26.911501,
+    "lng": 75.740775,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23647",
+    "name": "Monika Kumawat",
+    "address": "Shop No. 94, Maa Hinglaj Nagar, 200 Ft Bypass, Lalarpura, Gandhi Path West, Jaipur",
+    "pin": "302021",
+    "lat": 26.91181,
+    "lng": 75.740347,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24897",
+    "name": "LAXMI DEVI JAIN",
+    "address": "Plot No. C 8, Near Government School, Girdharipura, Kacchi Basti, Girdharipura, Ajmer Road, Jaipur",
+    "pin": "302021",
+    "lat": 26.911111,
+    "lng": 75.739793,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK04285",
+    "name": "Ms. Divya Singh",
+    "address": "S1-94, Institutional Area Road, Institutional Area Sitapura, Jaipur",
+    "pin": "302022",
+    "lat": 26.75424,
+    "lng": 75.838938,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK17421",
+    "name": "Indira Goutam",
+    "address": "Shop No.02, Khandal Vihar, Behind Chokhi Dhani, Near Vatika Road, Tonk Road, Sitapura, Jaipur",
+    "pin": "302022",
+    "lat": 26.75539,
+    "lng": 75.838606,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21691",
+    "name": "Vishal Choudhary",
+    "address": "S-01, Om Tower, Ground Floor, Main Tonk Road, Gram Mishra Ka Baadh, Jaipur",
+    "pin": "302022",
+    "lat": 26.754947,
+    "lng": 75.838239,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22668",
+    "name": "KM Deepa",
+    "address": "Plot No. B-7, Shop No.2, India Gate, Sitapura, Jaipur",
+    "pin": "302022",
+    "lat": 26.754169,
+    "lng": 75.838778,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23006",
+    "name": "Seema Choudhary",
+    "address": "Kohliyo Ka Mohalla, Basement, Sambhariya Road, Gram Goner, Jaipur",
+    "pin": "302022",
+    "lat": 26.754637,
+    "lng": 75.839064,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24651",
+    "name": "Sunita Swami",
+    "address": "Shop No.01, Basement of Plot No.B-1,(West Part), Ramnagariya Vistar, B-Block, Jagatpura, Jaipur",
+    "pin": "302022",
+    "lat": 26.754936,
+    "lng": 75.837969,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK25355",
+    "name": "Puneet kumar Jain",
+    "address": "Plot No-D5, Garden City, Beelwa Kalan,, Jaipur",
+    "pin": "302022",
+    "lat": 26.754259,
+    "lng": 75.839191,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK11994",
+    "name": "Nutan Bhardwaj",
+    "address": "Shop No.09, J.D.A. Shoping Center, Sector-06, Vidhyadhar Nagar, Jaipur",
+    "pin": "302023",
+    "lat": 26.888221,
+    "lng": 75.80827,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK20488",
+    "name": "Shahna Khan",
+    "address": "Shop No. 3 and 4, Near E.W.S. Quarter, Sector - 4, Vidhyadhar Nagar, Jaipur",
+    "pin": "302023",
+    "lat": 26.888794,
+    "lng": 75.809116,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK11226",
+    "name": "Moolchand Baberwal",
+    "address": "Plot no-A/173, Jagdamba Nagar, Heerapura, Ajmer Road, Jaipur",
+    "pin": "302024",
+    "lat": 26.887506,
+    "lng": 75.808984,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK19684",
+    "name": "Mr. Shailabh Arora",
+    "address": "Shop No. 19, Govind Vihar, Gajsinghpura, Bhankrota, Jaipur",
+    "pin": "302024",
+    "lat": 26.888812,
+    "lng": 75.808672,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21219",
+    "name": "Meera Devi",
+    "address": "Shop No. 8-E, Vivek Vihar, Gandhi Path West, Lalapura, Jaipur",
+    "pin": "302024",
+    "lat": 26.888053,
+    "lng": 75.809344,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22802",
+    "name": "Neelam Khandelwal",
+    "address": "Shop at Plot No. A-10-A, Shiksha Vihar, Jagatpura, Jaipur",
+    "pin": "302025",
+    "lat": 26.888686,
+    "lng": 75.8094,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK14263",
+    "name": "Kanhaiya Lal Yadav",
+    "address": "Shop No.08, Ganesh Vihar, Mukundpura Road, Bhankrota, Ajmer Road, Jaipur",
+    "pin": "302026",
+    "lat": 26.852298,
+    "lng": 75.689678,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK17522",
+    "name": "Aasha Sharma",
+    "address": "Shop No. 702, West Avenue Market Place, Jaipur",
+    "pin": "302026",
+    "lat": 26.852597,
+    "lng": 75.689364,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23973",
+    "name": "Raju Kanwar",
+    "address": "Vill-Mahapura, Tehsil Sanganer,, Jaipur",
+    "pin": "302026",
+    "lat": 26.852044,
+    "lng": 75.68953,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22988",
+    "name": "Gulab Devi Saini",
+    "address": "Shop No. S-13, Shree Shiv Nagar, Main Choraha, Jaisinghpura Khor, Jaipur",
+    "pin": "302027",
+    "lat": 26.980176,
+    "lng": 75.949042,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23351",
+    "name": "Alka Vedia",
+    "address": "Gram Sitapura, Bus Stand, Jaipur Road, Saipura",
+    "pin": "302027",
+    "lat": 26.980085,
+    "lng": 75.949081,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK11389",
+    "name": "Rashmi Khandelwal",
+    "address": "Near SBI Bank, Gandhi Chowk, Jaipur",
+    "pin": "302028",
+    "lat": 27.065453,
+    "lng": 75.954025,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21964",
+    "name": "Vimla Devi",
+    "address": "Shop At. Opp Nalakha Bag, Near Satyam Marrige Garden, Amer, Jaipur",
+    "pin": "302028",
+    "lat": 27.06556,
+    "lng": 75.953862,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK09854",
+    "name": "Meera Choudhary",
+    "address": "Opposie Aggarwal hospital, Malpura gate, Jaipur",
+    "pin": "302029",
+    "lat": 26.798188,
+    "lng": 75.726196,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK12834",
+    "name": "Preeti Dave",
+    "address": "Shop No.09, Anand Vihar \u2013 2nd, Kapoorwala Road, Village - Kapoorwala, Jaipur",
+    "pin": "302029",
+    "lat": 26.798807,
+    "lng": 75.726278,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK14003",
+    "name": "Divya Bhargav",
+    "address": "01, Opp Raghunath Ji Mandir, Near LMB Hotel, Jaipur",
+    "pin": "302029",
+    "lat": 26.798131,
+    "lng": 75.725481,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK14858",
+    "name": "Shakti Kakkar",
+    "address": "Shop No. 95, Rampura Road, Kalyanpura, Jaipur",
+    "pin": "302029",
+    "lat": 26.798378,
+    "lng": 75.725333,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK15210",
+    "name": "Rahul",
+    "address": "22, Kundan Nagar, Front of Eternal Hospital, Sanaganer Thana, Jaipur",
+    "pin": "302029",
+    "lat": 26.799101,
+    "lng": 75.726247,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK20430",
+    "name": "Asha",
+    "address": "Shop at Plot N.2, Prem Vihar, Saypura, Jaipur",
+    "pin": "302029",
+    "lat": 26.798605,
+    "lng": 75.726599,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21666",
+    "name": "Vishakha Shrimal",
+    "address": "02, Rampura Phatak, Jaipur",
+    "pin": "302029",
+    "lat": 26.798477,
+    "lng": 75.725421,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21750",
+    "name": "Vandana Gupta",
+    "address": "Shop No. 14, Mathur Vaishya Nagar, Tonk Road, Jaipur",
+    "pin": "302029",
+    "lat": 26.79823,
+    "lng": 75.726445,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22027",
+    "name": "Shakti Kakkar",
+    "address": "Shop No. 8, Shri Ram Gulab Vihar, Rampura Road, Jaipur",
+    "pin": "302029",
+    "lat": 26.799199,
+    "lng": 75.726112,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22754",
+    "name": "Poonam",
+    "address": "Shop No 5, Plot No 26, Girdhar Watika-A, Mohanpura, Jaipur",
+    "pin": "302029",
+    "lat": 26.798207,
+    "lng": 75.725384,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22861",
+    "name": "Sulakshna Sharma",
+    "address": "SDH Hospital, Sanganer, Jaipur",
+    "pin": "302029",
+    "lat": 26.798278,
+    "lng": 75.725114,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23056",
+    "name": "Mamta Choudhary",
+    "address": "Shop No. 05, Ground Floor, Pradhan Market, Village - Muhana, Jaipur",
+    "pin": "302029",
+    "lat": 26.797841,
+    "lng": 75.725861,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23282",
+    "name": "Mamta Devi Khatik",
+    "address": "Plot No. 26, Krishna Nagar, Keshyawala, Jaipur",
+    "pin": "302029",
+    "lat": 26.798988,
+    "lng": 75.726058,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23284",
+    "name": "Ummed Choudhary",
+    "address": "Shop No. 02, Near Cts Bus Stand, Bagdi Complex, Jaipur",
+    "pin": "302029",
+    "lat": 26.798188,
+    "lng": 75.726353,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23285",
+    "name": "Durga Shankar Kumawat",
+    "address": "S 33, Jaisinghpura, New Market, Jaipur",
+    "pin": "302029",
+    "lat": 26.799061,
+    "lng": 75.725478,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23885",
+    "name": "Manoj Choudhary",
+    "address": "Shop No.05, Plot No. L-54, Ground Floor, JDA Colony, Govindpura, Sanganer, Jaipur",
+    "pin": "302029",
+    "lat": 26.798228,
+    "lng": 75.725694,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK13551",
+    "name": "Rekha Sharma",
+    "address": "Shop No.18, Guru Teg Bahadur Colony, Near Radha Krishna Mandir, Goner Road, Jaipur",
+    "pin": "302031",
+    "lat": 26.891286,
+    "lng": 75.902351,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK14857",
+    "name": "Rina Sharma",
+    "address": "05, V.I.P. Colony, Perm Nagar Puliya, Agra Raod, Jaipur",
+    "pin": "302031",
+    "lat": 26.891474,
+    "lng": 75.901997,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK16660",
+    "name": "Mr. Shailabh Arora",
+    "address": "Shop No.1, Plot No.26, Ambedkar Colony, Near Tikal Hospital, Paldi Meena, Agra Road, Jaipur",
+    "pin": "302031",
+    "lat": 26.892424,
+    "lng": 75.901635,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK19748",
+    "name": "Garima Mishra",
+    "address": "32, Radhs Krishna Nagar, Vijaypura Road, Agra Road, Jaipur",
+    "pin": "302031",
+    "lat": 26.891969,
+    "lng": 75.90175,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK20219",
+    "name": "Gora Kanwar",
+    "address": "Shop No. 03, Gopal Nagar Vistar - A, Paldi Meena, Agra Road, Jaipur",
+    "pin": "302031",
+    "lat": 26.892537,
+    "lng": 75.902457,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK20487",
+    "name": "Kanta Sharma",
+    "address": "Shop No. 02, Shri Dinkar Vatika, Jamdoli, Agra Road, Jaipur",
+    "pin": "302031",
+    "lat": 26.892386,
+    "lng": 75.902805,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK20591",
+    "name": "Rekha Meena",
+    "address": "Shop No. 1, Plot No. 70-B, Aksha vihar, Kho Nagorian, Jaipur",
+    "pin": "302031",
+    "lat": 26.891397,
+    "lng": 75.902774,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22859",
+    "name": "Seema",
+    "address": "Shop No. 05, Laxmi Vatika, Vijaypura Road,Agra Road, Jaipur",
+    "pin": "302031",
+    "lat": 26.891201,
+    "lng": 75.901872,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22981",
+    "name": "Manisha Gurjar",
+    "address": "Shop No. 03, Heerapura Dher ki Dhani, Luniyawas Goner Road, Jaipur",
+    "pin": "302031",
+    "lat": 26.892006,
+    "lng": 75.902722,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23378",
+    "name": "Pista Devi Sharma",
+    "address": "33, Bharat Vihar, Agra Road, Jamdoli, Jaipur",
+    "pin": "302031",
+    "lat": 26.891153,
+    "lng": 75.902156,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK01866",
+    "name": "Shailabh Arora",
+    "address": "SHNO13126SECTOR3PRATAP NAGAR, Jaipur",
+    "pin": "302033",
+    "lat": 26.842656,
+    "lng": 75.763264,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK12425",
+    "name": "Shailabh Arora",
+    "address": "Basement and Ground Floor, Shop No.09, 113-SP, Sector-11, Near Sector-11 Dispensary, Pratap Nagar, Jaipur",
+    "pin": "302033",
+    "lat": 26.843501,
+    "lng": 75.76355,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK14009",
+    "name": "Shailabh Arora",
+    "address": "Shop No.01, Plot No. 86/203, Kumbha Marg, Sector-08, Pratap Nagar, Jaipur",
+    "pin": "302033",
+    "lat": 26.843705,
+    "lng": 75.76288,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK14146",
+    "name": "Manisha Sharma",
+    "address": "Shop No.09, VimanVihar, Govardhan Nagar, Jaipur",
+    "pin": "302033",
+    "lat": 26.842843,
+    "lng": 75.762643,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK17232",
+    "name": "Nishidha Khandelwal",
+    "address": "61, Upper Ground Floor, Sed 64 Shopping Center, Sheopu, Partap Nagar, Jaipur",
+    "pin": "302033",
+    "lat": 26.842555,
+    "lng": 75.763207,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK19069",
+    "name": "Pooja Kumari",
+    "address": "26, Chandan Vihar, Pratap Nagar, Jaipur",
+    "pin": "302033",
+    "lat": 26.843145,
+    "lng": 75.762891,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK19553",
+    "name": "Veena Devi Gupta",
+    "address": "193/202, Pratap Nagar, Sector19, Jaipur",
+    "pin": "302033",
+    "lat": 26.842687,
+    "lng": 75.762935,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK19919",
+    "name": "Sweta Gupta",
+    "address": "Shop No.1, Girraj Bhawan, Near NRI Club, Sector 22, Pratap Nagar, Jaipur",
+    "pin": "302033",
+    "lat": 26.842379,
+    "lng": 75.76334,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK20229",
+    "name": "Maya Devi",
+    "address": "Shop No. CS- 28, Ayush Market, Rana Sanga Road, Pratap Nagar, Jaipur",
+    "pin": "302033",
+    "lat": 26.843511,
+    "lng": 75.763494,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21670",
+    "name": "Sulakshna Sharma",
+    "address": "State Cancer Institute, 11, Rana Sanga Marg, Pratap Nagar, Jaipur",
+    "pin": "302033",
+    "lat": 26.842661,
+    "lng": 75.762701,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22883",
+    "name": "Shailabh Arora",
+    "address": "Shop No. 02, Ground Floor, House No. 111/139, Pratap Nagar, Jaipur",
+    "pin": "302033",
+    "lat": 26.843412,
+    "lng": 75.763488,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22980",
+    "name": "Pranoti Sharma",
+    "address": "Shop No. G-1, Ground Floor, Plot No. 60/01, Sector 06, Jaipur",
+    "pin": "302033",
+    "lat": 26.842738,
+    "lng": 75.763897,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23926",
+    "name": "Pratya Sharma",
+    "address": "1, RUHS Hospital, Pratap Nagar, Jaipur",
+    "pin": "302033",
+    "lat": 26.843184,
+    "lng": 75.762512,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK25121",
+    "name": "Deependra Choudhary",
+    "address": "170,CH-2/16, WEST PART GROUND FLOOR,SECTOR-17,MEWAD APARTMENT,PRATAP NAGAR,JAIPUR",
+    "pin": "302033",
+    "lat": 26.843414,
+    "lng": 75.76305,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK25296",
+    "name": "Shailabh Arora",
+    "address": "SHOP NO.1,GROUND FLOOR,32/278,SECTOR- 3,NEAR KV-6,PRATAP NAGAR,JAIPUR",
+    "pin": "302033",
+    "lat": 26.842842,
+    "lng": 75.763696,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK13435",
+    "name": "Pushpa Kanwar",
+    "address": "Shop No.08, Engineers Colony, Opposite Jaipur Bakery, Panchyawala Sirsi Road",
+    "pin": "302034",
+    "lat": 26.919175,
+    "lng": 75.720346,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK13595",
+    "name": "Asha Kajla",
+    "address": "43, Near Govt. Senior Secondary School, Meenawala, Sirsi Road, Jaipur",
+    "pin": "302034",
+    "lat": 26.918884,
+    "lng": 75.719632,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK19500",
+    "name": "Asha Kajla",
+    "address": "Kanakpura Bus Stand, Sirsi Road, Meenawala, Jaipur",
+    "pin": "302034",
+    "lat": 26.91887,
+    "lng": 75.719717,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22323",
+    "name": "Saroj Rathore",
+    "address": "Shop No 1 Bankers Colony Maharana Pratapb Marg, Panchyawala, Jaipur",
+    "pin": "302034",
+    "lat": 26.919731,
+    "lng": 75.719736,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK16628",
+    "name": "Kailash Prasad Sharma",
+    "address": "01, Plot No. F-1, F Block, Narayan Vihar, Jaipur",
+    "pin": "302035",
+    "lat": 26.928919,
+    "lng": 75.784166,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK17128",
+    "name": "Rina Sharma",
+    "address": "Shop No.1, Plot No.165, Manbagh, Super Bazar, Jaisinghpura Khor, Jaipur",
+    "pin": "302036",
+    "lat": 26.919013,
+    "lng": 75.719336,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK10691",
+    "name": "Hemlata Phoolia",
+    "address": "Shop No. G-10, Ground Floor, Ganpati Enclave, Central Spine, Vidhyadhar Nagar, Jaipur",
+    "pin": "302039",
+    "lat": 26.960756,
+    "lng": 75.762164,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK10782",
+    "name": "Manju Mishra",
+    "address": "Shop No.08, In Front of SBI Bank, Shiv Nagar, Vishwakarma Road No.1 Ke Samne, Murlipura Scheme, Jaipur",
+    "pin": "302039",
+    "lat": 26.961606,
+    "lng": 75.761882,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK11152",
+    "name": "Abhishek Sharma",
+    "address": "Plot No.24, Path No.07, Vijaybari, Sikar Road, Jaipur",
+    "pin": "302039",
+    "lat": 26.961722,
+    "lng": 75.761765,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK13679",
+    "name": "Shikha Jain",
+    "address": "G-22, Rameshwar Dham, Opp. Kedia Palace, Near HP petrol Pump, Murlipura, Jaipur",
+    "pin": "302039",
+    "lat": 26.961449,
+    "lng": 75.7615,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK14280",
+    "name": "Manisha Sharma",
+    "address": "Shop No.31, Road No.3, Vki Area, Sikar Road, Jaipur",
+    "pin": "302039",
+    "lat": 26.960799,
+    "lng": 75.761842,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK15849",
+    "name": "Ravi Kumar Sharma",
+    "address": "Plot No.245, Sindhu Nagar, Pratap Nagar Chouraha, Murlipura, Jaipur",
+    "pin": "302039",
+    "lat": 26.961601,
+    "lng": 75.76154,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK16323",
+    "name": "Shubha Bhatnagar",
+    "address": "Shop NO.36, Plot No.49, Parasram Nagar, Scheme No.05, Deher Ka Balaji, Sikar Road, Jaipur",
+    "pin": "302039",
+    "lat": 26.961553,
+    "lng": 75.761807,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK19801",
+    "name": "Shakuntla Kanwar",
+    "address": "Shop No. 22, Ground Floor, Venkateshwara Complex, Central Spine, Vidhyadhar Nagar, Jaipur",
+    "pin": "302039",
+    "lat": 26.961424,
+    "lng": 75.76179,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21034",
+    "name": "M/s. Curetino Medicos(Mr. Shailabh Arora as Partne",
+    "address": "Shop no. 1-2, Mahapura, Kukarkheda, Road No. 5, Chomu Road, V.K.I. Area, Jaipur",
+    "pin": "302039",
+    "lat": 26.961972,
+    "lng": 75.762179,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21037",
+    "name": "M/s. Curetino Medicos(Mr. Shailabh Arora as Partne",
+    "address": "Shop No. 1, Jamna Colony, Teen Dukan, Dahar Ka Balaji, Sikar Road, Jaipur",
+    "pin": "302039",
+    "lat": 26.961695,
+    "lng": 75.761546,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21106",
+    "name": "M/s. Curetino Medicos(Mr. Shailabh Arora as Partne",
+    "address": "Shop No 1-2, Govind Colony, Near Bus Stand, Near Daak Bangla Raod, Near Main Market, Deeg",
+    "pin": "302039",
+    "lat": 26.961738,
+    "lng": 75.761851,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21165",
+    "name": "Santosh Devi",
+    "address": "Plot No. 383-A, Shiv Nagar, Near Gau Ras Bhandar, Murlipura, Jaipur",
+    "pin": "302039",
+    "lat": 26.961213,
+    "lng": 75.762874,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21778",
+    "name": "Hemlata Mandiya",
+    "address": "Shop No. E-83, Murlipura Scheme, Murlipura, Jaipur",
+    "pin": "302039",
+    "lat": 26.962239,
+    "lng": 75.762232,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22784",
+    "name": "Gaurishankar Chaudhary",
+    "address": "Shop No. A-50, Paratap Nagar Vistar, Charan Nadi Murlipura, Jaipur",
+    "pin": "302039",
+    "lat": 26.960963,
+    "lng": 75.762658,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24348",
+    "name": "Subhita Devi",
+    "address": "B-289, Vidhyadhar Nagar, Old Vidhyadhar Nagar, Jaipur",
+    "pin": "302039",
+    "lat": 26.962111,
+    "lng": 75.762563,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24349",
+    "name": "Vijay Singhariya",
+    "address": "Shop No 3-A, Plot No 3, Shankar Nagar, Naya Kheda, Vidhyadhar Nagar, Jaipur",
+    "pin": "302039",
+    "lat": 26.962101,
+    "lng": 75.762173,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK25293",
+    "name": "Shailabh Arora (CURETINO MEDICOS)",
+    "address": "S.NO.01,B-194,GROUND FLOOR,RPA ROAD,JP COLONY,IN FRONT OF PNB BANK,NAYA KHERA,VIDHYADHAR NAGAR,JAIPU, Jaipur",
+    "pin": "302039",
+    "lat": 26.960962,
+    "lng": 75.76192,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK12529",
+    "name": "Vishal Bhatia",
+    "address": "5/10, Vishali Estate, SKL Plaza, Gandhi Path West, Jaipur",
+    "pin": "302041",
+    "lat": 26.923902,
+    "lng": 75.711852,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24776",
+    "name": "Vishal Mishra",
+    "address": "Shop No. 09, Opp. Government Senior Sec. School, Jaipur Marg, Bus Stand, Aandhi, Andhi",
+    "pin": "303001",
+    "lat": 27.046087,
+    "lng": 76.342859,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22605",
+    "name": "Tarang Sharma",
+    "address": "SDH, Phagi, Jaipur",
+    "pin": "303005",
+    "lat": 26.356931,
+    "lng": 75.513258,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21962",
+    "name": "Pintu Choudhary",
+    "address": "Shop No. S-11, Link Raod, Bagru Purana RIICO, Bagru, Jaipur",
+    "pin": "303007",
+    "lat": 26.810422,
+    "lng": 75.542372,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23057",
+    "name": "Nikita Choudhary",
+    "address": "35, Narayan Nagar, RIICO Road, Bagru Jaipur",
+    "pin": "303007",
+    "lat": 26.809821,
+    "lng": 75.542428,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24394",
+    "name": "Nisha Choudhary",
+    "address": "144,Sub District Hospital, Bagru, Jaipur",
+    "pin": "303007",
+    "lat": 26.810391,
+    "lng": 75.542372,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK19950",
+    "name": "Nargis",
+    "address": "Opp. Govt. Hospital, Naraina Road, Jaipur",
+    "pin": "303008",
+    "lat": 26.735067,
+    "lng": 75.210383,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK11107",
+    "name": "Priyanka",
+    "address": "Shop No.C-5, UG Shop-17, Rainbow Hights Road, Opp. Green Park, Karolanka Bagh, Jagatpura, Jaipur",
+    "pin": "303012",
+    "lat": 26.858416,
+    "lng": 75.959953,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK15264",
+    "name": "Mool Chand Meena",
+    "address": "Luniyawas Gram Sewa Sahakari Samiti Ltd, Village and Post - Luniyawas, Jaipur",
+    "pin": "303012",
+    "lat": 26.859048,
+    "lng": 75.96071,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22180",
+    "name": "Manisha Mirotha",
+    "address": "Shop No. 19, Near Vinayak Hospital, Parasar Shopping Center, Agra Road, Kanota, Jaipur",
+    "pin": "303012",
+    "lat": 26.858935,
+    "lng": 75.960945,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK18458",
+    "name": "Akhalesh Agarwal",
+    "address": "Bus Stand, Virat Nagar, Samudayik Sawasthya kendra, Jaipur",
+    "pin": "303102",
+    "lat": 26.223406,
+    "lng": 75.285815,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK13899",
+    "name": "Hari Prasad Sharma",
+    "address": "Mandi Tiraya, Opp. N.H.A.I. Office, Shahpura, Jaipur",
+    "pin": "303103",
+    "lat": 27.243512,
+    "lng": 76.214804,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21917",
+    "name": "Pinky Jhakar",
+    "address": "Shop At Khateri Mode, Triveni Road, Jaipur",
+    "pin": "303103",
+    "lat": 27.243374,
+    "lng": 76.215591,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23555",
+    "name": "M/s. Radhe Radhe Enterprise (Mrs. Nanudi Devi",
+    "address": "Medical Officer (PMO), Rajkiya lal Bhadur Hospital, Jaipur",
+    "pin": "303103",
+    "lat": 27.243937,
+    "lng": 76.215571,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK12099",
+    "name": "Kanhaiya Lal Yadav",
+    "address": "Bus Stand, Manoharpur, Jaipur",
+    "pin": "303104",
+    "lat": 26.918677,
+    "lng": 75.719587,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK15467",
+    "name": "Ashok Kumar Gurjar",
+    "address": "Badnagar Gram Sewa Shekari Samiti Limited, Teh. Paota, Jaipur",
+    "pin": "303106",
+    "lat": 27.586314,
+    "lng": 76.073481,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK19631",
+    "name": "Nupur Goyal",
+    "address": "Khasra No. 2046/0.09, Near NH-48, Tehsil Paota, Kotputli, Kotputli-Behror",
+    "pin": "303106",
+    "lat": 27.586322,
+    "lng": 76.074542,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22318",
+    "name": "Shradha Singhal",
+    "address": "Khasra No 1779, Purana Road, Gram Paota, Tehsil Paota, Kotputli-Behror",
+    "pin": "303106",
+    "lat": 27.585902,
+    "lng": 76.074381,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK08995",
+    "name": "Chhitar Mal Saini",
+    "address": "Government BDM District Hospital Campus, Jaipur",
+    "pin": "303108",
+    "lat": 27.724191,
+    "lng": 76.199459,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK20524",
+    "name": "Ankita Saini",
+    "address": "Gopalpura Road, Gum Ka Joda Ke Pass, Kotputli-Behror",
+    "pin": "303108",
+    "lat": 27.725283,
+    "lng": 76.199635,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24747",
+    "name": "Payal Saini",
+    "address": "Moja Basadi Near Jaivilas Mariage Garden Kotputli, Kotputli, Kotputli, Kotputli- Behror,, Kotputli-Behror",
+    "pin": "303108",
+    "lat": 27.724842,
+    "lng": 76.199783,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23443",
+    "name": "Manju Devi Sharma",
+    "address": "Ghati Mohalla, Post Gathwari, Jaipur",
+    "pin": "303120",
+    "lat": 26.844916,
+    "lng": 76.065273,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK20807",
+    "name": "Neha Singhal",
+    "address": "Khasra No. 512, 513, In Front of NIMS Hospital, Kamla City, Jugalpura, Achrol, Jaipur",
+    "pin": "303121",
+    "lat": 26.919588,
+    "lng": 75.720195,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK01862",
+    "name": "Dr. Pankaj Garg",
+    "address": "Jayoti Vidhyapeeth Women's University CampusVillageJharnaMahala Jobner Link RoadNH8, Jaipur",
+    "pin": "303122",
+    "lat": 26.919437,
+    "lng": 75.720277,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK19680",
+    "name": "Mr. Shailabh Arora",
+    "address": "Shop no. 01 and 02, Near Government Hospital Bassi, Opposite Jeevan Raksha Hospital, LBS Colony, Jaipur",
+    "pin": "303301",
+    "lat": 26.387639,
+    "lng": 75.784578,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK20592",
+    "name": "Bharat Mahawar",
+    "address": "Deen Dayal Colony, Sohar ITI ke Pass, New RIICO Bassi, Jaipur",
+    "pin": "303301",
+    "lat": 26.387622,
+    "lng": 75.786008,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22472",
+    "name": "Pratya Sharma",
+    "address": "Government Sub District Hospital, Bassi, Jaipur",
+    "pin": "303301",
+    "lat": 26.387776,
+    "lng": 75.784663,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24652",
+    "name": "Akshita Sharma",
+    "address": "Khasra No.-1549, Sambhariya Road, Near Kalyan ji Maharaj Mandir, Kalyan Ganj, Bassi, Jaipur",
+    "pin": "303301",
+    "lat": 26.388025,
+    "lng": 75.785391,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23729",
+    "name": "Lalita Sharma",
+    "address": "Bank Wali Kothi, Nar Jaipur Bassi Road. Tunga",
+    "pin": "303302",
+    "lat": 26.013302,
+    "lng": 75.100962,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK10014",
+    "name": "Santosh Bai",
+    "address": "05, Shri Ramkaran Joshi Government Hospital, NH11A, Lalsot Road, Dausa",
+    "pin": "303303",
+    "lat": 26.898336,
+    "lng": 76.298479,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK12375",
+    "name": "Krishna Devi",
+    "address": "0, Near Chaudhary Petrol Pump, Opp. First Tower, Agra Road, Dausa",
+    "pin": "303303",
+    "lat": 26.898775,
+    "lng": 76.299765,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK13594",
+    "name": "Ghanshyam Khandelwal",
+    "address": "Opp. Nehru Garden, Subhash Colony, Dausa",
+    "pin": "303303",
+    "lat": 26.898312,
+    "lng": 76.299729,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK14636",
+    "name": "Maya Sharma",
+    "address": "Shanti Vila, 57/2, Janakpuri Colony, Near Arawali Sweets Home, Gupteshwar Road, Dausa",
+    "pin": "303303",
+    "lat": 26.899095,
+    "lng": 76.299189,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23444",
+    "name": "Girja Sharma",
+    "address": "01, Opposite Khandelwal Misthan Bhandar, Sainthal Moad, Dausa",
+    "pin": "303303",
+    "lat": 26.898292,
+    "lng": 76.299731,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK25279",
+    "name": "ASHISH SHARMA",
+    "address": "04,NH 21,RADHA GOVIND NAGAR,AGRA ROAD,DAUSA",
+    "pin": "303303",
+    "lat": 26.897815,
+    "lng": 76.29869,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK16440",
+    "name": "Neeraj Kumari Sharma",
+    "address": "0, Near SBI Bank, Baswa Road, Dausa",
+    "pin": "303313",
+    "lat": 27.018412,
+    "lng": 76.538225,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK16704",
+    "name": "Naresh Kumar Bairwa",
+    "address": "Kiran Physiotherapy Hospital, Gudha Road, Naya Bass Budh Vihar, Dausa",
+    "pin": "303313",
+    "lat": 27.017701,
+    "lng": 76.538462,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK10250",
+    "name": "Kalyan Sahay Balai",
+    "address": "Shree Ram Gulab Bairwa Government,P.H.C,Bhandari,Tehsil, Jaipur",
+    "pin": "303326",
+    "lat": 26.763886,
+    "lng": 76.189897,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK13942",
+    "name": "Shailendra Kumar Sharma",
+    "address": "New Sabzi Mandi, Vpo Sikandra, Brahman Bairada, Dausa",
+    "pin": "303326",
+    "lat": 26.764305,
+    "lng": 76.189847,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK13597",
+    "name": "Vandana Sharma",
+    "address": "Near Government Hospital, Baswa, Dausa",
+    "pin": "303327",
+    "lat": 26.89117,
+    "lng": 76.337452,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK11518",
+    "name": "Babeeta Kanwar",
+    "address": "Government Sub District Hospital, Phulera, Jaipur",
+    "pin": "303328",
+    "lat": 26.855909,
+    "lng": 75.266591,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK19630",
+    "name": "Suman Naga",
+    "address": "1, Near Patwar Bhawan, Renwal Road, Jaipur",
+    "pin": "303328",
+    "lat": 26.854832,
+    "lng": 75.267443,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23273",
+    "name": "Gend Kanwar",
+    "address": "1, CHC Jobner Campus, Jaipur",
+    "pin": "303328",
+    "lat": 26.854927,
+    "lng": 75.267316,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK13949",
+    "name": "Rajendra Kumar Sharma",
+    "address": "Patan Road, Vpo Geejgarh, Dausa",
+    "pin": "303502",
+    "lat": 25.719534,
+    "lng": 77.472312,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK20353",
+    "name": "Kavita Trivedi",
+    "address": "2, Kothun Road, Dausa",
+    "pin": "303503",
+    "lat": 26.590285,
+    "lng": 76.211463,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24768",
+    "name": "Santosh Kumar saini",
+    "address": "First Floor, Govt Distt. Hospital, MCH Wing, Opp. Room No. 13-14, Dausa",
+    "pin": "303503",
+    "lat": 26.589325,
+    "lng": 76.211537,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK25368",
+    "name": "Laxmi Devi",
+    "address": "Govt Jila Hospital, Main Bbuilding, Lalsot, Dausa",
+    "pin": "303503",
+    "lat": 26.588985,
+    "lng": 76.21176,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK25406",
+    "name": "VIMLESH KUMAR SAINI",
+    "address": "Shop 79,DISTRICT HOSPITA,LALSOT, Dausa",
+    "pin": "303503",
+    "lat": 26.589721,
+    "lng": 76.212708,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK01855",
+    "name": "Chandra Sekhar Sharma",
+    "address": "Nama Bazar Paparda Tehsil Nagal Rajawavtan, Dausa",
+    "pin": "303505",
+    "lat": 27.016064,
+    "lng": 76.93788,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK19050",
+    "name": "Suraj Kumar Vedwal",
+    "address": "0, Main Bazar, Kadi ki kothi Road, Dausa",
+    "pin": "303508",
+    "lat": 26.01325,
+    "lng": 75.100976,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22528",
+    "name": "Kavita Tirvedi",
+    "address": "Main Market, Ramgarh Pachwara, Dausa",
+    "pin": "303510",
+    "lat": 26.885242,
+    "lng": 76.123108,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK10636",
+    "name": "Mishri Choudhary",
+    "address": "Opsite rooda baba bus stand basdi raod main market, Jaipur",
+    "pin": "303603",
+    "lat": 27.15011,
+    "lng": 75.449262,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK17283",
+    "name": "Nandu Devi",
+    "address": "Near Govt. Hospital, 14, Bhindi Ranwa Ka Mohalla, Kishangarh Renwal, Jaipur",
+    "pin": "303603",
+    "lat": 27.150302,
+    "lng": 75.448896,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK11594",
+    "name": "Jyoti Vaishnav",
+    "address": "Mohanji Aramachine, Near Jodhpur Mishthan Bhandar, Prithviraj Circle, Naya Bus Stand, Jaipur",
+    "pin": "303604",
+    "lat": 26.013605,
+    "lng": 75.101263,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22979",
+    "name": "Payal Sharma",
+    "address": "Shop No. 05, Jalsu Bus Stand, Jaipur",
+    "pin": "303701",
+    "lat": 27.056752,
+    "lng": 75.66094,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK13598",
+    "name": "Indu Kumawat",
+    "address": "Royal House, Shyam Nagar, Railway Station Road, Chomu, Govindgarh, Jaipur",
+    "pin": "303702",
+    "lat": 26.829072,
+    "lng": 75.992547,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK13600",
+    "name": "Sunita Saini",
+    "address": "Saini Dharam Kanta ke Samane, Ringus Road, Jaipur",
+    "pin": "303702",
+    "lat": 26.82922,
+    "lng": 75.992386,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK14262",
+    "name": "Meena Barala",
+    "address": "Shop No.1, P.No.5, Ward NO.22, Opposite Sagar City, Jaipur Road",
+    "pin": "303702",
+    "lat": 26.829776,
+    "lng": 75.991201,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22189",
+    "name": "Pratya Sharma",
+    "address": "Government Sub District Hospital, Chomu, Jaipur",
+    "pin": "303702",
+    "lat": 26.829522,
+    "lng": 75.992337,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK11944",
+    "name": "Sunita Kumari Burdak",
+    "address": "Bagada Kalwar, Laxmi Market, Near CHC, Kalwar, Jaipur",
+    "pin": "303706",
+    "lat": 27.060144,
+    "lng": 75.502996,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK12427",
+    "name": "Supyar Devi Jat",
+    "address": "Main Road in Front of Panchyat Samiti, Kalwar Road, Machwa, Jaipur",
+    "pin": "303706",
+    "lat": 27.059748,
+    "lng": 75.502501,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK19143",
+    "name": "Ram Narain Jat",
+    "address": "25, Dharampura, Runjhya Mode, Kalwar Road, Jaipur",
+    "pin": "303706",
+    "lat": 27.059703,
+    "lng": 75.502368,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK17170",
+    "name": "Sumitra Bochalya",
+    "address": "Stadium Road, Behind Govindgarh CHC, Govindgarh, Jaipur",
+    "pin": "303712",
+    "lat": 26.848664,
+    "lng": 76.006399,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK20143",
+    "name": "Annapurna",
+    "address": "86, RIICO Mandha Bhinda, Near Shahid Ramkaran Meena CHC, Renwal Road, Jaipur",
+    "pin": "303712",
+    "lat": 26.849201,
+    "lng": 76.007402,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK20276",
+    "name": "Kiran Kumawat",
+    "address": "Aannaji Walo KA Mohalla, Near CHC Center Kaladera, Jaipur",
+    "pin": "303801",
+    "lat": 27.213555,
+    "lng": 75.594369,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK20942",
+    "name": "Mamta Devi Jat",
+    "address": "Bus Stand, Khejroli, Jaipur",
+    "pin": "303803",
+    "lat": 27.334085,
+    "lng": 75.710042,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22755",
+    "name": "Dharma Jat",
+    "address": "Shop No. 01, Opposite CHC, Samod, Jaipur",
+    "pin": "303806",
+    "lat": 27.200759,
+    "lng": 75.809183,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK12114",
+    "name": "Girdhari Lal Gurjar",
+    "address": "Kadera Gram Seva Shakari Samiti Ltd, Jaipur",
+    "pin": "303901",
+    "lat": 26.549323,
+    "lng": 75.88826,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK19799",
+    "name": "Kaluram Meena",
+    "address": "Pragya Tower, Ground Floor, Ward No. 14, Chaksu, Jaipur",
+    "pin": "303901",
+    "lat": 26.54832,
+    "lng": 75.888585,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22608",
+    "name": "Pratya Sharma",
+    "address": "Government Sub District Hospital, Chaksu, Jaipur",
+    "pin": "303901",
+    "lat": 26.548376,
+    "lng": 75.889014,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21700",
+    "name": "Poonam Saini",
+    "address": "31, Opp. Mahatma Gandhi Govt. Girls Sr. Sec. School, Shivdaspura, Jaipur",
+    "pin": "303903",
+    "lat": 26.71045,
+    "lng": 75.903288,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK15689",
+    "name": "Bharti Devi Mahawar",
+    "address": "Shop No. 26,27,28, Ashok Vatika, Main Bus Stand, Opp. Govt School, Vatika, Jaipur",
+    "pin": "303905",
+    "lat": 26.7991,
+    "lng": 75.836999,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21187",
+    "name": "Diksha Murariya",
+    "address": "Shop No. 4, Village Shyosinghpura Urf Kallawala, Vatika Road, Jaipur",
+    "pin": "303905",
+    "lat": 26.799199,
+    "lng": 75.836628,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK20230",
+    "name": "Shankar Lal Gurjar",
+    "address": "Samudayak Swasthye Kendra Ke Samne, Tunga Road, Jaipur",
+    "pin": "303908",
+    "lat": 26.622409,
+    "lng": 76.10256,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24774",
+    "name": "Shobha Gurjar",
+    "address": "Samudayak Swasth Kendra, Kothkhawda,, Jaipur",
+    "pin": "303908",
+    "lat": 26.622597,
+    "lng": 76.101786,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK12742",
+    "name": "Manisha Choudhary",
+    "address": "6, Sharma Colony, Opp. Gurjar Hostal, Sawaimadhopur R, Tonk",
+    "pin": "304001",
+    "lat": 26.081741,
+    "lng": 75.760101,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK14570",
+    "name": "Hansa Devi",
+    "address": "1, Opp. Shiv Mandir, Mehandibhag, Tonk",
+    "pin": "304001",
+    "lat": 26.081607,
+    "lng": 75.760088,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK15209",
+    "name": "Shaheesta",
+    "address": "09, Danna Talai, Mohammadiya Masjid ke Pass, Tonk",
+    "pin": "304001",
+    "lat": 26.081848,
+    "lng": 75.761296,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK16986",
+    "name": "Zubeda",
+    "address": "New Bus Stand Road, Radha-krishna Temple, Chawani, Tonk",
+    "pin": "304001",
+    "lat": 26.081488,
+    "lng": 75.760959,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK25091",
+    "name": "Pratya Sharma",
+    "address": "0, Sadat Hospital Campus, Sadat Hospital Patel Circle, Tonk",
+    "pin": "304001",
+    "lat": 26.082415,
+    "lng": 75.760412,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK13433",
+    "name": "Sushila Rajawat",
+    "address": "E-7, Deendayal Colony, Near HDFC Bank, Jhilai Road, Tonk",
+    "pin": "304021",
+    "lat": 26.315525,
+    "lng": 75.877223,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK13952",
+    "name": "Bhairu Lal Khagar",
+    "address": "Gram Siras, Siras, Tonk",
+    "pin": "304021",
+    "lat": 26.314676,
+    "lng": 75.876644,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK17852",
+    "name": "Sanvara Choudhary",
+    "address": "0, Dhani Jugalpura, Jamat, Aara Machine Ke Pass, Jaipur Road, Tonk",
+    "pin": "304021",
+    "lat": 26.314548,
+    "lng": 75.876667,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24424",
+    "name": "Megha Choudhary",
+    "address": "0, Jhlay Road, Near Panjab National Bank, Newai, Tonk",
+    "pin": "304021",
+    "lat": 26.314522,
+    "lng": 75.876826,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK12745",
+    "name": "Krishnawatar",
+    "address": "Near Sardar Circle, Bus Stand, Tonk",
+    "pin": "304024",
+    "lat": 26.011217,
+    "lng": 75.974944,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK20931",
+    "name": "Foram Healthcare",
+    "address": "Shop No. 6, Ground Floor, Seven Homes, Buil-A, Opp. Dindoli Lack, Nar SMC Community Hall, Dindoli, Surat",
+    "pin": "304305",
+    "lat": 26.15932,
+    "lng": 75.660625,
+    "phone": "",
+    "state": "Gujarat"
+  },
+  {
+    "kendra_code": "PMBJK09537",
+    "name": "Prabha Devi Sharma",
+    "address": "Plot.N.o109,Shastri Nagar, New Govt.Hospital Road, Tonk",
+    "pin": "304502",
+    "lat": 26.325842,
+    "lng": 75.400507,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK13048",
+    "name": "Shilpa Gautam",
+    "address": "Naveen Mandi, Tonk",
+    "pin": "304502",
+    "lat": 26.325983,
+    "lng": 75.399092,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK16442",
+    "name": "Arti Gautam",
+    "address": "Govt Hospital Campus, Diggi, Tonk",
+    "pin": "304504",
+    "lat": 26.390049,
+    "lng": 75.552767,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23353",
+    "name": "Sonu Saini",
+    "address": "Near Power House, Jaipur Road, Tonk",
+    "pin": "304505",
+    "lat": 26.070487,
+    "lng": 75.524867,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK19501",
+    "name": "Suman Choudhary",
+    "address": "Nathadi Road, Near Bus Stand, Tonk",
+    "pin": "304801",
+    "lat": 26.347724,
+    "lng": 75.684817,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23920",
+    "name": "Vishnu Kumar Jangid",
+    "address": "0, Ghar Road Near Bus Stand Dooni,, Tonk",
+    "pin": "304802",
+    "lat": 26.032925,
+    "lng": 75.679897,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK03141",
+    "name": "Rajendra Kumar Pareek",
+    "address": "Near kisan takis church road, Tonk",
+    "pin": "304804",
+    "lat": 25.818493,
+    "lng": 75.409966,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK04240",
+    "name": "Mr. Anil Kumar Jain",
+    "address": "Near Post office, J.L.N. Hospital,, Ajmer",
+    "pin": "305001",
+    "lat": 26.446532,
+    "lng": 74.638453,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK16439",
+    "name": "Rajani Kumari",
+    "address": "House No.267/250, Partap Nagar, Sector-26, Jaipur",
+    "pin": "305001",
+    "lat": 26.447572,
+    "lng": 74.639167,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK17622",
+    "name": "Bhanwari Devi",
+    "address": "15, Ground Floor, Samriddhi Florence G 3, Kotra, Ajmer",
+    "pin": "305001",
+    "lat": 26.446615,
+    "lng": 74.638981,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK20273",
+    "name": "Jiroj Jajra",
+    "address": "1, Opposite Govt Police Line Dispensery, Ajmer",
+    "pin": "305001",
+    "lat": 26.447661,
+    "lng": 74.638781,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22878",
+    "name": "Divya Dadhich",
+    "address": "130/12, Laxmi Bhawan, Near Nikki Collection Shop, Hathi Bhata, Ajmer",
+    "pin": "305001",
+    "lat": 26.446565,
+    "lng": 74.638702,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23879",
+    "name": "Pavitra P Shivnani",
+    "address": "4,C 11, Near HDFC Bank, Panchsheel Nagar, Ajmer",
+    "pin": "305001",
+    "lat": 26.446785,
+    "lng": 74.639537,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24979",
+    "name": "Sarvjeet Randhawa",
+    "address": "28, BHAJAN GANJ, ANGEERA NAGAR, AJMER",
+    "pin": "305001",
+    "lat": 26.447615,
+    "lng": 74.638868,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK14198",
+    "name": "Ramniwas",
+    "address": "Parbatpura Gram Sewa Sahkari Samiti, Mukhyawas, Makhupura, Ajmer",
+    "pin": "305002",
+    "lat": 26.32759,
+    "lng": 74.661848,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21536",
+    "name": "Aman Chhaba",
+    "address": "Camp Office of The DIGP GC 1, CRPF, CRPF, Golf Course Road, Ajmer",
+    "pin": "305007",
+    "lat": 26.452246,
+    "lng": 74.657385,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK19263",
+    "name": "Savitri Devi",
+    "address": "14C, Near Government Hospital Nagaur Road, Salasar Balaji Market, Ajmer",
+    "pin": "305022",
+    "lat": 26.454828,
+    "lng": 74.552229,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK25073",
+    "name": "SAVITRI DEVI",
+    "address": "Between Main gate&Ramp 2,Govt. Hospital Pushkar,Ajmer",
+    "pin": "305022",
+    "lat": 26.4546,
+    "lng": 74.552911,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24587",
+    "name": "Mohit Salecha",
+    "address": "26A, Balwanta, Ajmer",
+    "pin": "305025",
+    "lat": 26.410799,
+    "lng": 74.786688,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK01891",
+    "name": "Shiv Raj Chhaba",
+    "address": "PHC CampusThawla, Nagaur",
+    "pin": "305026",
+    "lat": 26.570432,
+    "lng": 74.465214,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24049",
+    "name": "Kanchan Karwal",
+    "address": "0, Marwar Chouraha, Govindgarh, Ajmer",
+    "pin": "305201",
+    "lat": 26.276636,
+    "lng": 74.350007,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23553",
+    "name": "Pooja Saini",
+    "address": "Purana RTO Office Ke Samne, Ajmer Road Kekri",
+    "pin": "305404",
+    "lat": 25.963779,
+    "lng": 75.156687,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK13907",
+    "name": "Rajendra Kumar Sharma",
+    "address": "Shri Ram Gram Sewa Sahkari Samiti Limited, Village Hingonia, Hingoniyan, Ajmer",
+    "pin": "305406",
+    "lat": 26.08817,
+    "lng": 75.171817,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24779",
+    "name": "Sukh Singh Pachar",
+    "address": "Govt Hospital Premises, Nasirabad, Ajmer",
+    "pin": "305601",
+    "lat": 26.282556,
+    "lng": 74.70651,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24350",
+    "name": "Sidharth Jethliya",
+    "address": "Infront Of SBI Bank, Beawar Road, Masuda",
+    "pin": "305623",
+    "lat": 26.094722,
+    "lng": 74.432613,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK18780",
+    "name": "Sangeeta Rajpurohit",
+    "address": "Inside Government Sub District Hospital, Bijainagar, Vijainagar, Ajmer",
+    "pin": "305624",
+    "lat": 25.978218,
+    "lng": 74.667747,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK20412",
+    "name": "Jiroj Jajra",
+    "address": "2, Yagya Narayan Hospital Road, Near BSNL Office, City Road, Maganganj Kishangarh, Ajmer",
+    "pin": "305801",
+    "lat": 26.566775,
+    "lng": 74.930864,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24588",
+    "name": "Mohammad Asif",
+    "address": "Shop No.1, Ajmer Road, Kishnapuri Madanganj Kishangarh",
+    "pin": "305801",
+    "lat": 26.567014,
+    "lng": 74.930299,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK13572",
+    "name": "Prakash Chand Sain",
+    "address": "Babaicha Gram Sewa Sahkari Samiti Limited, Babaicha, Babyacha, Ajmer",
+    "pin": "305811",
+    "lat": 26.628735,
+    "lng": 74.74678,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK05552",
+    "name": "Mr. Gaurav Kumar Munot",
+    "address": "126, Out side Nehru Gate, Main road nehru gate, Opp Abhishek bhawan, Beawar, Ajmer , Rajasthan 30590",
+    "pin": "305901",
+    "lat": 26.09859,
+    "lng": 74.329907,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23411",
+    "name": "Anjali Rawat",
+    "address": "Shop at Near Police Chouki, In Amrit Kaur Hospital Campus, Beawar",
+    "pin": "305901",
+    "lat": 26.097574,
+    "lng": 74.328896,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23863",
+    "name": "Ravina Chouhan",
+    "address": "0, Ashapura Mata Mandir, Part of Kh No. 1664, Nayapura, Beawar",
+    "pin": "305901",
+    "lat": 26.097773,
+    "lng": 74.328915,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23979",
+    "name": "Yashpal Singh",
+    "address": "6, Amrit Kaur Hospital Premises, Beawar",
+    "pin": "305901",
+    "lat": 26.097911,
+    "lng": 74.330043,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK09501",
+    "name": "Samta Jain",
+    "address": "First Floor,Near Sbi Bank,Hospitalroad, Ward No. 0001, Rajsamand",
+    "pin": "305921",
+    "lat": 25.760245,
+    "lng": 74.09682,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK20366",
+    "name": "Ganpat Lal Suthar",
+    "address": "02, Sheetala Mata Mandir Ke Pass, Hospital Road, Near Marwar Junction, Pali",
+    "pin": "306001",
+    "lat": 25.706684,
+    "lng": 73.562165,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK16779",
+    "name": "Sharda Pareek",
+    "address": "Village Kurki, Pali, Beawar",
+    "pin": "306101",
+    "lat": 26.194116,
+    "lng": 74.05604,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22316",
+    "name": "Varsha Kunwar",
+    "address": "Near Govt Hospital, Village Ras, Pali",
+    "pin": "306101",
+    "lat": 26.194162,
+    "lng": 74.056327,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23319",
+    "name": "Sangeeta Rathore",
+    "address": "Rajkiya Samudayik Sawasthya Kendra Parisar, Sojat Road, Pali",
+    "pin": "306103",
+    "lat": 25.891518,
+    "lng": 73.729735,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK11388",
+    "name": "Mahendra",
+    "address": "7, Gotawat Bhawan, Police Thana Road, Pali",
+    "pin": "306104",
+    "lat": 26.008641,
+    "lng": 73.605002,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22579",
+    "name": "Kishan Lal",
+    "address": "Community Health Center, Bagari Nagar, Pali",
+    "pin": "306114",
+    "lat": 25.697732,
+    "lng": 73.511818,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23674",
+    "name": "Mr. Virendra Kumar as General Manager",
+    "address": "Govt Community Health Center Parisar, Rani, Pali",
+    "pin": "306115",
+    "lat": 25.348869,
+    "lng": 73.440425,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK15960",
+    "name": "Vimla Kumari (Proprietor Of Delux Pharma)",
+    "address": "Gate No.1, Circulation Area, Falna Railway Station, Pali",
+    "pin": "306116",
+    "lat": 25.232966,
+    "lng": 73.25977,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24032",
+    "name": "Nirwan Harshada Dipak",
+    "address": "Advent Collage Of Pharmacy Parisar, Dhani Road, Khudala Falna,, Pali",
+    "pin": "306116",
+    "lat": 25.233988,
+    "lng": 73.25945,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23498",
+    "name": "Maatranchal Enterprises LLP",
+    "address": "Near Nursing Room, Govt. Community Healthcenter, Village Ras, Beawar",
+    "pin": "306301",
+    "lat": 26.32393,
+    "lng": 73.963439,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK14789",
+    "name": "Indra Kanwar",
+    "address": "Marudhar Jain Kesari, Govt Community Health Center Parisar, Pali",
+    "pin": "306302",
+    "lat": 26.212806,
+    "lng": 73.920181,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK01901",
+    "name": "Nazma Banu/Vijay Pratap S. Rathore",
+    "address": "Near SBB&J Bank 271 Gujjaro Ka Baas Jodhpur Road Barr Tesil Raipur, Pali",
+    "pin": "306304",
+    "lat": 26.035458,
+    "lng": 74.026179,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK10903",
+    "name": "Anita Tak",
+    "address": "Govt Bangur Hospital Parisar, Surajpole, Pali",
+    "pin": "306401",
+    "lat": 25.780039,
+    "lng": 73.253803,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21135",
+    "name": "Suman Kanwar",
+    "address": "59, Sardar Samand Road, Pali",
+    "pin": "306401",
+    "lat": 25.778951,
+    "lng": 73.253465,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK12428",
+    "name": "Rayka Pyari",
+    "address": "Govt Hospital Parisar, Sub District Hospital, Bali, Pali",
+    "pin": "306701",
+    "lat": 25.18497,
+    "lng": 73.291038,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK17265",
+    "name": "Mamta Devi",
+    "address": "Near Devnaryan Temple, Village Valda, Balara, Pali",
+    "pin": "306709",
+    "lat": 25.189045,
+    "lng": 73.426278,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK17617",
+    "name": "Revat Singh",
+    "address": "01, Opp . Mali Samaj Hostal, Near Jail Chauraha, Sirohi",
+    "pin": "307001",
+    "lat": 24.858056,
+    "lng": 72.795399,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24721",
+    "name": "Sirohi Sahkari Upbhokta Wholesale Bhandar Ltd Siro",
+    "address": "1, Govt. Hospital, Sirohi, Sirohi",
+    "pin": "307001",
+    "lat": 24.858211,
+    "lng": 72.794932,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK01910",
+    "name": "Mafatlal Chauhan",
+    "address": "Bhabutmal ki chali Opp PWD office Mount road Abu road, Sirohi",
+    "pin": "307026",
+    "lat": 24.478987,
+    "lng": 72.73346,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK13678",
+    "name": "Dinesh Kumar",
+    "address": "5, Opp. JG Collection, Gandhi Park Road, Sirohi",
+    "pin": "307026",
+    "lat": 24.478881,
+    "lng": 72.733468,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23270",
+    "name": "Jyoti Parihar",
+    "address": "01, Krishna Prime Complex, Goushala Road, Sirohi",
+    "pin": "307027",
+    "lat": 25.07697,
+    "lng": 73.01876,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24680",
+    "name": "Dinesh Kumar",
+    "address": "Dinesh Kumar, Jalore",
+    "pin": "307029",
+    "lat": 25.477944,
+    "lng": 72.804766,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK04128",
+    "name": "Mr. Balkrishna",
+    "address": "Global Hospital & Research Center, Delwara Road, Mount Abu, Abu Road, Sirohi",
+    "pin": "307501",
+    "lat": 24.602768,
+    "lng": 72.721732,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK11227",
+    "name": "Hemadri Maheshwar",
+    "address": "Near State Bank of India, G V Modi, Global Hospital, Danwav, Sirohi",
+    "pin": "307510",
+    "lat": 24.545494,
+    "lng": 72.795122,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK17104",
+    "name": "Bhaga Ram",
+    "address": "D-05, Suryadarshan Apartment, Near Shantivan bus Stand, Mount Abu Main Raod, Sirohi",
+    "pin": "307510",
+    "lat": 24.545124,
+    "lng": 72.795015,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21482",
+    "name": "Sirodi Gram Seva Sahkari Samiti ltd",
+    "address": "01, Sirohi Reodar Road, Near Government Hospital, Sirodi",
+    "pin": "307511",
+    "lat": 24.677496,
+    "lng": 72.654479,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22188",
+    "name": "Uki Kumari",
+    "address": "06, First Floor, Jageshwar Complex, Khari Vav, Mahaveer Hospital Road, Sirohi",
+    "pin": "307513",
+    "lat": 24.656303,
+    "lng": 72.423676,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22586",
+    "name": "Naresh Kumar",
+    "address": "Opp. Government Higher Secondary School, Sirohi-Mandar Highway Road",
+    "pin": "307514",
+    "lat": 24.591546,
+    "lng": 72.504677,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22890",
+    "name": "Padam Singh",
+    "address": "01, Rajpurohit Complex, Near Govt. Hospital, Jaswantpura-Ramsin, Jalore",
+    "pin": "307515",
+    "lat": 24.840308,
+    "lng": 72.422392,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK20026",
+    "name": "Leelaram",
+    "address": "Near Pipleshwar Mandir, Ambika Vaas, Aapeshwarji Mandir Road, Ramseen, Jalore",
+    "pin": "307803",
+    "lat": 25.010395,
+    "lng": 72.439688,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24799",
+    "name": "Gayatri Kanwar",
+    "address": "SHOP NO, 42, OPP. AAPESHWAR MAHADEVJI MANDIR , NEAR GOVT. HOSPI, RAMSEEN - BHINMAL ROAD, Jalore",
+    "pin": "307803",
+    "lat": 25.010908,
+    "lng": 72.439096,
+    "phone": "",
     "state": "Rajasthan"
   }
 ]

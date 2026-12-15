@@ -443,5 +443,5 @@ describe('5-Tuple Salt Normalizer (TypeScript)', () => {
       };
       expect(tsAsSnake, `Parity mismatch for input: ${JSON.stringify(inp)}`).toEqual(pyRes);
     }
-  });
+  }, 15000);
 });

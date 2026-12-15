@@ -1,0 +1,1382 @@
+[
+  {
+    "kendra_code": "PMBJK01844",
+    "name": "Smt. Sapna",
+    "address": "Kanjoli Line Bharatpur",
+    "pin": "321001",
+    "lat": 27.203577,
+    "lng": 77.510187,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK07460",
+    "name": "Heera Nand Sharma",
+    "address": "Janana Hospital, Mori Char Bag, Bharatpur",
+    "pin": "321001",
+    "lat": 27.202773,
+    "lng": 77.511086,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK13294",
+    "name": "Lav Kumar",
+    "address": "Dr Ankur Ultrasound and Emaging Centre, Circular Road, Bharatpur",
+    "pin": "321001",
+    "lat": 27.203279,
+    "lng": 77.511246,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK19186",
+    "name": "Mr. Shailabh Arora",
+    "address": "Shop No. 03-04, In Front of Bhagat Singh School, Near SBI Atm, Jawahar Nagar, Bharatpur",
+    "pin": "321001",
+    "lat": 27.203736,
+    "lng": 77.511284,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21110",
+    "name": "Mr. Shailabh Arora",
+    "address": "Shop No. 2, Vidhya Marriage Home, Near Hyundai Showroom, Ranjeet Nagar, Bharatpur",
+    "pin": "321001",
+    "lat": 27.204065,
+    "lng": 77.511285,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22272",
+    "name": "Seema Devi",
+    "address": "Indra Nagar Heeradas Bus Stand, Bharatpur",
+    "pin": "321001",
+    "lat": 27.20364,
+    "lng": 77.511442,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22596",
+    "name": "Indra Sharma",
+    "address": "05, Kakaji ki Kothi Ke Samne Achhnera Road, Laxmi Nagar, Bharatpur",
+    "pin": "321001",
+    "lat": 27.202831,
+    "lng": 77.51096,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23020",
+    "name": "Vedvati Sharma",
+    "address": "Gol Bagh Road, Green Garden Ke Samane, Krishna Naga, Bharatpur",
+    "pin": "321001",
+    "lat": 27.203515,
+    "lng": 77.510536,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23496",
+    "name": "Mr. Kuldeep Solanki as General Manager",
+    "address": "Zanana Hospital Campus, Bharatpur",
+    "pin": "321001",
+    "lat": 27.203159,
+    "lng": 77.510783,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24427",
+    "name": "Pinki",
+    "address": "162-A, JHEELRA ROAD, HANUMAN MANDIR KE PASS, JASWANT NAGA,, Bharatpur",
+    "pin": "321001",
+    "lat": 27.203453,
+    "lng": 77.511462,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24457",
+    "name": "Lakshmi Devi",
+    "address": "1, Dauji Mandir Ke Pass, Basan Gate, Bharatpur",
+    "pin": "321001",
+    "lat": 27.203427,
+    "lng": 77.510401,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK25294",
+    "name": "Shailabh Arora (CURETINO MEDICOS)",
+    "address": "S.NO-1,P.NO.7,KHASRA NO-2470,SECTOR- 3,MUKHARJI NAGAR,OPP. GOPAL JI HOSPITAL,NEAR SABJI MANDI,BHARATP, Bharatpur",
+    "pin": "321001",
+    "lat": 27.203036,
+    "lng": 77.511187,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22153",
+    "name": "Mr. Shailabh Arora",
+    "address": "Shop No. 1-2, Pahadi Road, Purani Chungi, Near Indian Oil Petrol Pump, Delhi Gate Mohalla, Deeg",
+    "pin": "321022",
+    "lat": 27.596165,
+    "lng": 77.285259,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23182",
+    "name": "Kuldeep",
+    "address": "Mandir Shri Madan Mohan Ji ke Samne, Kama, Kaman, Deeg",
+    "pin": "321022",
+    "lat": 27.595808,
+    "lng": 77.286229,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23730",
+    "name": "Javed Khan",
+    "address": "1, Near Bus Stand, Jurehera, Kaman, Deeg",
+    "pin": "321023",
+    "lat": 27.761606,
+    "lng": 77.230346,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24456",
+    "name": "Neeraj Kumari",
+    "address": "Rajkiya Asptal Wali Gali, Sikri, Deeg",
+    "pin": "321024",
+    "lat": 27.508661,
+    "lng": 77.132711,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK25295",
+    "name": "Shailabh Arora (CURETINO MEDICOS)",
+    "address": "SHOP NO.3,KHASRA NO.1305/34,GOVINDGARH ROAD,NEAR BHAGAT SINGH CIRCLE,SIKRIPATTI,SIKRI,DEEG",
+    "pin": "321024",
+    "lat": 27.508185,
+    "lng": 77.131985,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK20017",
+    "name": "Mr. Shailabh Arora",
+    "address": "Shop No. 1 & 2, Near Government Hospital, Near UCO bank, Deeg Road",
+    "pin": "321201",
+    "lat": 27.311924,
+    "lng": 77.313313,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK14904",
+    "name": "M/S. Curetino Medicos(Mr. Shailabh Arora And Mr. P",
+    "address": "Shop No.12, Near Purana Bus Stand, Nai Sadak, Deeg",
+    "pin": "321203",
+    "lat": 27.493958,
+    "lng": 77.309839,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21175",
+    "name": "Pankaj Khandelwal",
+    "address": "Samudayik Swasthya Kendra, Deeg, Old Bus Stand",
+    "pin": "321203",
+    "lat": 27.492592,
+    "lng": 77.310163,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21563",
+    "name": "Shailabh Arora",
+    "address": "Shop No. 2-3, Kama Gate, Deeg",
+    "pin": "321203",
+    "lat": 27.493618,
+    "lng": 77.309935,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22891",
+    "name": "Neha Jain",
+    "address": "Krishi Upaj Mandi ke Samane Nagar Road, Deeg",
+    "pin": "321203",
+    "lat": 27.493811,
+    "lng": 77.31024,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23181",
+    "name": "Kuldeep",
+    "address": "Main Bazar Janoother, Dist Deeg",
+    "pin": "321203",
+    "lat": 27.492568,
+    "lng": 77.309347,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22268",
+    "name": "Puskar Singh",
+    "address": "Teekam Sunar Mahatma Jeotirav Phule Circle, Deeg",
+    "pin": "321205",
+    "lat": 27.416959,
+    "lng": 77.086626,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK19472",
+    "name": "Manju Gupta",
+    "address": "Jahangir Gate Ke Pass, Bharatpur",
+    "pin": "321401",
+    "lat": 26.941684,
+    "lng": 77.294222,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK25108",
+    "name": "Mohanu",
+    "address": "1, Bayana-Roopwas Road, Rudawal,, Bharatpur",
+    "pin": "321402",
+    "lat": 26.983602,
+    "lng": 77.425623,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24468",
+    "name": "Purushottam",
+    "address": "Gaurav Path Road Rupwas, Bharatpur",
+    "pin": "321404",
+    "lat": 26.999743,
+    "lng": 77.612446,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24522",
+    "name": "Versha Devi",
+    "address": "1, Near Government Hospital, Bhusawar, Bharatpur",
+    "pin": "321406",
+    "lat": 27.039912,
+    "lng": 77.150151,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK14917",
+    "name": "Vinod Kumar Dhaked",
+    "address": "Kharbera GSS, Petrol Pum Ke Pass, Ramaspur, Weir, Bharatpur",
+    "pin": "321408",
+    "lat": 27.022567,
+    "lng": 77.189169,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21148",
+    "name": "Seema Sharma",
+    "address": "Purohit Mohalla, Weir, Bharatpur",
+    "pin": "321408",
+    "lat": 27.021957,
+    "lng": 77.188338,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK20018",
+    "name": "Mr. Shailabh Arora",
+    "address": "Shop No. 1 & 2, Dharashalla, Near Bharat Petrol Pump, Opposite Government Hospital, Nagar Road, Bharatpur",
+    "pin": "321602",
+    "lat": 27.214113,
+    "lng": 77.276615,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK15773",
+    "name": "Neha Kumari",
+    "address": "08, Ramkishan Bansal, Front of Govt Hospital, Kherli, Beside Naruka Diagnostic Center, Alwar",
+    "pin": "321606",
+    "lat": 27.232758,
+    "lng": 76.984325,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK10312",
+    "name": "Asha Jain",
+    "address": "Near LIC Premium Point Centre, Laxmangarh Kathumar road, Alwar",
+    "pin": "321607",
+    "lat": 27.35421,
+    "lng": 76.852443,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22803",
+    "name": "Nisha Saini",
+    "address": "Opp. Power House, Mandawar Road, Dausa",
+    "pin": "321608",
+    "lat": 27.026921,
+    "lng": 76.910676,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23033",
+    "name": "Niri Saini",
+    "address": "Hospital Road, Mandawar, Dausa",
+    "pin": "321609",
+    "lat": 27.173971,
+    "lng": 76.856503,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24021",
+    "name": "Vimalesh Kumar Saini",
+    "address": "01, Old Building, District Hospital, Dausa",
+    "pin": "321609",
+    "lat": 27.173583,
+    "lng": 76.856812,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK11942",
+    "name": "Jitendra Kumar Bairwa",
+    "address": "Vill \u2013 Bara Bhadkol, Chhilodi, Alwar",
+    "pin": "321633",
+    "lat": 27.313872,
+    "lng": 76.77212,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK13327",
+    "name": "Mahendra Kumar",
+    "address": "Bus Stand, Mojpur, Tehsil Laxmangarh, Alwar",
+    "pin": "321633",
+    "lat": 27.313753,
+    "lng": 76.770794,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK05670",
+    "name": "Mr. Naresh Sharma",
+    "address": "Near General Hospital, Neemli road, Sawai Madhopur, Rajasthan322001",
+    "pin": "322001",
+    "lat": 25.99207,
+    "lng": 76.346255,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK08987",
+    "name": "Anita Sharma",
+    "address": "8 Bal mandir colonynear astha circle, Sawai Madhopur",
+    "pin": "322001",
+    "lat": 25.992029,
+    "lng": 76.347158,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK13709",
+    "name": "Sudha Rani Jain",
+    "address": "86, New Shooting Lodge Road, Sawai Madhopur",
+    "pin": "322001",
+    "lat": 25.99209,
+    "lng": 76.346222,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK16290",
+    "name": "Prannay Sharma (Proprietor Of Bharat Filling Stati",
+    "address": "1, Railway Station Campus, Platform 1, Sawai Madhopur",
+    "pin": "322001",
+    "lat": 25.992815,
+    "lng": 76.346156,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24848",
+    "name": "Anvesha Sharma",
+    "address": "6, ALANPUR LINK ROAD, IN FRONT OF SBI BANK , SAWAI MADHOPUR",
+    "pin": "322001",
+    "lat": 25.992713,
+    "lng": 76.347091,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK09158",
+    "name": "Chandra Bihari Sharma",
+    "address": "General Hospital Canpus, Sawai Madhopur",
+    "pin": "322021",
+    "lat": 25.99291,
+    "lng": 76.385732,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK11765",
+    "name": "Aishworywati Sharma",
+    "address": "1, Near Sabji Mandi Chouraha, Sadar Bazar City, Sawai Madhopur",
+    "pin": "322021",
+    "lat": 25.992815,
+    "lng": 76.385656,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK13813",
+    "name": "Tanusha Sharma",
+    "address": "Apex Ranthambore Savika Road, Vinayak Nagar, Sawai Madhopur",
+    "pin": "322021",
+    "lat": 25.992832,
+    "lng": 76.384715,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK19304",
+    "name": "Prannay Sharma",
+    "address": "17, Jawahar Nagar, Police Line Road, Old Truck Union, Bazaria, Sawai Madhopur",
+    "pin": "322021",
+    "lat": 25.993571,
+    "lng": 76.385085,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK11600",
+    "name": "Anita Sharma",
+    "address": "Opp. Of PNB Bank, Ameer Colony, Kasba, Sawai Madhopur",
+    "pin": "322025",
+    "lat": 26.05779,
+    "lng": 76.655873,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK14339",
+    "name": "Aditi Rajawat",
+    "address": "3, Near Kailash Talkies, Balaji Chowk, Sawai Madhopur",
+    "pin": "322201",
+    "lat": 26.538855,
+    "lng": 76.690108,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK16100",
+    "name": "Yadvendra Singh Rajawat",
+    "address": "Head Post Office ke Pass, Edgaha Mod, Sawai Madhopur Road",
+    "pin": "322201",
+    "lat": 26.538504,
+    "lng": 76.689712,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK16876",
+    "name": "Manbhardevi Nandkishor Sonwal",
+    "address": "Near Bombay Tent House, Purani Chungi, Sawai Madhopur Road",
+    "pin": "322201",
+    "lat": 26.538265,
+    "lng": 76.689907,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21751",
+    "name": "Naseem Bano",
+    "address": "Government Hospital Road, Infront of Gupta Diagnostic Center, Sawai Madhopur",
+    "pin": "322201",
+    "lat": 26.538106,
+    "lng": 76.689348,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21732",
+    "name": "Girjesh Sharma",
+    "address": "Near Old Govt. Hospital, Norangabad, Karauli",
+    "pin": "322220",
+    "lat": 26.712737,
+    "lng": 76.888423,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK10536",
+    "name": "Sangeeta Sharma",
+    "address": "Agrasen Colony, Hindaun City, Karauli",
+    "pin": "322230",
+    "lat": 26.719589,
+    "lng": 76.979182,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK14227",
+    "name": "Peeyush Goyal",
+    "address": "C/o Shree Shyam Enterprises, Bayana Road, Infront of M.M Court, Karauli",
+    "pin": "322230",
+    "lat": 26.719627,
+    "lng": 76.979797,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK19065",
+    "name": "Savita Singhal",
+    "address": "Govt. Hospital Campus, Mohan Nagar, Hindaun City, Karauli",
+    "pin": "322230",
+    "lat": 26.720676,
+    "lng": 76.979356,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK19749",
+    "name": "Raj Kumari Gupta",
+    "address": "Vardhman Nagar, Near Jain Temple, Hindaun City, Karauli",
+    "pin": "322230",
+    "lat": 26.719616,
+    "lng": 76.979676,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK19750",
+    "name": "Saroj Jaitwal",
+    "address": "Katla Bazar, Hindaun City, Karauli",
+    "pin": "322230",
+    "lat": 26.720359,
+    "lng": 76.979166,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21325",
+    "name": "Mamta Sharma",
+    "address": "11, Tajpur House, Byepass Circle, Mandawara Road, Karauli",
+    "pin": "322230",
+    "lat": 26.719605,
+    "lng": 76.980153,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23018",
+    "name": "Kamlesh Sharma",
+    "address": "Baredi Ka Pura, Kyarda Khurd, Karauli",
+    "pin": "322230",
+    "lat": 26.719892,
+    "lng": 76.980237,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK16158",
+    "name": "Ranjeeta Goswami",
+    "address": "Village - Jamalpur Stand (Kheda), Karauli",
+    "pin": "322232",
+    "lat": 26.730232,
+    "lng": 76.97863,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23404",
+    "name": "Anguri Devi",
+    "address": "Gangapur Road, Kheda, Karauli",
+    "pin": "322234",
+    "lat": 26.640318,
+    "lng": 76.971717,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK11945",
+    "name": "Sushila Sharma",
+    "address": "Gomati Bhawan, Hindaun Road, In Front of Chungi Naka, Police Choki, Masalpur, Karauli",
+    "pin": "322241",
+    "lat": 26.534215,
+    "lng": 77.035612,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK14348",
+    "name": "Suman Jindal",
+    "address": "Shop No.3, Purani Truck Union Mandrayal Road, Karauli",
+    "pin": "322241",
+    "lat": 26.533846,
+    "lng": 77.035402,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK20218",
+    "name": "Neha Bansal",
+    "address": "MCG WI, New Hospital Building, Mandryl Road Karauli",
+    "pin": "322241",
+    "lat": 26.533178,
+    "lng": 77.036359,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24998",
+    "name": "Deepak Kumar Meena",
+    "address": "Main Gate , Upzila Chikitsalya , Mandrail, Karauli",
+    "pin": "322251",
+    "lat": 26.32115,
+    "lng": 77.226238,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24177",
+    "name": "Saloni Dagur",
+    "address": "Mahu Ibrahimpur, Behind of Govt School, Mahoo, Mahoo Ibrahimpur, Karauli",
+    "pin": "322254",
+    "lat": 26.826604,
+    "lng": 76.964158,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK15014",
+    "name": "Neha Bansal",
+    "address": "4, Govt. General Hospital Campus, Karauli",
+    "pin": "322255",
+    "lat": 26.502492,
+    "lng": 76.85767,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK13799",
+    "name": "Neelam Dave",
+    "address": "Near Govt. Hospital, Sabzi Mandi, Chauth Ka Barwara, Sawai Madhopur",
+    "pin": "322702",
+    "lat": 26.140511,
+    "lng": 76.204489,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23675",
+    "name": "Sawai Madhopur Upbhokta Wholesale Bhandar Limited",
+    "address": "2, Samudayik Sawasthay Kendra Ke Pass Bazriya Sawaima, Sawai Madhopur",
+    "pin": "322702",
+    "lat": 26.14146,
+    "lng": 76.205004,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK05148",
+    "name": "Mrs. Indu Devi",
+    "address": "Govt. Hospital Campus, Bundi",
+    "pin": "323001",
+    "lat": 25.386505,
+    "lng": 75.660008,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21915",
+    "name": "Anju Kumari Meena",
+    "address": "Police Line Road, Near Dr. Panwan Bharwaj, Bundi",
+    "pin": "323001",
+    "lat": 25.385843,
+    "lng": 75.659285,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24024",
+    "name": "Asha Sahu",
+    "address": "B-44, Gate No 4 Nainwa Road Sabji Mandi Ke Samne, Bundi",
+    "pin": "323001",
+    "lat": 25.386459,
+    "lng": 75.659235,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24046",
+    "name": "Anil Kumar Ranjan",
+    "address": "2, Kvss Bundi, Lanka Gate Road",
+    "pin": "323001",
+    "lat": 25.386959,
+    "lng": 75.659394,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24980",
+    "name": "Rampyari",
+    "address": "Shop-12, Govind Nagar,Devpura, Kota Road, Bundi",
+    "pin": "323001",
+    "lat": 25.386782,
+    "lng": 75.660307,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK13326",
+    "name": "Shakir Hussain",
+    "address": "Jawara GSS Ltd, Infront of Jawara Samiti, RPS Dam Main Road Rawatbhata, Rawatbhata, Chittorgarh",
+    "pin": "323307",
+    "lat": 24.896921,
+    "lng": 75.765135,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24048",
+    "name": "Mamta Nagar",
+    "address": "Shop No 2, Gurudware Ke Samne, Main Road Keshoraipatan Tehsil, Bundi",
+    "pin": "323601",
+    "lat": 25.299539,
+    "lng": 75.935534,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK15216",
+    "name": "Bhagwan Saini",
+    "address": "001, Ramdhan Choraha, Railway Station Main road, Bundi",
+    "pin": "323603",
+    "lat": 25.517273,
+    "lng": 76.215786,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK19752",
+    "name": "Arjun Lal",
+    "address": "C.H.C. Campus Lakheri, Tehsil Indergarh, Lakheri, Bundi",
+    "pin": "323603",
+    "lat": 25.517033,
+    "lng": 76.21668,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK13941",
+    "name": "Rakesh Kumar Nagar",
+    "address": "Opp. CHC, Indergarh Road, Karwar, Nainwan, Bundi",
+    "pin": "323616",
+    "lat": 25.575309,
+    "lng": 76.003655,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK09363",
+    "name": "Anita Mittal",
+    "address": "Campus M.B.S Hospital, Nayapura, Kota",
+    "pin": "324001",
+    "lat": 25.204517,
+    "lng": 75.859088,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK09555",
+    "name": "Shakuntla Sharma",
+    "address": "front of bhagwati misthan bhandar gayatri vihar bajrang nagar main road, Kota",
+    "pin": "324001",
+    "lat": 25.205386,
+    "lng": 75.858931,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK12744",
+    "name": "Teena Nagar",
+    "address": "Shop No.03, Braj Vihar Devli Arab, In front of Shubham Reso, Borkhera, Kota",
+    "pin": "324001",
+    "lat": 25.20468,
+    "lng": 75.858388,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22576",
+    "name": "Indra Bai",
+    "address": "Shop No. 4, H.No. 59, Samriddhi Royal, Behind Police Station, Borkhera, Baran Road, Kota",
+    "pin": "324001",
+    "lat": 25.205004,
+    "lng": 75.859475,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22663",
+    "name": "Raju Bai",
+    "address": "Shop No. 99, H. No. 99/109, Infront of Anil Kirana Store, Bajrang Nagar Main Road, Kota",
+    "pin": "324001",
+    "lat": 25.205596,
+    "lng": 75.858617,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23350",
+    "name": "Shyam Swaroop Meena",
+    "address": "Shop No. 07, Plot No. 09, Vijay Nagar, Baran Road, Borkhera, Kota",
+    "pin": "324001",
+    "lat": 25.205454,
+    "lng": 75.859152,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK25172",
+    "name": "ARUNA NAGAR",
+    "address": "SHOP NO.1&2,MAIN BARAN ROAD, PLOT NO- C,SHIV ENCLAVE,BORKHERA,KOTA",
+    "pin": "324001",
+    "lat": 25.205467,
+    "lng": 75.858731,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK13049",
+    "name": "Satyanarayan",
+    "address": "Shop No.1, Laxman Vihar, Kalatalab Main Road, Purohiy Ji Tapri, Tiranga Chauraha, Badi Canal Roa, Kota",
+    "pin": "324002",
+    "lat": 25.210506,
+    "lng": 75.889253,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK15806",
+    "name": "Vimla Kumari (Proprietor Of Delux Pharma)",
+    "address": "Gate No.02, Near Rail Coach Restaurant, Circulation Area Barmer Railway Station",
+    "pin": "324002",
+    "lat": 25.210479,
+    "lng": 75.890248,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22388",
+    "name": "Mamta Nagar",
+    "address": "Shop No. 2, Near Ankleshriya Family Dental Clinic, Infront of HP Petrol Pump, Station Road, Bhimganj, Kota",
+    "pin": "324002",
+    "lat": 25.210297,
+    "lng": 75.888998,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23236",
+    "name": "Ranjani",
+    "address": "Shop No 01, Saraswati Colony, Gali No. 01, Roteda Road, Kota Jn",
+    "pin": "324002",
+    "lat": 25.20983,
+    "lng": 75.889273,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK20151",
+    "name": "Shakuntla Nagar",
+    "address": "Shop No. 01, Survey No. 1088/30, Main Road, Indra Gandhi Nagar, D.C.M. Circle, Kota",
+    "pin": "324004",
+    "lat": 25.13215,
+    "lng": 75.894533,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22348",
+    "name": "Bharti Mishra",
+    "address": "Plot No. 159, Mansarovar Colony, Raipura Kaithoon Road, Raipura, Kota",
+    "pin": "324004",
+    "lat": 25.132496,
+    "lng": 75.893755,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK03188",
+    "name": "Bhupendra Singh Jain",
+    "address": "Near Gyanic OPD New Medical college campus Rangbari road, Kota",
+    "pin": "324005",
+    "lat": 25.141306,
+    "lng": 75.849947,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK10561",
+    "name": "Trapti Sharma",
+    "address": "G. Floor H. No.8-B-2, Mahaveer Nagar Third, Opp. SBI, Near Amber Dairy Rangbari Road, Kota",
+    "pin": "324005",
+    "lat": 25.141505,
+    "lng": 75.849742,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK13364",
+    "name": "Santosh Devi Baregama",
+    "address": "217, Santoshi Nagar Main Road, Opposite Mahaveer Nagar Ext.3, Ladpura, Kota",
+    "pin": "324005",
+    "lat": 25.141038,
+    "lng": 75.850293,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21918",
+    "name": "Vimlesh Baregama",
+    "address": "18, Shila Choudhary Road, Talwandi, Kota",
+    "pin": "324005",
+    "lat": 25.140286,
+    "lng": 75.849946,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22387",
+    "name": "Seema Nagar",
+    "address": "Shop No. 6, H. No. 1-D-1, SFS Sheela Chaudhary, Main Road, Talwandi, Kota",
+    "pin": "324005",
+    "lat": 25.140891,
+    "lng": 75.850472,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24722",
+    "name": "Pinky Pareta",
+    "address": "SHOP NO. 5, PLOT NO. 6-7, , INFORNT OF SHAGUN GARDEN, , KRISHNA NAGAR, RANGBARI,, Kota",
+    "pin": "324005",
+    "lat": 25.140327,
+    "lng": 75.849663,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24749",
+    "name": "Kiran Kumari Nagar",
+    "address": "Shop 1-2, 1 Ta 13 Vigyan Nagar, Near Dinesh Gas Agency, Vigyan Nagar, Kota",
+    "pin": "324005",
+    "lat": 25.141289,
+    "lng": 75.849646,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24773",
+    "name": "Meena Nagar",
+    "address": "Shop No.-5, H No.- 3-N-19,20, Mahaveer Nagar, Vistar Yojna, Kota",
+    "pin": "324005",
+    "lat": 25.140758,
+    "lng": 75.849229,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23434",
+    "name": "Beena Bairwa",
+    "address": "Shop No. 02, District Hospital, Kota",
+    "pin": "324006",
+    "lat": 25.177205,
+    "lng": 75.838419,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24896",
+    "name": "Nishi saxena",
+    "address": "Shop No. 04, Plot No. 15-16, Behind Mangaleshwar Mahadev Mandir, Gulab Bari Jaipur Golden, Rampura, Kota",
+    "pin": "324006",
+    "lat": 25.177794,
+    "lng": 75.839193,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24797",
+    "name": "Suman Nagar",
+    "address": "SHOP , HOTEL KING WINGS, NEAR HP PETROL PUMP, KOTRI CHAURAHA, KOTA,",
+    "pin": "324007",
+    "lat": 25.167142,
+    "lng": 75.85387,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK18039",
+    "name": "Mamta Nagar",
+    "address": "Shop No. 02, Bhatia House, Riddhiraj Tower ke Pass, Kunhari, Kota",
+    "pin": "324008",
+    "lat": 25.20258,
+    "lng": 75.819037,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK19915",
+    "name": "Anita Parth",
+    "address": "Shop No. 10, Plot No. 08, Riddhi Siddhi Vihar, Balita Main Road, Kunhari, Kota",
+    "pin": "324008",
+    "lat": 25.203021,
+    "lng": 75.819982,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK22321",
+    "name": "Supriya Gupta",
+    "address": "Agrasen Academy Sr. Sec. School, , 467 Hanumat Sadan, , Behind R.S.E.B. Colony, Sakatpura, Kota",
+    "pin": "324008",
+    "lat": 25.202332,
+    "lng": 75.819092,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24849",
+    "name": "Vishakha Gautam",
+    "address": "H. No. 8, , Naka Chungi, , Kunhari, Kota",
+    "pin": "324008",
+    "lat": 25.202369,
+    "lng": 75.818882,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK15558",
+    "name": "Shweta Patani",
+    "address": "Shop No.2, Plot No. 717, Near Teen Batti Choraha, Basant Vihar, Dadabari Road, Kota",
+    "pin": "324009",
+    "lat": 24.631645,
+    "lng": 75.890049,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK19554",
+    "name": "Neelam Bhardwaj",
+    "address": "Shop No.1, H.No. 1-KA-1, Infornt of Dadabari Post Office, Dadabari, Kota",
+    "pin": "324009",
+    "lat": 24.63168,
+    "lng": 75.890475,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24789",
+    "name": "Kamlesh Jain",
+    "address": "SHOP NO. 01, GROUND FLOOR, HOTEL , VANDANA KATLA, NEAR GHATOTKACH CHORAHA, , MAHAVEER NAGAR, Kota",
+    "pin": "324009",
+    "lat": 24.632603,
+    "lng": 75.890957,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24772",
+    "name": "Riya Choudhary",
+    "address": "Shop No.-152-153B, Shrinathpuram, Kota, Kota",
+    "pin": "324010",
+    "lat": 25.038169,
+    "lng": 75.762101,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24047",
+    "name": "Neetu Jain",
+    "address": "Sangod Main Road, Kaithoon,, Kota",
+    "pin": "325001",
+    "lat": 25.089113,
+    "lng": 76.009942,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24846",
+    "name": "Khushi Kothari",
+    "address": "Piplada Road, Itawa, Tehsil Piplada, Kota",
+    "pin": "325004",
+    "lat": 25.523569,
+    "lng": 76.399443,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK20428",
+    "name": "Chetna Nagar",
+    "address": "2, Dev Niwas, Siswali Road, Near Hospital Road, Baran",
+    "pin": "325202",
+    "lat": 25.095566,
+    "lng": 76.285003,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24791",
+    "name": "Rina Nagar",
+    "address": "NEAR KHADI KI PULIYA,, MAIN KOTA ITAWA ROAD, , SULTANPUR TEHSIL DIGOD",
+    "pin": "325204",
+    "lat": 25.331747,
+    "lng": 76.191206,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK06006",
+    "name": "Mr. Madan Lal Sharma",
+    "address": "3, Govt. Hospital campus, Baran",
+    "pin": "325205",
+    "lat": 25.037824,
+    "lng": 76.53225,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK18855",
+    "name": "Hemlata Jain",
+    "address": "0, Dharmada Chauraha, Hospital Road, Baran",
+    "pin": "325205",
+    "lat": 25.037828,
+    "lng": 76.531966,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24347",
+    "name": "Hemant Suman",
+    "address": "Shop No. 02, H No. 55, Baran Jhalawar Road, Balaji Medical Ke Samne, New Nakoda Colony",
+    "pin": "325205",
+    "lat": 25.037359,
+    "lng": 76.531517,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK16627",
+    "name": "Seema",
+    "address": "Govt. Hospital Parisar, Kelwara, Shahabad, Baran",
+    "pin": "325216",
+    "lat": 25.107194,
+    "lng": 76.64507,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23819",
+    "name": "Rajesh Kumar Meena",
+    "address": "Sub District Hospital Parisar, Kelwara, Baran",
+    "pin": "325224",
+    "lat": 25.033734,
+    "lng": 76.827859,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK12108",
+    "name": "Gordhan Lal Gocher",
+    "address": "Govt. CHC, Kota",
+    "pin": "325602",
+    "lat": 24.85326,
+    "lng": 76.128854,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK09919",
+    "name": "Kamal Kant Mittal",
+    "address": "Shop no.4, SRG Hospital Campus, Jhalawar",
+    "pin": "326001",
+    "lat": 24.609934,
+    "lng": 76.241687,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24472",
+    "name": "Mastram Meena",
+    "address": "Shop N 3Rd, Satellite Hospital Parisar Sunel Road, Jhalawar",
+    "pin": "326023",
+    "lat": 24.5034,
+    "lng": 76.204429,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24966",
+    "name": "Manish Kumar Meena",
+    "address": "8, Near Government Hospital, Bhawanimandi The Pachpahar, Jhalawar",
+    "pin": "326502",
+    "lat": 24.436405,
+    "lng": 75.872333,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK15468",
+    "name": "Rahul Kahmora",
+    "address": "05, Kolvi Gram Sewa Sahkari Samiti Ltd, Kundla Road, Rajendrapur Urf Gram Kolvi Chaumahla, Jhalawar",
+    "pin": "326515",
+    "lat": 23.890099,
+    "lng": 75.58191,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK17405",
+    "name": "Ravi Kumar Aheer",
+    "address": "Shop No. 1, Shree Krishna Vihar, Pratap Pura, Rawatbhata Road, Kota",
+    "pin": "326518",
+    "lat": 24.816581,
+    "lng": 75.907182,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24750",
+    "name": "Ansuya Nagar",
+    "address": "Main Road, , Near Pannalal Chauraha, Bazar No. 03, , Ramganjmandi Tehsil Ramganjmandi Distt. Kota ,",
+    "pin": "326519",
+    "lat": 24.629728,
+    "lng": 75.966506,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24751",
+    "name": "Pramila Nagar",
+    "address": "Plot, No. 03, Near District Govt. Hospital. Goverdhanpura, Tehsil- Ramganjmandi , Ramganj Mandi, Kot, Kota",
+    "pin": "326519",
+    "lat": 24.629111,
+    "lng": 75.965636,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK21777",
+    "name": "Kanchan Mali",
+    "address": "Rati Talai, Mohan Colony, Ganesh Colony, Near Raj Sahara Lab, Banswara",
+    "pin": "327001",
+    "lat": 23.568428,
+    "lng": 74.4935,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK24627",
+    "name": "Anjna",
+    "address": "6, MG Hospital Campus, Banswara",
+    "pin": "327001",
+    "lat": 23.569564,
+    "lng": 74.493701,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK25074",
+    "name": "meena kharadi",
+    "address": "on the premises situated at 02,VAKA,GHALKIYA,BANSWARA",
+    "pin": "327001",
+    "lat": 23.569192,
+    "lng": 74.493956,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23594",
+    "name": "Yogendra Singh Sisodia",
+    "address": "02, Community Health Centre Area, Partapur, Banswara",
+    "pin": "327024",
+    "lat": 23.591444,
+    "lng": 74.176096,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK06050",
+    "name": "Mr. Avtar Singh",
+    "address": "Campus Sadar Hospital, Near General Hospital, Dholpur",
+    "pin": "328001",
+    "lat": 26.726022,
+    "lng": 77.899267,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK12332",
+    "name": "Neeraj Jain",
+    "address": "14/341, Ghanta Ghar Road, Ram Nagar Colony, Dholpur",
+    "pin": "328001",
+    "lat": 26.726861,
+    "lng": 77.898811,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK23569",
+    "name": "Chandrabhan Parashar",
+    "address": "GH Opd BHU Tal, Govt Hospital, Dholpur",
+    "pin": "328001",
+    "lat": 26.727029,
+    "lng": 77.899131,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK12985",
+    "name": "Ravi Kant Goswami",
+    "address": "Bachan Palace, Gumat Raod, Dholpur",
+    "pin": "328021",
+    "lat": 26.63582,
+    "lng": 77.612872,
+    "phone": "",
+    "state": "Rajasthan"
+  },
+  {
+    "kendra_code": "PMBJK16155",
+    "name": "Dheeraj Mittal",
+    "address": "Maharaj Baagh, Near Rodways Bus Stand, Dholpur",
+    "pin": "328021",
+    "lat": 26.636169,
+    "lng": 77.612835,
+    "phone": "",
+    "state": "Rajasthan"
+  }
+]

@@ -1,62 +1,506 @@
 {
   "11": {
-    "lat": 28.627675,
-    "lng": 77.21,
-    "count": 4,
-    "state": "Delhi"
+    "lat": 28.644797,
+    "lng": 77.175555,
+    "count": 778,
+    "state": "Delhi",
+    "isDemo": false
   },
   "12": {
-    "lat": 28.472375,
-    "lng": 77.014325,
-    "count": 4,
-    "state": "Haryana"
+    "lat": 28.59648,
+    "lng": 76.612603,
+    "count": 417,
+    "state": "Haryana",
+    "isDemo": false
+  },
+  "13": {
+    "lat": 29.752947,
+    "lng": 76.871272,
+    "count": 202,
+    "state": "Haryana",
+    "isDemo": false
+  },
+  "14": {
+    "lat": 31.02384,
+    "lng": 75.821376,
+    "count": 492,
+    "state": "Punjab",
+    "isDemo": false
+  },
+  "15": {
+    "lat": 30.259141,
+    "lng": 74.835285,
+    "count": 111,
+    "state": "Punjab",
+    "isDemo": false
+  },
+  "16": {
+    "lat": 30.728249,
+    "lng": 76.551654,
+    "count": 30,
+    "state": "Chandigarh",
+    "isDemo": false
+  },
+  "17": {
+    "lat": 31.671334,
+    "lng": 76.693191,
+    "count": 83,
+    "state": "Himachal Pradesh",
+    "isDemo": false
+  },
+  "18": {
+    "lat": 32.662904,
+    "lng": 74.931094,
+    "count": 192,
+    "state": "Jammu And Kashmir",
+    "isDemo": false
+  },
+  "19": {
+    "lat": 33.805722,
+    "lng": 74.667868,
+    "count": 210,
+    "state": "Jammu And Kashmir",
+    "isDemo": false
   },
   "20": {
-    "lat": 28.590767,
-    "lng": 77.343533,
-    "count": 3,
-    "state": "Uttar Pradesh"
+    "lat": 27.28202,
+    "lng": 78.668921,
+    "count": 857,
+    "state": "Uttar Pradesh",
+    "isDemo": false
+  },
+  "21": {
+    "lat": 25.509882,
+    "lng": 81.217352,
+    "count": 253,
+    "state": "Uttar Pradesh",
+    "isDemo": false
+  },
+  "22": {
+    "lat": 26.410841,
+    "lng": 81.710279,
+    "count": 952,
+    "state": "Uttar Pradesh",
+    "isDemo": false
+  },
+  "23": {
+    "lat": 24.482102,
+    "lng": 82.824753,
+    "count": 214,
+    "state": "Uttar Pradesh",
+    "isDemo": false
+  },
+  "24": {
+    "lat": 29.060802,
+    "lng": 78.484651,
+    "count": 841,
+    "state": "Uttar Pradesh",
+    "isDemo": false
+  },
+  "25": {
+    "lat": 29.138758,
+    "lng": 77.673321,
+    "count": 288,
+    "state": "Uttar Pradesh",
+    "isDemo": false
+  },
+  "26": {
+    "lat": 28.441384,
+    "lng": 80.15344,
+    "count": 343,
+    "state": "Uttar Pradesh",
+    "isDemo": false
+  },
+  "27": {
+    "lat": 26.202085,
+    "lng": 82.949603,
+    "count": 910,
+    "state": "Uttar Pradesh",
+    "isDemo": false
+  },
+  "28": {
+    "lat": 26.376005,
+    "lng": 78.311484,
+    "count": 334,
+    "state": "Uttar Pradesh",
+    "isDemo": false
   },
   "30": {
-    "lat": 26.892133,
-    "lng": 75.815033,
-    "count": 3,
-    "state": "Rajasthan"
+    "lat": 26.81199,
+    "lng": 75.640183,
+    "count": 474,
+    "state": "Rajasthan",
+    "isDemo": false
+  },
+  "31": {
+    "lat": 24.813094,
+    "lng": 74.186894,
+    "count": 55,
+    "state": "Rajasthan",
+    "isDemo": false
+  },
+  "32": {
+    "lat": 26.009477,
+    "lng": 76.517941,
+    "count": 138,
+    "state": "Rajasthan",
+    "isDemo": false
+  },
+  "33": {
+    "lat": 28.532344,
+    "lng": 74.624496,
+    "count": 164,
+    "state": "Rajasthan",
+    "isDemo": false
+  },
+  "34": {
+    "lat": 26.420628,
+    "lng": 72.997527,
+    "count": 145,
+    "state": "Rajasthan",
+    "isDemo": false
+  },
+  "35": {
+    "lat": 23.032704,
+    "lng": 72.537554,
+    "count": 2,
+    "state": "Gujarat",
+    "isDemo": false
+  },
+  "36": {
+    "lat": 21.949766,
+    "lng": 70.809321,
+    "count": 287,
+    "state": "Gujarat",
+    "isDemo": false
+  },
+  "37": {
+    "lat": 23.219144,
+    "lng": 69.716876,
+    "count": 52,
+    "state": "Gujarat",
+    "isDemo": false
+  },
+  "38": {
+    "lat": 22.908282,
+    "lng": 72.694352,
+    "count": 379,
+    "state": "Gujarat",
+    "isDemo": false
+  },
+  "39": {
+    "lat": 20.952859,
+    "lng": 73.018899,
+    "count": 353,
+    "state": "Gujarat",
+    "isDemo": false
   },
   "40": {
-    "lat": 18.968167,
-    "lng": 72.837633,
-    "count": 3,
-    "state": "Maharashtra"
+    "lat": 18.907972,
+    "lng": 72.951468,
+    "count": 242,
+    "state": "Maharashtra",
+    "isDemo": false
   },
   "41": {
-    "lat": 18.5204,
-    "lng": 73.8444,
-    "count": 3,
-    "state": "Maharashtra"
+    "lat": 17.996688,
+    "lng": 74.884238,
+    "count": 246,
+    "state": "Maharashtra",
+    "isDemo": false
+  },
+  "42": {
+    "lat": 19.88198,
+    "lng": 73.976528,
+    "count": 106,
+    "state": "Maharashtra",
+    "isDemo": false
+  },
+  "43": {
+    "lat": 19.438688,
+    "lng": 76.45638,
+    "count": 125,
+    "state": "Maharashtra",
+    "isDemo": false
+  },
+  "44": {
+    "lat": 20.675772,
+    "lng": 77.928764,
+    "count": 120,
+    "state": "Maharashtra",
+    "isDemo": false
+  },
+  "45": {
+    "lat": 22.88479,
+    "lng": 75.712356,
+    "count": 289,
+    "state": "Madhya Pradesh",
+    "isDemo": false
+  },
+  "46": {
+    "lat": 23.16851,
+    "lng": 77.320713,
+    "count": 137,
+    "state": "Madhya Pradesh",
+    "isDemo": false
+  },
+  "47": {
+    "lat": 25.280388,
+    "lng": 78.63404,
+    "count": 139,
+    "state": "Madhya Pradesh",
+    "isDemo": false
+  },
+  "48": {
+    "lat": 23.396401,
+    "lng": 80.404787,
+    "count": 164,
+    "state": "Madhya Pradesh",
+    "isDemo": false
+  },
+  "49": {
+    "lat": 21.467408,
+    "lng": 81.747316,
+    "count": 378,
+    "state": "Chhattisgarh",
+    "isDemo": false
   },
   "50": {
-    "lat": 17.396633,
-    "lng": 78.4651,
+    "lat": 17.890979,
+    "lng": 78.711707,
+    "count": 240,
+    "state": "Telangana",
+    "isDemo": false
+  },
+  "51": {
+    "lat": 14.470038,
+    "lng": 78.274299,
+    "count": 104,
+    "state": "Andhra Pradesh",
+    "isDemo": false
+  },
+  "52": {
+    "lat": 16.116253,
+    "lng": 80.336794,
+    "count": 119,
+    "state": "Andhra Pradesh",
+    "isDemo": false
+  },
+  "53": {
+    "lat": 17.457509,
+    "lng": 82.547923,
+    "count": 112,
+    "state": "Andhra Pradesh",
+    "isDemo": false
+  },
+  "54": {
+    "lat": 15.300882,
+    "lng": 75.656386,
     "count": 3,
-    "state": "Telangana"
+    "state": "Karnataka",
+    "isDemo": false
   },
   "56": {
-    "lat": 12.9579,
-    "lng": 77.5901,
-    "count": 3,
-    "state": "Karnataka"
+    "lat": 12.986292,
+    "lng": 77.591599,
+    "count": 641,
+    "state": "Karnataka",
+    "isDemo": false
+  },
+  "57": {
+    "lat": 13.128047,
+    "lng": 75.811485,
+    "count": 693,
+    "state": "Karnataka",
+    "isDemo": false
+  },
+  "58": {
+    "lat": 15.930292,
+    "lng": 76.087157,
+    "count": 497,
+    "state": "Karnataka",
+    "isDemo": false
+  },
+  "59": {
+    "lat": 16.096131,
+    "lng": 74.704688,
+    "count": 34,
+    "state": "Karnataka",
+    "isDemo": false
   },
   "60": {
-    "lat": 13.083233,
-    "lng": 80.2695,
-    "count": 3,
-    "state": "Tamil Nadu"
+    "lat": 12.621364,
+    "lng": 79.926702,
+    "count": 560,
+    "state": "Tamil Nadu",
+    "isDemo": false
+  },
+  "61": {
+    "lat": 10.674541,
+    "lng": 79.373233,
+    "count": 139,
+    "state": "Tamil Nadu",
+    "isDemo": false
+  },
+  "62": {
+    "lat": 9.618596,
+    "lng": 77.986467,
+    "count": 541,
+    "state": "Tamil Nadu",
+    "isDemo": false
+  },
+  "63": {
+    "lat": 11.803663,
+    "lng": 78.326427,
+    "count": 359,
+    "state": "Tamil Nadu",
+    "isDemo": false
+  },
+  "64": {
+    "lat": 11.039017,
+    "lng": 77.040951,
+    "count": 169,
+    "state": "Tamil Nadu",
+    "isDemo": false
+  },
+  "65": {
+    "lat": 11.208714,
+    "lng": 78.553023,
+    "count": 1,
+    "state": "Tamil Nadu",
+    "isDemo": false
+  },
+  "67": {
+    "lat": 11.55615,
+    "lng": 75.936544,
+    "count": 767,
+    "state": "Kerala",
+    "isDemo": false
+  },
+  "68": {
+    "lat": 10.141865,
+    "lng": 76.427297,
+    "count": 804,
+    "state": "Kerala",
+    "isDemo": false
+  },
+  "69": {
+    "lat": 8.797404,
+    "lng": 76.767299,
+    "count": 416,
+    "state": "Kerala",
+    "isDemo": false
   },
   "70": {
-    "lat": 22.561533,
-    "lng": 88.351733,
-    "count": 3,
-    "state": "West Bengal"
+    "lat": 22.542795,
+    "lng": 88.368081,
+    "count": 364,
+    "state": "West Bengal",
+    "isDemo": false
+  },
+  "71": {
+    "lat": 22.959152,
+    "lng": 87.966635,
+    "count": 358,
+    "state": "West Bengal",
+    "isDemo": false
+  },
+  "72": {
+    "lat": 22.51898,
+    "lng": 87.432027,
+    "count": 162,
+    "state": "West Bengal",
+    "isDemo": false
+  },
+  "73": {
+    "lat": 26.078755,
+    "lng": 88.432783,
+    "count": 132,
+    "state": "West Bengal",
+    "isDemo": false
+  },
+  "74": {
+    "lat": 22.488679,
+    "lng": 88.671448,
+    "count": 202,
+    "state": "West Bengal",
+    "isDemo": false
+  },
+  "75": {
+    "lat": 20.679336,
+    "lng": 86.098177,
+    "count": 710,
+    "state": "Odisha",
+    "isDemo": false
+  },
+  "76": {
+    "lat": 20.333362,
+    "lng": 84.106981,
+    "count": 227,
+    "state": "Odisha",
+    "isDemo": false
+  },
+  "77": {
+    "lat": 22.094497,
+    "lng": 84.485538,
+    "count": 13,
+    "state": "Odisha",
+    "isDemo": false
+  },
+  "78": {
+    "lat": 26.02917,
+    "lng": 92.487589,
+    "count": 216,
+    "state": "Assam",
+    "isDemo": false
+  },
+  "79": {
+    "lat": 25.107132,
+    "lng": 93.15273,
+    "count": 232,
+    "state": "Manipur",
+    "isDemo": false
+  },
+  "80": {
+    "lat": 25.420581,
+    "lng": 85.099787,
+    "count": 307,
+    "state": "Bihar",
+    "isDemo": false
+  },
+  "81": {
+    "lat": 24.867781,
+    "lng": 86.481329,
+    "count": 123,
+    "state": "Bihar",
+    "isDemo": false
+  },
+  "82": {
+    "lat": 23.796421,
+    "lng": 84.229624,
+    "count": 194,
+    "state": "Jharkhand",
+    "isDemo": false
+  },
+  "83": {
+    "lat": 23.035623,
+    "lng": 85.612224,
+    "count": 78,
+    "state": "Jharkhand",
+    "isDemo": false
+  },
+  "84": {
+    "lat": 26.258873,
+    "lng": 85.186991,
+    "count": 823,
+    "state": "Bihar",
+    "isDemo": false
+  },
+  "85": {
+    "lat": 25.690995,
+    "lng": 86.660545,
+    "count": 214,
+    "state": "Bihar",
+    "isDemo": false
   }
 }

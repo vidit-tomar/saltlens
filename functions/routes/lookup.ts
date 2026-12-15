@@ -8,10 +8,8 @@ import type {
   NormalizedMedicine,
 } from '../../shared/types.ts';
 import {
-  findCdscoBans,
   findCheaperBranded,
   findExactBrand,
-  findNppaCeiling,
   findPmbiMatch,
 } from '../lib/db_queries.ts';
 import type { ApiBindings } from '../lib/env.ts';
@@ -163,17 +161,46 @@ lookupRoutes.post('/', async (c) => {
         ? await findExactBrand(c.env.DB, item.brandName)
         : null;
 
+      const inferredFromBrand =
+        !prescribedBrand && item.brandName ? normalizeMedicine(item.brandName) : null;
+
       let normalized: NormalizedMedicine;
       if (item.salts && item.salts.length > 0) {
         normalized = normalizeStructuredMedicine(item.salts, {
-          releaseType: item.releaseType ?? prescribedBrand?.releaseType,
-          dosageForm: item.dosageForm ?? prescribedBrand?.dosageForm,
+          releaseType:
+            item.releaseType ??
+            prescribedBrand?.releaseType ??
+            (inferredFromBrand && inferredFromBrand.releaseType !== 'IR'
+              ? inferredFromBrand.releaseType
+              : undefined),
+          dosageForm:
+            item.dosageForm ??
+            prescribedBrand?.dosageForm ??
+            (inferredFromBrand && inferredFromBrand.dosageForm !== 'other'
+              ? inferredFromBrand.dosageForm
+              : undefined),
         });
       } else if (item.rawText) {
         normalized = normalizeMedicine(item.rawText, {
           releaseType: item.releaseType ?? prescribedBrand?.releaseType,
           dosageForm: item.dosageForm ?? prescribedBrand?.dosageForm,
         });
+        if (
+          inferredFromBrand &&
+          ((normalized.dosageForm === 'other' && inferredFromBrand.dosageForm !== 'other') ||
+            (normalized.releaseType === 'IR' && inferredFromBrand.releaseType !== 'IR'))
+        ) {
+          normalized = normalizeMedicine(item.rawText, {
+            releaseType:
+              item.releaseType ??
+              prescribedBrand?.releaseType ??
+              (normalized.releaseType !== 'IR' ? normalized.releaseType : inferredFromBrand.releaseType),
+            dosageForm:
+              item.dosageForm ??
+              prescribedBrand?.dosageForm ??
+              (normalized.dosageForm !== 'other' ? normalized.dosageForm : inferredFromBrand.dosageForm),
+          });
+        }
       } else if (prescribedBrand) {
         normalized = normalizeStructuredMedicine(
           prescribedBrand.salts.map((s) => ({ salt: s.canonicalSalt, strength: s.strength })),
@@ -189,11 +216,9 @@ lookupRoutes.post('/', async (c) => {
         });
       }
 
-      const [pmbiMatch, brandedExactMatches, nppaRow, cdscoMatches] = await Promise.all([
+      const [pmbiMatch, brandedExactMatches] = await Promise.all([
         findPmbiMatch(c.env.DB, normalized.exactMatchKey),
         findCheaperBranded(c.env.DB, normalized.exactMatchKey, 6),
-        findNppaCeiling(c.env.DB, normalized.exactMatchKey),
-        findCdscoBans(c.env.DB, normalized.saltSignature),
       ]);
 
       const cheaperBranded = brandedExactMatches
@@ -205,19 +230,6 @@ lookupRoutes.post('/', async (c) => {
         prescribedBrand?.unitPriceInr ?? null,
       );
       const unitsPerMonth = estimateMonthlyUnits(item.frequency);
-
-      const nppaCeiling = nppaRow
-        ? {
-            formulationDesc: nppaRow.formulation_desc,
-            ceilingPricePerUnit: nppaRow.ceiling_price_per_unit,
-            unitDesc: nppaRow.unit_desc,
-            notificationRef: nppaRow.notification_ref,
-            effectiveDate: nppaRow.effective_date,
-            aboveCeiling:
-              baselineUnitPriceInr !== null &&
-              baselineUnitPriceInr > nppaRow.ceiling_price_per_unit + 0.0001,
-          }
-        : null;
 
       const savings = computeSavings(
         baselineUnitPriceInr,
@@ -234,11 +246,6 @@ lookupRoutes.post('/', async (c) => {
         baselineUnitPriceInr,
         pmbiMatch,
         cheaperBranded,
-        nppaCeiling,
-        cdscoBan: {
-          isBanned: cdscoMatches.length > 0,
-          matches: cdscoMatches,
-        },
         savings,
       };
     }),
@@ -253,8 +260,6 @@ lookupRoutes.post('/', async (c) => {
     ),
     itemCount: results.length,
     ntiCount: results.filter((r) => r.normalized.isNti).length,
-    bannedCount: results.filter((r) => r.cdscoBan.isBanned).length,
-    aboveCeilingCount: results.filter((r) => Boolean(r.nppaCeiling?.aboveCeiling)).length,
   };
 
   const payload: LookupResponse = { ok: true, items: results, summary };

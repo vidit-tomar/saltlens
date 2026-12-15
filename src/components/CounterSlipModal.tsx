@@ -143,7 +143,9 @@ export function CounterSlipModal({
               {t.slip.nearestKendra}: {nearestKendra.name} ({nearestKendra.kendra_code})
             </p>
             <p className="mt-0.5 font-mono text-[11px] text-[#5A5144]">
-              Tel: {nearestKendra.phone} · PIN {nearestKendra.pin}
+              {nearestKendra.phone.trim()
+                ? `Tel: ${nearestKendra.phone.trim()} · PIN ${nearestKendra.pin}`
+                : `PIN ${nearestKendra.pin} · ${nearestKendra.address}`}
             </p>
           </div>
         )}

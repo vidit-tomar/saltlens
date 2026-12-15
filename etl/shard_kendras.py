@@ -5,12 +5,16 @@ from __future__ import annotations
 import argparse
 from collections import Counter, defaultdict
 import csv
+import hashlib
 import json
+import math
 from pathlib import Path
 import re
+import statistics
 from typing import Any, Mapping, Optional, Sequence
 
-PIN_RE = re.compile(r"\b(\d{6})\b")
+PIN_RE = re.compile(r"\b([1-9][0-9]{5})\b")
+DEFAULT_PINCODES_CSV = Path("etl/raw/india_pincodes_latlng.csv")
 
 SAMPLE_KENDRAS: list[dict[str, Any]] = [
     # Delhi (PIN prefix 11)
@@ -362,28 +366,210 @@ def _clean_phone(raw: str) -> str:
     return digits
 
 
+PIN2_REGION_CENTROIDS: dict[str, tuple[float, float]] = {
+    "11": (28.6139, 77.2090),  # Delhi
+    "12": (28.4595, 77.0266),  # South Haryana / Gurugram
+    "13": (29.6857, 76.9905),  # North Haryana / Karnal
+    "14": (30.9010, 75.8573),  # Central Punjab / Ludhiana
+    "15": (30.4021, 74.0277),  # West Punjab / Bathinda
+    "16": (30.7333, 76.7794),  # Chandigarh
+    "17": (31.1048, 77.1734),  # Himachal Pradesh
+    "18": (32.7266, 74.8570),  # Jammu
+    "19": (34.0837, 74.7973),  # Kashmir / Ladakh
+    "20": (28.4744, 77.5040),  # Noida / Western UP
+    "21": (25.4358, 81.8463),  # Prayagraj / UP
+    "22": (26.8467, 80.9462),  # Lucknow / Central UP
+    "23": (25.3176, 82.9739),  # Varanasi / UP
+    "24": (29.3803, 79.4636),  # Bareilly / Uttarakhand
+    "25": (28.9845, 77.7064),  # Meerut / UP
+    "26": (29.2183, 79.5130),  # Kumaon / UP
+    "27": (26.7606, 83.3732),  # Gorakhpur / East UP
+    "28": (27.1767, 78.0081),  # Agra / UP
+    "30": (26.9124, 75.7873),  # Jaipur / Rajasthan
+    "31": (24.5854, 73.7125),  # Udaipur / Rajasthan
+    "32": (25.2138, 75.8648),  # Kota / Rajasthan
+    "33": (28.0229, 73.3119),  # Bikaner / Sikar
+    "34": (26.2389, 73.0243),  # Jodhpur / Rajasthan
+    "35": (23.0225, 72.5714),  # Gujarat
+    "36": (22.3039, 70.8022),  # Rajkot / Saurashtra
+    "37": (23.2420, 69.6669),  # Kutch / Gujarat
+    "38": (23.0225, 72.5714),  # Ahmedabad / Gujarat
+    "39": (21.1702, 72.8311),  # Surat / South Gujarat
+    "40": (19.0760, 72.8777),  # Mumbai / Konkan / Goa
+    "41": (18.5204, 73.8567),  # Pune / West Maharashtra
+    "42": (19.9975, 73.7898),  # Nashik / North Maharashtra
+    "43": (19.8762, 75.3433),  # Marathwada / Maharashtra
+    "44": (21.1458, 79.0882),  # Nagpur / Vidarbha
+    "45": (22.7196, 75.8577),  # Indore / MP
+    "46": (23.2599, 77.4126),  # Bhopal / MP
+    "47": (26.2183, 78.1828),  # Gwalior / MP
+    "48": (23.1815, 79.9864),  # Jabalpur / MP
+    "49": (21.2514, 81.6296),  # Raipur / Chhattisgarh
+    "50": (17.3850, 78.4867),  # Hyderabad / Telangana
+    "51": (14.6819, 77.6006),  # Rayalaseema / AP
+    "52": (16.5062, 80.6480),  # Vijayawada / Guntur / AP
+    "53": (17.6868, 83.2185),  # Visakhapatnam / AP
+    "54": (15.3173, 75.7139),  # Karnataka
+    "56": (12.9716, 77.5946),  # Bengaluru / Karnataka
+    "57": (12.2958, 76.6394),  # Mysuru / Mangaluru
+    "58": (15.3647, 75.1240),  # Hubballi / North Karnataka
+    "59": (15.8497, 74.4977),  # Belagavi / Karnataka
+    "60": (13.0827, 80.2707),  # Chennai / Puducherry
+    "61": (10.7870, 79.1378),  # Thanjavur / Delta TN
+    "62": (9.9252, 78.1198),   # Madurai / South TN
+    "63": (11.6643, 78.1460),  # Salem / Vellore TN
+    "64": (11.0168, 76.9558),  # Coimbatore / West TN
+    "65": (11.1271, 78.6569),  # Tamil Nadu
+    "67": (11.2588, 75.7804),  # Kozhikode / North Kerala
+    "68": (9.9312, 76.2673),   # Kochi / Ernakulam
+    "69": (8.5241, 76.9366),   # Thiruvananthapuram / Kerala
+    "70": (22.5726, 88.3639),  # Kolkata / WB
+    "71": (23.2324, 87.8615),  # Bardhaman / Howrah / WB
+    "72": (22.4257, 87.3199),  # Medinipur / WB
+    "73": (26.7271, 88.3953),  # North Bengal / Sikkim
+    "74": (23.4041, 88.4926),  # Nadia / 24 Parganas / A&N
+    "75": (20.2961, 85.8245),  # Bhubaneswar / Odisha
+    "76": (19.3150, 84.7941),  # Berhampur / Odisha
+    "77": (21.4669, 83.9812),  # Sambalpur / Odisha
+    "78": (26.1445, 91.7362),  # Guwahati / Assam
+    "79": (25.5788, 91.8933),  # Shillong / Northeast
+    "80": (25.5941, 85.1376),  # Patna / Bihar
+    "81": (25.2425, 86.9842),  # Bhagalpur / Bihar
+    "82": (23.7957, 86.4304),  # Dhanbad / Jharkhand
+    "83": (23.3441, 85.3096),  # Ranchi / Jharkhand
+    "84": (26.1197, 85.3910),  # Muzaffarpur / Bihar
+    "85": (25.7771, 87.4753),  # Purnia / Bihar
+}
+
+PIN1_REGION_CENTROIDS: dict[str, tuple[float, float]] = {
+    "1": (28.6139, 77.2090),
+    "2": (26.8467, 80.9462),
+    "3": (24.5000, 73.5000),
+    "4": (19.9000, 75.3000),
+    "5": (15.8000, 78.0000),
+    "6": (11.5000, 78.0000),
+    "7": (22.6000, 88.3000),
+    "8": (24.8000, 85.2000),
+}
+
+
+def kendra_micro_offset(kendra_code: str) -> tuple[float, float]:
+    """Return a tiny deterministic offset (~0.0008 deg, ~80m) hashed from kendra_code."""
+    digest = hashlib.sha256(kendra_code.encode("utf-8")).digest()
+    angle = (int.from_bytes(digest[0:2], "big") / 65535.0) * (2.0 * math.pi)
+    radius = (0.45 + 0.55 * (int.from_bytes(digest[2:4], "big") / 65535.0)) * 0.0008
+    return round(radius * math.sin(angle), 6), round(radius * math.cos(angle), 6)
+
+
+def approximate_pin_coords(pin: str, kendra_code: str = "") -> tuple[float, float]:
+    """Derive deterministic approximate coordinates from regional centroid + store micro-offset."""
+    base_lat, base_lng = PIN2_REGION_CENTROIDS.get(
+        pin[:2], PIN1_REGION_CENTROIDS.get(pin[:1], (22.5, 78.9))
+    )
+    pin_digest = hashlib.sha256(pin.encode("utf-8")).digest()
+    sub_lat = ((int.from_bytes(pin_digest[0:2], "big") / 65535.0) - 0.5) * 0.24
+    sub_lng = ((int.from_bytes(pin_digest[2:4], "big") / 65535.0) - 0.5) * 0.24
+    off_lat, off_lng = kendra_micro_offset(kendra_code or pin)
+    return round(base_lat + sub_lat + off_lat, 6), round(base_lng + sub_lng + off_lng, 6)
+
+
+def _is_valid_india_coord(lat: float, lng: float) -> bool:
+    return 6.0 <= lat <= 38.0 and 67.0 <= lng <= 98.0
+
+
+def load_pincode_coords(csv_path: Path) -> dict[str, tuple[float, float]]:
+    """Load india_pincodes_latlng.csv and average valid lat/lng per 6-digit Pincode."""
+    if not csv_path.exists():
+        return {}
+
+    grouped: dict[str, list[tuple[float, float]]] = defaultdict(list)
+    with csv_path.open("r", encoding="utf-8-sig", newline="") as handle:
+        for row in csv.DictReader(handle):
+            pin_match = PIN_RE.search(_pick_col(row, ("pincode", "pin", "pin_code")))
+            if not pin_match:
+                continue
+            pin = pin_match.group(1)
+
+            lat = _parse_coord(_pick_col(row, ("latitude", "lat")))
+            lng = _parse_coord(_pick_col(row, ("longitude", "lng", "lon", "long")))
+            if lat is None or lng is None or not math.isfinite(lat) or not math.isfinite(lng):
+                continue
+
+            # India's lat [6..38] and lng [67..98] bounds are disjoint, so swapped pairs are unambiguous.
+            if _is_valid_india_coord(lng, lat):
+                lat, lng = lng, lat
+            if not _is_valid_india_coord(lat, lng):
+                continue
+
+            grouped[pin].append((lat, lng))
+
+    averaged: dict[str, tuple[float, float]] = {}
+    for pin, pts in grouped.items():
+        if len(pts) >= 3:
+            med_lat = statistics.median(p[0] for p in pts)
+            med_lng = statistics.median(p[1] for p in pts)
+            filtered = [p for p in pts if abs(p[0] - med_lat) <= 0.5 and abs(p[1] - med_lng) <= 0.5]
+            if filtered:
+                pts = filtered
+        avg_lat = sum(p[0] for p in pts) / len(pts)
+        avg_lng = sum(p[1] for p in pts) / len(pts)
+        averaged[pin] = (round(avg_lat, 6), round(avg_lng, 6))
+    return averaged
+
+
+def _build_prefix_coord_index(
+    pin_coords: Mapping[str, tuple[float, float]],
+) -> dict[str, tuple[float, float]]:
+    """Build fallback coordinate averages for 5-, 4-, and 3-digit PIN prefixes."""
+    buckets: dict[str, list[tuple[float, float]]] = defaultdict(list)
+    for pin, coords in pin_coords.items():
+        if len(pin) == 6:
+            buckets[pin[:5]].append(coords)
+            buckets[pin[:4]].append(coords)
+            buckets[pin[:3]].append(coords)
+    return {
+        prefix: (
+            round(sum(c[0] for c in pts) / len(pts), 6),
+            round(sum(c[1] for c in pts) / len(pts), 6),
+        )
+        for prefix, pts in buckets.items()
+    }
+
+
+def _extract_kendra_pin(pin_raw: str, address: str) -> Optional[str]:
+    """Extract 6-digit Indian PIN from pincode column first, falling back to address."""
+    pin_match = PIN_RE.search(pin_raw)
+    if pin_match:
+        return pin_match.group(1)
+    addr_match = PIN_RE.search(address)
+    if addr_match:
+        return addr_match.group(1)
+    return None
+
+
 def _parse_coord(raw: str) -> Optional[float]:
     try:
         val = float(raw.strip())
-        return val if val != 0.0 else None
+        if not math.isfinite(val) or val == 0.0:
+            return None
+        return val
     except ValueError:
         return None
 
 
-def shard_records(records: Sequence[Mapping[str, Any]], out_dir: Path) -> list[Path]:
-    """Group Kendra records by 2-digit PIN prefix and write shards + centroids.json."""
+def shard_records(
+    records: Sequence[Mapping[str, Any]],
+    out_dir: Path,
+    *,
+    is_demo: bool = False,
+    pin_coords: Optional[Mapping[str, tuple[float, float]]] = None,
+) -> list[Path]:
+    """Group Kendra records by 2-digit PIN prefix and write shards, centroids, PIN map, and manifest."""
     grouped: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    seen_codes: set[str] = set()
+    prefix_coords = _build_prefix_coord_index(pin_coords) if pin_coords else {}
 
     for rec in records:
-        pin_match = PIN_RE.search(str(rec.get("pin", "")))
-        if not pin_match:
-            continue
-        pin = pin_match.group(1)
-        lat = _parse_coord(str(rec.get("lat", "")))
-        lng = _parse_coord(str(rec.get("lng", "")))
-        if lat is None or lng is None:
-            continue
-
         kendra_code = str(rec.get("kendra_code", "")).strip()
         name = str(rec.get("name", "")).strip()
         address = str(rec.get("address", "")).strip()
@@ -392,6 +578,38 @@ def shard_records(records: Sequence[Mapping[str, Any]], out_dir: Path) -> list[P
         if not kendra_code or not name:
             continue
 
+        code_key = kendra_code.upper()
+        if code_key in seen_codes:
+            continue
+
+        pin = _extract_kendra_pin(str(rec.get("pin", "")).strip(), address)
+        if not pin:
+            continue
+
+        lat_raw = str(rec.get("lat", "")).strip()
+        lng_raw = str(rec.get("lng", "")).strip()
+        if lat_raw == "" and lng_raw == "":
+            base_coords: Optional[tuple[float, float]] = None
+            if pin_coords:
+                base_coords = (
+                    pin_coords.get(pin)
+                    or prefix_coords.get(pin[:5])
+                    or prefix_coords.get(pin[:4])
+                    or prefix_coords.get(pin[:3])
+                )
+            if base_coords is not None:
+                off_lat, off_lng = kendra_micro_offset(kendra_code)
+                lat = round(base_coords[0] + off_lat, 6)
+                lng = round(base_coords[1] + off_lng, 6)
+            else:
+                lat, lng = approximate_pin_coords(pin, kendra_code)
+        else:
+            lat = _parse_coord(lat_raw)
+            lng = _parse_coord(lng_raw)
+            if lat is None or lng is None:
+                continue
+
+        seen_codes.add(code_key)
         grouped[pin[:2]].append(
             {
                 "kendra_code": kendra_code,
@@ -408,6 +626,7 @@ def shard_records(records: Sequence[Mapping[str, Any]], out_dir: Path) -> list[P
     out_dir.mkdir(parents=True, exist_ok=True)
     written: list[Path] = []
     centroids: dict[str, dict[str, Any]] = {}
+    total_kendras = 0
 
     for pin2 in sorted(grouped.keys()):
         entries = sorted(grouped[pin2], key=lambda item: (item["pin"], item["kendra_code"]))
@@ -419,16 +638,41 @@ def shard_records(records: Sequence[Mapping[str, Any]], out_dir: Path) -> list[P
         avg_lng = sum(item["lng"] for item in entries) / len(entries)
         state_counts = Counter(item["state"] for item in entries if item["state"])
         primary_state = state_counts.most_common(1)[0][0] if state_counts else ""
+        total_kendras += len(entries)
         centroids[pin2] = {
             "lat": round(avg_lat, 6),
             "lng": round(avg_lng, 6),
             "count": len(entries),
             "state": primary_state,
+            "isDemo": is_demo,
         }
 
     centroids_path = out_dir / "centroids.json"
     centroids_path.write_text(json.dumps(centroids, indent=2) + "\n", encoding="utf-8")
     written.append(centroids_path)
+
+    if pin_coords:
+        pins_dir = out_dir / "pins"
+        pins_dir.mkdir(parents=True, exist_ok=True)
+        pin_buckets: dict[str, dict[str, list[float]]] = defaultdict(dict)
+        for pin in sorted(pin_coords.keys()):
+            lat, lng = pin_coords[pin]
+            pin_buckets[pin[:2]][pin] = [round(lat, 6), round(lng, 6)]
+        for pin2, mapping in sorted(pin_buckets.items()):
+            pin_shard_path = pins_dir / f"{pin2}.json"
+            pin_shard_path.write_text(json.dumps(mapping, separators=(",", ":")) + "\n", encoding="utf-8")
+            written.append(pin_shard_path)
+
+    manifest_path = out_dir / "manifest.json"
+    manifest_payload = {
+        "isDemo": is_demo,
+        "totalKendras": total_kendras,
+        "shardCount": len(centroids),
+        "prefixes": sorted(centroids.keys()),
+    }
+    manifest_path.write_text(json.dumps(manifest_payload, indent=2) + "\n", encoding="utf-8")
+    written.append(manifest_path)
+
     return written
 
 
@@ -437,11 +681,18 @@ def load_kendras_csv(csv_path: Path) -> list[dict[str, Any]]:
     records: list[dict[str, Any]] = []
     with csv_path.open("r", encoding="utf-8-sig", newline="") as handle:
         for row in csv.DictReader(handle):
+            raw_addr = _pick_col(row, ("address", "store_address", "location"))
+            district = _pick_col(row, ("district", "district_name"))
+            full_address = (
+                f"{raw_addr}, {district}"
+                if raw_addr and district and district.lower() not in raw_addr.lower()
+                else (raw_addr or district)
+            )
             records.append(
                 {
                     "kendra_code": _pick_col(row, ("kendra_code", "kendra code", "store_code", "code")),
                     "name": _pick_col(row, ("name", "kendra_name", "store_name"), "Jan Aushadhi Kendra"),
-                    "address": _pick_col(row, ("address", "store_address", "location")),
+                    "address": full_address,
                     "pin": _pick_col(row, ("pin", "pincode", "pin_code", "pin code")),
                     "lat": _pick_col(row, ("lat", "latitude")),
                     "lng": _pick_col(row, ("lng", "lon", "long", "longitude")),
@@ -455,17 +706,19 @@ def load_kendras_csv(csv_path: Path) -> list[dict[str, Any]]:
 def main(argv: Optional[Sequence[str]] = None) -> int:
     parser = argparse.ArgumentParser(description="Shard PMBI Kendras into PIN2 JSON shards.")
     parser.add_argument("--input", type=Path, default=Path("etl/raw/pmbi_kendras.csv"))
+    parser.add_argument("--pincodes", type=Path, default=DEFAULT_PINCODES_CSV)
     parser.add_argument("--out-dir", type=Path, default=Path("public/data/kendras"))
-    parser.add_argument("--sample", action="store_true", help="Emit sample Delhi (11) & Gurugram (12) shards")
+    parser.add_argument("--sample", action="store_true", help="Emit sample demo shards instead of raw CSV")
     args = parser.parse_args(argv)
 
     if args.sample:
-        written = shard_records(SAMPLE_KENDRAS, args.out_dir)
+        written = shard_records(SAMPLE_KENDRAS, args.out_dir, is_demo=True)
     else:
         if not args.input.exists():
             raise FileNotFoundError(f"Kendra CSV not found: {args.input}")
         records = load_kendras_csv(args.input)
-        written = shard_records(records, args.out_dir)
+        pin_coords = load_pincode_coords(args.pincodes)
+        written = shard_records(records, args.out_dir, is_demo=False, pin_coords=pin_coords)
 
     print(f"Wrote {len(written)} Kendra JSON file(s) to {args.out_dir}.")
     return 0

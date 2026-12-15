@@ -1,0 +1,1622 @@
+[
+  {
+    "kendra_code": "PMBJK08395",
+    "name": "Tapan Kumar Pal",
+    "address": "zilla parishadmarket complex,vidyasagar road,opposite district library,stall no-G/8,ground floor,war, Paschim Medinipur",
+    "pin": "721101",
+    "lat": 22.482834,
+    "lng": 87.37269,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK19866",
+    "name": "Sucharita Karak",
+    "address": "Holding No.-518/30, Ward No.-11, Shop No.-1, Ground Floor, Midnapore, Kotwali, At- D Vila Bibigunj,, Paschim Medinipur",
+    "pin": "721101",
+    "lat": 22.482761,
+    "lng": 87.373771,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK20652",
+    "name": "Kabita Pal",
+    "address": "Holding No.-1456, Ward No.- 5, Ground Floor, Midnapore, Kotwali, Station Road, Paschim Medinipur",
+    "pin": "721101",
+    "lat": 22.483268,
+    "lng": 87.373921,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK14303",
+    "name": "Bornali Bhattacharya Ray",
+    "address": "Dag No- 106, KH No- 195, JL No- 493, Ground Floor, Vill- Reudi, Fatesingpur, Goaltore, Reudi, Paschim Medinipur",
+    "pin": "721121",
+    "lat": 22.474212,
+    "lng": 87.325286,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK21532",
+    "name": "Apala Mandal",
+    "address": "Dag No.-734 Kh No 666, JL No 401 Mouza chandipur Ground Floor Brahamansasan Debra Chandipur, Paschim Medinipur",
+    "pin": "721124",
+    "lat": 22.414748,
+    "lng": 87.347672,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK12825",
+    "name": "Himadri Sekhar De",
+    "address": "Dag No-655, Mouza-306, JL No-1236, Debra Bazar, Near 5/2 Anchal, P.S-Debra, Paschim Medinipur",
+    "pin": "721126",
+    "lat": 22.371095,
+    "lng": 87.556387,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK18529",
+    "name": "Sonali Patra",
+    "address": "Dag No.-838, Kh No.-270, JL No.-341, Ground Floor, Debra Bazar, Vill- Alisagar, Paschim Medinipur",
+    "pin": "721126",
+    "lat": 22.370831,
+    "lng": 87.556188,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK21905",
+    "name": "Mahuya Parichha Pati",
+    "address": "DAG NO-413, KH NO-216, J.L.NO-243, Mouza- Nachhipur, Ground Floor, Dhamtore, Debra, Vill- Nachhipur, Paschim Medinipur",
+    "pin": "721126",
+    "lat": 22.370879,
+    "lng": 87.555466,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16979",
+    "name": "Barnali Chakraborty Goswani",
+    "address": "Dag No.-113/813, Khatian No.- 1398, JL No.- 484, Mouza- Lapuria, Vill- Lapuria, Ground Floor, Paschim Medinipur",
+    "pin": "721127",
+    "lat": 22.862959,
+    "lng": 87.354769,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK17443",
+    "name": "Shilpa Ghosh",
+    "address": "Dag No.- 1773, Kh No.- 702/1, JL No.-746, Ground Floor, Mouza- Raskundu, Garhbeta, Vill- Raskundu, Paschim Medinipur",
+    "pin": "721127",
+    "lat": 22.862784,
+    "lng": 87.354619,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK22029",
+    "name": "Rinki Senapati",
+    "address": "Dag No.-816, Khatian No.-2268, J.L. No.-273, Para- Gopalnagar, Gopalnagar, Purba Medinipur",
+    "pin": "721130",
+    "lat": 15.593986,
+    "lng": 87.817596,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK22681",
+    "name": "Sukomal Sinha",
+    "address": "Plot No.-218, KH No.-430/1, JL No.-143, 1st Floor, Para- Purul Tracker Stand, Purba Medinipur",
+    "pin": "721131",
+    "lat": 22.391838,
+    "lng": 87.730764,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16429",
+    "name": "Anjali Hati",
+    "address": "Dag No-1133, KH No-2458, J/L No.-106, Vill- Murakata, Mouza-Keshiary, Keshiary, Ground Floor, Paschim Medinipur",
+    "pin": "721133",
+    "lat": 22.124622,
+    "lng": 87.234688,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK07095",
+    "name": "Subrata Kumar Nayak",
+    "address": "Banerjee Enterprise Building, Ground floor, Room No.-3, Vill-Kola, P.O & P.S, Purba Medinipur",
+    "pin": "721134",
+    "lat": 22.434104,
+    "lng": 87.860723,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK22934",
+    "name": "Namita Dey",
+    "address": "Dag No.-120, Khatian No.-221, J L No.-142, Mouza- Fatebar, Ground Floor, Lowada, Debra, Vill- Fateba, Paschim Medinipur",
+    "pin": "721136",
+    "lat": 22.446823,
+    "lng": 87.629328,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK12998",
+    "name": "Sakina Khatun",
+    "address": "Plot No. 1278, Kh. No. 3221, JL No. 3, Mecheda, Kolaghat, Purba Medinipur",
+    "pin": "721137",
+    "lat": 23.121354,
+    "lng": 87.817862,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16755",
+    "name": "Debranjan Bera",
+    "address": "Holding No- 48(Old), 53(New), Ward No.-4, Mahalla- Kultala Para, Panskura, PS Dakshin Gopalpur, Purba Medinipur",
+    "pin": "721139",
+    "lat": 22.404519,
+    "lng": 87.719841,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK22777",
+    "name": "Chandan Bera",
+    "address": "Dag No.-312,315,316, Khatian No.-112, J L No.- 252 , Mouza- Rohini, Shop No.- 22,, Jhargram",
+    "pin": "721143",
+    "lat": 22.252916,
+    "lng": 87.339822,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK10702",
+    "name": "Urna Mukherjee",
+    "address": "Dag No-324, Kh. No-8182, J.L No-293, Ground Floor, Soumyanibus, Sabang, Bagberia, Paschim Medinipur",
+    "pin": "721144",
+    "lat": 22.373278,
+    "lng": 87.736858,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK15760",
+    "name": "Urna Mukherjee",
+    "address": "Dag No-86, KH No-1532/4, J.L NO-388, Mouza+Village-Bural, Ground Floor, Barjagu, Hooghly",
+    "pin": "721144",
+    "lat": 22.373698,
+    "lng": 87.737384,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23955",
+    "name": "Amar Sankar De",
+    "address": "Dag No-271, Kh No-114, JL No-400, Ground Floor, Salboni, Mouza & Vill-Tilakhula, Paschim Medinipur",
+    "pin": "721147",
+    "lat": 22.641831,
+    "lng": 87.32037,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK18836",
+    "name": "Syed Mahabub Islam",
+    "address": "Dag No.-2079, Kh No.-1123, Jl No.-222, Ground Floor, Mouza- Uttarbarh, Kheput, Daspur, Uttarbarh, Paschim Medinipur",
+    "pin": "721148",
+    "lat": 24.050144,
+    "lng": 87.576186,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24453",
+    "name": "Kushal Kanti Mondal",
+    "address": "Dag No-370, Kh No- 928, J.L No-227, Mouza- Faridpur, Ground Floor, Chaipat, Daspur, Vill- Faridpur, Paschim Medinipur",
+    "pin": "721148",
+    "lat": 24.049938,
+    "lng": 87.575259,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK14358",
+    "name": "Swati Chatterjee",
+    "address": "Dag-1308, KH No-1583, J.L. No- 501, Ground Floor, Sultanpur, Hatsultanpur, Paschim Medinipur",
+    "pin": "721149",
+    "lat": 22.380109,
+    "lng": 87.440912,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK15326",
+    "name": "Debangshu Kundu",
+    "address": "DAG No-680/1328, Kh. J.L.No-385, Ground Floor, Madpur , Kharagpur(Local), Mouza, Paschim Medinipur",
+    "pin": "721149",
+    "lat": 22.380097,
+    "lng": 87.439735,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24452",
+    "name": "Shibani Kundu",
+    "address": "Dag No-371, Kh No-383, J.L No-575, Ground Floor, Mouza-Barrbashi, Madpur, Kharagpur(Local), Vill- Bar, Paschim Medinipur",
+    "pin": "721149",
+    "lat": 22.379847,
+    "lng": 87.440937,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16803",
+    "name": "Sourav Dutta",
+    "address": "DAG No-258, Khatiyan No-282/1, J/L No-375, VILL-Jhatiara, Mouza-Jhatiara, Keshpur, Anandapur, Ground, Paschim Medinipur",
+    "pin": "721150",
+    "lat": 22.553386,
+    "lng": 87.463784,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16916",
+    "name": "Amar Sankar De",
+    "address": "Dag No.-1231, Kh No.-518/1 JL No.- 338, Ground Floor, Keshpur, Mouza, Paschim Medinipur",
+    "pin": "721150",
+    "lat": 22.554301,
+    "lng": 87.463679,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23375",
+    "name": "Muktidhar Chakraborty",
+    "address": "Plot No- 1825, Kh No-1500, J.L No-227, 227, Para- Siddha- Siddha Panskura PS, Mouza & Vill- Siddha, Purba Medinipur",
+    "pin": "721151",
+    "lat": 22.412192,
+    "lng": 87.815685,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK11959",
+    "name": "Debranjan Bera",
+    "address": "Holding No 3/3, 1st Floor, Bahargram, Panskura R.S. Ward No 09, Panskura R.S, Purba Medinipur",
+    "pin": "721152",
+    "lat": 22.453455,
+    "lng": 87.772537,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK13896",
+    "name": "Purba Sarkar",
+    "address": "Plot No- 235, 237, KH. No-5188. Deulia, Kolaghat PS. Deulia, Purba Medinipur",
+    "pin": "721154",
+    "lat": 22.457154,
+    "lng": 87.783061,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK06323",
+    "name": "Swarup Kumar Maji",
+    "address": "Vill-Debpur, P.O boulasini debra, Paschim Medinipur",
+    "pin": "721156",
+    "lat": 22.430682,
+    "lng": 87.320892,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK21792",
+    "name": "Aparna Bera",
+    "address": "Dag No.-64, Kh no.-493, JL No.-11, Ground Floor, Patnabazar, Debra, Mouza & Vill- Baguyan, Paschim Medinipur",
+    "pin": "721156",
+    "lat": 22.431443,
+    "lng": 87.321836,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23326",
+    "name": "Nilima Mahata",
+    "address": "Dag No-354, Kh No-1309, JL No-148, Ground Floor, Dist- Paschim Medinipur (Old) Jhargram",
+    "pin": "721159",
+    "lat": 22.003763,
+    "lng": 87.145251,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK20443",
+    "name": "Ashalata Barman",
+    "address": "Plot no.-288, Kh No.-408, 409, JL No.-396, Ground Floor, Mohar, Sabang, Mouza& Vill- Katina, Paschim Medinipur",
+    "pin": "721161",
+    "lat": 22.48455,
+    "lng": 87.855823,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK10034",
+    "name": "Suvashree Sahu",
+    "address": "Dag No. 208, KH. No. 409, J.L No-123, Lutunia, Ist Floor, Paschim Medinipur",
+    "pin": "721166",
+    "lat": 22.254394,
+    "lng": 87.56185,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK14057",
+    "name": "Priyanka Maity Hazra",
+    "address": "Plot No- 53, KH No- 1826, JL NO- 44, Nonakuri Bazar, Tamluk PS. Nonakuri, Purba Medinipur",
+    "pin": "721172",
+    "lat": 22.27608,
+    "lng": 87.714906,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK15300",
+    "name": "Ratan Podder",
+    "address": "Holding No-322/117, Ward No-4, Ground floor, Chandrakona, Khirkibazar, Paschim Medinipur",
+    "pin": "721201",
+    "lat": 22.733269,
+    "lng": 87.516213,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24454",
+    "name": "Priya Karmakar Rana",
+    "address": "Dag No.-7, Kh No.- 429, JL No.-056, Mouza- Metala, Bhagabantapur, Bhagabantapur, Chandrakona, Paschim Medinipur",
+    "pin": "721201",
+    "lat": 22.733539,
+    "lng": 87.517227,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK09879",
+    "name": "Mousumi Roy Maity",
+    "address": "Dag No \u2013 1062 & 1063, Kh. No. \u2013 1085, J.L No. \u2013 017, Nijnarajole, Ground Floor, Paschim Medinipur",
+    "pin": "721211",
+    "lat": 22.607326,
+    "lng": 87.724238,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK19946",
+    "name": "Khusi Khatua",
+    "address": "Dag No.-73,74, Khatiyan No.-1016, J/L No.- 054, Vill- Nuniyagoda, Mouza- Nuniyagoda, Daspur, Daspur,, Paschim Medinipur",
+    "pin": "721211",
+    "lat": 22.607588,
+    "lng": 87.72481,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK12879",
+    "name": "Bidesh Kunti",
+    "address": "Ground Floor, 283/1/KHA/1, Ward No 16, Kushpata, Paschim Medinipur",
+    "pin": "721212",
+    "lat": 22.681136,
+    "lng": 87.763949,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK20033",
+    "name": "Nilendu Ghosh",
+    "address": "Dag No.-34, Kh No.- 1155, J.L. No.- 059, First Floor, Rathipur, Ghatal, Mouza & Vill- Nirmalbazar, Paschim Medinipur",
+    "pin": "721212",
+    "lat": 22.680441,
+    "lng": 87.764336,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16581",
+    "name": "Tapasi Bej",
+    "address": "Holding No.-315, Ward No.-4, Ground Floor, Sonar Bazar, Ramjibanpur, Chandrakona, Vill.- Ramjibanpur, Paschim Medinipur",
+    "pin": "721242",
+    "lat": 22.8228,
+    "lng": 87.613343,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK17394",
+    "name": "Archana Adhikari",
+    "address": "Holding No- 556, Ward No- 6, Ground Floor, Ramjibanpur Chandrakona, Haribangshapur Bazar, Paschim Medinipur",
+    "pin": "721242",
+    "lat": 22.823542,
+    "lng": 87.612794,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK10612",
+    "name": "Kumaresh Maity",
+    "address": "Dag No-810, Kh No-483, Jl No-465, Durllabhganj, Satbankura, Garhbeta, Paschim Medinipur",
+    "pin": "721253",
+    "lat": 22.704698,
+    "lng": 87.337996,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK11935",
+    "name": "Amar Sankar De",
+    "address": "Dag No.-42/790, Khatian No.960, J.L. No.-672, Mouza-Dwarigeria, Ground Floor, Satbankura, Garhbeta, Paschim Bardhaman",
+    "pin": "721253",
+    "lat": 22.704023,
+    "lng": 87.337019,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK15922",
+    "name": "Soma Saha",
+    "address": "Dag no-118/217, KH No-179/1,J/L No-466, Vill- Sarbera, Mouza-Sarbera, Satbankura, Garhbeta, Ground Fl, Purba Medinipur",
+    "pin": "721253",
+    "lat": 22.704286,
+    "lng": 87.336934,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK22533",
+    "name": "Tanushree Bhunia",
+    "address": "Dag No.-42/790, Kh No.-960,JL No.-672, Ground Floor, Satbankura, Garhbeta, Mouza & Vill- Dwarigeria, Paschim Medinipur",
+    "pin": "721253",
+    "lat": 22.704269,
+    "lng": 87.338038,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK11759",
+    "name": "Sudipta Ghorai",
+    "address": "Dag No.-487, Khatiyan No-02, J.L No-624, Gokulpur, Mouza-Gokulpur, Ground Floor, Bargokulpur, Kharag, Paschim Medinipur",
+    "pin": "721301",
+    "lat": 22.35453,
+    "lng": 87.238003,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK21805",
+    "name": "Suvashis Chowdhury",
+    "address": "Holding No.-882/595/1, Ward No.-25, Ground Floor, Barobetia, Changual, Kharagpur (town) Barobetia, Paschim Medinipur",
+    "pin": "721301",
+    "lat": 22.354273,
+    "lng": 87.238076,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK22495",
+    "name": "Maniklal Shah (Proprietor of M/s Bengal Syndicate)",
+    "address": "PMBJK Kiosk Outlet, Kharagpur Railway Station, The Circulating Area of Kharagpur, Paschim Medinipur",
+    "pin": "721301",
+    "lat": 22.355136,
+    "lng": 87.238306,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK18563",
+    "name": "Anmol Agarwal",
+    "address": "Holding N- 23/1, Ward No- 3, Ground Floor, INDA, Kharagpur (Town), At- Panchberia, Paschim Medinipur",
+    "pin": "721305",
+    "lat": 22.334833,
+    "lng": 87.322711,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK11050",
+    "name": "Arunanshu Samanta",
+    "address": "Holding No-277/525(A), Ward No-16, Contai, Athilagori, Purba Medinipur",
+    "pin": "721401",
+    "lat": 21.793776,
+    "lng": 87.698785,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK18332",
+    "name": "Arunanshu Samanta",
+    "address": "Holding No.-822/156(A), Ward No.- 12, 1st Floor, Circle No.-II, Purba Medinipur",
+    "pin": "721401",
+    "lat": 21.793105,
+    "lng": 87.69849,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK02747",
+    "name": "Arunanshu Samanta",
+    "address": "Dag No. - 295, Khatian No. - 259, JL No. \u2013 285, Mouza - Sarishaberia, Purba Medinipur",
+    "pin": "721402",
+    "lat": 21.7745,
+    "lng": 87.746913,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK15688",
+    "name": "Debabrata Manna",
+    "address": "Plot No.- 376/641, KH No.-746, JL No. 175, Balighai Egra PS,Mahanagar, Purba Medinipur",
+    "pin": "721422",
+    "lat": 21.898902,
+    "lng": 87.644426,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK20853",
+    "name": "Madhabi Rani Adhikary Das",
+    "address": "Dag No.-1250, Kh No.-2998, Jl No.-312, First Floor, Shop No.-01, Belda, Belda, Mouza & Vill- Deuli, Paschim Medinipur",
+    "pin": "721424",
+    "lat": 22.086567,
+    "lng": 87.356595,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK04585",
+    "name": "Mrs. Benajir Khatun",
+    "address": "MADHAKHALI,BHUPATINAGAR,PS- BHUPATINAGAR, Purba Medinipur",
+    "pin": "721425",
+    "lat": 22.011039,
+    "lng": 87.723989,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK12054",
+    "name": "Rojina Bibi",
+    "address": "Holding No-348, Ward No-8, Egra, Egra PS, Purusottampur, Purba Medinipur",
+    "pin": "721429",
+    "lat": 21.901638,
+    "lng": 87.536764,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23516",
+    "name": "Dipanwita Panda",
+    "address": "Holding No. 324, Ward No-2 Telipukur Lane, Egra, Egra PS Ulipur, Purba Medinipur",
+    "pin": "721429",
+    "lat": 21.902241,
+    "lng": 87.537428,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24462",
+    "name": "SYED SAMAS TABREZ",
+    "address": "JL NO -82,PLOT NO-1061,Kh no.192/1,Para- Kharui Kotbarh,MOUZA & vILL-KHARUIKOTBAR, Patashpur PS, Purba Medinipur",
+    "pin": "721429",
+    "lat": 21.90192,
+    "lng": 87.536649,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16647",
+    "name": "Sudipa Jana",
+    "address": "Daag No.- 4275, Kh No.-2547, JL No.-010, Para- Bansgora, Bansgora Bazar, Khejuri PS, Mouza & Vill- C, Purba Medinipur",
+    "pin": "721430",
+    "lat": 21.959443,
+    "lng": 87.809693,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK20654",
+    "name": "Kakali Maity",
+    "address": "Plot No.-1239, Kh No.- 3572, JL No.-131, Para- Henria, Henria, Khejuri PS, Mouza- Henria Atmaramchak, Purba Medinipur",
+    "pin": "721430",
+    "lat": 21.959164,
+    "lng": 87.811014,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16833",
+    "name": "Swagatam Patra",
+    "address": "Plot No- 293, KH No- 1112, J L No-062, Janka, Khejuri PS, Mouza & Vill- Chaltatalya, Purba Medinipur",
+    "pin": "721431",
+    "lat": 21.86151,
+    "lng": 87.913108,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK17627",
+    "name": "Syed Shamas Tabrez",
+    "address": "Plot No-885, Kh No-2083, JL No-177, Basement Floor, Manglamaro, P.S-Patashpur, Mouza & Vill- Bhagwan, Purba Medinipur",
+    "pin": "721434",
+    "lat": 22.034132,
+    "lng": 87.639708,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK25223",
+    "name": "Jayanti Dandapat",
+    "address": "Dag No.- 1813, KH No.-208, JL No.-324, Ground Floor, Jenkapur, Dantan, Mouza & Vill- Kural, Paschim Medinipur",
+    "pin": "721435",
+    "lat": 21.929616,
+    "lng": 87.356965,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK04586",
+    "name": "Mr. Syed Firoj Ali",
+    "address": "KASBA PATASHPUR, PURBA MIDNAPORE, Purba Medinipur",
+    "pin": "721439",
+    "lat": 22.046215,
+    "lng": 87.5228,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24463",
+    "name": "SYED SAMAS TABREZ",
+    "address": "Plot no-288,Kh no-1308,J Lno-245,Para- Khiristala,Vill-Pratapdighi,Patashpur Ps,Mouza, Purba Medinipur",
+    "pin": "721440",
+    "lat": 21.987997,
+    "lng": 87.607087,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23187",
+    "name": "Kakali Patra Giri",
+    "address": "Plot No-73, Kh No-729, J.L No-205, Para- Ramnagar, Ramnagar PS, Mouza & Vill-Ramnagar, Purba Medinipur",
+    "pin": "721441",
+    "lat": 21.707864,
+    "lng": 87.583722,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK10955",
+    "name": "Latifa Rahman",
+    "address": "Plot No-69, 82, Kh No-1442, J L No-487,, Basantia, Contai PS, Chowdhuribar, Purba Medinipur",
+    "pin": "721442",
+    "lat": 21.862592,
+    "lng": 87.846216,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK21906",
+    "name": "Nabanita Das",
+    "address": "DAG NO-595, 610, KH NO-366/1, JL NO-289, Ground Floor, Jahalda, Belda, Mouza & Vill- Jahalda, Paschim Medinipur",
+    "pin": "721443",
+    "lat": 21.941773,
+    "lng": 87.47825,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24128",
+    "name": "Farjana Sahin",
+    "address": "Dag No.-6125, Kh No.-10821, J L No.-246, Mouza- Sabra, Ground Floor, Sabra, Belda, Vill- Sabra, Paschim Medinipur",
+    "pin": "721445",
+    "lat": 22.354448,
+    "lng": 87.580795,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK21357",
+    "name": "Sanjib kumar das",
+    "address": "Plot No.963, Kh No.592/1, J.L. No.406, Para- Marishda Stand, Marishda, Marishda PS, Mouza, Purba Medinipur",
+    "pin": "721449",
+    "lat": 22.790454,
+    "lng": 87.799283,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16830",
+    "name": "Rojina Bibi",
+    "address": "Plot No- 379, KH No- 3357, JL No-134, Amarshi, Patashpur PS, Mouza & Vill- Amarshi Kasba, Purba Medinipur",
+    "pin": "721454",
+    "lat": 22.066224,
+    "lng": 87.617019,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23963",
+    "name": "Sayed Siddik Alam",
+    "address": "Plot No-3095, KH No-2859, J L No-198 Para- Itaberia.Bhupatinagar, Purba Medinipur",
+    "pin": "721456",
+    "lat": 21.984028,
+    "lng": 87.659706,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK15733",
+    "name": "Susmita De Das",
+    "address": "Daag No-249/332, Das Bhavan, Mouja-Dantarda, JL No-167, Khatian No-63/2, Sabang, Chandkuri Batitaki,, Paschim Medinipur",
+    "pin": "721467",
+    "lat": 22.134156,
+    "lng": 87.523842,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK19907",
+    "name": "Sachi Rani Sahu",
+    "address": "Dag No.-01/3239, Kh No.-1893, J.L. No.- 318, Ground Floor, Mouza- Dasagram, Dasagram, Sabang, Paschim Medinipur",
+    "pin": "721467",
+    "lat": 22.134574,
+    "lng": 87.523084,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK21907",
+    "name": "Parul Dandapat",
+    "address": "DAG NO- 535, Khatian No- 280/1, JL NO - 426, Mouza- Binpur, Ground Floor, Dist - Paschim Medinipur, Jhargram",
+    "pin": "721502",
+    "lat": 22.452078,
+    "lng": 86.941174,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK22046",
+    "name": "Ratan Rana",
+    "address": "Dag No-562, KH No-1, JL No-208, Ground floor, Room no-2 Gopiballavpur-I, Jhargram",
+    "pin": "721506",
+    "lat": 22.20653,
+    "lng": 86.894872,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24613",
+    "name": "Shilpa Khanda",
+    "address": "Dag No-443, Khatian No- 781/1, Mouza- Gopiballavpur, J.L No.208, Ground Floor, Paschim Medinipur (Ol, Jhargram",
+    "pin": "721506",
+    "lat": 22.206616,
+    "lng": 86.895352,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK03601",
+    "name": "Ms. Manjari Kar",
+    "address": "790/C-2(695), Ground floor, Raghunathpur,, Jhargram",
+    "pin": "721507",
+    "lat": 22.455977,
+    "lng": 86.99707,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK17016",
+    "name": "Subhra Mahapatra",
+    "address": "384A/316, W/No. 13, Satyabanpally to Anadapally Road, Satyabanpally, Jhargram",
+    "pin": "721507",
+    "lat": 22.457021,
+    "lng": 86.996635,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24902",
+    "name": "Papiya Pal",
+    "address": "Ward No.7, Holding No.-534/493, Mouza- Bachurdoba, Ground Floor, Vill- Jhargram,",
+    "pin": "721507",
+    "lat": 22.456218,
+    "lng": 86.997189,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK20719",
+    "name": "Sumana Samanta",
+    "address": "Dag No.-275, KH No.- 2337, JL No.-565, Ground Floor, Dist- Paschim Medinipur(old) Jhargaram(new), Ma, Jhargram",
+    "pin": "721513",
+    "lat": 22.371274,
+    "lng": 87.12411,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK25178",
+    "name": "Dipali Bhuniya",
+    "address": "Dag No 1009, Kh No 1042 Jl No 176, Ground Floor Tapsia Beliaberah Mouza, Jhargram",
+    "pin": "721517",
+    "lat": 22.582837,
+    "lng": 86.803808,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK12353",
+    "name": "Putul Rani Das",
+    "address": "Plot No-2513, Kh No-3354(HAL), 920 (Sabek), J L No-104, Bhagwanpur PS, Benudia, Purba Medinipur",
+    "pin": "721601",
+    "lat": 24.359352,
+    "lng": 87.803896,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK22938",
+    "name": "Jaydev Mandal",
+    "address": "JL No.-126, Dag No.-3089, Holding No.-N-306/186, Ward No.-05, Ground Floor, Stall No.-1, Purba Medinipur",
+    "pin": "721602",
+    "lat": 22.085312,
+    "lng": 88.13833,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23996",
+    "name": "Alpana Pradhan",
+    "address": "Stall No-D/18, Ward No-28 mOhana Super Market, Purba Medinipur",
+    "pin": "721607",
+    "lat": 22.023212,
+    "lng": 88.063647,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24955",
+    "name": "Mousumi Pan",
+    "address": "Holding No.-N-220, Ward No.-25, Haldia Port, Haldia PS, Brajanathchak, Purba Medinipur",
+    "pin": "721607",
+    "lat": 22.023128,
+    "lng": 88.062804,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK15411",
+    "name": "Tarpita Mishra Chakraborty",
+    "address": "Plot No-98/378, Kh No-359, J L No-113, Terapekhya, Purba Medinipur",
+    "pin": "721628",
+    "lat": 22.222468,
+    "lng": 88.098717,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK11154",
+    "name": "Sulekha Sinha",
+    "address": "Dag No-452,Khatian No-1653,J L No- 208,Gordsafath,Brihospotibarer Bazar, Purba Medinipur",
+    "pin": "721629",
+    "lat": 15.593385,
+    "lng": 88.02063,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK10810",
+    "name": "Pramila Bera",
+    "address": "Plot No-1379, KH No-1600, JL No-180, Purba Medinipur",
+    "pin": "721631",
+    "lat": 22.20984,
+    "lng": 88.258175,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK10878",
+    "name": "Shaibul Sha",
+    "address": "Plot No-930, KH No-4409, J L No-180, Purba Medinipur",
+    "pin": "721631",
+    "lat": 22.209738,
+    "lng": 88.258757,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK13843",
+    "name": "Hasina Bibi",
+    "address": "Plot No-174, KH No-664, JL No-26, Majnaberia, Chandipur PS, Gokhuri, Purba Medinipur",
+    "pin": "721633",
+    "lat": 22.661127,
+    "lng": 88.063666,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24800",
+    "name": "Soma Das",
+    "address": "PLOT NO-359, KH NO- 1392, JL NO-331, PARA- BAZAR PARA,, RAGHUNATHBARI, Panskura PS, Purba Medinipur",
+    "pin": "721634",
+    "lat": 22.361197,
+    "lng": 87.783909,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK10472",
+    "name": "Buddhadeb Barik",
+    "address": "Holding No-R-171, Ward No- 1, Purba Medinipur",
+    "pin": "721635",
+    "lat": 22.115744,
+    "lng": 88.111496,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK02748",
+    "name": "Manas Pal/ Jagadish Chandra Maity",
+    "address": "256 Sankarara ward no 15 Holding no 256 Tamluk 721636, Purba Medinipur",
+    "pin": "721636",
+    "lat": 22.293803,
+    "lng": 87.914884,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23884",
+    "name": "Jagannath Santra",
+    "address": "Plot No-1146, Kh No-204/1 (Hal), 202 (SABEK), JL No-51- Para- Hatisal- Jiakhali, Purba Medinipur",
+    "pin": "721641",
+    "lat": 23.025437,
+    "lng": 87.896188,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24127",
+    "name": "Purba Sarkar",
+    "address": "Plot No.-1235, KH No.-1088, J L No.-246, Para- Khanyadihi, Khanyadihi, Kolaghat, Purba Medinipur",
+    "pin": "721641",
+    "lat": 23.025614,
+    "lng": 87.89604,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK25084",
+    "name": "Purba Sarkar",
+    "address": "Plot No-5209, KH-No-1563, J L No-40, Para- Jasora, Jasora, Panskura PS, Mouza Jiakhali, Purba Medinipur",
+    "pin": "721641",
+    "lat": 23.02542,
+    "lng": 87.896172,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16742",
+    "name": "Sumitra Patra",
+    "address": "Plot No-1475, KH.No-1602, J.L. No-224, 1st Floor, Kiarana, Moyna PS, Mouza & VILL-Kiarana, Purba Medinipur",
+    "pin": "721642",
+    "lat": 22.837511,
+    "lng": 88.726589,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK14137",
+    "name": "Sachi Rani Sahu",
+    "address": "Plot No- 1030, KH No- 2126, 2127, 2128 JL No- 198, Paramanandapur, Moyna P.S- Paramanandapur, Purba Medinipur",
+    "pin": "721644",
+    "lat": 22.763577,
+    "lng": 88.107652,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK12249",
+    "name": "Shrabani Mandal",
+    "address": "Holding No. N-166, Under Haldia Municipality Ward No-18, Vill & P.O.- Chakdwipa, Bhabanipur PS, Purba Medinipur",
+    "pin": "721645",
+    "lat": 22.083108,
+    "lng": 88.038702,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK22339",
+    "name": "Satyaranjan Das",
+    "address": "Plot No-621, KH No-1994, JL No-064, Para-Maity Para, Chaitanyapur, Sutahata PS, Mouza & Vill- Chaita, Purba Medinipur",
+    "pin": "721645",
+    "lat": 22.084008,
+    "lng": 88.038826,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK20770",
+    "name": "Sujay Kumar Seth",
+    "address": "Plot No.-632, Kh No.- 431, JL No.-274, Para- Kulberia, Kulberia, Tamluk PS, Mouza & Vill- Kulberia, Purba Medinipur",
+    "pin": "721649",
+    "lat": 22.348597,
+    "lng": 88.19161,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK20722",
+    "name": "Tapasi Adhikary",
+    "address": "Plot No.-133, Kh No.-394, Jl No.-161, 1st Floor, Para- Lakshya, Lakshya, Mahishadal PS Mouza & Vill-, Purba Medinipur",
+    "pin": "721654",
+    "lat": 22.125273,
+    "lng": 88.044314,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23774",
+    "name": "Rumpa Giri Adhikary",
+    "address": "Plot No-140, Kh No-1542/2, J L No-46, Para- Dwariberia Sutahata PS, Mouza & Vill Dwariberia, Purba Medinipur",
+    "pin": "721654",
+    "lat": 22.125413,
+    "lng": 88.044486,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23803",
+    "name": "Brajaraj Bishai",
+    "address": "Plot No-1991, Kh No-6225, J L No-57, Para- Brajalalchak, Dakshinchak- Bhabanipur PS, Purba Medinipur",
+    "pin": "721654",
+    "lat": 22.125984,
+    "lng": 88.043688,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK09476",
+    "name": "Biswanath Das",
+    "address": "Plot No.-1150,1151,1152, KH No.-2358, JL No.- 154, Para- Bajkul, Kismat Bajkul, Bhupatinagar PS, Mouza & Vill- Bajkul, Purba Medinipur",
+    "pin": "721655",
+    "lat": 15.593311,
+    "lng": 87.983532,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24682",
+    "name": "Atasi Bhowmik",
+    "address": "Atasi Bhowmik, Purba Medinipur",
+    "pin": "721657",
+    "lat": 22.922688,
+    "lng": 87.984344,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK19528",
+    "name": "Gouri Jana",
+    "address": "Plot No.-6, Kh No.-1486, J L No.-90, Para- Erashal, Math Chandipur, Chandipur PS, Mouza & Vill- Eras, Purba Medinipur",
+    "pin": "721659",
+    "lat": 22.089846,
+    "lng": 87.85673,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK09102",
+    "name": "Uttirna Ganguly",
+    "address": "Ward No. 2, Holding No. 82/1, Harisankarbabu Lane, Chawk, Bzar, GF, Bankura",
+    "pin": "722101",
+    "lat": 23.277414,
+    "lng": 87.126533,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK11179",
+    "name": "Kasturi Hazra",
+    "address": "Holding No.4, Ward No.19, Kethardanga (Ground Floor), Bankura",
+    "pin": "722101",
+    "lat": 23.277911,
+    "lng": 87.127483,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16469",
+    "name": "Namita Panda",
+    "address": "Holding No. 258/10, 13/1 Rabindra Bithi, Nilachal, Pratapbagan., Bankura",
+    "pin": "722101",
+    "lat": 23.277137,
+    "lng": 87.127425,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK19265",
+    "name": "Sumitra Gorai",
+    "address": "Holding No.-57/4, Ward No.-22, Circle No.11, Mahalla- Kenduadihi, Ground Floor, Bhairabsthan, Kendua, Bankura",
+    "pin": "722102",
+    "lat": 23.27861,
+    "lng": 87.083862,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK22640",
+    "name": "Munmun Nandi",
+    "address": "Holding No 273/80, Ward No 22, Kenduadihi Mahalla, Kat Juridanga, Milan Pally, Bankura",
+    "pin": "722102",
+    "lat": 23.278342,
+    "lng": 87.084638,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK13893",
+    "name": "Sudarshan Neogi",
+    "address": "Holding No 605/A/3/1, Ward No. 19, Mohalla- rasikganj, Mallabhuj Plazza flat, Room no, Bankura",
+    "pin": "722122",
+    "lat": 23.114039,
+    "lng": 87.374925,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK18199",
+    "name": "Puja Patra Ghosh",
+    "address": "Holding No 917/649, Ward No 01, Katandhar Mahalla, Katandhar Basantitala Bishnupur,Bishnupur, Bankura",
+    "pin": "722122",
+    "lat": 23.113316,
+    "lng": 87.374279,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK20355",
+    "name": "Maniklal Shah (Proprietor of M/s Bengal Syndicate)",
+    "address": "Ground Floor, Bishnupur railway Station Circulating, Beside Booking Office of Platform No.3, Ward No, Bankura",
+    "pin": "722122",
+    "lat": 23.113231,
+    "lng": 87.374467,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK20709",
+    "name": "Jaba Barat",
+    "address": "Plot-63 K.H No.- 264/2, JL No.- 122, Ground Floor, Mouza + Vill- Bamunkuli, Chhatna, Chhatna, Bankura",
+    "pin": "722132",
+    "lat": 23.308804,
+    "lng": 86.990184,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK18970",
+    "name": "Ila Mondal",
+    "address": "Plot No.1049, K.H. No. 274, JL No. 109, Ground Floor, Bankura",
+    "pin": "722133",
+    "lat": 23.363336,
+    "lng": 87.050079,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK17863",
+    "name": "Pratima Roy",
+    "address": "Plot No.- 208/869, Kh No.- 742, JL No.- 139, Mouza-Raipur Bazar, Raipur, Garh Raipur, Bankura",
+    "pin": "722134",
+    "lat": 22.801276,
+    "lng": 86.941857,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK18083",
+    "name": "Sathi Paine",
+    "address": "Plot No.-556, Kh No.-3015, JL No.-162, Matgoda, Bankura",
+    "pin": "722134",
+    "lat": 22.801064,
+    "lng": 86.941455,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK18535",
+    "name": "Rekha Khan Rakshit",
+    "address": "Kh No.-1020, Plot No.-527/1340, Jl No.-055, Vill+Mouza- Saluni, Para- Sati Mandir Para, Ground Floor, Bankura",
+    "pin": "722137",
+    "lat": 23.312124,
+    "lng": 86.913273,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24921",
+    "name": "Sunita Kundu",
+    "address": "Plot No.-562, Khatian No.-974, JL No.-201, Ground Floor, Mouza & Vill- Kamalpur, Chhatna, Bankura",
+    "pin": "722137",
+    "lat": 23.312392,
+    "lng": 86.912789,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK11397",
+    "name": "Priyanka Basu",
+    "address": "Plot No-217, KH No-3982, JL No-195, Court Road, Khatra, Mouza-ledisol, Bankura",
+    "pin": "722140",
+    "lat": 22.971217,
+    "lng": 86.895961,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK10766",
+    "name": "Sumana Ghosh",
+    "address": "Plot No-4053/5860, KH No-10568, JL No-51. Para- Goruhat Tala, Bankura",
+    "pin": "722141",
+    "lat": 23.019109,
+    "lng": 87.597723,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16874",
+    "name": "Anirban Mukherjee",
+    "address": "Plot No. 1037, 1038, KH No. 2000, JL No. 102, Mouza- Siromonipur, Ground Floor, Bankura",
+    "pin": "722141",
+    "lat": 23.018888,
+    "lng": 87.597013,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16292",
+    "name": "Mosumi Mondal",
+    "address": "Dag No. 270, Mouza- Chuaberia, J.L. No. 34, KH NO 968, 1st Floor, Vill- chuaberia, mejia, Bankura",
+    "pin": "722143",
+    "lat": 23.548811,
+    "lng": 87.105649,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK20952",
+    "name": "Antara Bag",
+    "address": "Jl No.-182, Plot No.-54, Kh No.-1779, Mouja Krishnanagar, Vill- Bhagabandh, Bhagabandh, Bankura Sard",
+    "pin": "722146",
+    "lat": 23.201128,
+    "lng": 87.072321,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16476",
+    "name": "Soma Das",
+    "address": "KH No-42, Plot No-72, JL No-115, Vill.-Ranibandh, Mouza-Ghagra, Ground Floor., Bankura",
+    "pin": "722148",
+    "lat": 22.843672,
+    "lng": 86.762573,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK04682",
+    "name": "Sudip Ray",
+    "address": "JL NO 224 KH NO 275 PLOT NO186/354 SCHOOL ROAD CHOTTO SARENGA, SARENGABANKURA 722150",
+    "pin": "722150",
+    "lat": 22.776477,
+    "lng": 86.997145,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16046",
+    "name": "Suparna Kundu",
+    "address": "Dag No.-530, Khatiyan No.-270, J/L No.-040, Vill- Pirorgari, Mouza- Pirorgari, Sukhadali, Bankura",
+    "pin": "722150",
+    "lat": 22.777033,
+    "lng": 86.997153,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK11533",
+    "name": "Mousumi Bhadra",
+    "address": "Jl No-006, Kh No-213, Plot No-1793, Para School Road, Vill-Bibarda, Bankura",
+    "pin": "722152",
+    "lat": 23.07478,
+    "lng": 87.119581,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK20296",
+    "name": "Rituparna Das",
+    "address": "Plot No.-2091, Kh No.-1151/1, J.l No.- 070, Mouza- chenchura, P. Holding. 3299, Vill- Taldangra, Tal, Bankura",
+    "pin": "722152",
+    "lat": 23.075821,
+    "lng": 87.118983,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK17129",
+    "name": "Shatabdi Bhowmick",
+    "address": "Plot 884 K.H. No. 585 JL No. 114, Mouza- Sukhjora, Ground Floor, Vill- Dasdighi, Galia, Joypur, Bankura",
+    "pin": "722154",
+    "lat": 22.966803,
+    "lng": 86.825466,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK25305",
+    "name": "Mandira Bauri",
+    "address": "Plot No.71, Kh No.-1052, JL No.-245, Ground Floor, Mouza + Vill- Kanchanpur, Kanchanpur, Bankura Sar",
+    "pin": "722155",
+    "lat": 22.944752,
+    "lng": 87.027604,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK10140",
+    "name": "Jayasree Banerjee",
+    "address": "216/2108, Mejia Road, Opposite Saltora Block Primary Health Centre, Mouza J.L No 108, Bankura",
+    "pin": "722158",
+    "lat": 23.50932,
+    "lng": 86.930794,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK09810",
+    "name": "Sandip Ghosh",
+    "address": "KH No. \u2013 1152, Plot No. \u2013 20, JL No. \u2013 166, Vill. \u2013 Joyrambati, Ground Floor, Bankura",
+    "pin": "722161",
+    "lat": 22.920931,
+    "lng": 87.601808,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK21077",
+    "name": "Ranjana Paramanik",
+    "address": "Dag No.-5955, Khatian No.-3431, Jl No.-139, Mouza- Gopinathpur, Ground Floor, Vill- Gopinathpur, Kot, Bankura",
+    "pin": "722161",
+    "lat": 22.920151,
+    "lng": 87.601003,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK19521",
+    "name": "Jayasree Banerjee",
+    "address": "Kh No.-923, Plot No.-249, Jl No.-031, Vill- MTPS Colony,Mouja- Machbanda, Central Market Complex Sho, Bankura",
+    "pin": "722183",
+    "lat": 23.519604,
+    "lng": 87.393906,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK10726",
+    "name": "Chandrima Banerjee",
+    "address": "Plot No-986, Kh No-9736, JL No-46, Barjora Ground Floor, Bankura",
+    "pin": "722202",
+    "lat": 23.369985,
+    "lng": 87.260384,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16085",
+    "name": "Sarmila Mondal",
+    "address": "Plot No. 2956, K.H. No.4622, JL No.46, Mouza- Barjora, Near BDO, Vill-Barjora, Bankura",
+    "pin": "722202",
+    "lat": 23.369089,
+    "lng": 87.260748,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16679",
+    "name": "Chandana Das",
+    "address": "Dag No.-333, R.S.- 1756(P), H No.-639, Mouza- Paharpur, Jl No.- 51, Street No.-20, Vill- Pallyshree, Bankura",
+    "pin": "722202",
+    "lat": 23.369641,
+    "lng": 87.261353,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK21543",
+    "name": "Itu Ghosh",
+    "address": "Plot No.-672, Kh No.-1636, JL No.-181, Mouza & Vill- Jagannathpur, Beliatore, Bankura",
+    "pin": "722203",
+    "lat": 23.379556,
+    "lng": 87.255088,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24184",
+    "name": "Subarna Sen",
+    "address": "Plot. 1083, K.H. No. 111/3, Jl No. 15, Mouza- Haripur, Ground Floor, Vill - Indas, Bankura",
+    "pin": "722205",
+    "lat": 23.110546,
+    "lng": 87.301323,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK15425",
+    "name": "Moumita Halder",
+    "address": "Holding No-178/6, Ward No-15, Ananda Dham, Sonamukhi Bazar, Ground Floor, Sonamukhi, Bankura",
+    "pin": "722207",
+    "lat": 23.297202,
+    "lng": 87.398124,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK21067",
+    "name": "Hira Das",
+    "address": "Dag No.-81, P Holding No.-3873, Mouza- Nityananadapur, Jl No.-107, Kh No.-958, Stall No.- 5, Vill- Ni, Bankura",
+    "pin": "722207",
+    "lat": 23.296184,
+    "lng": 87.397891,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK06480",
+    "name": "Suresh Kumar Sarda",
+    "address": "Holiding No- 810, Nl Ghoh Street, Ward No- Ground Floor, Purulia",
+    "pin": "723101",
+    "lat": 23.251025,
+    "lng": 86.212737,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK13897",
+    "name": "Ruma Chatterjee",
+    "address": "Holding No-61, S.C.SEN Road, Nilkuthidanga, Ward No-10, Ground Floor, Purulia Town",
+    "pin": "723101",
+    "lat": 23.252159,
+    "lng": 86.212785,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK17457",
+    "name": "Maniklal Shah",
+    "address": "Purulia Railway Station, Railway Station Circulating Area, Ground Floor, Ward No. 12, Namopara, Puru",
+    "pin": "723103",
+    "lat": 23.382171,
+    "lng": 86.286233,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK20686",
+    "name": "Priya Gorain",
+    "address": "Plot No.-101, Chas more to Bokaro Road, Khatian No.- 1952, J.L. No.- 003, Mouza- Sindri, Ground Floo, Purulia",
+    "pin": "723103",
+    "lat": 23.38157,
+    "lng": 86.286325,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK17861",
+    "name": "Chhavi Chakraborty",
+    "address": "Ground Floor, Plot No.-823, Khatian No- 667, J.L No.-69, Mouza- dhadka Purulia To Ranchi Road, Lagda",
+    "pin": "723104",
+    "lat": 23.345923,
+    "lng": 86.564411,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16914",
+    "name": "Shikha Dey",
+    "address": "Plot No.-204, Bankura road, L R Khatian No.-62, Jl No.-108, Mouza- Nawada, Ground Floor, Shop No.- 6, Purulia",
+    "pin": "723121",
+    "lat": 23.506816,
+    "lng": 86.770842,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK10798",
+    "name": "Babita Kataruka",
+    "address": "Plot No-843, Barabazar \u2013 Purulia Road (Madhyabazar), Khatian No-6120, J.L. No-156, Barabhum S.O.",
+    "pin": "723127",
+    "lat": 23.057714,
+    "lng": 86.386558,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK18974",
+    "name": "Madhumita Mishra",
+    "address": "Plot No-4646, Purulia ToBarakar Road, Khatian No-43, J.L No.127, Mouza-Nanduara, Ward No-08, Groun",
+    "pin": "723133",
+    "lat": 23.549474,
+    "lng": 86.684208,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK19978",
+    "name": "Krishna Mondal",
+    "address": "Ground Floor, Holding No.-295/A, Ward No.-13, Purulia Barakar Road, Raghunathpur, Raghunathpur PS,",
+    "pin": "723133",
+    "lat": 23.549008,
+    "lng": 86.684858,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK21919",
+    "name": "Madhumita Mishra",
+    "address": "Ground Floor,OD-1 RTPS Hospital, Damodar Valley Corporation, Plot No. 393 Khaitan No. 149, J Lno- 13, Purulia",
+    "pin": "723133",
+    "lat": 23.54868,
+    "lng": 86.684488,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16600",
+    "name": "Laxmi Gorai",
+    "address": "Plot No.- 3810, Purulia to Barakar Road, Khatian No.-937, J.L.No.-65, Mouza- Bongabari, Ground Floor",
+    "pin": "723147",
+    "lat": 23.38829,
+    "lng": 86.362745,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24031",
+    "name": "Rumpa Banerjee",
+    "address": "Plot No-3121, Purulia to Ranchi Road, Khatian No- 2397, J.L.No-066, Mouza-Jypur, Ground Floor",
+    "pin": "723201",
+    "lat": 23.378109,
+    "lng": 86.151948,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16351",
+    "name": "Ajit Das",
+    "address": "Holding No.111/284/2/887/6, Netaji Pally, Rabindra Nagar Main Road, Ward No.22 of SMC, Near Bakultol, Darjeeling",
+    "pin": "724006",
+    "lat": 22.441076,
+    "lng": 87.334757,
+    "phone": "",
+    "state": "West Bengal"
+  }
+]

@@ -1,32 +1,3642 @@
 [
   {
-    "kendra_code": "PMBJK70102",
-    "name": "Jan Aushadhi Kendra (BBD Bagh / Esplanade, Kolkata)",
-    "address": "RN Mukherjee Road, BBD Bagh, Kolkata, West Bengal",
+    "kendra_code": "PMBJK23226",
+    "name": "Reshmi Paul Agarwal",
+    "address": "80, Bentinck Street, Ground Floor Shop, Bowbazar, Kolkata",
     "pin": "700001",
-    "lat": 22.5707,
-    "lng": 88.3489,
-    "phone": "18001808080",
+    "lat": 22.431539,
+    "lng": 88.262457,
+    "phone": "",
     "state": "West Bengal"
   },
   {
-    "kendra_code": "PMBJK70103",
-    "name": "Jan Aushadhi Kendra (SSKM Hospital, Kolkata)",
-    "address": "244 AJC Bose Road, Bhowanipore, Kolkata, West Bengal",
+    "kendra_code": "PMBJK12596",
+    "name": "Avinash Chowrasia",
+    "address": "Holding No-79, Cossipore Road,Ward No.001, Cossipore, Kolkata",
+    "pin": "700002",
+    "lat": 22.587744,
+    "lng": 88.367339,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16832",
+    "name": "Sandip Shaw",
+    "address": "B/32A/H/11 Barrackpore Trunk Road, Ward No- 001, Ground Floor, Cossipore, Kolkata",
+    "pin": "700002",
+    "lat": 22.587887,
+    "lng": 88.368237,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK17531",
+    "name": "Tamal Sau",
+    "address": "58/7, Barrackpore Trunk Road, Ground Floor, Ward No.- 4, Cossipore, Chitpur, Kolkata",
+    "pin": "700002",
+    "lat": 22.588353,
+    "lng": 88.367344,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK20799",
+    "name": "Sailpita Pal",
+    "address": "45/4A, Rani Harshamukhi Road, Ward No.-04, Ground Floor, Cossipora, Chitpur, Kolkata",
+    "pin": "700002",
+    "lat": 22.588631,
+    "lng": 88.36804,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23263",
+    "name": "Usha Chowrasia",
+    "address": "Premises No-100/2A, Cossipore Road, Ward No- 01, Ground Floor, Cossipore, Kolkata",
+    "pin": "700002",
+    "lat": 22.587552,
+    "lng": 88.367287,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24451",
+    "name": "Sabita Sau",
+    "address": "1, Samar Saranee, Ground Floor, Ward No-2, Cossipore, Sinthee, Kolkata",
+    "pin": "700002",
+    "lat": 22.5884,
+    "lng": 88.367661,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK11404",
+    "name": "Sutapa Banerjee",
+    "address": "55 A Shyambazar Street, Ground Floor, Ward No- 10, Po- Shyambazar, Ps- Shyampukur, Near Gate No 4 Of, Kolkata",
+    "pin": "700004",
+    "lat": 22.593522,
+    "lng": 88.366306,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK15380",
+    "name": "Mintu Das",
+    "address": "105, Kshudiram Bose Sarani, Ward No-5, Groound Floor, Shyambazar, Uttadanga, Kolkata",
+    "pin": "700004",
+    "lat": 22.59348,
+    "lng": 88.367407,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK14964",
+    "name": "Ashis Chakraborty",
+    "address": "40A, Butto Kristo Paul Avenue, Ward No- 20,Ground Floor, Hatkhola, Jorabagan, Kolkata",
+    "pin": "700005",
+    "lat": 22.596011,
+    "lng": 88.358331,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK11894",
+    "name": "Mayuri Acharyya",
+    "address": "66D, Beadon Street, Ground Floor, Ward No-17, Beadon Street, Burtolla, Kolkata",
+    "pin": "700006",
+    "lat": 22.588111,
+    "lng": 88.367391,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK11957",
+    "name": "Sandeep Kumar Shah",
+    "address": "94/1A, Sri Aurobindo Sarani, Ground Floor, Beadon Street, Burtolla,, Kolkata",
+    "pin": "700006",
+    "lat": 22.588932,
+    "lng": 88.367886,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK13802",
+    "name": "Amiya Kumar Sarkar",
+    "address": "155, Vivekanda Road, Ward No- 27, Ground Floor, Beadon Street, Bourtolla, Kolkata",
+    "pin": "700006",
+    "lat": 22.588169,
+    "lng": 88.366939,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK21645",
+    "name": "Chitra S Khemka",
+    "address": "243T/1, Acharya Prafulla Chandra Road, Ground Floor Shop, Beadon Street, Burtolla, Kolkata",
+    "pin": "700006",
+    "lat": 22.588483,
+    "lng": 88.36704,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK02951",
+    "name": "Ms. Lizachandra/Ms. Khushboo Shrimali",
+    "address": "37A Parbati Ghosh Lane Burrabazar Girish Park, Kolkata",
+    "pin": "700007",
+    "lat": 22.583209,
+    "lng": 88.358101,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK15581",
+    "name": "Swapan Kumar Paul",
+    "address": "34, Kali Krishna Tagore Street, Room No-04, Ground Floor, Burrabazar, Jorabagan, Ward No-24, Kolkata",
+    "pin": "700007",
+    "lat": 22.583143,
+    "lng": 88.358126,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24804",
+    "name": "Rekha Sipani",
+    "address": "167, Mahatma Gandhi Road, Ground Floor, Shop No. 2, Ward No.-42, Burrabazar, Burrabazar, Kolkata",
+    "pin": "700007",
+    "lat": 22.583054,
+    "lng": 88.358597,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK10966",
+    "name": "Anjana Gupta",
+    "address": "120B, Ho-Chi-Minh Sarani, Ward No, 126, Ground Floor, Barisha, Thakurpukur, Kolkata",
+    "pin": "700008",
+    "lat": 22.481549,
+    "lng": 88.310305,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK19908",
+    "name": "Sampa Mitra",
+    "address": "237/1, Kalipada Mukherjee Road, Ground Floor, Barisha, Haridevpur, Ward No.-123, Kolkata",
+    "pin": "700008",
+    "lat": 22.481675,
+    "lng": 88.310741,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK22597",
+    "name": "Tanusree Mallick",
+    "address": "Premises No.-264, Vidya Sagar Sarani, Ward No.- 124, Ayushman Apartment, Ground Floor, Barisha, Kolkata",
+    "pin": "700008",
+    "lat": 22.482411,
+    "lng": 88.310468,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK22757",
+    "name": "Ashique Hossain",
+    "address": "Premises No.-12, Sashan Kalitola Road, Ground Floor, Mailing-5/1, Ward No.-125, Barisha, Thakurpukur, Kolkata",
+    "pin": "700008",
+    "lat": 22.481411,
+    "lng": 88.310776,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24903",
+    "name": "Soma Paul",
+    "address": "Premises No.-6, Santosh Roy Road, Mailing- 3B/2, Ground Floor, Ward No.-123, Barisha, Thakurpukur, Kolkata",
+    "pin": "700008",
+    "lat": 22.48214,
+    "lng": 88.311148,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK17127",
+    "name": "Sweety Kashyap",
+    "address": "61, Keshab Chandra Sen Street, Ground Floor, Raja Rammohan Roy Sarani, Amherst Street, Ward No.38, Kolkata",
+    "pin": "700009",
+    "lat": 22.344123,
+    "lng": 88.22478,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK05785",
+    "name": "Mr. Shankar Saha",
+    "address": "69A, Hem Chandra, Naskar road, Beliaghata, Kolkata",
+    "pin": "700010",
+    "lat": 22.336991,
+    "lng": 88.236325,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK22684",
+    "name": "Kaiira Medi Merchants LLP",
+    "address": "Premises No.-153A/1, Dr Suresh Chandra Banejee Road, Ward No.-34, Ground Floor, Bellaghata, Kolkata",
+    "pin": "700010",
+    "lat": 22.336209,
+    "lng": 88.236551,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23808",
+    "name": "Sanjoy Bairagi",
+    "address": "101/1A, Dr. Suresh Chandra Banerjee Road, Ward No.33, Ground Floor, Beliaghata, Kolkata",
+    "pin": "700010",
+    "lat": 22.337052,
+    "lng": 88.236509,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK22692",
+    "name": "Kaiira Medi Merchants LLP",
+    "address": "Premises No.-14, Moulana Abul Kalam Azad Sarani, (Narkeldanga Main Road), Ward No.-35, Kolkata",
+    "pin": "700011",
+    "lat": 22.343553,
+    "lng": 88.225284,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16334",
+    "name": "Shalini Todi",
+    "address": "10, Raja Subodh Mallick Square, Ground Floor, Ward No-51, Dharmatala, Muchipara, Kolkata",
+    "pin": "700013",
+    "lat": 22.565441,
+    "lng": 88.360155,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16649",
+    "name": "Laxmi Thakur",
+    "address": "18A/1, Ananda Palit Road, Ground Floor, Entally, Entally, Ward No.-55, Kolkata",
+    "pin": "700014",
+    "lat": 22.375536,
+    "lng": 88.247796,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16989",
+    "name": "Ravi Kumar Phyavula",
+    "address": "PMBJK Outlet, Acharya Prafulla Chandra Road, Sealdah Metro Station, Ward No-36, Ground Floor, Entall, Kolkata",
+    "pin": "700014",
+    "lat": 22.375628,
+    "lng": 88.247537,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK22212",
+    "name": "Nisha Mishra",
+    "address": "Holding No-C1-41/27/1,2, B.B.T Road Left Side Towards Kolkata, 1st Floor, Santoshpur, Maheshtala, Wa, South 24 Parganas",
+    "pin": "700014",
+    "lat": 22.375719,
+    "lng": 88.246836,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK10286",
+    "name": "Madhu Bala Roy",
+    "address": "7M/1B, Beliaghata Road, Room No. \u2013 A1, Ground Floor, Tangra, Narkeldanga, Kolkata",
+    "pin": "700015",
+    "lat": 22.341707,
+    "lng": 88.224903,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK15762",
+    "name": "Mousumi Saha",
+    "address": "Ground Floor, Ward No-57, 4F Rani Rashmoni Garden Lane, Tangra, Kolkata",
+    "pin": "700015",
+    "lat": 22.342028,
+    "lng": 88.224005,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23100",
+    "name": "Laxmi Thakur",
+    "address": "14A Palmer Bazar Road, Ground Floor, Ward No- 56, Tangra, Entally, Kolkata",
+    "pin": "700015",
+    "lat": 22.341647,
+    "lng": 88.224637,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK14285",
+    "name": "Puja Majumdar",
+    "address": "Ground Floor, Ward No. 63, 8, Acharyya Jagadish Bose Road, Circus Avenue, Shakespeare Sarani, Kolkata",
+    "pin": "700017",
+    "lat": 22.378021,
+    "lng": 88.25078,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK15168",
+    "name": "Sudip Chatterjee (Park Medical Research And Welfar",
+    "address": "Ground floor, Ward No-63, 4 Gorky Terrace, Park Clinic, Circus Avenue, Shakespeare Sarani, Kolkata",
+    "pin": "700017",
+    "lat": 22.378024,
+    "lng": 88.251124,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK19455",
+    "name": "Jamil Ahmed",
+    "address": "B/24/1/1/H/6, Bright Street, Ward No.-64, Ground Floor, Circus Avenue, Karaya, Kolkata",
+    "pin": "700017",
+    "lat": 22.377794,
+    "lng": 88.250077,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK11030",
+    "name": "Subrata Basu",
+    "address": "C4-47/A/G6, C4-47/A, New Rabindra Nagar, Dutta Bagan Road Bye Lane 3, P.s.-Rabindra Nagar, P.o.-Burt, South 24 Parganas",
+    "pin": "700018",
+    "lat": 22.523028,
+    "lng": 88.285528,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK02985",
+    "name": "Vishnu Gupta/ Debsmita Roy",
+    "address": "73 Mandeville gardensGround floor, Kolkata",
+    "pin": "700019",
+    "lat": 22.526475,
+    "lng": 88.363111,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK17494",
+    "name": "Vandana Vishnu",
+    "address": "18A, Mayfair Road, Flat- G4, Ward No.- 65, Ground Floor, Ballygunge, Karaya, Kolkata",
+    "pin": "700019",
+    "lat": 22.526487,
+    "lng": 88.363416,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK14383",
+    "name": "Shree Narayani Namo Namo Vivek Ruia",
+    "address": "16, Pandit madan mohan Malaviya Sarani, Ward No. 69, LalaLajpatrai Sarani, Ballygunge, Kolkata",
     "pin": "700020",
-    "lat": 22.5393,
-    "lng": 88.3436,
-    "phone": "18001808080",
+    "lat": 22.540076,
+    "lng": 88.347328,
+    "phone": "",
     "state": "West Bengal"
   },
   {
-    "kendra_code": "PMBJK70101",
-    "name": "Jan Aushadhi Kendra (Medical College Kolkata)",
-    "address": "88 College Street, Bowbazar, Kolkata, West Bengal",
+    "kendra_code": "PMBJK17441",
+    "name": "Lalita Singh",
+    "address": "B/49/5/H/181, Karl marx Sarani, Ground Floor, Khidirpur, South Port, Ward No. 79, Kolkata",
+    "pin": "700023",
+    "lat": 22.542359,
+    "lng": 88.323579,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK18129",
+    "name": "Vinay Kumar Gupta",
+    "address": "96C, Diamondharbour Road, Ground Floor, Khidirpur, Watgunge, Ward No.:77, Kolkata",
+    "pin": "700023",
+    "lat": 22.54107,
+    "lng": 88.323889,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK04982",
+    "name": "Mr. Vikas Singh",
+    "address": "R-70 A, Garden reach road, North 24 Parganas",
+    "pin": "700024",
+    "lat": 22.541106,
+    "lng": 88.285452,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK08738",
+    "name": "Ratan Lal Agarwal",
+    "address": "J-367, Hari Babu Pally Lane, Paharpur Road, Garden Reach, Kolkata",
+    "pin": "700024",
+    "lat": 22.541216,
+    "lng": 88.285265,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK19343",
+    "name": "Md. Islamuddin",
+    "address": "I-1, Garden Reach Road, Ward No.-135, Ground Floor, Garden Reach, Kolkata",
+    "pin": "700024",
+    "lat": 22.54111,
+    "lng": 88.284755,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK21586",
+    "name": "Ranju Mukherjee",
+    "address": "O-114, Dewan Bagan Lane, Under- K.M.C, Ward No-136, Ground Floor, Garden Reach, Metiabruz, Kolkata",
+    "pin": "700024",
+    "lat": 22.54055,
+    "lng": 88.285484,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK11919",
+    "name": "Priti Sipani",
+    "address": "13 B, Ramesh Mitter Road, Ground Floor, Ward No.72, Bhowanipur, Kolkata",
+    "pin": "700025",
+    "lat": 22.538245,
+    "lng": 88.349629,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK17240",
+    "name": "Sreeparna Roy",
+    "address": "69B, Sambhunath Pandit Street, Bhowanipur, Kalighat, Kolkata",
+    "pin": "700025",
+    "lat": 22.538542,
+    "lng": 88.350589,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK22484",
+    "name": "Puja Shaw",
+    "address": "Premises No.-22A, Bijoy Basu Road, ward no.-71, Ground Floor, Bhowanipur, Kalighat, Kolkata",
+    "pin": "700025",
+    "lat": 22.538774,
+    "lng": 88.35052,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK03242",
+    "name": "Swami Nityakamananda/ Golak Chakraborty",
+    "address": "Ground floor 99 Sarat bose road Ram krishna mission seva pratishthanward no 84, Kolkata",
+    "pin": "700026",
+    "lat": 22.519621,
+    "lng": 88.345136,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23876",
+    "name": "Sytco Inc (Mr. Sanjeev Kumar Jain as Proprietor)",
+    "address": "C.N.C.I. 37, Shyamaprosad Mukherjee Road, Kolkata, Kalighat, Bhowanipore, Kolkata",
+    "pin": "700026",
+    "lat": 22.518572,
+    "lng": 88.345683,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24525",
+    "name": "Monika Gupta",
+    "address": "12, Paramhansna Deb Road, Shop No-5, Ground Floor, Ward No-82, Alipore, Chetla, Kolkata",
+    "pin": "700027",
+    "lat": 22.527338,
+    "lng": 88.332531,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK08273",
+    "name": "Satya/Mahasweta",
+    "address": "45/4A/S-5, Manujendra Dutta Road, PO+PS Dumdum, Ward Number-18, Kolkata",
+    "pin": "700028",
+    "lat": 22.560112,
+    "lng": 88.372544,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK11918",
+    "name": "Nivedita Majumder",
+    "address": "Holding No24, Premises No.14, Aswini Dutta Road, Ward No.26, Ground Floor, Shop No.2, Dumdum, North 24 Parganas",
+    "pin": "700028",
+    "lat": 22.560306,
+    "lng": 88.373068,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK13688",
+    "name": "Shatabdi Sarkar",
+    "address": "HL No. 35, Kalibari Road, nalta, Ward No. 8, Ground Floor, Dum Dum, Kolkata",
+    "pin": "700028",
+    "lat": 22.560236,
+    "lng": 88.373325,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23954",
+    "name": "Partha Ghora",
+    "address": "Holding No.454/15/1, Premises No.303, Kabi Nabin Sen Road, Ground Floor, Kolkata",
+    "pin": "700028",
+    "lat": 22.560247,
+    "lng": 88.372528,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24983",
+    "name": "Akash Halder",
+    "address": "Holding No-168/A/s-10, Premises No-168, P.K.Guha Road, Ward No10, Ground Floor, Dumdum, Kolkata",
+    "pin": "700028",
+    "lat": 22.559405,
+    "lng": 88.372412,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK11049",
+    "name": "Ivy Banerjee",
+    "address": "34, Raja Basanta Roy Road, Ground floor, Ward No-87, Sarat Bose Road, Tollygunge, Kolkata",
+    "pin": "700029",
+    "lat": 22.516972,
+    "lng": 88.353697,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK15703",
+    "name": "Vandana Vishnu",
+    "address": "3, Jogesh Brahmachari Sarani, Ward No-68, Sarat Bose Road, Rabindra Sarobor, Kolkata",
+    "pin": "700029",
+    "lat": 22.516926,
+    "lng": 88.353685,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23828",
+    "name": "Gita Banerjee",
+    "address": "40, Mahanirban Road, Ward No.-85, Ground Floor, Sarat Bose Road, Gariahat, Kolkata",
+    "pin": "700029",
+    "lat": 22.517353,
+    "lng": 88.353668,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK08351",
+    "name": "Koushik Sadhukhan",
+    "address": "5/3F, DUM DUM ROAD, Ground Floor, Ward No- 02, Ghughudanga, Sinthee, Kolkata",
+    "pin": "700030",
+    "lat": 22.471501,
+    "lng": 88.339702,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK14834",
+    "name": "Purabi Das",
+    "address": "61/9, M.C. Garden Road, Ground Floor, Ward No. 14, Ghughudanga, Nager Bazar, North 24 Parganas",
+    "pin": "700030",
+    "lat": 22.472583,
+    "lng": 88.339181,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK10965",
+    "name": "Priya Bhattacharya Das",
+    "address": "22, Dhakuria kali Bari Lane, Ground Floor, Ward No.92, Dhakuria, Lake, Kolkata",
+    "pin": "700031",
+    "lat": 22.507035,
+    "lng": 88.371129,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK11699",
+    "name": "Moumita Kayal Saha",
+    "address": "128A, Sarat Ghosh Garden Road, Ward No-91, Ground Floor, Dhakuria, Kasba, Kolkata",
+    "pin": "700031",
+    "lat": 22.506762,
+    "lng": 88.371868,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK17108",
+    "name": "Joydeb Banik",
+    "address": "1A, Kalibari Lane, Ground Floor, Ward No.- 096, Jadavpur University, Jadavpur, Kolkata",
+    "pin": "700032",
+    "lat": 22.495962,
+    "lng": 88.359622,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK18441",
+    "name": "Soma Paul",
+    "address": "85/7/3, Minapara Road, 7/12/D, Bijoygarah Colony, Ground Floor, Ward No.- 095, Jadavpur University,, Kolkata",
+    "pin": "700032",
+    "lat": 22.495138,
+    "lng": 88.359347,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23240",
+    "name": "Ashim Lodh, Amit Lodh",
+    "address": "317, Panchanan Dey Road, Ground Floor, Ward No-102, Jadavpur University, Jadavpur, Kolkata",
+    "pin": "700032",
+    "lat": 22.495679,
+    "lng": 88.360322,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23801",
+    "name": "Sudipta Majumdar",
+    "address": "74/2/151, Sri Ram Thakur Road-Formerly J.C.Road, ground Floor, Ward No.96, Kolkata",
+    "pin": "700032",
+    "lat": 22.495857,
+    "lng": 88.359416,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24612",
+    "name": "Sonia Gupta",
+    "address": "30, Baghajatin , Block D, Ground Floor Ward No- 102, Jadavpur University, Jadavpur, Kolkata",
+    "pin": "700032",
+    "lat": 22.495094,
+    "lng": 88.359694,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK15362",
+    "name": "Narendra Kumar Hissaria",
+    "address": "26/1, Gobinda Banerjee Lane, Ward No-89 (KMC), Ground Floor, Tollygunge, Charumarket, Kolkata",
+    "pin": "700033",
+    "lat": 22.5035,
+    "lng": 88.345989,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK08438",
+    "name": "Barun Layek",
+    "address": "8, Senhati Co-operative Colony, P-10, Senhati Co- operative Colony, Shop Room No. 3, Kolkata",
+    "pin": "700034",
+    "lat": 22.497762,
+    "lng": 88.317967,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK22779",
+    "name": "Girish Agarwal",
+    "address": "Premises No.-688A, Mailing-12/9, Pasupati Bhattacharjee Road Ground Floor, Behala, Ward No.-121, Kolkata",
+    "pin": "700034",
+    "lat": 22.497749,
+    "lng": 88.319043,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK22939",
+    "name": "Rajib Sen",
+    "address": "15, Brahma Samaj Road, Ground Floor, Ward No.- 130, Mail- 27/A, Brahma Samaj Road, Behala, Parnasree,, Kolkata",
+    "pin": "700034",
+    "lat": 22.49827,
+    "lng": 88.318977,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK25402",
+    "name": "Shrabanti Chaudhuri",
+    "address": "53 Diamond Harbour Road, Mail,-100B/1, Jadunath Mukherjee Road, Ground Floor Ward No-121, Behala, Kolkata",
+    "pin": "700034",
+    "lat": 22.498348,
+    "lng": 88.318335,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK09508",
+    "name": "Barnali Dutta",
+    "address": "Holding No. 315 Premises No. 28, Deshbandhu Road (E) Word No. 9, Ground Floor, Alambazar, Kolkata",
+    "pin": "700035",
+    "lat": 22.64735,
+    "lng": 88.365708,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16169",
+    "name": "Kalyan Das (Proprietor Of Ramkrishna Trading Co)",
+    "address": "Dakhineswar Metro Railway Station, Ground Floor, Alambazar, Baranagar, North 24 Parganas",
+    "pin": "700035",
+    "lat": 22.647783,
+    "lng": 88.365439,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK13190",
+    "name": "Koyeli Datta",
+    "address": "52/L/1, Shashi Bhusan Neogi Garden Lane, Baranagar, North 24 Parganas",
+    "pin": "700036",
+    "lat": 22.634267,
+    "lng": 88.365207,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23201",
+    "name": "Avinash Chowrasia",
+    "address": "Holding No-40, M. S. B. K. Moitra Road, Ward No- 32, Ground Floor, Baranagar, Kolkata",
+    "pin": "700036",
+    "lat": 22.634442,
+    "lng": 88.365655,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23639",
+    "name": "Usha Chowrasia",
+    "address": "Holding No-120/R/4, Mullick Colony, Mailing- 207/131, B.T. Road, Ward No-13, Ground Floor, Baranagar, Kolkata",
+    "pin": "700036",
+    "lat": 22.634564,
+    "lng": 88.366164,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24657",
+    "name": "Avinash Chowrasia",
+    "address": "Holding No. 193/2/R/1, Maharaja Nanda Kumar Road(S), Ward No-31, Ground Floor, Baranagar, Kolkata",
+    "pin": "700036",
+    "lat": 22.633336,
+    "lng": 88.365955,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23107",
+    "name": "Raja Mitra",
+    "address": "65/1B/1, Kshudiram Bose Sarani, Ground Floor, Ward No-3, Belgachia, Ultadanga, Kolkata",
+    "pin": "700037",
+    "lat": 22.607701,
+    "lng": 88.386821,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK22756",
+    "name": "Jayanti Layek",
+    "address": "Premises No.-129, S. N. Roy Road, Mailing Address- 336A S. N. Roy Road, Kolkata",
+    "pin": "700038",
+    "lat": 22.506615,
+    "lng": 88.323803,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK07458",
+    "name": "Soumo Roy",
+    "address": "817, Laskarhat, Block G, No-5, Tagore Park, Kolkata",
+    "pin": "700039",
+    "lat": 22.421763,
+    "lng": 88.309951,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK10678",
+    "name": "Sufia Parvez",
+    "address": "30/22/1, Raicharan Ghosh Lane, Ground Floor, Ward No-60, Tiljala, Kolkata",
+    "pin": "700039",
+    "lat": 22.423003,
+    "lng": 88.309955,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16481",
+    "name": "Harsh Gupta",
+    "address": "1B, Natore Parsk 5th Road, Ground Floor, Ward No.-67, Tiljala, Kasba, Kolkata",
+    "pin": "700039",
+    "lat": 22.422394,
+    "lng": 88.309669,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK21903",
+    "name": "Sridevi Mitra Ghosh",
+    "address": "105/2 Dr. Girindra Sekhar Bose Road, Ward No. - 67, Ground Floor, Shop No. 7, Tiljala, Kasba, Kolkata",
+    "pin": "700039",
+    "lat": 22.421885,
+    "lng": 88.310816,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK15679",
+    "name": "Maniklal Shah (Proprietor Of M/S Bengal Syndicate)",
+    "address": "Netaji Metro Station, Chandi Ghosh Road, Ground Floor, Ward No-097, Regent Park, Kolkata",
+    "pin": "700040",
+    "lat": 22.483423,
+    "lng": 88.351585,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK20604",
+    "name": "Puja Majumdar",
+    "address": "34/8, Netaji Subhas Chandra Bose Road, GrounD Floor, Ward No-095, Regent Park, Kolkata",
+    "pin": "700040",
+    "lat": 22.483407,
+    "lng": 88.352601,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23710",
+    "name": "Arka Bhattacharya",
+    "address": "154/2/4, Netaji Subhas Chandra Bose Road, Ward No-98, Mailing-4, Regent Place, Ground Floor, Shop No, Kolkata",
+    "pin": "700040",
+    "lat": 22.483785,
+    "lng": 88.351911,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK22544",
+    "name": "Sweta Kumari",
+    "address": "69, Mahatma Gandhi Road, Ground Floor, Shop No.-04, Ward No.-115, Paschim Putiary, Kolkata",
+    "pin": "700041",
+    "lat": 22.501299,
+    "lng": 88.320585,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK09977",
+    "name": "Joyjit Banerjee",
+    "address": "27B, Bosepukur Road, Ward No-67, Ground Floor, Kasba, Kolkata",
+    "pin": "700042",
+    "lat": 22.545724,
+    "lng": 88.365883,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16650",
+    "name": "Sudha Prasad",
+    "address": "334A, Banku Behari Chatterjee Road, Ward No.- 91, Ground Floor, Kasba, Kasba, Kolkata",
+    "pin": "700042",
+    "lat": 22.545872,
+    "lng": 88.365386,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23558",
+    "name": "Sneha Shaw",
+    "address": "158A, Banku Behari Chatterjee Road, Ward No-91, Ground Floor, Kasba, Kolkata",
+    "pin": "700042",
+    "lat": 22.545107,
+    "lng": 88.365409,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK20392",
+    "name": "Swastik Ansari",
+    "address": "Z4-46/7, Jeliapara Road, Ward No.-141, Ground Floor, Badartala, Nadial, Kolkata",
+    "pin": "700044",
+    "lat": 22.552215,
+    "lng": 88.266653,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK06352",
+    "name": "Chen Khoi Kul",
+    "address": "Matheswartola road kolkata pragati maidan",
+    "pin": "700046",
+    "lat": 22.323869,
+    "lng": 88.225337,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK12297",
+    "name": "Deb Kumar Goswami",
+    "address": "12A/1, Baishnabghata Lane, Ground Floor, Ward No-100, Naktala, Netaji Nagar, Kolkata",
+    "pin": "700047",
+    "lat": 22.472299,
+    "lng": 88.376225,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK15427",
+    "name": "Shampa Sengupta",
+    "address": "348/62, Netaji Subhas Chandra Bose Road, Mailing, 1/246, Naktala Govt. SCH No-1, Ground Floor, Nakta, Kolkata",
+    "pin": "700047",
+    "lat": 22.472581,
+    "lng": 88.376864,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK15429",
+    "name": "Tshering Laden Bhutia",
+    "address": "Premises No-69/1/L/1/45A, Raja Subodh Chandra Mul, Mailing Address-L/1/41/1, Vidyasagar Colony, Ward, South 24 Parganas",
+    "pin": "700047",
+    "lat": 22.473026,
+    "lng": 88.376683,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23137",
+    "name": "Shampa Sengupta",
+    "address": "87/12/256D, Raja Subodh Chandra Mullick Road, Mailing D/102, Ramgarh Colony, Kolkata",
+    "pin": "700047",
+    "lat": 22.473293,
+    "lng": 88.376791,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK25272",
+    "name": "Mr. Maniklal Saha",
+    "address": "Gitanjali Metro Railway Station, Netaji Subhash Chandra Bose Road, Ground Floor, Ward No.-112, K.M.C, Kolkata",
+    "pin": "700047",
+    "lat": 22.472318,
+    "lng": 88.376147,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK09740",
+    "name": "Amiya Kumar Sarkar",
+    "address": "Holding No. 504, 242, S K Deb Road, Ground Floor, Ward No- 31, Sreebhumi, Lake Town, Kolkata",
+    "pin": "700048",
+    "lat": 22.359377,
+    "lng": 88.237036,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24029",
+    "name": "Shroyon Sarkar",
+    "address": "87, Holding No-87/16, Priya Mitra Road, Shop No- 5, Ward No-32, Sreebhumi, Lake Town, East, Kolkata",
+    "pin": "700048",
+    "lat": 22.359411,
+    "lng": 88.238011,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK25273",
+    "name": "Sonali Paul",
+    "address": "3/5, Golaghata Road, Ward No.-34, Ground Floor, Under South Dum Dum Municipality, Sreebhumi, Lake To, Kolkata",
+    "pin": "700048",
+    "lat": 22.35932,
+    "lng": 88.237142,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK14027",
+    "name": "Samudra Gupta",
+    "address": "Holding No- 12/3/1, 591, Madhusudan Banerjee Road, Ward No-27, Ground Floor, Majherhati, Nimta, Kolkata",
+    "pin": "700049",
+    "lat": 22.659388,
+    "lng": 88.399898,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16187",
+    "name": "Samudra Gupta",
+    "address": "Holding No-155(283), Chowdhury Para Road, Pantu Para, Ground Floor, Ward No-09, Nimta, Kolkata",
+    "pin": "700049",
+    "lat": 22.659643,
+    "lng": 88.399611,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24987",
+    "name": "Romi Chaudhary",
+    "address": "383, Pratapgarh Road(North), Ward No-11, Nimta, Kolkata",
+    "pin": "700049",
+    "lat": 22.660214,
+    "lng": 88.40068,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK10569",
+    "name": "Tanushree Banerjee Bhowmik",
+    "address": "53/3, Deshapriya Nagar Colony, Holding No. 985/3, Ground Floor, Ward No.23, Sinthee, Baranagar, Kolk, North 24 Parganas",
+    "pin": "700050",
+    "lat": 22.628904,
+    "lng": 88.384329,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK22880",
+    "name": "Sreemanti Bhattacharjee Banerjee",
+    "address": "210C, Kali Charan Ghosh Road, Ground Floor, Sinthee, Sinthee, Ward No.-02, Kolkata",
+    "pin": "700050",
+    "lat": 22.628735,
+    "lng": 88.384253,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24615",
+    "name": "Monika Ghora Rajbanshi",
+    "address": "30J, Harey Krista Sett Lane, Ground Floor, Ward No.002, Sinthee, Sinthee, Kolkata",
+    "pin": "700050",
+    "lat": 22.628421,
+    "lng": 88.383934,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK09992",
+    "name": "Ruchira Bhattacharyya",
+    "address": "H/No.-181/1, 352/2(181/1), M.B. Road, Kalabagan, Ward No-18, Ground Floor, Birati, Airport, North Du, North 24 Parganas",
+    "pin": "700051",
+    "lat": 22.659375,
+    "lng": 88.424929,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK13585",
+    "name": "Amit Kumar Hazra",
+    "address": "161 (433/4), Shibachal Road, GR, Floor, Ward No. 24, Birati, Nimta, North 24 Parganas",
+    "pin": "700051",
+    "lat": 22.659994,
+    "lng": 88.425696,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK14961",
+    "name": "Mousumi Mazumder",
+    "address": "Holding No-79(61), New Road, Mandir Para, Ground Floor, Ward No-13, Birati, Nimta, Kolkata, North 24 Parganas",
+    "pin": "700051",
+    "lat": 22.659642,
+    "lng": 88.425044,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK09156",
+    "name": "Sunita Agarwal",
+    "address": "Bmc-52, Club Town Housing Complex, Shop No. 2, Block-4, GF, Teghoria, Kolkata",
+    "pin": "700052",
+    "lat": 22.636202,
+    "lng": 88.4308,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK15364",
+    "name": "Barkha Sikaria",
+    "address": "Holding No-9/N, Block- K.9,N, Mondalganti, Bhagirbagan, Ground Floor, Ward No-7, Calcutta Airport, B, Kolkata",
+    "pin": "700052",
+    "lat": 22.636075,
+    "lng": 88.430982,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK06278",
+    "name": "Brijlata Maheshwari",
+    "address": "101E Block F, New Alipore, Kolkata",
+    "pin": "700053",
+    "lat": 22.508878,
+    "lng": 88.330469,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK07164",
+    "name": "Narendra Kumar Hissaria",
+    "address": "28 Rai Bahadur Road New Alipore, Sneha Garden, South 24 Parganas",
+    "pin": "700053",
+    "lat": 22.509598,
+    "lng": 88.331566,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK22366",
+    "name": "Nandini Haritwal",
+    "address": "Premises no 23A/554B, Diamond Harbour Road, Block N , Ground Floor, New Alipore, Ward No-81, Kolkata",
+    "pin": "700053",
+    "lat": 22.508969,
+    "lng": 88.331492,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK08386",
+    "name": "Pankaj Sikaria",
+    "address": "P280, Swami Swarupa Nanda Sarani, Ground Floor, Ward No. 31, Kankurgachi, Kolkata",
+    "pin": "700054",
+    "lat": 22.344128,
+    "lng": 88.232718,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK12248",
+    "name": "Amiya Kumar Sarkar",
+    "address": "P-187, C.I.T. Scheme No VII(M), Ground Floor, Ward No-32, Kankurgachi, Manicktala, Kolkata",
+    "pin": "700054",
+    "lat": 22.34417,
+    "lng": 88.232929,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK22643",
+    "name": "Sarmistha Bhattacharjee",
+    "address": "B/248A/H/16, Bagmari Road, Ward No-14 Ground Floor, Kankurgachi, Manicktala, Kolkata",
+    "pin": "700054",
+    "lat": 22.345034,
+    "lng": 88.23214,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK04782",
+    "name": "Mr Pinaki Roy",
+    "address": "459,Dum Dum Park,Kolkata , West Bengal 700055",
+    "pin": "700055",
+    "lat": 22.513921,
+    "lng": 88.354143,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK05615",
+    "name": "Mr. Manoj Kumar Beriwal",
+    "address": "Holding no. 935/6N, 20/6 Bangur avenue, Block C, ward no. 29, Bangur avenue, Lake town, Kolkata, wes",
+    "pin": "700055",
+    "lat": 22.5138,
+    "lng": 88.353379,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16482",
+    "name": "Rajarshi Biswas",
+    "address": "Holding No. 315/8(N), Rafi Ahamed Kidwai Road, Ground Floor, Ward No. 23, Bangur Avenue, Nager Bazar, Kolkata",
+    "pin": "700055",
+    "lat": 22.513036,
+    "lng": 88.353215,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK20955",
+    "name": "Pinaki Roy",
+    "address": "54/15, Shyam Nagar Udbastu Colony, Shop No.14, Ground Floor, Bangur Avenue, Lake Town, Ward No.27, Kolkata",
+    "pin": "700055",
+    "lat": 22.513702,
+    "lng": 88.354073,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK21806",
+    "name": "Priti Lohia",
+    "address": "Holding No.-1341/2, 55A, Bangur Avenue, Ground Floor, Ward No.-29, Lake Town, Kolkata",
+    "pin": "700055",
+    "lat": 22.513698,
+    "lng": 88.354232,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK22886",
+    "name": "Rachit Beriwal",
+    "address": "Holding No.-956/93, Cal Jessore Road, Ground Floor, Ward No.-20, Bangur Avenue, Lake Town, Kolkata",
+    "pin": "700055",
+    "lat": 22.513636,
+    "lng": 88.35407,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK03873",
+    "name": "Mr. Sagar Biswas",
+    "address": "670, Feeder road, ward no 20, Belghoria, Kolkata, North 24 Parganas",
+    "pin": "700056",
+    "lat": 22.667924,
+    "lng": 88.386103,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK13381",
+    "name": "Sima Dey",
+    "address": "Holding No-857/3, 38 Udayan Pally, Ground Floor, Paresh villa, Ward No-25, Belghoria, Kolkata",
+    "pin": "700056",
+    "lat": 22.668237,
+    "lng": 88.385001,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK15331",
+    "name": "Krishnendu Saha",
+    "address": "Holding No- 1146/25, (3/1) M.M. Feeder Road, Dayaram Appartment, Shop No-7, Ward No-11, Ground Floor, North 24 Parganas",
+    "pin": "700056",
+    "lat": 22.667905,
+    "lng": 88.385083,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23957",
+    "name": "Madhuri Saha",
+    "address": "Holding No.-447/1/13, Old Nimta Road, Ward No- 25, Ground Floor, Belghoria, Belgharia, North 24 Parganas",
+    "pin": "700056",
+    "lat": 22.668967,
+    "lng": 88.385934,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK20345",
+    "name": "Moumita Roy",
+    "address": "445/S/5, Elias Road, Near Tentultala & B T Road Connector, Kamarhati, Khardah, Kolkata",
+    "pin": "700058",
+    "lat": 22.685227,
+    "lng": 88.369504,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK20936",
+    "name": "Somayita Sarkar",
+    "address": "holding No.-224,(78), Nilratan Adhikary Road, Ground Floor, Shop No.-1, Ward No.-03, Kamarhati, Belg, Kolkata",
+    "pin": "700058",
+    "lat": 22.684763,
+    "lng": 88.369579,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK02733",
+    "name": "Dr. Madhu/Milan Molla",
+    "address": "DC24 Shastri Bagan Desh Bandhu Nagar Baguiati Desbandhu Nagar700059, Kolkata",
+    "pin": "700059",
+    "lat": 22.368853,
+    "lng": 88.254023,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK09198",
+    "name": "Sabita Ghosh",
+    "address": "Shop No. 5, Adarsha Pally Main Road, Gangour Residency, Desbandhu Nagar, New Town, Kolkata",
+    "pin": "700059",
+    "lat": 22.368144,
+    "lng": 88.253695,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK21644",
+    "name": "Urmila Bhattacharjee",
+    "address": "Holding No.-375/178,21 Block-JN 375 178 Jyangra Krishnapur Ward No15 Ground Floor Desbandhu Nagar, Kolkata",
+    "pin": "700059",
+    "lat": 22.368349,
+    "lng": 88.253587,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK22483",
+    "name": "Soumili Santra",
+    "address": "253, Raghunathpur, 17, Block- RF, Ground Floor, Desbandhu Nagar, Baguiati, Ward No-17, Kolkata",
+    "pin": "700059",
+    "lat": 22.368265,
+    "lng": 88.254659,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK06079",
+    "name": "Shashikant Sharma",
+    "address": "213 Pathak para road Mail- 8 pathak para behala, Kolkata",
+    "pin": "700060",
+    "lat": 22.509302,
+    "lng": 88.295173,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK08144",
+    "name": "Amlan Bardhan",
+    "address": "17/101 PARNASREE GOVT QTRS, KOLKATA",
+    "pin": "700060",
+    "lat": 22.508426,
+    "lng": 88.294979,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK14058",
+    "name": "Moumita Basak",
+    "address": "1209, Joyrampur Jala Road, Ward No. 129, Parnasreepally, Parnasree, South 24 Parganas",
+    "pin": "700060",
+    "lat": 22.508562,
+    "lng": 88.295053,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23329",
+    "name": "Abir Chatterjee",
+    "address": "52, Rama Krishna Sarani, Mailing-160 Ramkrishna Sarani, Ground Floor, Ward No-129, Pamasreepally, Kolkata",
+    "pin": "700060",
+    "lat": 22.508316,
+    "lng": 88.294885,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24508",
+    "name": "Manoj Gupta",
+    "address": "G 14, Mahendra Banerjee Road, (West), Mailling- 2/86, G1-14, Shop No- G-2, Ground Floor, Ward No-12, Kolkata",
+    "pin": "700060",
+    "lat": 22.508241,
+    "lng": 88.29454,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24510",
+    "name": "Lavanya Gupta",
+    "address": "136, Parnasree Pally Road No-l, Mail-Chetna Aparment, 493B, Parnasree Pally, Gr.Fl, Ward No- 131, Par, Kolkata",
+    "pin": "700060",
+    "lat": 22.508297,
+    "lng": 88.294401,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16893",
+    "name": "Papiya Das",
+    "address": "9, Sarkarhat Lane, Mailing Address-3, Sarkarhat Lane, Ground Floor, Ward No.- 126, Sarsuna, Kolkata",
+    "pin": "700061",
+    "lat": 22.479344,
+    "lng": 88.291295,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK21459",
+    "name": "Mithilesh Gupta",
+    "address": "47B, Ram Narayan Mukherjee Road, Ground Floor, Sarsuna, Sarsuna, Ward No.-127, Kolkata",
+    "pin": "700061",
+    "lat": 22.479565,
+    "lng": 88.292554,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24257",
+    "name": "Papiya Das",
+    "address": "23, Sonamukhi Road, Ground Floor, Ward No.127, Sarsune, Kolkata",
+    "pin": "700061",
+    "lat": 22.479802,
+    "lng": 88.291679,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24801",
+    "name": "Mousumi Mondal Halder",
+    "address": "148A, Khan Mahammad Road, Basundhara Park, Ground Floor, Ward No.- 126,, Sarsuna, Thakurpukur, Kolkata",
+    "pin": "700061",
+    "lat": 22.479006,
+    "lng": 88.29191,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK14538",
+    "name": "Sanjita Sharma",
+    "address": "108, Diamond Harbour Road, Mail Add- 47, Vivekananda Sarani, Ground Floor, Ward No- 124, Thakurpukur, Kolkata",
+    "pin": "700063",
+    "lat": 22.46628,
+    "lng": 88.301137,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK15924",
+    "name": "Vikash Kumar Santuka",
+    "address": "117, Diamond Harbour Road, Ground Floor, Thakurpukur, Thakurpukur, Ward No.125, Kolkata",
+    "pin": "700063",
+    "lat": 22.46637,
+    "lng": 88.301239,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK20433",
+    "name": "Indrani Sutar",
+    "address": "1380, Vidya Sagar Sarani, Ward No.-124, Ground Floor, Thakurpukur, Haridevpur, Kolkata",
+    "pin": "700063",
+    "lat": 22.46576,
+    "lng": 88.300862,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK11539",
+    "name": "Aditi Sarkar",
+    "address": "297, Rabindra Sarani, Garui, Ward No.4, Rabindranagar, Dum Dum, North 24 Parganas",
+    "pin": "700065",
+    "lat": 22.562168,
+    "lng": 88.36339,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK17857",
+    "name": "Mithu Dasgupta",
+    "address": "362, kshudiram Sarani, Ward No.- 5, Shop No.- S9, Ground Floor, Rabindranagar, Dum Dum, Kolkata",
+    "pin": "700065",
+    "lat": 22.561644,
+    "lng": 88.363536,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23328",
+    "name": "Sumita Ghosh",
+    "address": "Holding No. 237, Laxmi Narayan Road, Ward No.2, Ground Floor, Rabindranagar, Dumdum, Kolkata",
+    "pin": "700065",
+    "lat": 22.561471,
+    "lng": 88.362839,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16293",
+    "name": "Anushka Sawlani",
+    "address": "B1-52/New, Merryland Road, Ward No. 6, Ground Floor, Bidhangarh, Rabindra Nagar, Kolkata, North 24 Parganas",
+    "pin": "700066",
+    "lat": 22.57222,
+    "lng": 88.347176,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK22198",
+    "name": "Suhana Khatun",
+    "address": "C3-97/33, Panchur Molla Para Road, Ground Floor, Bidhangarh, Rabindranagar, Kolkata",
+    "pin": "700066",
+    "lat": 22.572388,
+    "lng": 88.347171,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK22935",
+    "name": "Asha Agarwal",
+    "address": "Holding No.-C3-30/C/S-3, Alampur, Ramdashati Road, Ground Floor Bidhangarh, Rabindranagar Ward No10, Kolkata",
+    "pin": "700066",
+    "lat": 22.573149,
+    "lng": 88.347727,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23200",
+    "name": "Sumita Nandi",
+    "address": "B1-13/New, Kalinagar Road, Ground Floor, Bidhangarh, Ravindra Nagar, Ward No.10, Kolkata",
+    "pin": "700066",
+    "lat": 22.573374,
+    "lng": 88.347671,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK11786",
+    "name": "Rupa Bhattacharjee",
+    "address": "137A, Bidhan Nagar Road, Ultadanga, Ground Floor, Ward No.13, Ultadnaga, Manicktala, Kolkata",
+    "pin": "700067",
+    "lat": 22.592519,
+    "lng": 88.386364,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23886",
+    "name": "Anirban Mondal",
+    "address": "201, Jodhpur Park, 1/201, Gariahat Road, Shop No.-03, Ward No.-93, Ground Floor,, Kolkata",
+    "pin": "700068",
+    "lat": 22.506904,
+    "lng": 88.366815,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK09359",
+    "name": "Anjana Gupta",
+    "address": "Plot No-34, Subhas Park Bansdroni, Kolkata",
+    "pin": "700070",
+    "lat": 22.407305,
+    "lng": 88.287437,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK11544",
+    "name": "Kalpana Majumdar",
+    "address": "75/2 Sarat Pally, Ground Floor, Ward No-113, Bansdroni, Kolkata",
+    "pin": "700070",
+    "lat": 22.408013,
+    "lng": 88.287577,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK02736",
+    "name": "Ms. Jaya Bharti Dutt/ Indranipal",
+    "address": "72AGopal chandra lane near to calcutta medical college & opposite to school of tropical medicine, Kolkata",
     "pin": "700073",
-    "lat": 22.5746,
-    "lng": 88.3627,
-    "phone": "18001808080",
+    "lat": 22.389859,
+    "lng": 88.239729,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK05946",
+    "name": "Mr. Satya",
+    "address": "Dimple plaza, Holding no. 56/17(N), 12 Dum dum road, Nager bazar, Ps Motijheel, Kolkata",
+    "pin": "700074",
+    "lat": 22.62097,
+    "lng": 88.409059,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK13317",
+    "name": "Manorama Saha",
+    "address": "Holdind no-1122/26, Sahid Hemanta Kumar Basu Sarani, Ward No-15, Ground Floor, Motijhil, North 24 Parganas",
+    "pin": "700074",
+    "lat": 22.61966,
+    "lng": 88.408743,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24146",
+    "name": "Sutapa Banerjee & Pushpita Ghosh",
+    "address": "Holding No.-163/A/2, Premises No.-273/5, Dumdum Cossipore Road, Ground Floor, Nandalaya Apartment, Kolkata",
+    "pin": "700074",
+    "lat": 22.620427,
+    "lng": 88.409184,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK08026",
+    "name": "Samiran Bhattacharyay",
+    "address": "83A, NEW SANTOSHPUR ROAD, WARD NO- 104, SANTOSHPUR, SURVEY PARK, Kolkata",
+    "pin": "700075",
+    "lat": 22.462184,
+    "lng": 88.338544,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK15990",
+    "name": "Amitava Naskar Partner Sayani Naskar",
+    "address": "268 Garfa Main Road, 48 Garfa Main Road, Ground Floor, Shop No-2, Santoshpur, Garfa, Ward No-104(KMC, Kolkata",
+    "pin": "700075",
+    "lat": 22.462802,
+    "lng": 88.339481,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK13353",
+    "name": "Barnali Dutta",
+    "address": "Holding No. 78/1/9, A.C. Sarkar Road, Ward No. 15, Dakshineswar, Kolkata",
+    "pin": "700076",
+    "lat": 22.660433,
+    "lng": 88.360496,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK13108",
+    "name": "Krishna Banerjee",
+    "address": "Holding No-27/27, R.N.Tagore Road, Premises No- 27, R.N.Tagore Road, Ground Floor,Bediapara, North 24 Parganas",
+    "pin": "700077",
+    "lat": 22.63114,
+    "lng": 88.397611,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK13693",
+    "name": "Sib Sankar Das",
+    "address": "366, Purbachal Main Road, Ground Floor, Haltu, Garfa, Ward No. 106, Kolkata",
+    "pin": "700078",
+    "lat": 22.507104,
+    "lng": 88.383488,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK22104",
+    "name": "Archana Roy",
+    "address": "178, Purbachal Kalitala Road, Mailing Address-118, Purbachal Road, Grond Floor, Ward No-106, Haltu,, Kolkata",
+    "pin": "700078",
+    "lat": 22.507362,
+    "lng": 88.384546,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23953",
+    "name": "Sharmistha Ghosh",
+    "address": "Premises No-74, Garfa Main Road, Ward No-106, Ground Floor, Haltu, Garfa,, Kolkata",
+    "pin": "700078",
+    "lat": 22.507067,
+    "lng": 88.384074,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK02905",
+    "name": "Tapas Das/ Amit Kumar Jana",
+    "address": "491 Sukanta Sarani Badra Ground Floor Italgach Dumdum700079, Kolkata",
+    "pin": "700079",
+    "lat": 22.640139,
+    "lng": 88.429319,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK09754",
+    "name": "Mahasweta Chakraborty",
+    "address": "Holding No. \u2013 118/S-1, Ramkrishna Road, Ward No-5, Ground Floor, Italgacha, North 24 Parganas",
+    "pin": "700079",
+    "lat": 22.639764,
+    "lng": 88.430558,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK15694",
+    "name": "Moni Tripa Maiti",
+    "address": "35, Shantinagar, Manickpur. PO-Italgacha PS- Dum Dum,Kolkata, North 24 Parganas",
+    "pin": "700079",
+    "lat": 22.640498,
+    "lng": 88.430372,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK10899",
+    "name": "Swati Banerjee",
+    "address": "Holding No- 19/42, K B Sarani, Ward No 22, Mall Road, Dum Dum Municipality, North 24 Parganas",
+    "pin": "700080",
+    "lat": 22.601296,
+    "lng": 88.38401,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK15329",
+    "name": "Subhra Mondal",
+    "address": "37F, karunamayee Ghat Road, Gorund Floor, Haridevpur, Ward no-115(KMC), Kolkata",
+    "pin": "700082",
+    "lat": 22.521907,
+    "lng": 88.344345,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK18081",
+    "name": "Tapasi Sarkar",
+    "address": "Premises No.- 431, Ground Floor, Mahatma Gandhiv Road, Ward No-115, Haridevpur, Kolkata",
+    "pin": "700082",
+    "lat": 22.521912,
+    "lng": 88.343357,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24611",
+    "name": "Radha Gupta",
+    "address": "335, Mahatma Gandhi Road, Mailing-2023, M.G.Road, Ground Floor, Ward No-122, Haridevpur, Kolkata",
+    "pin": "700082",
+    "lat": 22.522407,
+    "lng": 88.344214,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK10551",
+    "name": "Anjana Bhattacharyya",
+    "address": "Holding No.209,Barhans,Shop Room No.Lov Kush Apartment,Garia,Narendrapur, South 24 Parganas",
+    "pin": "700084",
+    "lat": 22.3192,
+    "lng": 88.220221,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK10842",
+    "name": "Mahua Halder",
+    "address": "145 Kamdahari Saheb Bari Jora Mandir Road, Garia, Bansdroni, Ward No-111, Kolkata",
+    "pin": "700084",
+    "lat": 22.318745,
+    "lng": 88.220315,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23138",
+    "name": "Shampa Sengupta",
+    "address": "Holding No.763, Garia Road, Mailing C-1, Chalantika, Fartabad More, Ground Floor, Ward No.29, Garie,, Kolkata",
+    "pin": "700084",
+    "lat": 22.318543,
+    "lng": 88.22083,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23590",
+    "name": "Vinolia Chatterjee",
+    "address": "Premises No- 504, Boral Main Road, Shop No-01, Ward No-111, Ground Floor, Garia, Bansdroni, Kolkata",
+    "pin": "700084",
+    "lat": 22.319197,
+    "lng": 88.220225,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24353",
+    "name": "Pronati Bhadra",
+    "address": "Holding No-96, Boalia Main Road, Ward No-6, GR Floor, Shop No.3, Garia, Narendrapur, Rajpur- Sonarpur, South 24 Parganas",
+    "pin": "700084",
+    "lat": 22.319249,
+    "lng": 88.220263,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24509",
+    "name": "Sonia Gupta",
+    "address": "Premises No-303, Gostatala Mailing- Gostatala Maa Karunamoyee Appartment V, 1/6 Kamdhari, Gostatala, Kolkata",
+    "pin": "700084",
+    "lat": 22.3187,
+    "lng": 88.220152,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24583",
+    "name": "Mahuya Das Hajra",
+    "address": "Holding No.-22, Paschim Balia, Ward No.-1, Ground Floor, Garia, Narendrapur, Rajpur- Sonarpur, Kolkata",
+    "pin": "700084",
+    "lat": 22.319603,
+    "lng": 88.220758,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK22200",
+    "name": "Jhuma Ghosh",
+    "address": "25, KG Basu Sarani, Ground Floor, K G Bose Sarani, Beleghata, Kolkata",
+    "pin": "700085",
+    "lat": 22.341016,
+    "lng": 88.232958,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK04588",
+    "name": "Mahua Halder",
+    "address": "C/44RABINDRA PALLYBAGHAJATIN KOLKATA",
+    "pin": "700086",
+    "lat": 22.482471,
+    "lng": 88.385321,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24584",
+    "name": "Mahuya Das Hajra",
+    "address": "Holding No.-406, Baghajatin Place, Shop No.-1, Ward No.-101, Baghajatin, Patuli, Ground Floor, Kolkata",
+    "pin": "700086",
+    "lat": 22.483179,
+    "lng": 88.38587,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK09215",
+    "name": "Satya",
+    "address": "334/1 Jessore Road, Holding No-229/28 (N), Ward No-19, Kolkata",
+    "pin": "700089",
+    "lat": 22.363128,
+    "lng": 88.246441,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK03243",
+    "name": "Ranjit Kumar Mitra/ Sukrit Datta",
+    "address": "4A, NABIN CHANDRA DAS ROAD, P.O. NOAPARA, KOLKATA-700090",
+    "pin": "700090",
+    "lat": 22.562331,
+    "lng": 88.369022,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16259",
+    "name": "Piyali Bhattacharyya",
+    "address": "138/CP/3, Bidhan Park, Ground Floor, Ward No-21, Nawpara, Baranagar, Municipality, North 24 Parganas",
+    "pin": "700090",
+    "lat": 22.562441,
+    "lng": 88.369308,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16753",
+    "name": "Anjan Sarkar",
+    "address": "Premises No.1596, Pal Para Arable Land, B.T.Road, Bonhooghly, Ground Floor, Ward No.16, Baranagar",
+    "pin": "700090",
+    "lat": 22.563033,
+    "lng": 88.369143,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK17011",
+    "name": "Satarupa Ghosh",
+    "address": "Holding No, 7/3/R/1. Sitala Mata Lane, LP- 89/7,2, Ward No.-17, Ground Floor, Nawpara, Baranagar, Kolkata",
+    "pin": "700090",
+    "lat": 22.562252,
+    "lng": 88.369863,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23228",
+    "name": "Munmun Ghosh",
+    "address": "Holding No-152/R/1, Netaji Colony, Ward No-22, Ground Floor, Nawpara, Baranagar, Kolkata",
+    "pin": "700090",
+    "lat": 22.562563,
+    "lng": 88.369061,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16250",
+    "name": "Amiya Kumar Sarkar",
+    "address": "Holding No. AK-00257, Sector- II, Salt lake, Ward No.-29, Ground Floor, Sechbhavan, Bidhannagar East, Kolkata",
+    "pin": "700091",
+    "lat": 22.346903,
+    "lng": 88.25327,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16913",
+    "name": "Satarupa Kushari",
+    "address": "349,298, Netaji Subhas Chandra Bose Road, Ground Floor, Ward No. 98, Regent Estate, Netaji Nagar, Kolkata",
+    "pin": "700092",
+    "lat": 22.485448,
+    "lng": 88.368027,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24568",
+    "name": "Anjana Gupta",
+    "address": "68E/641, Raja Chandra Mullick Road, Mailing-C/15, Bapuji Nagar, Ground Floor, Ward No.-96, Regent Es, Kolkata",
+    "pin": "700092",
+    "lat": 22.485074,
+    "lng": 88.368999,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK02735",
+    "name": "S.K. Saha",
+    "address": "32 Srinagar main road Near new garia metro station 700094, Kolkata",
+    "pin": "700094",
+    "lat": 22.487366,
+    "lng": 88.39705,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK19275",
+    "name": "Samir Haldar",
+    "address": "10, Shahid Smriti Colony, Ground Floor, Ward No.- 109, Panchasayar, Kolkata",
+    "pin": "700094",
+    "lat": 22.488054,
+    "lng": 88.396751,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK19712",
+    "name": "Maniklal Shah (Proprietor Of M/S Bengal Syndicate)",
+    "address": "Kavi Shbhash (Orange Line) Metro Railway Station, Circulating Area Infront of Booking Counter & Oppo, Kolkata",
+    "pin": "700094",
+    "lat": 22.487853,
+    "lng": 88.397473,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK20461",
+    "name": "Debasree Ghosh",
+    "address": "2482, Nayabad, Sambhusaran Apartment, Ground Floor, Ward No.-109, PanchaSayar, Panchasayar, Kolkata",
+    "pin": "700094",
+    "lat": 22.488441,
+    "lng": 88.396833,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24524",
+    "name": "Mithilesh Gupta",
+    "address": "Holding No-1413, Chak Gama, Ground Floor, Ward No-109, Panchasayar, Kasba, Kolkata",
+    "pin": "700094",
+    "lat": 22.488308,
+    "lng": 88.396564,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK17489",
+    "name": "Baby Jana Ghosh",
+    "address": "1/3, Prince Golam Md. Shah Road, Ward No.-94, Ground Floor, Golf Green, Kolkata",
+    "pin": "700095",
+    "lat": 22.497371,
+    "lng": 88.35794,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK14271",
+    "name": "Moumita Mukherjee / Mithu Raha",
+    "address": "356, Brahmapur, Tillotama Abasan, Mailing Address P- 29, Sheik Para Road, Brahmapur, Bansdroni, North 24 Parganas",
+    "pin": "700096",
+    "lat": 22.274489,
+    "lng": 88.21525,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK13351",
+    "name": "Arati Banerjee",
+    "address": "Holding No-Block Q, Plot No-425, Sukanta Nagar, Ward No-35, Bidhannagar Sector V, Bidhan, Kolkata",
+    "pin": "700098",
+    "lat": 22.419075,
+    "lng": 88.313866,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK04087",
+    "name": "Mr. Joydeb Bonik & Subojit Bonik",
+    "address": "584, Mukundpur, (mailing 7/117 mukundpur, Ground floor, Kalikapur, Purba jadavpur, Kolkata,",
+    "pin": "700099",
+    "lat": 22.496193,
+    "lng": 88.401648,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23731",
+    "name": "Bratati Das",
+    "address": "1248, Mukundapur, Mailing-1A, Stadium Nagar, Ground Floor, Ward No-109, Kalikapur, Jadavpur, Kolkata",
+    "pin": "700099",
+    "lat": 22.495669,
+    "lng": 88.401363,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23262",
+    "name": "Ajmeri Khatoon",
+    "address": "Ground Floor, Holding No-148, West Chowbagha, Ward No-108, VIP Nagar, Anandapur, Kolkata",
+    "pin": "700100",
+    "lat": 22.315041,
+    "lng": 88.258267,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16566",
+    "name": "Amit Talukdar",
+    "address": "101/727, Shop No. B, AB-33/34, Ground floor, PrafullaKanan(West), Kestopur, Baguiati, Ward No. 17, North 24 Parganas",
+    "pin": "700101",
+    "lat": 22.361505,
+    "lng": 88.252133,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16868",
+    "name": "Susmita Hazra",
+    "address": "AS/40/1/33/24, Shop 5, Sushil Jyoti Avenue, AD- 126, Asha Tower, Rabindrapally, Krishnapur, Prafullak, North 24 Parganas",
+    "pin": "700101",
+    "lat": 22.361705,
+    "lng": 88.251342,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK11960",
+    "name": "Badsha Mondal",
+    "address": "Holding No 364, 34 Block-BM, 364 Jyangra Krishnapur Ground Floor, Ward No 26 Krishnapur, Baguihati, North 24 Parganas",
+    "pin": "700102",
+    "lat": 22.352324,
+    "lng": 88.255378,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK21182",
+    "name": "Jhanvi Bubna",
+    "address": "1198, Mahisbathan, Mohisgote Mondal Para, Ward No.-27, Ground Floor, Krishnapur, Electronics Complex, Kolkata",
+    "pin": "700102",
+    "lat": 22.353746,
+    "lng": 88.255429,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK15598",
+    "name": "Alo Bhattacharyya",
+    "address": "Greenland Park, Holding no-674, ward no-27, Sonarpur Station Road, Kumrakhali-3, Kamalgazi, Narendra, South 24 Parganas",
+    "pin": "700103",
+    "lat": 22.386276,
+    "lng": 88.366978,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK19522",
+    "name": "Chaity Bose Raybardhan",
+    "address": "Dag No.-628,Mouza- Raghabpur, Khatian No.- 1711, J.L. No.-118, Ground Floor, Narendrapur, Bishnupur,, Kolkata",
+    "pin": "700103",
+    "lat": 22.385601,
+    "lng": 88.366735,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK11917",
+    "name": "Debjit Paul",
+    "address": "15, Diamond Park, Ground Floor, Joka, Haridevpur, Kolkata",
+    "pin": "700104",
+    "lat": 22.443598,
+    "lng": 88.288656,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK17288",
+    "name": "Sutapa Halder",
+    "address": "Hoder No.-301,Ground Flor,Mahatama Gandhi Road,Ward No,-142,Joka,Haridevpur, Mahatama Gandhi Road, Kolkata",
+    "pin": "700104",
+    "lat": 22.444095,
+    "lng": 88.287645,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK17348",
+    "name": "Ayesha Molla",
+    "address": "Dag No-61, Khatian No-8525/1, 10961, 11303, J.L.No-93, Mouza-Amgachia, Ground Floor, Vill- Amgachia,, Kolkata",
+    "pin": "700104",
+    "lat": 22.443561,
+    "lng": 88.288149,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK18527",
+    "name": "Himoli Roy Mukherjee",
+    "address": "46, Mahatma Gandhi Road, Ground Floor, Joka, Haridevpur, Ward No.143, Kolkata",
+    "pin": "700104",
+    "lat": 22.443442,
+    "lng": 88.28862,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23905",
+    "name": "Indrajit Pal",
+    "address": "169, Mahatma Gandhi Road, (Mailing Add-96, Srijani M.G.Road), Ground Floor, Kolkata",
+    "pin": "700104",
+    "lat": 22.44459,
+    "lng": 88.288621,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16792",
+    "name": "Sukla Saha",
+    "address": "A/P-33/B, Canal South Road, Metropolitan Co-Op Housing Society LTD. Ward No-57, Ground Floor, Dhapa,, Kolkata",
+    "pin": "700105",
+    "lat": 22.328395,
+    "lng": 88.245859,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK21359",
+    "name": "Pinki Das Dutta",
+    "address": "644, West Chowbagha, Ground Floor, Ward No.- 108, dhapa, Anandapur, Kolkata",
+    "pin": "700105",
+    "lat": 22.328836,
+    "lng": 88.245496,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK25310",
+    "name": "Shova Gupta",
+    "address": "Holding No.-GD-00187, Sector- III, Saltlake City, Ground Floor, Ward No.-34, Bidhan Nagar I. B Marke, Kolkata",
+    "pin": "700106",
+    "lat": 22.342124,
+    "lng": 88.245557,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16124",
+    "name": "Jennifer Lalruotmawi",
+    "address": "198 Rajdanga Main Road, Block-Ec, Shop No-B, Ward No-107, Ground Floor, East Kolkata Township, kasba",
+    "pin": "700107",
+    "lat": 22.508887,
+    "lng": 88.404909,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK20336",
+    "name": "Priyanka Singh",
+    "address": "511, Madurdah Hossainpur Kalikapur Crossing, Ward No.-108, Ground Floor, East Kolkata Township, Anan",
+    "pin": "700107",
+    "lat": 22.509327,
+    "lng": 88.405262,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK25187",
+    "name": "Krishna Talukder",
+    "address": "791, Anandapur RR Plot 159, Ward No.-108, Ground Floor, East Kolkata Township, Anandapur",
+    "pin": "700107",
+    "lat": 22.509776,
+    "lng": 88.404575,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK06753",
+    "name": "Suvadra Das",
+    "address": "49 Raimohon Banerjee Road , I.S.I, Baranagar(M), Ward No-16,Isi,Baranagar, Kolkata, North 24 Parganas",
+    "pin": "700108",
+    "lat": 22.64878,
+    "lng": 88.375456,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK15379",
+    "name": "Jayati Ghatak",
+    "address": "Holding No-154/A/R/16, B.T Road, Ward No-1, Ground floor, ISI, Baranagar, Barrackpore-II, North 24 Parganas",
+    "pin": "700108",
+    "lat": 22.649323,
+    "lng": 88.376535,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23645",
+    "name": "Sankar Bhattacharyya",
+    "address": "Holding No.178/R/4, G.L.T. Road, Roy Vila, Ward No-13, Ground Floor , ISI , Baranagar, Baranagar Mun, Kolkata",
+    "pin": "700108",
+    "lat": 22.648828,
+    "lng": 88.376098,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK11958",
+    "name": "Indrani Chakraborty",
+    "address": "Holding No. 220, R.K.P.Deb Road, Ground Floor, Ward No.26, Agarpara, Ghola, North 24 Parganas",
+    "pin": "700109",
+    "lat": 22.680472,
+    "lng": 88.389679,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK19606",
+    "name": "Jaita De",
+    "address": "23, North Station Road, Ward No.09, Opp. Bandhan Bank, Agarpara, Khardah, North 24 Parganas",
+    "pin": "700109",
+    "lat": 22.680056,
+    "lng": 88.390427,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK12362",
+    "name": "Barnali Chattacharjee",
+    "address": "JL No.32, Dag No.216, Khatiyan No.701, chandpur Leningarh Bazar, North 24 Parganas",
+    "pin": "700110",
+    "lat": 22.692794,
+    "lng": 88.39817,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16060",
+    "name": "Dipa Sarkar",
+    "address": "HL No.4,R.N. Avenue, Sodepur Rashmoni More, Gr Floor, Ward No.18, Sodepur, Khardah, North 24 Parganas",
+    "pin": "700110",
+    "lat": 22.693245,
+    "lng": 88.398654,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16464",
+    "name": "Amit Kumar Hazra",
+    "address": "148/S/1, Purbapally, New P.S-Sodepur, Panihati, Khardesh, Kolkata, North 24 Parganas",
+    "pin": "700110",
+    "lat": 22.692288,
+    "lng": 88.398528,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK17043",
+    "name": "Prasun Mondal",
+    "address": "Dag No. 517/556, Kh No.- 1582, JL No.-29, Mouza- Jegberia, Vill- Bodai, Sodepur- Madhyamgram Road, G, North 24 Parganas",
+    "pin": "700110",
+    "lat": 22.693109,
+    "lng": 88.398714,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK19267",
+    "name": "Amit Kumar Hazra",
+    "address": "2/B, Code Number 584, Ground Floor , Sahid Swapan Singha Roy Sarani, Ward No.-27, Panihati Municipal, North 24 Parganas",
+    "pin": "700110",
+    "lat": 22.692686,
+    "lng": 88.399208,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK25214",
+    "name": "Rashmi Shukla",
+    "address": "Holding No.-59, Barasat Road Rupayan Nagar, Ward No.-30, Ground Floor, Natagarh, Ghola, Panihati Mun, North 24 Parganas",
+    "pin": "700110",
+    "lat": 22.692349,
+    "lng": 88.398644,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK10617",
+    "name": "Amit Kumar Harza",
+    "address": "186/S/3,Barasat Road,G.F,Ward No.32,Ghola Bzar, North 24 Parganas",
+    "pin": "700111",
+    "lat": 23.200536,
+    "lng": 88.622192,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK21314",
+    "name": "Amit Kumar Hazra",
+    "address": "Old Holding No.-3634, New Holding No.-140/A, Kalyan Nagar, Ward No.-7, Ground Floor, Kalyan Nagar, North 24 Parganas",
+    "pin": "700112",
+    "lat": 22.720648,
+    "lng": 88.389814,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK02741",
+    "name": "Sri Pijush Mukhopadhyay",
+    "address": "HNo20 CR Road Kamarpara Po Natagarh Ps Ghola Ward No34 North 24 PGS 700113, North 24 Parganas",
+    "pin": "700113",
+    "lat": 22.638996,
+    "lng": 88.377785,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK15821",
+    "name": "Bina Das",
+    "address": "Dag No.444, Kh No.1327, JL No.26, Mouza Mahishpota, Ground Floor,( Old P.S.Khardah), Natagarh, Ghola, North 24 Parganas",
+    "pin": "700113",
+    "lat": 22.638615,
+    "lng": 88.378453,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24425",
+    "name": "Koushik Saha",
+    "address": "Holding No-48, S N Road ( Parthapur ) Ward No- 35, Grround Floor, Natagarh, Ghola, North 24 Parganas",
+    "pin": "700113",
+    "lat": 22.639434,
+    "lng": 88.378833,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK09679",
+    "name": "Sumana Shaw",
+    "address": "Holding No. 125, Sahid Colony, Ward No.13, Panihati, Khardah, North 24 Parganas",
+    "pin": "700114",
+    "lat": 22.699532,
+    "lng": 88.370619,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK17631",
+    "name": "Abhijit Sengupta",
+    "address": "Holding No-176F, Nilganj Road, Ward No-13, Ground floor, Panihati, Khardah, Panihati Muncipality, North 24 Parganas",
+    "pin": "700114",
+    "lat": 22.699505,
+    "lng": 88.369826,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK20689",
+    "name": "Sumana Shaw",
+    "address": "Holding No -109/CO/1, H.C. Dutta Road, Ground Floor, Ward No-2, Panihati, Khardah, Panihati Municipa, North 24 Parganas",
+    "pin": "700114",
+    "lat": 22.700381,
+    "lng": 88.370217,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK09821",
+    "name": "Sima Ghatak",
+    "address": "33/15, B.T Road, Ward No \u2013 13, Ground Floor, Rahara, Khardah, Khardah Municipality, North 24 Parganas",
+    "pin": "700117",
+    "lat": 22.726801,
+    "lng": 88.373707,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK13891",
+    "name": "Bikash Biswas",
+    "address": "HL No. 53/3/1/2. G.c. Road, Ward No 2, Ground Floor, old P.S, Khardah, Rahara, North 24 Parganas",
+    "pin": "700118",
+    "lat": 22.730466,
+    "lng": 88.379689,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK18086",
+    "name": "Susmita Hazra",
+    "address": "117/91/4, Co-operative Colony, Ground Floor, Khardaha Ward No.-9, Rahara, North 24 Parganas",
+    "pin": "700118",
+    "lat": 22.730316,
+    "lng": 88.379766,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23956",
+    "name": "Aruna Saha",
+    "address": "Holding No-22/29, I . C Road, Ward No-12, Ground Floor, Rahara, Khardah, North 24 Parganas",
+    "pin": "700118",
+    "lat": 22.729562,
+    "lng": 88.379731,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK11060",
+    "name": "Bankim Chandra Sarkar",
+    "address": "Dag No-504, Kh No-4, Mouza-Patulia, Para- Brahman Para, P.s- Rahara (New), Patulia, Khardah, North 24 Parganas",
+    "pin": "700119",
+    "lat": 22.735735,
+    "lng": 88.375644,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16651",
+    "name": "Sudha Ghosh",
+    "address": "Holding No.- 25(17), Port Blair Line (North), Ward No.- 21, Ground Floor, Barrackpore, Titagarh, Bar, North 24 Parganas",
+    "pin": "700120",
+    "lat": 22.768515,
+    "lng": 88.353216,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK20801",
+    "name": "Bengal Syndicate (Manik Lal Saha )",
+    "address": "Ground Floor, J.C. Bose General Hospital Compound, Hospital Road, Ward-5( Entire Army Area), Barrack, North 24 Parganas",
+    "pin": "700120",
+    "lat": 22.768264,
+    "lng": 88.353518,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK19048",
+    "name": "Ruma Das",
+    "address": "Dag No.-758, Kh No.-4907, JL No.-8, Mouza Mohanpur, Ground Floor, New P.S. Mohanpur, Sewli Telinipar, North 24 Parganas",
+    "pin": "700121",
+    "lat": 22.764518,
+    "lng": 88.429756,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK19126",
+    "name": "Arindam Dey",
+    "address": "Dag No.-4878, Kh No.-2560, JL No.-10, Mouza- Telenipara, Ground Floor, New P.S,- Mohanpur,Nilgunj Ba, North 24 Parganas",
+    "pin": "700121",
+    "lat": 22.764478,
+    "lng": 88.429685,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK19437",
+    "name": "Arindam Dey",
+    "address": "Dag No.556, Kh No.529, JL NO.11, Mouza Kokapur, Ground Floor, Nilgunj Bazar, Duttapukur, Vill Subhas, North 24 Parganas",
+    "pin": "700121",
+    "lat": 22.76479,
+    "lng": 88.429687,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23184",
+    "name": "Puja Ganguly",
+    "address": "Dag No.-28, Khatian No.-725, Jl No.-13 Vill- NilgunjBazar, Mouza- Selerhat, Nilgunjbazar, Duttapukur, North 24 Parganas",
+    "pin": "700121",
+    "lat": 22.765435,
+    "lng": 88.430045,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK10763",
+    "name": "Manika Saha",
+    "address": "HL No.10/8, Central Road, Anandapuri, Ward No.7, Ground Floor, Nona Chandan Pukur, Titagarh, North 24 Parganas",
+    "pin": "700122",
+    "lat": 22.773727,
+    "lng": 88.376341,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK15570",
+    "name": "Aishani Sarkar",
+    "address": "Holding No-48/A, A Road, Anandapuri, Bijoyvilla, Ward No-10, Ground Floor, Nonachandanpukur, Titagar, North 24 Parganas",
+    "pin": "700122",
+    "lat": 22.773135,
+    "lng": 88.37714,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16425",
+    "name": "Amit Saha",
+    "address": "RS Dag No.265 Corresponding To LR Dag No.536, Jaffarpur, RS Khatain No. 548 Corresponding To LR Khat, North 24 Parganas",
+    "pin": "700122",
+    "lat": 22.773976,
+    "lng": 88.377097,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK19724",
+    "name": "Sujata Roy",
+    "address": "Dag No.-1737, Kh No.- 5832, Jl No.-9, Mouza- Jaffarpur, Vill- Mohanpur, Para- SB Road, New PS- Mohan, North 24 Parganas",
+    "pin": "700122",
+    "lat": 22.773324,
+    "lng": 88.377126,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK20133",
+    "name": "Keya Sarkar",
+    "address": "Holding No.-123(76), Shukhsagar Apartment Jaffarpur Road, Ground Floor, Ward No.-05, Nonachandanpuku, North 24 Parganas",
+    "pin": "700122",
+    "lat": 22.773653,
+    "lng": 88.37624,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23910",
+    "name": "Sandeepa Halder",
+    "address": "Dag No-378, Kh No-6677, JL No-9, Mouza- Jaffarpur, Vill- Mohanpur, Para- Jaffarpur Chalbazar, North 24 Parganas",
+    "pin": "700122",
+    "lat": 22.772702,
+    "lng": 88.376586,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK02744",
+    "name": "Sanjay Ghosh/ Swapan Kumar Debnath",
+    "address": "451 BT Road ward no 19Po Talpukar Titagarh 700123, North 24 Parganas",
+    "pin": "700123",
+    "lat": 22.756438,
+    "lng": 88.369423,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK21956",
+    "name": "Prasun Kumar Gangopadhyay",
+    "address": "holding No.-4(81/N), Old Calcutta Road, Ward No.- 15, Ground Floor, Talpukur, Titagarh, Barrackpore M, North 24 Parganas",
+    "pin": "700123",
+    "lat": 22.75699,
+    "lng": 88.369569,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK04071",
+    "name": "Mrs. Rinki Ghosh",
+    "address": "2880/1, Nripen ghosh sarani, Ground floor, Hridyapur, Barasat,, North 24 Parganas",
+    "pin": "700124",
+    "lat": 22.715846,
+    "lng": 88.48162,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK08141",
+    "name": "Jharna Ghosh",
+    "address": "N/11/A, Jessore Road (North), Ground Floor, Barasat, Kolkata, North 24 Parganas",
+    "pin": "700124",
+    "lat": 22.715847,
+    "lng": 88.481483,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK09355",
+    "name": "Amit Saha",
+    "address": "1605/8, Maa Sarada Road, Noapara, Ward No-10, Ground Floor, North 24 Parganas",
+    "pin": "700124",
+    "lat": 22.715929,
+    "lng": 88.482077,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK11891",
+    "name": "Milu Saha",
+    "address": "228/1, Taki North Road, Kazipara, Ward No.17, (Gr. Floor), Kazipara, North 24 Parganas",
+    "pin": "700124",
+    "lat": 22.715753,
+    "lng": 88.48225,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK11961",
+    "name": "Debasish Roy",
+    "address": "Holding No-1/A/59, Nandagar, Super Market Ganjimill, Kazipara Main Road, North 24 Parganas",
+    "pin": "700124",
+    "lat": 22.715675,
+    "lng": 88.482474,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK14167",
+    "name": "Anupama Ghosh",
+    "address": "Holding No- 36/1/2/1, Banamalipur Road, Ward No- 14, Ground Floor, Barasat, Barasat Municipality, North 24 Parganas",
+    "pin": "700124",
+    "lat": 22.716417,
+    "lng": 88.482756,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK14456",
+    "name": "Abhijit Das",
+    "address": "HL No. 15/1/5/1, Ghola Kachari Road, Barasat Opp. Kamakhya Mandir Main Gate, Ward No. 23, Ground Flo, North 24 Parganas",
+    "pin": "700124",
+    "lat": 22.716414,
+    "lng": 88.482576,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16428",
+    "name": "Soumita Paul",
+    "address": "52/1, Harinath Sen Road, Ground Floor, Ward No.29, Barasat., North 24 Parganas",
+    "pin": "700124",
+    "lat": 22.715859,
+    "lng": 88.48187,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK17017",
+    "name": "Aditi Saha Dasgupta",
+    "address": "HL No. 28, K B Basu Road, Gobinda Barrack, Gr Floor, Ward No. 25, North 24 Parganas",
+    "pin": "700124",
+    "lat": 22.716109,
+    "lng": 88.482387,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK22646",
+    "name": "Subrata Gayen",
+    "address": "Holding No-58/3, R.B.C Road, Prasadpur, Ward No-26, Ground Floor, Barasat, North 24 Parganas",
+    "pin": "700124",
+    "lat": 22.716683,
+    "lng": 88.482121,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23791",
+    "name": "Arindam Dey",
+    "address": "Holding No N/24 School Road Ashinipally, Ward No.28, Ground Floor , Barasat, North 24 Parganas",
+    "pin": "700124",
+    "lat": 22.716747,
+    "lng": 88.482045,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK03134",
+    "name": "Sajal Malik/ Santanu Bose",
+    "address": "194 Netaji pally road 11842 chakbarbariaNoapara, North 24 Parganas",
+    "pin": "700125",
+    "lat": 22.750621,
+    "lng": 88.497719,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK13192",
+    "name": "Sivam Ghosh",
+    "address": "Dag No. 1335, Mouza- Moynagodi, J.L. No. 6, Ground Floor, Moynagodi, Hatpara, P.O- Noapara, North 24 Parganas",
+    "pin": "700125",
+    "lat": 22.75047,
+    "lng": 88.497462,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK21408",
+    "name": "Baruni Roy",
+    "address": "Holding No.-1275, Krishnanagar Road, Ward No.- 11, Ground Floor, Noapara, Barasat, Barasat Municipali, North 24 Parganas",
+    "pin": "700125",
+    "lat": 22.749983,
+    "lng": 88.498222,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23098",
+    "name": "Rekha Adhikary Sarkar",
+    "address": "Dag No-602, Kh No-736, J.L No-64, Mouza & Vill- Sonadanga Para-Purba Para, Ground Floor, North 24 Parganas",
+    "pin": "700125",
+    "lat": 22.749802,
+    "lng": 88.497681,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23188",
+    "name": "Somnath Sarkar",
+    "address": "Dag No.-371, KH No.-2402, JL No.-111, Mouza & Vill- Purba Ichapur Para- Karaya Battala, Ground Floor, North 24 Parganas",
+    "pin": "700125",
+    "lat": 22.749825,
+    "lng": 88.497838,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24233",
+    "name": "Pampa Jana",
+    "address": "DAG No. 629, Khatian No. 2680, 2681, J L No.-80, Vill & Mouza-Madhabpur, Para-Karmakar Ghosh Para, North 24 Parganas",
+    "pin": "700125",
+    "lat": 22.749911,
+    "lng": 88.498313,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24690",
+    "name": "Mita Ghosh Nee Mukherjee",
+    "address": "Mita Ghosh Nee Mukherjee, North 24 Parganas",
+    "pin": "700125",
+    "lat": 22.75079,
+    "lng": 88.497512,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK09945",
+    "name": "Sudeepa Saha",
+    "address": "134/73, Uttar Baluria, Nabapally, Gr. Floor, Ward No. 5, North 24 Parganas",
+    "pin": "700126",
+    "lat": 22.748679,
+    "lng": 88.46028,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK17532",
+    "name": "Debasish Roy",
+    "address": "Holding No.-2226/4, Shastriji Road Navapalli, Ward No.-7 , Ground Floor, Nabapally, Barasat, Barasat, North 24 Parganas",
+    "pin": "700126",
+    "lat": 22.748711,
+    "lng": 88.460231,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK19640",
+    "name": "Maya Bardhan",
+    "address": "Holding No.295, Uttar Baluria (Talikhola), Larica Estates Limited, Larica Shopping Complex, First Fl, North 24 Parganas",
+    "pin": "700126",
+    "lat": 22.749445,
+    "lng": 88.461034,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23972",
+    "name": "Alpana Banerjee",
+    "address": "Holding No-644/4Q, Boy's School Road, Alokapuri Apartment, Ward No-9, ground Floor,, North 24 Parganas",
+    "pin": "700126",
+    "lat": 22.748386,
+    "lng": 88.461044,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK17859",
+    "name": "Tapati Ghosh",
+    "address": "Holding No.- 77/46/1/A, Jessore Road (South), Ward No.- 31, Ground Floor, Hridaypur, Barasat, Barasa, North 24 Parganas",
+    "pin": "700127",
+    "lat": 22.710206,
+    "lng": 88.467742,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23640",
+    "name": "Ananda Mondal",
+    "address": "Ground Floor, Holding No.13/A/1, Hridaypur Station Road, Paresh Villa. Ward No-31, Ground Floor, North 24 Parganas",
+    "pin": "700127",
+    "lat": 22.709458,
+    "lng": 88.467399,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK09458",
+    "name": "Purnima Saha",
+    "address": "48/2, Bamun Mura Main Road, Gr. Floor, Ward No- 19 under Barasat Municipality, Badu, North 24 Parganas",
+    "pin": "700128",
+    "lat": 22.670318,
+    "lng": 88.529723,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16465",
+    "name": "Swapna Mitra",
+    "address": "Holding No-203, Badu Road, Nadhibhagh 2 No. Sarani, Ward No-1, Ground Floor, Badu, Madhyamgram, North 24 Parganas",
+    "pin": "700128",
+    "lat": 22.670021,
+    "lng": 88.529653,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK18339",
+    "name": "Mira Roy",
+    "address": "157, thakurpukar Road, Madhyamgram, Ward No.20, Ground Floor, Badu, Madhyamgram, Kolkata, North 24 Parganas",
+    "pin": "700128",
+    "lat": 22.670105,
+    "lng": 88.528585,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24234",
+    "name": "Jakia Sultana",
+    "address": "Holding No. 25, Gustia Main Road, Ward No-21, Ground Floor, Badu, Barasat, Barasat, North 24 Parganas",
+    "pin": "700128",
+    "lat": 22.670207,
+    "lng": 88.529499,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK08145",
+    "name": "Susmita Hazra",
+    "address": "253/2, Sodepur Road (East), Madhyamgram, North 24 Parganas, Kolkata under the limit ofMadh",
+    "pin": "700129",
+    "lat": 22.698228,
+    "lng": 88.464513,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK18200",
+    "name": "Durga Rani Sen",
+    "address": "Holding No-148/A, Srinagar 2 No. Kadamtala Bazar, Ward No.8, Ground Floor, Madhyamgram, Madhyamgram, North 24 Parganas",
+    "pin": "700129",
+    "lat": 22.698478,
+    "lng": 88.465106,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK18333",
+    "name": "Ananda Mondal",
+    "address": "holding No.- 151, Najrul Islam Sarani, Ward No.-5, Ground Floor, East Udayrajpur, Madhyamgram, North 24 Parganas",
+    "pin": "700129",
+    "lat": 22.698513,
+    "lng": 88.465277,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK18338",
+    "name": "Aishika Mallick",
+    "address": "Holding No. -405/9, Subhaspally Road, Ward No.- 21, Monoprova Apartment, Madhyamgram, Kolkata, North 24 Parganas",
+    "pin": "700129",
+    "lat": 22.697879,
+    "lng": 88.464792,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK22936",
+    "name": "Swapna Mitra",
+    "address": "Holding No.-73, Biresh Pally (North), Ward No.-23, Ground Floor, Madhyamgram, Madhyamgram, North 24 Parganas",
+    "pin": "700129",
+    "lat": 22.697564,
+    "lng": 88.465214,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23105",
+    "name": "Abhijit Biswas, Subhajit Biswas",
+    "address": "Holding No.7, Srinagar 2 No. Gate. Ward No. 7, Ground Floor, Madhyamgram, North 24 Parganas",
+    "pin": "700129",
+    "lat": 22.69854,
+    "lng": 88.465561,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK09438",
+    "name": "Susmita Hazra",
+    "address": "195/2, Sodepur road, Gr. Floor, Ward No.18, North 24 Parganas",
+    "pin": "700130",
+    "lat": 22.704824,
+    "lng": 88.44797,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK13003",
+    "name": "Moumita Sen",
+    "address": "Holding No-26, Deshbandhu Road, Ward No-19, Ground Floor, Madhymgram Bazar, North 24 Parganas",
+    "pin": "700130",
+    "lat": 22.704762,
+    "lng": 88.447026,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK17266",
+    "name": "Haripada Kundu",
+    "address": "Holding No- 64, Patra Para, Ground Floor, Ward No- 15, Kora Chandigarh, Madhyamgram, Madhyamgram Mun, North 24 Parganas",
+    "pin": "700130",
+    "lat": 22.705561,
+    "lng": 88.447533,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK22009",
+    "name": "Nandita Biswas Bag",
+    "address": "Holding No. 92/3, Babu Para(North), Ward No- 15, Ground Floor, Kora Chandigarh, North 24 Parganas",
+    "pin": "700130",
+    "lat": 22.704586,
+    "lng": 88.447287,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK10142",
+    "name": "Amit Kumar Hazra",
+    "address": "282, Sarat Chatterjee Road, Ground Floor, Ward No. 12, North 24 Parganas",
+    "pin": "700131",
+    "lat": 22.687996,
+    "lng": 88.446039,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16277",
+    "name": "Barnali Roy",
+    "address": "Holding No- 217, Asirbad Appartment, Vivekananda Road, Ward No- 14, Ground Floor, New Barrackpore, North 24 Parganas",
+    "pin": "700131",
+    "lat": 22.688454,
+    "lng": 88.445102,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK22683",
+    "name": "Subrata Roy",
+    "address": "Holding No.-94/A, Main Road West, DR. B.C. Roy Sarani, Ward No.-4, Ground Floor, North 24 Parganas",
+    "pin": "700131",
+    "lat": 22.688484,
+    "lng": 88.445922,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK11948",
+    "name": "Nandita Kar",
+    "address": "HL No. 18, Old Jessore Road, 1 No colony, Ward No. 26, Ganganagar, Air Port, North 24 Parganas",
+    "pin": "700132",
+    "lat": 22.665126,
+    "lng": 88.664491,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK19956",
+    "name": "Juthika Das",
+    "address": "HL No.-33/4, Swamiji Park, Michael Nagar Road, Shop No.2, Ground Floor, Ward No.-28, Maikel Nagar Ai, North 24 Parganas",
+    "pin": "700133",
+    "lat": 22.663259,
+    "lng": 88.870795,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23904",
+    "name": "Sangita Ghosal",
+    "address": "Holding No-270 (121) Madhya Nilachal Road, Shop No-2, Aparna Apartment, Ward No-33, North 24 Parganas",
+    "pin": "700134",
+    "lat": 22.66998,
+    "lng": 88.830391,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK08146",
+    "name": "Santanu Ray",
+    "address": "Rajarhat, Kolkata, North 24 Parganas",
+    "pin": "700135",
+    "lat": 22.591231,
+    "lng": 88.535143,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK10379",
+    "name": "Gita Pal",
+    "address": "Dag No.817, Khatian No. 16, JL No \u201323, Mouja Nowabad Groud Floor Polerhat Kashipur, South 24 Parganas",
+    "pin": "700135",
+    "lat": 22.591204,
+    "lng": 88.535196,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK22879",
+    "name": "Radha Saha",
+    "address": "Dag No.-1280, 1281, Khatian No.- 8253, JL No.-13, Vill+Mouza+Para- Reckjoani, North 24 Parganas",
+    "pin": "700135",
+    "lat": 22.591024,
+    "lng": 88.535304,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK11621",
+    "name": "Harsh Tantia",
+    "address": "Holding No.160/07, Block No.D, Atghara, Napara, Ground Floor, Ward No.12, Rajarhat Gopalpur, Baguiha, North 24 Parganas",
+    "pin": "700136",
+    "lat": 22.641835,
+    "lng": 88.455871,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK15764",
+    "name": "Dilip Kumar Shah",
+    "address": "HL No.AS/445(07/04), Ward No.4(OLD 7), BLH, Gr FloorBlockI, Sonu Paradise, Shop No.4, Kali Par, North 24 Parganas",
+    "pin": "700136",
+    "lat": 22.640663,
+    "lng": 88.456538,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK17442",
+    "name": "Nishat Parveen",
+    "address": "Holding No.- 477, Block- I, Gopalpur, Dakshin Narayanpur, Ward No.- 3(N) 6 (O), Ground Floor, Rajarh, North 24 Parganas",
+    "pin": "700136",
+    "lat": 22.641455,
+    "lng": 88.457097,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK18837",
+    "name": "Abhay Kumar Singh",
+    "address": "Holding No. BMC4/22, Block- B, Shop No.13, Lokenath Tower Ward No.-2, Ground Floor, Rajarhat Gopalpu, North 24 Parganas",
+    "pin": "700136",
+    "lat": 22.641204,
+    "lng": 88.455852,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23964",
+    "name": "Kiran Goyal",
+    "address": "Holding No-AS/460/05/04, Gopalpur Jagar Danga, 211 Bus Road, Rajarhat, Ward No-4, Ground Floor, Raja, North 24 Parganas",
+    "pin": "700136",
+    "lat": 22.641797,
+    "lng": 88.456434,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK22004",
+    "name": "Adyasha Priyadarshini Santuka",
+    "address": "Dag No.-880, LR Dag No.1133, Holding No.- 524/G/1(I), Garhbhukta Nandanpur, M.G. Road, Ground Floo Mu, North 24 Parganas",
+    "pin": "700137",
+    "lat": 22.467219,
+    "lng": 88.219196,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK19524",
+    "name": "Subrata Basu & Bulganin Mohapatra",
+    "address": "Holding No.-C8-130/G2, Ground Floor, Daulatpur, Balarampur Road, Maheshtala, Ward No.-30, Thakurpuku, South 24 Parganas",
+    "pin": "700139",
+    "lat": 22.426168,
+    "lng": 88.252021,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK25192",
+    "name": "Suman Das",
+    "address": "Holding No 10-21/8 New B.B T Road Right Side Towards Kolkata Ward No 30 Vivekananda Pally, South 24 Parganas",
+    "pin": "700139",
+    "lat": 22.425666,
+    "lng": 88.252042,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK12642",
+    "name": "Tanya Agarwal",
+    "address": "A3-265/41/1-2, Akra Station Road, Ground Floor, Ward No.19, Bata Nagar, Kolkata, South 24 Parganas",
+    "pin": "700140",
+    "lat": 22.502747,
+    "lng": 88.254319,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK15426",
+    "name": "Raja Das",
+    "address": "Holding No-C3-92/G1, Nangi Station Road, Ward No-32, Ground Floor, Batanagar, Maheshtala, Maheshtala, North 24 Parganas",
+    "pin": "700140",
+    "lat": 22.503058,
+    "lng": 88.254859,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK12257",
+    "name": "Liza Chandra",
+    "address": "2241, Biren Roy Road (West), Shibrampur, Ground Floor (Beside Greenfield City), Joth Shibrampur B.O, South 24 Parganas",
+    "pin": "700141",
+    "lat": 22.494352,
+    "lng": 88.252598,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK15327",
+    "name": "Tapasi Nayak Bhuyan",
+    "address": "Holding No-C4-21/39, Rabindra Nagar Road, Ground Floor, Jote Shibrampur, Ward No-14, South 24 Parganas",
+    "pin": "700141",
+    "lat": 22.495609,
+    "lng": 88.252078,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK15912",
+    "name": "Rita Dutta",
+    "address": "Dag No-1349, Kh. No-2640, JL No-29, Mouza- Ashuti, Vill- Ashuti, Ground Floor, Ashuti, Maheshtala, As, South 24 Parganas",
+    "pin": "700141",
+    "lat": 22.495107,
+    "lng": 88.251437,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK17570",
+    "name": "Suman Haritwal",
+    "address": "H4-69-LBL/G/006, B.B.T. Road, Ground Floor, Shop No.06, Left Side Towards Kolkata, Maheshtala, Ward, South 24 Parganas",
+    "pin": "700141",
+    "lat": 22.494312,
+    "lng": 88.251794,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK19012",
+    "name": "Priyanka Jaiswal",
+    "address": "Holding No-A7-120/New, ChattaCharial Road, Ward No-24, Ground Floor, Raipur, Maheshtala, South 24 Parganas",
+    "pin": "700141",
+    "lat": 22.495162,
+    "lng": 88.251663,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK21954",
+    "name": "Sumita Mazumder",
+    "address": "Holding No. C3-37/A/NEW, Budge Trunk Road LST Rampur, Gobindapur, Ground Floor, Maheshtala Gobindapu, South 24 Parganas",
+    "pin": "700141",
+    "lat": 22.494681,
+    "lng": 88.252495,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24873",
+    "name": "Surabhi Thadani",
+    "address": "At Holding No J3 729/G1, Sapa Raipur Road Ground Floor Ward No 15, Santoshpur, South 24 Parganas",
+    "pin": "700142",
+    "lat": 22.342686,
+    "lng": 88.214697,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK14963",
+    "name": "Jayati Banik",
+    "address": "Holding No-12-211/361, Shibrampur Road, Sapamirzanagar, Ward No-13, Ground floor, Sarkarpool, Mahesh, South 24 Parganas",
+    "pin": "700143",
+    "lat": 22.30615,
+    "lng": 88.172619,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK19456",
+    "name": "Kishor Kumar Dutta",
+    "address": "Holding No.-B3-101/103/1-2, Shibarampur Road, Vill- Gopalpur, Ground Floor, Sarkarpool, Maheshtala,, South 24 Parganas",
+    "pin": "700143",
+    "lat": 22.305171,
+    "lng": 88.172861,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK11058",
+    "name": "Ashis Kumar Tarafder",
+    "address": "Dag No.145, Kh No.1066, JL No-33, Mouza- Salipur, Padmapukur, Hriharpur G.P., South 24 Parganas",
+    "pin": "700144",
+    "lat": 22.361323,
+    "lng": 88.432885,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK21803",
+    "name": "Ratna Mondal",
+    "address": "Holding No.-50/A, Ukilpara, Ground Floor, Near- Ramsadhan smriti Vidyalaya, Baruipur, South 24 Parganas",
+    "pin": "700144",
+    "lat": 22.36189,
+    "lng": 88.432143,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23438",
+    "name": "Debasree Sinha",
+    "address": "Holding No.642, North Cabin Road, Ground Floor, Ward No-1, Baruipur,, South 24 Parganas",
+    "pin": "700144",
+    "lat": 22.362058,
+    "lng": 88.4326,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK17533",
+    "name": "Kanika Naskar",
+    "address": "Dag No-214, Kh. No-1000, JL No-44, Mouza & Vill- Jagadispur, Ground floor, Bamangachi, Baruipur, Kal, South 24 Parganas",
+    "pin": "700145",
+    "lat": 22.45877,
+    "lng": 88.378853,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK21181",
+    "name": "Mayusri Routh",
+    "address": "Dag No.-688, Kh No.-5388, JL No.-11, Mouza- Hariharpur, Ground Floor, Mallikpur, Baruipur, Baruipur, South 24 Parganas",
+    "pin": "700145",
+    "lat": 22.459496,
+    "lng": 88.379767,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK20313",
+    "name": "Baisakhi Nag Sarkar",
+    "address": "Holding No.- 292, near subhasgram station, Pragati Pally, Ground Floor, Subhasgram, Sonarpur, Ward N, South 24 Parganas",
+    "pin": "700147",
+    "lat": 22.244641,
+    "lng": 88.255137,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24131",
+    "name": "Lions Calcutta Greater Medicare Centre",
+    "address": "Holding No.-644, Ward No.-24, Surya Sen Block, Ground Floor, Rajpur, Sonarpur, Surya Sen Block, South 24 Parganas",
+    "pin": "700149",
+    "lat": 22.333511,
+    "lng": 88.288107,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24658",
+    "name": "Ruby Majumder",
+    "address": "Holding No.29, R.C Dutta Road, Ward No-17, GR Floor, Rajpur, Sonarpur, South 24 Parganas",
+    "pin": "700149",
+    "lat": 22.33361,
+    "lng": 88.288275,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK06566",
+    "name": "Rita Kayal",
+    "address": "Holding No. 278, Purba Baidya Para, HC Sarani, Ward No \u2013 13, Ground Floor, South 24 Parganas",
+    "pin": "700150",
+    "lat": 22.457301,
+    "lng": 88.429707,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK09358",
+    "name": "Niranjan Biswas",
+    "address": "DAG No-1269, KH No-1397, JL No-97, Mouja. Natagachi, Vill- Arapanch, Ground Floor, Beniabow, South 24 Parganas",
+    "pin": "700150",
+    "lat": 22.456971,
+    "lng": 88.429721,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK09980",
+    "name": "Akash Kayal",
+    "address": "Holding No. 868 (Old), 1034 (New), Natun Pally (Purba), Ward No. 12, Ground Floor, South 24 Parganas",
+    "pin": "700150",
+    "lat": 22.457097,
+    "lng": 88.429633,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK10232",
+    "name": "Joydeb Banik",
+    "address": "Dag No 102, 103, 104 Daspara Main Road Kh No- 240 J L-5 Mouza Atghara, Ground Floor Dhalua Narendrapu, South 24 Parganas",
+    "pin": "700150",
+    "lat": 22.457412,
+    "lng": 88.430609,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK19945",
+    "name": "Sabita Mondal Maiti",
+    "address": "Dag No.-341, Khatian No.-4422, Mouza- Gangajoara, J L No.- 18, Ground Floor,South East , Khudiram Pa, South 24 Parganas",
+    "pin": "700150",
+    "lat": 22.457081,
+    "lng": 88.429495,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24691",
+    "name": "Pronati Bhadra",
+    "address": "Pronati Bhadra, South 24 Parganas",
+    "pin": "700150",
+    "lat": 22.457302,
+    "lng": 88.430485,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16354",
+    "name": "Mahuya Das Hajra",
+    "address": "Holding No.390, Gangajoara Road, Dakshin Panchpota, Ground Floor, Panchpota, Narendrapur, Ward No-04, South 24 Parganas",
+    "pin": "700152",
+    "lat": 22.283482,
+    "lng": 89.229782,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK18536",
+    "name": "Monisha Sil Banik",
+    "address": "Holding No.-1790, Policepara Road, Madhya Dhalua, Ward No.02, Ground Floor, Panchpota, South 24 Parganas",
+    "pin": "700152",
+    "lat": 22.282914,
+    "lng": 89.228979,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24186",
+    "name": "Joydeb Banik",
+    "address": "DAG-630, Khatian No-3424, Mouza-Bhagabanpur, JL No-8, Ground Floor, Dhalua, Narendrapur, Village-Khu, South 24 Parganas",
+    "pin": "700152",
+    "lat": 22.283841,
+    "lng": 89.228951,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK11975",
+    "name": "Biplabi Majumdar",
+    "address": "Holding No.489, Sripur Bagharkhol, Ground Floor, Ward No.34, Boral, Naredrapur, South 24 Parganas",
+    "pin": "700154",
+    "lat": 22.356908,
+    "lng": 88.287716,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK17568",
+    "name": "Rajni Shaw",
+    "address": "Holding No.- 2215, Rania Sukanta Kanan, Rania-A, Boral,Ground Floor,Narendrapur, Ward No.- 35, South 24 Parganas",
+    "pin": "700154",
+    "lat": 22.356889,
+    "lng": 88.288625,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK08654",
+    "name": "Subhajit Biswas",
+    "address": "HL No. 123/1, Badu Road, Ward No. 4, Ground Floor,Abdulpur, Madhyamgram, North 24 Parganas",
+    "pin": "700155",
+    "lat": 22.690836,
+    "lng": 88.477481,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16151",
+    "name": "Sudipta Saha",
+    "address": "Premises No.05-0025, Plot No-AI/75,AA1, Street No-25, Barasat Sadar, Ground Floor, New Town, Kolkata",
+    "pin": "700156",
+    "lat": 22.515321,
+    "lng": 88.418053,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16295",
+    "name": "Rita Ray",
+    "address": "Holding No- 05-0320, Plot No- De-56, Action Area- I, barasat Sadar, Ground Floor, New Town, Kolkata D, North 24 Parganas",
+    "pin": "700156",
+    "lat": 22.5147,
+    "lng": 88.41689,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16927",
+    "name": "Subrata Kar",
+    "address": "Plot No CD/76, Premises No.-03-0254, Shop No.- 2, Action Area-1, New Town Street No.-254, South East, Kolkata",
+    "pin": "700156",
+    "lat": 22.515483,
+    "lng": 88.417635,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK24130",
+    "name": "Sytco Inc",
+    "address": "Premises No.-02-0321, Plot No.-DJ/1, New Town Street No.-299, Chittaranjan National Cancer Insitute, North 24 Parganas",
+    "pin": "700156",
+    "lat": 22.515448,
+    "lng": 88.417385,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK11781",
+    "name": "Dipti Sarkar",
+    "address": "Holding No.27, Block-H/E, Hatiara, Talbagan, Ward No.14, Santiban Apartment, Ground floor, Hatiara,, North 24 Parganas",
+    "pin": "700157",
+    "lat": 22.358403,
+    "lng": 88.269039,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK16467",
+    "name": "Laboni Sen",
+    "address": "Holding No.-105/1337, Block No- C, Atghara, Noapara, Ward No. 12, Ground Floor, Hatiara Eco Park, Bi, North 24 Parganas",
+    "pin": "700157",
+    "lat": 22.35901,
+    "lng": 88.268242,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK18981",
+    "name": "Anamika Singh",
+    "address": "Dag No.-2833, Kh No.-3951, Jl No.- 23, Mouza & Vill- Ghuni, Para- Laskar Para, Ground Floor, Ghuni,, North 24 Parganas",
+    "pin": "700157",
+    "lat": 22.358907,
+    "lng": 88.268921,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23136",
+    "name": "Seema Dalmia",
+    "address": "Holding No.163, Shop No-4, Ground Floor, Rajarhat Road, Devangan Residency, North 24 Parganas",
+    "pin": "700157",
+    "lat": 22.358709,
+    "lng": 88.26886,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK23974",
+    "name": "Urmila Hazra Mondal",
+    "address": "Dag No-37, Khatian No-70, J.L No-22 Vill & Mouza- Sulanggari, Para-Mondal Para,, North 24 Parganas",
+    "pin": "700157",
+    "lat": 22.358743,
+    "lng": 88.268084,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK17866",
+    "name": "Amit Kumar Hazra",
+    "address": "61/1, M.A Sarani, Ground Floor, ward No.- 01, Bisharpara, Air Port, Bisharpara, North 24 Parganas",
+    "pin": "700158",
+    "lat": 22.679672,
+    "lng": 88.4403,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK11770",
+    "name": "Kavita Pandit",
+    "address": "Premises No.369/F, Block-D, JM/2/1, Milandeep A, Zarda Bagan, Hatiara Road (Rajarhat) Ward No.28, As, North 24 Parganas",
+    "pin": "700159",
+    "lat": 22.36601,
+    "lng": 88.258791,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK14026",
+    "name": "Soma Das",
+    "address": "17-0692, Plot No- IID/3144, Ground Floor, New Town, Air Port, New Town Kolkata Development Authority, North 24 Parganas",
+    "pin": "700161",
+    "lat": 22.556917,
+    "lng": 88.369359,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK22995",
+    "name": "Basanti Saha",
+    "address": "Dag No.-2702, Kh No.-11839, JL No.-23, Mouza- Ghuni, Vill- Sanghati Pally, Para- Gouranga Nagar, North 24 Parganas",
+    "pin": "700162",
+    "lat": 22.591011,
+    "lng": 88.453724,
+    "phone": "",
+    "state": "West Bengal"
+  },
+  {
+    "kendra_code": "PMBJK18940",
+    "name": "Seema Daga",
+    "address": "Premises No.-58-0165, Plot No.-BD/106, Krishan Kanhaya Co-operative Housing Society LTD, Shop Action, North 24 Parganas",
+    "pin": "700163",
+    "lat": 22.582738,
+    "lng": 88.454135,
+    "phone": "",
     "state": "West Bengal"
   }
 ]

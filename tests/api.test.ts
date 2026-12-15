@@ -148,7 +148,7 @@ describe('GET /api/search', () => {
 });
 
 describe('POST /api/lookup', () => {
-  it('computes Jan Aushadhi exact match, NPPA ceiling flag, and frequency-based savings', async () => {
+  it('computes Jan Aushadhi exact match and frequency-based savings', async () => {
     const res = await app.request(
       '/api/lookup',
       {
@@ -173,8 +173,6 @@ describe('POST /api/lookup', () => {
     expect(item.pmbiMatch?.unitPriceInr).toBe(1.238);
     expect(item.cheaperBranded.map((b) => b.brandName)).toContain('Telmikind 40');
     expect(item.cheaperBranded.map((b) => b.brandName)).not.toContain('Telma 40');
-    expect(item.nppaCeiling?.aboveCeiling).toBe(true);
-    expect(item.cdscoBan.isBanned).toBe(false);
     expect(item.normalized.isNti).toBe(false);
     expect(item.savings.referenceSource).toBe('jan_aushadhi');
     expect(item.savings.perUnitInr).toBe(11.16);
@@ -233,21 +231,14 @@ describe('POST /api/lookup', () => {
     expect(item.savings.monthlyInr).toBe(1155);
   });
 
-  it('flags NTI safety lock, NPPA below-ceiling status, and CDSCO banned FDCs', async () => {
+  it('flags NTI safety lock for Narrow Therapeutic Index drugs', async () => {
     const res = await app.request(
       '/api/lookup',
       {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          items: [
-            { brandName: 'Thyronorm 50mcg' },
-            { brandName: 'Atorlip 10' },
-            {
-              rawText: 'Cetirizine 10 mg + Paracetamol 500 mg + Phenylephrine 10 mg Tablet',
-              brandName: 'Cold Cocktail',
-            },
-          ],
+          items: [{ brandName: 'Thyronorm 50mcg' }],
         }),
       },
       makeEnv(),
@@ -255,20 +246,12 @@ describe('POST /api/lookup', () => {
 
     expect(res.status).toBe(200);
     const body = (await res.json()) as LookupResponse;
-    const [thyronorm, atorlip, banned] = body.items;
+    const [thyronorm] = body.items;
 
     expect(thyronorm.normalized.isNti).toBe(true);
     expect(thyronorm.normalized.ntiDrugs).toEqual(['levothyroxine']);
     expect(thyronorm.pmbiMatch?.drugCode).toBe('396');
-
-    expect(atorlip.nppaCeiling).not.toBeNull();
-    expect(atorlip.nppaCeiling?.aboveCeiling).toBe(false);
-
-    expect(banned.cdscoBan.isBanned).toBe(true);
-    expect(banned.cdscoBan.matches[0].gazetteRef).toBe('S.O. 3385(E)');
-
     expect(body.summary.ntiCount).toBe(1);
-    expect(body.summary.bannedCount).toBe(1);
   });
 
   it('supports structured user-edited salt chips in reversed order', async () => {
@@ -543,7 +526,7 @@ describe('POST /api/extract', () => {
     expect(res.status).toBe(200);
     expect(generateContentMock).toHaveBeenCalledTimes(2);
     expect(generateContentMock.mock.calls[0][0].model).toBe('gemini-3.5-flash-lite');
-    expect(generateContentMock.mock.calls[1][0].model).toBe('gemini-2.5-flash-lite');
+    expect(generateContentMock.mock.calls[1][0].model).toBe('gemini-3.1-flash-lite');
   });
 
   it('returns 429 FREE_QUOTA_EXCEEDED with Retry-After when all free-tier models hit 429', async () => {
@@ -584,10 +567,10 @@ describe('POST /api/extract', () => {
         },
         body: JSON.stringify({ imageBase64: 'ZmFrZQ==' }),
       },
-      makeEnv({ ENVIRONMENT: 'local', GEMINI_MODEL: 'gemini-2.5-flash' }),
+      makeEnv({ ENVIRONMENT: 'local', GEMINI_MODEL: 'gemini-3.1-flash-lite' }),
     );
     expect(resOverride.status).toBe(200);
-    expect(generateContentMock.mock.calls[0][0].model).toBe('gemini-2.5-flash');
+    expect(generateContentMock.mock.calls[0][0].model).toBe('gemini-3.1-flash-lite');
 
     const resMissing = await app.request(
       '/api/extract',

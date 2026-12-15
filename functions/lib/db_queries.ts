@@ -1,6 +1,5 @@
 import type { D1Database } from '@cloudflare/workers-types';
 import type {
-  CdscoBanMatch,
   DosageForm,
   NormalizedSalt,
   PmbiGenericMatch,
@@ -36,23 +35,23 @@ interface PmbiGenericRow {
   unit_price_inr: number;
 }
 
-export interface NppaCeilingRow {
-  formulation_desc: string;
-  ceiling_price_per_unit: number;
-  unit_desc: string;
-  notification_ref: string;
-  effective_date: string;
-}
+const LEADING_DOSAGE_PREFIX_RE =
+  /^(?:tab(?:let)?s?|cap(?:sule)?s?|syp|syrups?|inj(?:ection)?|oint(?:ment)?)\b\.?\s*[:\-]?\s*/i;
 
-interface CdscoRow {
-  salt_signature: string;
-  gazette_ref: string;
-  ban_date: string;
-  official_description: string;
+export function stripLeadingDosagePrefix(raw: string): string {
+  let working = raw.trim();
+  while (LEADING_DOSAGE_PREFIX_RE.test(working)) {
+    working = working.replace(LEADING_DOSAGE_PREFIX_RE, '').trim();
+  }
+  return working;
 }
 
 export function normalizeQueryPrefix(raw: string): string {
   return raw.trim().toLowerCase().replace(/\s+/g, ' ');
+}
+
+function escapeSqlLike(value: string): string {
+  return value.replace(/[\\%_]/g, '\\$&');
 }
 
 /** Compute exclusive upper bound for indexed range prefix scan (>= prefix AND < upper). */
@@ -129,7 +128,7 @@ export async function findBrandCandidates(
   saltText: string,
   limit = 3,
 ): Promise<SearchBrandResult[]> {
-  const primary = normalizeQueryPrefix(brandName);
+  const primary = normalizeQueryPrefix(stripLeadingDosagePrefix(brandName));
   if (primary.length >= 2) {
     const exactHits = await searchBrandsByPrefix(db, primary, limit);
     if (exactHits.length > 0) {
@@ -151,15 +150,16 @@ export async function findBrandCandidates(
   return [];
 }
 
-/** Resolve exact brand entry via idx_brand_prefix range scan. */
+/** Resolve brand entry case-insensitively after stripping dosage prefixes, with prefix LIKE fallback. */
 export async function findExactBrand(
   db: D1Database,
   brandName: string,
 ): Promise<SearchBrandResult | null> {
-  const norm = normalizeQueryPrefix(brandName);
+  const norm = normalizeQueryPrefix(stripLeadingDosagePrefix(brandName));
   if (norm.length < 2) {
     return null;
   }
+
   const upper = computePrefixUpperBound(norm);
   const { results } = await db
     .prepare(
@@ -173,8 +173,31 @@ export async function findExactBrand(
     .bind(norm, upper)
     .all<BrandedDrugRow>();
 
-  const exact = results.find((row) => row.brand_name_norm === norm);
-  return exact ? mapBrandRow(exact) : null;
+  const exact = results.find(
+    (row) => row.brand_name_norm.toLowerCase() === norm || row.brand_name.toLowerCase() === norm,
+  );
+  if (exact) {
+    return mapBrandRow(exact);
+  }
+
+  const likePattern = `${escapeSqlLike(norm)}%`;
+  const { results: likeResults } = await db
+    .prepare(
+      `SELECT id, brand_name, brand_name_norm, manufacturer, exact_match_key, salts_json,
+              release_type, dosage_form, pack_size, mrp_inr, unit_price_inr, is_nti
+       FROM branded_drugs
+       WHERE LOWER(brand_name) = ?
+          OR brand_name_norm LIKE ? ESCAPE '\\'
+          OR LOWER(brand_name) LIKE ? ESCAPE '\\'
+       ORDER BY CASE WHEN LOWER(brand_name) = ? OR brand_name_norm = ? THEN 0 ELSE 1 END,
+                LENGTH(brand_name_norm) ASC,
+                brand_name_norm ASC
+       LIMIT 5`,
+    )
+    .bind(norm, likePattern, likePattern, norm, norm)
+    .all<BrandedDrugRow>();
+
+  return likeResults.length > 0 ? mapBrandRow(likeResults[0]) : null;
 }
 
 export async function findPmbiMatch(
@@ -206,6 +229,7 @@ export async function findPmbiMatch(
     packUnit: row.pack_unit,
     mrpInr: row.mrp_inr,
     unitPriceInr: row.unit_price_inr,
+    thirtyTabPriceInr: Math.round(row.unit_price_inr * 30 * 100) / 100,
   };
 }
 
@@ -227,45 +251,4 @@ export async function findCheaperBranded(
     .all<BrandedDrugRow>();
 
   return results.map(mapBrandRow);
-}
-
-export async function findNppaCeiling(
-  db: D1Database,
-  exactMatchKey: string,
-): Promise<NppaCeilingRow | null> {
-  const row = await db
-    .prepare(
-      `SELECT formulation_desc, ceiling_price_per_unit, unit_desc, notification_ref, effective_date
-       FROM nppa_ceilings
-       WHERE exact_match_key = ?
-       LIMIT 1`,
-    )
-    .bind(exactMatchKey)
-    .first<NppaCeilingRow>();
-
-  return row ?? null;
-}
-
-export async function findCdscoBans(
-  db: D1Database,
-  saltSignature: string,
-): Promise<CdscoBanMatch[]> {
-  if (!saltSignature) {
-    return [];
-  }
-  const { results } = await db
-    .prepare(
-      `SELECT salt_signature, gazette_ref, ban_date, official_description
-       FROM cdsco_banned_fdcs
-       WHERE salt_signature = ?`,
-    )
-    .bind(saltSignature)
-    .all<CdscoRow>();
-
-  return results.map((row) => ({
-    saltSignature: row.salt_signature,
-    gazetteRef: row.gazette_ref,
-    banDate: row.ban_date,
-    officialDescription: row.official_description,
-  }));
 }

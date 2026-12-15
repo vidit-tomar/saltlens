@@ -105,22 +105,7 @@ export interface PmbiGenericMatch {
   packUnit: string;
   mrpInr: number;
   unitPriceInr: number;
-}
-
-export interface NppaCeilingInfo {
-  formulationDesc: string;
-  ceilingPricePerUnit: number;
-  unitDesc: string;
-  notificationRef: string;
-  effectiveDate: string;
-  aboveCeiling: boolean;
-}
-
-export interface CdscoBanMatch {
-  saltSignature: string;
-  gazetteRef: string;
-  banDate: string;
-  officialDescription: string;
+  thirtyTabPriceInr?: number;
 }
 
 export interface LookupSavings {
@@ -139,11 +124,6 @@ export interface LookupItemResult {
   baselineUnitPriceInr: number | null;
   pmbiMatch: PmbiGenericMatch | null;
   cheaperBranded: SearchBrandResult[];
-  nppaCeiling: NppaCeilingInfo | null;
-  cdscoBan: {
-    isBanned: boolean;
-    matches: CdscoBanMatch[];
-  };
   savings: LookupSavings;
 }
 
@@ -152,8 +132,6 @@ export interface LookupSummary {
   totalAnnualSavingsInr: number;
   itemCount: number;
   ntiCount: number;
-  bannedCount: number;
-  aboveCeilingCount: number;
 }
 
 export interface LookupResponse {

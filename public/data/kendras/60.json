@@ -1,32 +1,5602 @@
 [
   {
-    "kendra_code": "PMBJK60102",
-    "name": "Jan Aushadhi Kendra (Parrys Corner, Chennai)",
-    "address": "NSC Bose Road, George Town, Chennai, Tamil Nadu",
+    "kendra_code": "PMBJK05501",
+    "name": "Mr. V. Murugeswaran",
+    "address": "NO.64/127, GROUND FLOOR, D.NO. 64/127, MINT STREET, CHENNAI, TAMIL NADU",
     "pin": "600001",
-    "lat": 13.0897,
-    "lng": 80.2879,
-    "phone": "18001808080",
+    "lat": 13.09529,
+    "lng": 80.286535,
+    "phone": "",
     "state": "Tamil Nadu"
   },
   {
-    "kendra_code": "PMBJK60101",
-    "name": "Jan Aushadhi Kendra (Rajiv Gandhi Govt Hospital, Chennai)",
-    "address": "Park Town, Near Chennai Central, Chennai, Tamil Nadu",
+    "kendra_code": "PMBJK23841",
+    "name": "Ramzan Beevi",
+    "address": "No.11/6, Shop No.2 From East, North Facing, Ground Floor, Sultan Street, Clive Battery, VOC Nagar, Chennai",
+    "pin": "600001",
+    "lat": 13.095562,
+    "lng": 80.286646,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK07521",
+    "name": "S Nithya Bai",
+    "address": "No 13, Guruvappa (C) Street, Chintadripet, Chennai",
+    "pin": "600002",
+    "lat": 13.068332,
+    "lng": 80.263698,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK10961",
+    "name": "Nithya Bai S",
+    "address": "Old No 11, New No 23, North Facing, Ground Floor, Shiyali Street, Egmore, Thiruvallur",
+    "pin": "600002",
+    "lat": 13.069237,
+    "lng": 80.263884,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK08707",
+    "name": "Mahaveer",
+    "address": "113/87,Shop No.1,Road Side,Ist Floor,Nyniappa Naicken Street,Park Town, Chennai",
     "pin": "600003",
-    "lat": 13.0815,
-    "lng": 80.2764,
-    "phone": "18001808080",
+    "lat": 13.081308,
+    "lng": 80.276302,
+    "phone": "",
     "state": "Tamil Nadu"
   },
   {
-    "kendra_code": "PMBJK60103",
-    "name": "Jan Aushadhi Kendra (Kilpauk Medical College, Chennai)",
-    "address": "Poonamallee High Road, Kilpauk, Chennai, Tamil Nadu",
+    "kendra_code": "PMBJK01923",
+    "name": "Dr.G. Sairamanan/S. V.Radha",
+    "address": "Kapali Temple Shopping Complex No4 Venkatesa Agraharm Road Mylapore Chennai600004",
+    "pin": "600004",
+    "lat": 13.032335,
+    "lng": 80.26973,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK09184",
+    "name": "Vignesh Kumar M",
+    "address": "154 (66/1) P S SivaswamySalai Mylapore, Chennai",
+    "pin": "600004",
+    "lat": 13.032176,
+    "lng": 80.269766,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK16340",
+    "name": "Mythili",
+    "address": "OldNo.10A, New No.6, Shop No.1, South Facing, Ground Floor, Karaneeswararpuram, Bazaar Road 2nd La, Chennai",
+    "pin": "600004",
+    "lat": 13.031989,
+    "lng": 80.269108,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK07189",
+    "name": "Lavanaya Shankari K",
+    "address": "New No 134 Old No 226, Shop No 1, GROUND FLOOR, Dr. Natesan Road,Triplicane,Chennai",
+    "pin": "600005",
+    "lat": 13.061543,
+    "lng": 80.27983,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK10465",
+    "name": "Virudhunagar Hindu Nadars Charitable Society",
+    "address": "G.F,Bells Road,Chepauk,Chennai.600005,Triplicane,Mylapor e Taluk",
+    "pin": "600005",
+    "lat": 13.061575,
+    "lng": 80.279854,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK19833",
+    "name": "N Hepsi",
+    "address": "No:21 (11), East Facing,Ground Floor, Singarachari Street, Triplicane, Mylapore (Part 1), Mylapore T, Chennai",
+    "pin": "600005",
+    "lat": 13.062731,
+    "lng": 80.2796,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK02091",
+    "name": "Manikandan",
+    "address": "South Devi Street Subramaniyapuram Srirangam Trichy 06, Tiruchirappalli",
+    "pin": "600006",
+    "lat": 13.076597,
+    "lng": 80.331947,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK13469",
+    "name": "Shobana",
+    "address": "Door No.48 (74/2), South Facing, Ground Floor, AZIZ Mulk III Street, Thousand Ligths Mylapore, Chennai",
+    "pin": "600006",
+    "lat": 13.076971,
+    "lng": 80.331835,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK12842",
+    "name": "Devi",
+    "address": "No.42/24, Ground Floor, East Facing, Kariappa (M) Street, Purasaiwakkam,Pursawalkam, Chennai",
+    "pin": "600007",
+    "lat": 13.150595,
+    "lng": 80.437987,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK10937",
+    "name": "K Kanchana",
+    "address": "New No.43, Old No.19, West Facing, Gronund Floor, Veeraswamy Street, Egmore, Thiruvallur",
+    "pin": "600008",
+    "lat": 13.069433,
+    "lng": 80.258303,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK13207",
+    "name": "Divyasree A",
+    "address": "Red Cross Society, Door No. 32/1 (52), Ground Floor, Room No.18, Facing South East, Montieth Road, Chennai",
+    "pin": "600008",
+    "lat": 13.068901,
+    "lng": 80.258802,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK20571",
+    "name": "Santhi Sekar",
+    "address": "108(77), Shop No.1 From West, South Facing, Ground Floor, Egmore High Road, Egmore, Egmore Taluk, Chennai",
+    "pin": "600008",
+    "lat": 13.069204,
+    "lng": 80.258501,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK12831",
+    "name": "S Vijayalakshmi",
+    "address": "No.18, Ground Floor, Shop No.7 From East, North Facing, Vijaya Towers Halls Road, Chennai",
     "pin": "600010",
-    "lat": 13.0785,
-    "lng": 80.2442,
-    "phone": "18001808080",
+    "lat": 13.083954,
+    "lng": 80.243313,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK13514",
+    "name": "Premalatha V",
+    "address": "No.285/10, (122/10), Ground Floor, Shop No. 10 From East, North Facing, Purasaiwakkam, Chennai",
+    "pin": "600010",
+    "lat": 13.0843,
+    "lng": 80.243498,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK13795",
+    "name": "Priya Jayasankar",
+    "address": "No.279/25 (186/25), ALSA Tower, Basement, Shop No.10, West Facing, Periyar EVRSalai, Chennai",
+    "pin": "600010",
+    "lat": 13.084397,
+    "lng": 80.243539,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK19577",
+    "name": "S Vijayalakshmi",
+    "address": "No.1414 (34), Ground Floor, From North, East Facing, T.P. Chathiram, Kilpauk, Purasawalkam Taluk, Chennai",
+    "pin": "600010",
+    "lat": 13.083747,
+    "lng": 80.243222,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK04214",
+    "name": "Mr. A. Arunlal",
+    "address": "214/15 , Shop No:1,Ground Floor, Papermills Road,Perambur , Chennai -600011",
+    "pin": "600011",
+    "lat": 13.143833,
+    "lng": 80.294183,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK07812",
+    "name": "Aruna A",
+    "address": "Old No.63 New No 145,Shop No 1,Ground Floor,Madhavaram High Road, Chennai",
+    "pin": "600011",
+    "lat": 13.143545,
+    "lng": 80.294197,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK16531",
+    "name": "S Raj Kamal",
+    "address": "Door No: 115/40, Shop No:3 From North, West Facing, Ground Floor, Madhavaram High Road North, Peramb, Chennai",
+    "pin": "600011",
+    "lat": 13.143215,
+    "lng": 80.293862,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK25234",
+    "name": "Hemalatha",
+    "address": "No: 30/3(64/3), Shop No:1, East Facing, Ground Floor, Paddy Field Road, Nelvayal Nagar, Perambur, Chennai",
+    "pin": "600011",
+    "lat": 13.143172,
+    "lng": 80.293412,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK14891",
+    "name": "Sandhiyasri C",
+    "address": "36, Ground Floor, North Eastern Portion, West Facing, Carnatic Mill Village 2nd Lane, Govindan st, P, Chennai",
+    "pin": "600012",
+    "lat": 13.118601,
+    "lng": 80.308608,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK19466",
+    "name": "T S Vadivelu",
+    "address": "No.132/173, GroundFloor, Shop No.2, From West, South Facing , Demellows Road, Pattalam, Purasawalk, Chennai",
+    "pin": "600012",
+    "lat": 13.118592,
+    "lng": 80.308731,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK20002",
+    "name": "Praveen A",
+    "address": "No.130 (156), Shop No.3 From West, South Facing, Ground Floor, Strahans Road, Pattalam, Otteri, Pura, Chennai",
+    "pin": "600012",
+    "lat": 13.118471,
+    "lng": 80.308778,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK20610",
+    "name": "S Muthu",
+    "address": "New No.138, Old No.144, East Facing, Ground Floor, Brickklin Road, Otteri, Purasawalkam Taluk, Chennai",
+    "pin": "600012",
+    "lat": 13.118279,
+    "lng": 80.30913,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK23339",
+    "name": "Arunlal",
+    "address": "No. 25 (13), Shop No.4, From East, North Facing, Ground Floor, New Vazhama Nagar Main Road, Chennai",
+    "pin": "600012",
+    "lat": 13.118566,
+    "lng": 80.308796,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK08754",
+    "name": "A.V.Murugeswaran",
+    "address": "no:40/179,mannar samy koil street,Royapuram, Chennai",
+    "pin": "600013",
+    "lat": 13.112196,
+    "lng": 80.293011,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK01933",
+    "name": "Kavitha.J",
+    "address": "GF, Shop no- 1 From North, no- 52/1, Chellapillayar Koil Street, Royapettah Chennai 600014",
+    "pin": "600014",
+    "lat": 12.99491,
+    "lng": 80.596774,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK08319",
+    "name": "M.Munaff Hussain",
+    "address": "No.4, Old.No.27, Thandavarayan Street, Chennai",
+    "pin": "600014",
+    "lat": 12.995042,
+    "lng": 80.597045,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK07037",
+    "name": "Saraswathi Subbarayalu",
+    "address": "Shop No-3&4, From Nort, No-52, GF, Soodiammanpet Street, Saidapet, Guindy Taluk, Chennai",
+    "pin": "600015",
+    "lat": 13.023427,
+    "lng": 80.235256,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK07652",
+    "name": "Kalidass",
+    "address": "Old No.25/1B, New No.51, Front Side Shop, Ground Floor,West Jones Road,Saidapest West,, Chennai",
+    "pin": "600015",
+    "lat": 13.023574,
+    "lng": 80.235671,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK06613",
+    "name": "M. Karal Marx",
+    "address": "Shop No.1, Near Tamil Nadu Police Unit Candeen Mounted Branch Campus P And T Nagar, Madurai",
+    "pin": "600016",
+    "lat": 12.982945,
+    "lng": 80.190943,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK09950",
+    "name": "Mrs. P.Keerthana Devi",
+    "address": "Door No. 97D, Ground Floor, Shop No. 1 From North, West Facing, Butt Road, Chengalpattu",
+    "pin": "600016",
+    "lat": 12.983325,
+    "lng": 80.191251,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK10306",
+    "name": "K Lokeshwar",
+    "address": "No. 15A, G/F, South Facing, Karumariamman Koil Street, Tulasingapuram, St. Thomas Mount, Alandur, Chennai",
+    "pin": "600016",
+    "lat": 12.983308,
+    "lng": 80.19024,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK10518",
+    "name": "P. Maheshwari",
+    "address": "No. 44 G/F, Shop No.1 & 2 Vinayagar Koil Street,St Thomas Mount, Chennai",
+    "pin": "600016",
+    "lat": 12.98312,
+    "lng": 80.191398,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK16962",
+    "name": "Varun R",
+    "address": "No. 3/37C, Shop No.2From South , Ground Floor, East Facing,Mettu Street, Saint Thomas Mount, Ala, Chennai",
+    "pin": "600016",
+    "lat": 12.982969,
+    "lng": 80.190295,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK24296",
+    "name": "Gowtham B",
+    "address": "No.17-A, Ground Floor, North West Corner Portion, North Facing, Sanyasi Subedar Street, Alandur, Chennai",
+    "pin": "600016",
+    "lat": 12.983903,
+    "lng": 80.190768,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK08478",
+    "name": "Anita Ramesh",
+    "address": "No: 19/30,South Facing ,Ground Floor, Duraiswamy Road, T. Nagar, Guindy Taluk, Chennai",
+    "pin": "600017",
+    "lat": 13.042002,
+    "lng": 80.237754,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK16497",
+    "name": "S.Vijayalakshmi",
+    "address": "No.63, Ground Floor, Shop No.2From South, East Facing,Thirumalai Pillai Road, T.Nagar, Mambalam, Chennai",
+    "pin": "600017",
+    "lat": 13.042604,
+    "lng": 80.236888,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK19036",
+    "name": "Guhan Annamalai",
+    "address": "No.36/3(24A3),Ground Floor, Shop No.3, From North, West Facing, Silver Park Apartment, Thanikachal, Chennai",
+    "pin": "600017",
+    "lat": 13.042523,
+    "lng": 80.237179,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK22924",
+    "name": "Kamala Jithendra",
+    "address": "No. 70(170), Shop No.1, East Facing, Ground Floor, North Usman Road, T. Nagar, Mambalam Taluk, Chennai",
+    "pin": "600017",
+    "lat": 13.042915,
+    "lng": 80.237935,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK07240",
+    "name": "M.Suganya",
+    "address": "93C/34A, Shop No 1 From North, Ground Floor, Near Village Street, T.S.Goapl Nagar, Thiruvottiyur, Chennai",
+    "pin": "600019",
+    "lat": 13.134836,
+    "lng": 80.254208,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK08475",
+    "name": "Manigandan",
+    "address": "No.76, 2Nd Street, Shanmuga Puram Extension, Chennai",
+    "pin": "600019",
+    "lat": 13.13557,
+    "lng": 80.253641,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK13210",
+    "name": "A Maharani",
+    "address": "Plot No. 11, Shop No.1, From South, West Facing, Ground Floor, Glass Factory, Basin Road, Chennai",
+    "pin": "600019",
+    "lat": 13.135914,
+    "lng": 80.254104,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK16276",
+    "name": "Murugeswaran V (President)",
+    "address": "No. 386, Run By Virudhunagar Hindu Nadars Charitable Society , Shop No.1 From North, East Facing, Gr, Chennai",
+    "pin": "600019",
+    "lat": 13.135432,
+    "lng": 80.254455,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK19007",
+    "name": "Murugeswaran V (President)",
+    "address": "Door No.91, Shop No.2 From East, North Facing, Ground Floor , ThiruvottiyurHighRoad, Rajakadai,, Chennai",
+    "pin": "600019",
+    "lat": 13.134824,
+    "lng": 80.253461,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK21273",
+    "name": "Murugeswaran V (President)",
+    "address": "No.17 & 18, Shop No.1, East Facing, Ground Floor, Dr.Kalaignar Nagar Main Road, Thiruvotriyur, Thiru, Chennai",
+    "pin": "600019",
+    "lat": 13.134727,
+    "lng": 80.254568,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK24162",
+    "name": "K Chandra",
+    "address": "Door No 21/A, Shop No.1 From North, East Facing, Ground Floor, Kamaraj Nagar 1 To 6th Street, Chennai",
+    "pin": "600019",
+    "lat": 13.135648,
+    "lng": 80.254601,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK02002",
+    "name": "P Rajesh Kumar",
+    "address": "13 95 Ramanparambu Near Bus Stand Thuckalay Kaniyakuamari Tamil Nadu, Kanniyakumari",
+    "pin": "600020",
+    "lat": 13.023629,
+    "lng": 80.247304,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK02024",
+    "name": "S. S G Thiyageshwari",
+    "address": "222 Kakkan Street Shenoy Nagar Madurai 20",
+    "pin": "600020",
+    "lat": 13.023701,
+    "lng": 80.247509,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK07654",
+    "name": "G. Madhusuthanan",
+    "address": "Shop No. 1A, No. 13/6, 10Th Lane (Off 3Rd Avenue), Indira Nagar, Adyar, Chennai",
+    "pin": "600020",
+    "lat": 13.023245,
+    "lng": 80.246866,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK03468",
+    "name": "Virudhunagar Hindu Nadars Charitable Society",
+    "address": "No.11, Narayanappa Naicken 8th Street., Chennai",
+    "pin": "600021",
+    "lat": 13.117615,
+    "lng": 80.286462,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK14464",
+    "name": "Vivegananthan Selvam",
+    "address": "No. 142/47, Shop No.1, From West, South Facing, Ground Floor, Cementry Road, Old Washermenpet, Chennai",
+    "pin": "600021",
+    "lat": 13.11702,
+    "lng": 80.287608,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK21160",
+    "name": "Sangeetha L",
+    "address": "New No.24, Old No.172, East Facing, Ground Floor, G.A Road, Gollavar Agraharam, Old Washermenpet, To, Chennai",
+    "pin": "600021",
+    "lat": 13.117335,
+    "lng": 80.286597,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK05997",
+    "name": "Mr. A. Arunlal",
+    "address": "New No.83, Old No.23, From East 3rd Shop, GF, Shop No.3, Konnur High Road, Chennai",
+    "pin": "600023",
+    "lat": 13.102095,
+    "lng": 80.239174,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK08455",
+    "name": "S.Prema",
+    "address": "No-24, Palayayal Market Street, Market Street,Ayanavaram, Chennai",
+    "pin": "600023",
+    "lat": 13.101333,
+    "lng": 80.240303,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK07306",
+    "name": "C.Chandrasekar",
+    "address": "No.4(20), Kannadasan Street, Rangarajapuram, Kodambakkam, Chennai",
+    "pin": "600024",
+    "lat": 13.05216,
+    "lng": 80.230571,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK12290",
+    "name": "Dhanlakshimi Tamilmani",
+    "address": "New No 4, Old No 23, Ground Floor, Shop NoFrom North, West Facing, Palani Andavar Kovil Street, Va, Chennai",
+    "pin": "600026",
+    "lat": 13.505273,
+    "lng": 80.214615,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK05704",
+    "name": "Mrs. V. Sumithi,Mr. G. Saravanan & Mr. J. Prawin\"",
+    "address": "OLD NO.3, NEW NO.09, MARI CHETTY STREET, MANDAVELLI, CHENNAI, TAMIL NADU-600028",
+    "pin": "600028",
+    "lat": 13.038031,
+    "lng": 80.35475,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK10089",
+    "name": "A R Ramanathan",
+    "address": "19/1, 2nd Main Road, Raja Annamalai Puram,, Chennai",
+    "pin": "600028",
+    "lat": 13.037619,
+    "lng": 80.355178,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK05521",
+    "name": "Mrs. V. Sumathi",
+    "address": "NEW NO. 16/1, OLD NO. 8/1, GROUND FLOOR, LAKSHMIAMMAL STREET, AYYAVOO COLONY, CHENNAI, TAMIL NADU",
+    "pin": "600029",
+    "lat": 13.115369,
+    "lng": 80.256438,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK07187",
+    "name": "Prema",
+    "address": "11(5) Ayyavoo St T.P.Chatiram Shenoy Nagar Chennai",
+    "pin": "600030",
+    "lat": 13.105683,
+    "lng": 80.303012,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK08458",
+    "name": "L.Rajalakshmi",
+    "address": "T S 138, West Facing, Ground Floor, Poonamallee Road, Guindy Taluk, Chennai",
+    "pin": "600032",
+    "lat": 13.03552,
+    "lng": 80.209041,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK14465",
+    "name": "Vidhya",
+    "address": "No. 8/12, From North, WestFacing , Ground Floor, Shop No: 2, Pillaiyar Kovil Street, Guindy, Park, Chennai",
+    "pin": "600032",
+    "lat": 13.035784,
+    "lng": 80.208201,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK05240",
+    "name": "Mr. T.R Manjunath",
+    "address": "19/2, NEW NO 39/2, MURTHY STREET WEST MAMBALAM, CHENNAI, TAMIL NADU",
+    "pin": "600033",
+    "lat": 13.03637,
+    "lng": 80.223333,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK18762",
+    "name": "Geetha",
+    "address": "No.15 (26/1),East Facing , Ground Floor,Ellaiamman Koil Street, West Mambalam,Mambalam Taluk, Chennai",
+    "pin": "600033",
+    "lat": 13.037051,
+    "lng": 80.224,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK21809",
+    "name": "Rajeswari G",
+    "address": "No: 8/1C (33/1/C), Shop No: 1, South Facing, Ground Floor, Srinivasa (1) Street, West Mambalam, Chennai",
+    "pin": "600033",
+    "lat": 13.036886,
+    "lng": 80.222796,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK10520",
+    "name": "Murugan Maragatham",
+    "address": "New No. 8, Old No.26, G/F, Shop No.2 From West, South Facing, Shenoy Road, Chennai",
+    "pin": "600034",
+    "lat": 13.194202,
+    "lng": 80.351013,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK20699",
+    "name": "Preethi M",
+    "address": "Old No.26, New No.8, Shop No.2, From West, South Facing, Ground Floor, Shenoy Road, Nungambakkam, Eg, Chennai",
+    "pin": "600034",
+    "lat": 13.19385,
+    "lng": 80.350739,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK06699",
+    "name": "Mr. P. Anandaraj",
+    "address": "No. 84, Shop No. 2 from East, Canal Bank Road, C I T Nagar East Nandanam, Chennai",
+    "pin": "600035",
+    "lat": 13.03103,
+    "lng": 80.240507,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK04555",
+    "name": "Mr. R.Vasimalai",
+    "address": "DOOR NO. 5/244,GROUND FLOOR, SHOP NO. 2 FROM NORTH,BURNER SALAI, MOGAPPAIR EAST,, Chennai",
+    "pin": "600037",
+    "lat": 13.11542,
+    "lng": 80.23392,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK09036",
+    "name": "R.M.Umamageswari",
+    "address": "No.7/720, Shop No.2 From East, Ground Floor, 1St Main Road, Mogappair West, Chennai",
+    "pin": "600037",
+    "lat": 13.115629,
+    "lng": 80.232721,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK09093",
+    "name": "S S Perumal",
+    "address": "R-40, Tnhb Complex, Shop No 1 From West, Ground Floor, Estate Main Road, Mogappair, Chennai",
+    "pin": "600037",
+    "lat": 13.115143,
+    "lng": 80.233903,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK20611",
+    "name": "Deepa Loganathan",
+    "address": "No. 6(1/2), Shop No.2 From East, Ground Floor, North Facing, Kambar Salai, Mugappair West 1 Block, M, Chennai",
+    "pin": "600037",
+    "lat": 13.115253,
+    "lng": 80.232802,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK03530",
+    "name": "Ms. T. Thara",
+    "address": "Old No. 6, New No. 8,Shop no.1, Melpatti Ponappan Street, Vyasarpadi, Chennai 600039",
+    "pin": "600039",
+    "lat": 13.206842,
+    "lng": 80.427698,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK13611",
+    "name": "Murugeswaran V",
+    "address": "NEW No.30/2, Old No.56/1 & 56/2, Shop No.1 From WestFacing, Ground Floor, New Magazine Road, Chennai",
+    "pin": "600039",
+    "lat": 13.207884,
+    "lng": 80.427258,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK15111",
+    "name": "Rathinamala J",
+    "address": "79/33, Shop No.2, From West, South Facing, Ground Floor, B.B Road 3rd Cross Street , B.B Road, Vyasa, Chennai",
+    "pin": "600039",
+    "lat": 13.207379,
+    "lng": 80.42784,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK15155",
+    "name": "Kalaichelvi Radhakrishnan",
+    "address": "Door No.158 (698), Ground Floor, Shop No.3 From West, South Facing, S.A. Colony IX Street, S.A Colon, Chennai",
+    "pin": "600039",
+    "lat": 13.206737,
+    "lng": 80.427067,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK17387",
+    "name": "Swarnamathy Anbazhagan",
+    "address": "No.20 (34), Shop No 1 From North , East Facing , Ground Floor , 3rd Cross Street, Golden Colony, MKB, Chennai",
+    "pin": "600039",
+    "lat": 13.207144,
+    "lng": 80.427845,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK20580",
+    "name": "A Aruna",
+    "address": "No. 329(81), North Facing, Front Portion, Ground Floor, Melapatti Ponnappan Street, Perambur, Vyasar, Chennai",
+    "pin": "600039",
+    "lat": 13.208008,
+    "lng": 80.427333,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK24550",
+    "name": "Arihanth P",
+    "address": "No. 30 (924), Shop No;4, From South, East Facing, Ground Floor, 12th Central Cross Road, M.K.B. Naga, Chennai",
+    "pin": "600039",
+    "lat": 13.207756,
+    "lng": 80.427849,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK06990",
+    "name": "Thiru Arunlal A",
+    "address": "D No. 172(Ab 101), Ground Floor, 4 Th Avenvue, Shanthi Colony, Anna Nagar, Aminjikarai Taluk, Chennai",
+    "pin": "600040",
+    "lat": 13.0447,
+    "lng": 80.237803,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK15225",
+    "name": "Deepa Loganathan",
+    "address": "1/1776, South Facing , 1 StStreet Ground Floor, Anna NagarWest , Vasantham Colony, Egmore Taluk, Chennai",
+    "pin": "600040",
+    "lat": 13.045733,
+    "lng": 80.237825,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK15730",
+    "name": "Divyasree A",
+    "address": "Door No.17 (51), Shop No.1, North Facing,Ground Floor, NehruNagar Main Road, Nehru Nagar, Anna N, Chennai",
+    "pin": "600040",
+    "lat": 13.045226,
+    "lng": 80.236925,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK20038",
+    "name": "Muthiah S",
+    "address": "No 110, Shop No 1, From North, East Facing, Ground Floor, Padi Kuppam, Kamarajar Nagar, Padi Kuppam, Chennai",
+    "pin": "600040",
+    "lat": 13.045275,
+    "lng": 80.238204,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK06035",
+    "name": "Mrs. Lavanya Labarsi.K",
+    "address": "Outlet No.2, No.79, GF, Pillaiyar Koil Street, Thiruvanmiyur, Chennai",
+    "pin": "600041",
+    "lat": 12.98509,
+    "lng": 80.263237,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK14053",
+    "name": "N Gayathri",
+    "address": "No.112 (61),Ground Floor, Shop No.2 From West ,North Facing, 7th Avenue, Chennai",
+    "pin": "600041",
+    "lat": 12.984937,
+    "lng": 80.262318,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK16880",
+    "name": "Altaf Hussain M",
+    "address": "No. 3/71A, Shop No.1 From East , Ground Floor,North Facing , Periyar Salai, Palavakkam,Velacheri, Chennai",
+    "pin": "600041",
+    "lat": 12.984946,
+    "lng": 80.263112,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK17417",
+    "name": "Umadevi",
+    "address": "No.9, Shop No.1 FromWest, Ground Floor, North Facing,ThiruveethiAmman Koil Street, Thiruvanmiy, Chennai",
+    "pin": "600041",
+    "lat": 12.984814,
+    "lng": 80.262266,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK18916",
+    "name": "Poonguzhali Kishore Kumar",
+    "address": "No.13 (78), Ground Floor, South Facing, Thiruveethi Amman Koil First Street, Thiruvanmiyur, Velacher, Chennai",
+    "pin": "600041",
+    "lat": 12.984852,
+    "lng": 80.262548,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK04426",
+    "name": "Mr. S. Jothi Kannan",
+    "address": "SHOP NO.4, NO. 2403 JUDGE RADHA KRISHNAN ROAD, BAVANI NAGAR WEST VELACHERRY, Chennai",
+    "pin": "600042",
+    "lat": 12.983101,
+    "lng": 80.221939,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK06735",
+    "name": "K Padma",
+    "address": "5/70, 7th Main Road, Velacheery , ground floor, 8th Avenue, Dhandeeswarar Nagr, Chennai",
+    "pin": "600042",
+    "lat": 12.982154,
+    "lng": 80.222086,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK14224",
+    "name": "Arunadevi P",
+    "address": "No. 5B, Ground Floor , Shop No.4 From West, South Facing, 2nd Cross Street, Venkateswaran Nagar 3rd, Chennai",
+    "pin": "600042",
+    "lat": 12.982202,
+    "lng": 80.221191,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK22389",
+    "name": "Shameem Begum",
+    "address": "Old No. 83, New No.200, Front Portion, Ground Floor, East Facing, Velachery Main Road, Velachery, Chennai",
+    "pin": "600042",
+    "lat": 12.982627,
+    "lng": 80.222017,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK23123",
+    "name": "Michael Mary (Managing Trustee)",
+    "address": "Door No.151, South East Corner Portion, Ground Floor, North Facing, Chennai",
+    "pin": "600042",
+    "lat": 12.982251,
+    "lng": 80.221291,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK01934",
+    "name": "Ref: Sri Balaji Associates S. Pushpa Reka \"",
+    "address": "Door6282 Ground Floor Shop4 Periyapalayaththamman Koil Street Contonment Pallavaram, Chennai",
+    "pin": "600043",
+    "lat": 12.944316,
+    "lng": 80.049564,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK22634",
+    "name": "Gomathi Murugan",
+    "address": "No.25/2, Shop No.3, From West , South Facing, Ground Floor, Abdul Farook Shahib Street, Chengalpattu",
+    "pin": "600043",
+    "lat": 12.944347,
+    "lng": 80.050014,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK02847",
+    "name": "Tnahtf S. E Hemalatha",
+    "address": "No .70/92, Part NorthEast Side North Facing, Ground Floor, Susilabaicomplex Station Road Radha Nag, Chengalpattu",
+    "pin": "600044",
+    "lat": 12.938525,
+    "lng": 80.125663,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK10262",
+    "name": "P.Kalyani",
+    "address": "Shop no.1, 64/35 sangam road, Chennai",
+    "pin": "600044",
+    "lat": 12.938902,
+    "lng": 80.125582,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK14715",
+    "name": "Kalyani P",
+    "address": "5/A, Ground Floor, Shop No.2, From East , North & West Facing , Big Street, Postal Nagar, Nemilich, Chengalpattu",
+    "pin": "600044",
+    "lat": 12.938362,
+    "lng": 80.126239,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK24992",
+    "name": "Kalyani Pethaperumal",
+    "address": "24, Shop No 4 From East To West, North Facing, Ground Floor, CLC Works Road, Chrompet, Pallavaram T, Chengalpattu",
+    "pin": "600044",
+    "lat": 12.938875,
+    "lng": 80.125238,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK02857",
+    "name": "Hindu Mission Hospital",
+    "address": "Hindu Mission Hospital103 GST Road Tambaram West Chennai 600045",
+    "pin": "600045",
+    "lat": 12.921899,
+    "lng": 80.105632,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK05271",
+    "name": "Mrs. J. Kavitha",
+    "address": "NO; 9/23, 2nd street, Ranganathapuram, Tambaram West, Kanchipuram Dist, Chennai - 600 045",
+    "pin": "600045",
+    "lat": 12.92279,
+    "lng": 80.105199,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK08209",
+    "name": "Dineshkumar C",
+    "address": "Shop No 2 From South,West Facing, Ground Floor No 2 Kulakkarai Street, West Tambaram, Chengalpattu",
+    "pin": "600045",
+    "lat": 12.923159,
+    "lng": 80.105627,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK09007",
+    "name": "Mrs.Supriya Babu",
+    "address": "Shop Shop No:1 (From West), 38, South Facing, Ground Floor, Ranga Street Kadapperi, Chengalpattu",
+    "pin": "600045",
+    "lat": 12.922843,
+    "lng": 80.105605,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK16458",
+    "name": "Ajay R",
+    "address": "No.1, Shop No.2 (From South), East Facing,Ground Floor, 1st Street, SriramNagarSouth, WestTa, Chengalpattu",
+    "pin": "600045",
+    "lat": 12.921744,
+    "lng": 80.105683,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK13182",
+    "name": "Kalyani Pethaperumal",
+    "address": "No 48B, Shop No 2 From East To West, North Facing, Ground Floor, Station Road, Sanatorium, Tambaram, Chengalpattu",
+    "pin": "600047",
+    "lat": 12.933748,
+    "lng": 80.121297,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK09274",
+    "name": "Ravi Kumar R",
+    "address": "No:1/108,1 Street,Mgr Nagar,Mudichur, Chengalpattu",
+    "pin": "600048",
+    "lat": 12.816741,
+    "lng": 80.037728,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK10160",
+    "name": "V.Saranya",
+    "address": "4/106, shop no.2, Ground floor, South facing, OGK complex, Otteri, Vandalur, Chengalpattu",
+    "pin": "600048",
+    "lat": 12.816831,
+    "lng": 80.037614,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK24100",
+    "name": "Shaheetha Sulthana Mohammed Ismail",
+    "address": "No.5/88A, South Facing, Ground Floor, Sri Shanmuga Nagar Phase-ll, Mannivakkam Main Road, Chengalpattu",
+    "pin": "600048",
+    "lat": 12.817219,
+    "lng": 80.037954,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK25088",
+    "name": "Ajay R",
+    "address": "Door No : 118/12, Shop No : 8 From North, East Facing, Ground Floor, Lakshmi Nagar, Mudichur Main Ro, Chengalpattu",
+    "pin": "600048",
+    "lat": 12.816668,
+    "lng": 80.037346,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK01931",
+    "name": "E Aridharan",
+    "address": "Door no63 MTH Road Villivakkam ChennaiTamil Nadu600049, Thiruvallur",
+    "pin": "600049",
+    "lat": 13.105835,
+    "lng": 80.191871,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK06686",
+    "name": "Mrs. D. Manimegalai",
+    "address": "Old No. 25/2, New No. 14/2, Shop No.2, From East, GF, Thazangkinaru Street, Chennai",
+    "pin": "600049",
+    "lat": 13.105485,
+    "lng": 80.191006,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK10729",
+    "name": "S. Visalakshi",
+    "address": "New No.10, Old No.5, North West Corner, Ground Floor, Annai Theresa Nagar, Aminjikarai, Chennai",
+    "pin": "600049",
+    "lat": 13.106675,
+    "lng": 80.191221,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK13059",
+    "name": "Saranya V",
+    "address": "No.147/A, Ground Floor, Shop No. 1C From North, West Facing, North Redhills Road, Villivakkam, Chennai",
+    "pin": "600049",
+    "lat": 13.105307,
+    "lng": 80.191266,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK21419",
+    "name": "S Muthu",
+    "address": "No.19, Shop No-2, From South, East Facing, Ground Floor, Kolathur Main Road, Villivakkam Ambattur, Chennai",
+    "pin": "600049",
+    "lat": 13.106152,
+    "lng": 80.191796,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK05366",
+    "name": "Mrs. Vidhya.S",
+    "address": "NO. 55, SHOP NO.2 & 3, NEAR BY BRITTANIA NO.55, M.T.H ROAD, PADI, CHENNAI, TAMIL NADU",
+    "pin": "600050",
+    "lat": 13.083124,
+    "lng": 80.148235,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK16436",
+    "name": "K Devi",
+    "address": "Plot No.303 And 304, Shop No.2, South Facing , From East , Ground Floor, Chennai, Durai Avenue, 1st",
+    "pin": "600051",
+    "lat": 13.265293,
+    "lng": 80.410274,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK20575",
+    "name": "K Devi",
+    "address": "55, Shop No.2, From South, East Facing, Ground Floor, KK Thazhai, Parthasarathi Street, Madhavaram,, Chennai",
+    "pin": "600051",
+    "lat": 13.26534,
+    "lng": 80.409866,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK04636",
+    "name": "Mr. Jayaprakash.K",
+    "address": "NO. 2/5, GROUND FLOOR SHOP NO.2, KASI VISWANATHAN STREET , REDHILLS, CHENNAI, TAMIL NADU-600052",
+    "pin": "600052",
+    "lat": 13.192704,
+    "lng": 80.128088,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK15392",
+    "name": "Rajini J",
+    "address": "D No 14/8, Shop No 4 From West, South Facing, Ground Floor, Madhavaram Redhills High Road, Vadakarai, Thiruvallur",
+    "pin": "600052",
+    "lat": 13.193022,
+    "lng": 80.127979,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK21072",
+    "name": "Rajini J",
+    "address": "Door No 1/246A, Shop No1 From West, South Facing, Ground Floor, Bajanai Koil Street, Padiyanallur, P, Thiruvallur",
+    "pin": "600052",
+    "lat": 13.193089,
+    "lng": 80.128147,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK21421",
+    "name": "V Anitha",
+    "address": "No 2/247, Shop No.1, , Ground Floor, Kamaraj Street, Mondiyamman Nagar, Redhills, Ponneri Taluk, Thiruvallur",
+    "pin": "600052",
+    "lat": 13.192785,
+    "lng": 80.127767,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK04709",
+    "name": "Mr. C. Yuvraj, Mr. Dilip Kumar & Sumathi\"",
+    "address": "1/2, Shop No.2, Devarajulu Naidu Street, Venkatapuram, Ambattur, Chennai - 600053",
+    "pin": "600053",
+    "lat": 13.13246,
+    "lng": 80.161102,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK08815",
+    "name": "Renuga G",
+    "address": "Shop No. 5 From East (North Facing), Groundfloor, No: 71/11, Sivanandha Nagar, Vanagaram Road, Ambat, Chennai",
+    "pin": "600053",
+    "lat": 13.132563,
+    "lng": 80.1616,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK08847",
+    "name": "V.Anitha",
+    "address": "19/22, Gangai Nagar Redhills Main Road Kallikuppam, Thiruvallur",
+    "pin": "600053",
+    "lat": 13.132287,
+    "lng": 80.161454,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK17066",
+    "name": "S V Srividya",
+    "address": "No.104, Ground Floor, Shop No.2 From West, South Facing, New Street, Bharath Nagar, Menambedu, Amb, Chennai",
+    "pin": "600053",
+    "lat": 13.133295,
+    "lng": 80.161076,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK18909",
+    "name": "Revathi S",
+    "address": "Old No.21, New No. 9/5, Pudur, Shop No.1 From West, South Facing, Ground Floor, Perumal Koil Street,, Chennai",
+    "pin": "600053",
+    "lat": 13.133336,
+    "lng": 80.161663,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK23608",
+    "name": "D Srilatha",
+    "address": "1, Shop No.2, From West , South Facing, Ground Floor, Ganapathi Nagar, 1st Street, Oragadam, Ambattu, Chennai",
+    "pin": "600053",
+    "lat": 13.133147,
+    "lng": 80.1611,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK07110",
+    "name": "M. Rajashimha",
+    "address": "89,N.M. Road, Avadi, Chennai",
+    "pin": "600054",
+    "lat": 13.11004,
+    "lng": 80.086143,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK20004",
+    "name": "Ramji K",
+    "address": "No 92 , From North, 2nd Shop, Facing West, Ground Floor, Poovai Road, Paruthipattu, Avadi Taluk, Thiruvallur",
+    "pin": "600054",
+    "lat": 13.110616,
+    "lng": 80.085569,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK10048",
+    "name": "J Anbushivarajan",
+    "address": "No 22 Shop-2 East North east facing, Ground floor bazar street, Thiruvallur",
+    "pin": "600055",
+    "lat": 13.098144,
+    "lng": 79.967963,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK20406",
+    "name": "Indumathi S",
+    "address": "Door No 11, Shop No.4, From East, Gayathri Complex, North Facing, Melapedu, Ground Floor, Om Saravan, Thiruvallur",
+    "pin": "600055",
+    "lat": 13.098841,
+    "lng": 79.96715,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK20838",
+    "name": "Shanthi P",
+    "address": "Shop No 7, From South, East Facing, Ground Floor, Shopping Complex, Group Center, CRPF, Avadi, Chenn, Thiruvallur",
+    "pin": "600055",
+    "lat": 13.098132,
+    "lng": 79.967852,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK22897",
+    "name": "Indumathi",
+    "address": "Door No.11, Shop No.1, From South, Gayathri Complex, East Facing, Melapedu,, Thiruvallur",
+    "pin": "600055",
+    "lat": 13.098815,
+    "lng": 79.968568,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK06251",
+    "name": "Mr. P. Baskaran",
+    "address": "2/24 Shop No.1, From East, North Facing, GF, Vijay Sri Akshya Flats, Vannier Mettu Street Iyappantha, Kancheepuram",
+    "pin": "600056",
+    "lat": 13.041811,
+    "lng": 80.086872,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK08947",
+    "name": "Sai Ramyaa. P",
+    "address": "54-55, Shop No.A, Ground Floor, Avadi Road, Hari Moorthi Complex, Karayanchavadi, Thiruvallur",
+    "pin": "600056",
+    "lat": 13.041791,
+    "lng": 80.087137,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK11165",
+    "name": "Meera D",
+    "address": "Old No. 1/79, New No 96, Shop No.3, From East, North Facing, Ground Floor, Pillayar Kovil Street, Ka, Thiruvallur",
+    "pin": "600056",
+    "lat": 13.04132,
+    "lng": 80.087206,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK23490",
+    "name": "Saranya K",
+    "address": "Door No: 8/29, North Facing, Ground Floor, Vanniyar Mettu Street, Ayyappan Thangal, Kundrathur Talu, Thiruvallur",
+    "pin": "600056",
+    "lat": 13.041069,
+    "lng": 80.087193,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK07695",
+    "name": "P. Murali Krishnan",
+    "address": "No: 14A, Shop No 2 From West, Ground Floor, Sri Rangam New Town, 1St Street, Sakthipuram Main Road, Chennai",
+    "pin": "600057",
+    "lat": 13.216554,
+    "lng": 80.420598,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK19468",
+    "name": "K Chandra",
+    "address": "No.448/1, West Facing,Ground Floor, KH Road, Valluvar Nagar, Kathivakkam, Thiruvottiyur Taluk, Chennai",
+    "pin": "600057",
+    "lat": 13.217284,
+    "lng": 80.421137,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK15289",
+    "name": "Gayathri M",
+    "address": "No.5, Front Portion, South Facing, Ground Floor, V.G.N.Shanthi Nagar, Jawaharlal Nehru Road, Chennai",
+    "pin": "600058",
+    "lat": 13.093309,
+    "lng": 80.15797,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK15568",
+    "name": "Nalini R",
+    "address": "No. 2/10, Shop No.1, From East, Front Portion , Ground Floor, Chelliamman KoilStreet, Chelliamman, Chennai",
+    "pin": "600058",
+    "lat": 13.091888,
+    "lng": 80.15779,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK03838",
+    "name": "Mr. R.Gopalakrishnan",
+    "address": "67/24, Gf,Valmeegi Street,East Tambaram,, Chennai",
+    "pin": "600059",
+    "lat": 12.916566,
+    "lng": 80.114363,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK04255",
+    "name": "Mr. S. Arunpakash",
+    "address": "G.Floor, S.No 560B, Periyar Nagar,Nandambakkam, Sriperumbudur, Kancheepuram, Tamil Nadu",
+    "pin": "600059",
+    "lat": 12.916536,
+    "lng": 80.114293,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK10420",
+    "name": "G. Nirmala",
+    "address": "Plot No.7, East Facing, Ground Floor, Old No 52/13, New No 12, Shop No 3 (From South), Sudhananda Bh, Chengalpattu",
+    "pin": "600059",
+    "lat": 12.917779,
+    "lng": 80.114325,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK07532",
+    "name": "Mathew Prabakar",
+    "address": "Door No.2, Shop.No 9, South Facing, Roja Nagar, Madhavaram, Chennai",
+    "pin": "600060",
+    "lat": 13.169879,
+    "lng": 80.167675,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK15224",
+    "name": "Prema",
+    "address": "No.2, Shop No. 8, From East, North Facing, Ground Floor , Roja Nagar, Madhavaram, MadhavaramTaluk, Chennai",
+    "pin": "600060",
+    "lat": 13.16924,
+    "lng": 80.167056,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK17160",
+    "name": "Shaliha P",
+    "address": "No:11, Shop No:3 From South , Ground Floor, MRH Road, Ground Floor, East Facing,Shop No 3 From South, Chennai",
+    "pin": "600060",
+    "lat": 13.16902,
+    "lng": 80.167264,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK04563",
+    "name": "Mrs. V. Sumithi,Mr. G. Saravanan& J.Prawin\"",
+    "address": "1/55, SHOP NO. 1, 2ND MAIN ROAD, KUBERA, MANUSWAMY STREET, ULLAGARAM, KANCHEEPURAM,, Chennai",
+    "pin": "600061",
+    "lat": 13.315744,
+    "lng": 80.258026,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK14864",
+    "name": "Anandha Krishnan",
+    "address": "No.26, Ground Floor, Shop No.1From South, West Facing, M.G.R Road, SBIColonyExtn, Near Hindu C, Chennai",
+    "pin": "600061",
+    "lat": 13.315625,
+    "lng": 80.25924,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK07982",
+    "name": "Jyothi Sunilkumar",
+    "address": "No: 124/9, Shop No 9 From West, Ground Floor, Gn Complex, Cholapuram, Chennai",
+    "pin": "600062",
+    "lat": 13.170557,
+    "lng": 80.091604,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK08456",
+    "name": "P Senthil",
+    "address": "1, Sannadhi Street Kovilpathagai, Thiruvallur",
+    "pin": "600062",
+    "lat": 13.169672,
+    "lng": 80.092366,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK12384",
+    "name": "N Meenakshi",
+    "address": "Door No 19/4, Shop No 3 From North, West Facing, Ground Floor, Ettiyamman Kovil Street, Thirumullaiv, Thiruvallur",
+    "pin": "600062",
+    "lat": 13.169875,
+    "lng": 80.091106,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK16301",
+    "name": "Aruna Devi",
+    "address": "No.15A, Shop No.2, From South, West Facing ,Ground Floor, Pothur Main Road, Sri Lakshmi Nagar, Upp, Thiruvallur",
+    "pin": "600062",
+    "lat": 13.169457,
+    "lng": 80.091215,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK19939",
+    "name": "Annarani K",
+    "address": "No:575, Shop No.1, From South, West Facing, Ground Floor, Saraswathi Nagar Main Road, Thirumullaivo, Thiruvallur",
+    "pin": "600062",
+    "lat": 13.170071,
+    "lng": 80.091239,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK01926",
+    "name": "Sathiyalakshmi R",
+    "address": "no3036 shop no1 Ground floorkamarajar NagarGandhi roadchennai600063",
+    "pin": "600063",
+    "lat": 12.908977,
+    "lng": 80.101725,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK11247",
+    "name": "Jothilakshmi V",
+    "address": "No.42,Ground Floor,Shop no 1 From east ,North Facing ,Mudichur Road Parvathi Nagar Old Perungalathur, Chengalpattu",
+    "pin": "600063",
+    "lat": 12.908334,
+    "lng": 80.102562,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK08114",
+    "name": "Kalyani",
+    "address": "Thirupporur Road, Hasthinapuram, Chengalpattu",
+    "pin": "600064",
+    "lat": 12.501222,
+    "lng": 80.191285,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK08571",
+    "name": "P. Joseph Jeyapragash",
+    "address": "No.30,West Facing, Ground Floor, Shop No.7, From South, Harilok Complex, Chathrapathi Sivaji Street, Chengalpattu",
+    "pin": "600064",
+    "lat": 12.501857,
+    "lng": 80.19146,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK15921",
+    "name": "Natarajan N",
+    "address": "No:51, North Facing, Ground Floor, Hasthinapuram, Main Road, Nehru Nagar, Chitlapakkam, Tambaram, Chengalpattu",
+    "pin": "600064",
+    "lat": 12.501134,
+    "lng": 80.191537,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK17051",
+    "name": "Kalyani P",
+    "address": "11/9,South Facing, Ground Floor, Thirumurugan Street,Chitlapakkam, Tambaram Taluk, Chengalpattu",
+    "pin": "600064",
+    "lat": 12.502148,
+    "lng": 80.191537,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK19838",
+    "name": "M Rajeswari",
+    "address": "No.33, From East Shop No.1, South Facing,Ground Floor , Nehru Street, Chitlapakkam, Tambaram Taluk, Chengalpattu",
+    "pin": "600064",
+    "lat": 12.500935,
+    "lng": 80.19179,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK04598",
+    "name": "Mrs. Y.Padmaja/ Mrs. M. Hemalatha",
+    "address": "NO.46F, FIRST FLOOR, 3RD SHOP, TRUNK ROAD,, Chennai",
+    "pin": "600065",
+    "lat": 13.065543,
+    "lng": 80.127257,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK20174",
+    "name": "Rajini J",
+    "address": "Plot No 28B, Shop No 1 From West, South Facing, Ground Floor, Ramakrishna Nagar, Puzhal, Madhavaram, Chennai",
+    "pin": "600066",
+    "lat": 13.162469,
+    "lng": 80.203408,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK22081",
+    "name": "S Lavanya",
+    "address": "Door No 4/258, Shop No 1, From South, West Facing, Ground Floor, Ambattur Puzhal Road, Valluvar Naga, Chennai",
+    "pin": "600066",
+    "lat": 13.162629,
+    "lng": 80.203522,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK23739",
+    "name": "Haridass S",
+    "address": "183, Shop No.4, From South, East Facing, Ground Floor, G .N.T. Road, Near Central Jail, Chennai",
+    "pin": "600066",
+    "lat": 13.163172,
+    "lng": 80.202573,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK11200",
+    "name": "Anitha G",
+    "address": "Old No. 1/114, New No. 1/220, Shop No. 1, From North, West Facing, G/F, GNT Road, Karanodai, Thiruvallur",
+    "pin": "600067",
+    "lat": 13.279898,
+    "lng": 80.152022,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK05696",
+    "name": "Mr. N.Yuvarajan",
+    "address": "6, SHOP 2 FROM SOUTH, LAL BAGADHUR SASTHIRI STREET, LAL BAGADHUR SASTHIRI NAGAR, PERIYATHOPPU, MANAL, Chennai",
+    "pin": "600068",
+    "lat": 13.126659,
+    "lng": 79.911037,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK11363",
+    "name": "A Maharani",
+    "address": "Door No. 56, North Facing, G/F, Kamarajar Salai, Manali, Chennai",
+    "pin": "600068",
+    "lat": 13.126573,
+    "lng": 79.911155,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK17294",
+    "name": "Padmavathi D",
+    "address": "No. 3/2A, M G R Salai,Manali,Chinnamathur,Thiruvottiyur,Thiruvottiy ur Taluk, Chennai",
+    "pin": "600068",
+    "lat": 13.127234,
+    "lng": 79.910524,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK11214",
+    "name": "Tamilarasi",
+    "address": "No. 4, G/F, Shop No.1, From North, Est Facing, Metha Nagar Main Road, Kancheepuram",
+    "pin": "600069",
+    "lat": 12.95955,
+    "lng": 80.070409,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK13610",
+    "name": "Raj Thaneeghaivel",
+    "address": "Plot No.80, Ground Floor, Shop No.1 From West, South Facing, Rajamanyam Street, Sri Siva, Kancheepuram",
+    "pin": "600069",
+    "lat": 12.959736,
+    "lng": 80.070641,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK24098",
+    "name": "S Srimathi",
+    "address": "Door No 145/76, West Facing, Ground Floor, Shop No:1, Bazzar Street, Kunrathur-A, Kundrathur Taluk, Kancheepuram",
+    "pin": "600069",
+    "lat": 12.959455,
+    "lng": 80.069606,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK11492",
+    "name": "Pallakonda Komurelli",
+    "address": "No.87, Ground Floor, Shop No 2&3 From East, North Facing, J.N.Road, Anakaputhur, Kancheepuram",
+    "pin": "600070",
+    "lat": 12.984735,
+    "lng": 80.121284,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK14188",
+    "name": "Sivagami S",
+    "address": "No.32, Ground floor, Shop No.1 From East, South Facing, Thiruneermalai Main Road, Anakaputhur, Palla, Chengalpattu",
+    "pin": "600070",
+    "lat": 12.985005,
+    "lng": 80.12138,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK20114",
+    "name": "Sai Krishnan Sekar",
+    "address": "No.98, Portion No.1, From West, North Facing, Ground Floor, Kamarajar Salai, Anakaputhur, Pallavaram, Chennai",
+    "pin": "600070",
+    "lat": 12.98555,
+    "lng": 80.121309,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK14153",
+    "name": "Kuppusamy Kannammal",
+    "address": "No.90, Shop No.1, From East , North Facing, Ground Floor, 4th Street. Kamaraj Nagar, Paruthipattu, A, Thiruvallur",
+    "pin": "600071",
+    "lat": 13.102394,
+    "lng": 80.092125,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK07753",
+    "name": "S. Sasikala",
+    "address": "Door No.626,Shop.No.2,Gf,Cth Road,Pattabiram, Thiruvallur",
+    "pin": "600072",
+    "lat": 13.093568,
+    "lng": 80.051079,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK13543",
+    "name": "S Rajeswari",
+    "address": "No 86/1, Shop No 2,From North, East Facing , Ground Floor, Palla Street, Thandurai, Thiruvallur",
+    "pin": "600072",
+    "lat": 13.09346,
+    "lng": 80.05053,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK13697",
+    "name": "S. Sasikala",
+    "address": "No 564, Shop No.2, From East, SouthFacing, Ground Floor, C.T.H Road, Pattabiram, Thandurai, Avadi, Thiruvallur",
+    "pin": "600072",
+    "lat": 13.092795,
+    "lng": 80.051273,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK17512",
+    "name": "Kuppusamy Kannammal",
+    "address": "No.576, Shop No.2, From West (South Facing),Ground Floor, Pattabiram, CTHRoad ,Thandurai, Avadi, Thiruvallur",
+    "pin": "600072",
+    "lat": 13.093092,
+    "lng": 80.051177,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK19904",
+    "name": "N Gayathri",
+    "address": "No:3, West Facing, Shop No 1, From South, Ground Floor, Main Road, Rajiv Gandhi Nagar, Sekkadu, Patt, Thiruvallur",
+    "pin": "600072",
+    "lat": 13.0934,
+    "lng": 80.05142,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK05159",
+    "name": "Ms. N. Anandaraman",
+    "address": "52/ 2A1, School Street,Thirupur Kumaran street, Chennai",
+    "pin": "600073",
+    "lat": 12.914423,
+    "lng": 80.148581,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK07214",
+    "name": "Sathiyaraj G",
+    "address": "Plot No- A, Meera Road, Devarjn Nagar, Selaiyur, Chengalpattu",
+    "pin": "600073",
+    "lat": 12.914153,
+    "lng": 80.148476,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK08649",
+    "name": "P Shanmugasundaram",
+    "address": "44, Shop no.1 from north, East facing, ground floor, 2nd Bajanai koil street, Sembakkam, Chengalpattu",
+    "pin": "600073",
+    "lat": 12.914305,
+    "lng": 80.148317,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK10322",
+    "name": "Ramya",
+    "address": "2/158, Ground Floor, Shop No. 3 From East, North Facing, Vengaivasal Main Road, Santhoshpuram, Chengalpattu",
+    "pin": "600073",
+    "lat": 12.914175,
+    "lng": 80.147755,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK15566",
+    "name": "Peula Rajasekar",
+    "address": "Plot No. 27,East Facing, Shop No.8, From South, Ground Floor, FacingSembakkam-Hasthinapuram Link, Chengalpattu",
+    "pin": "600073",
+    "lat": 12.914416,
+    "lng": 80.147462,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK16310",
+    "name": "Gowrilakshmi P",
+    "address": "Door No 13, West Facing , Ground Floor, Shop No 3 From South, 100 Feet Road, Sri Ram Nagar, Selaiyur, Chengalpattu",
+    "pin": "600073",
+    "lat": 12.91413,
+    "lng": 80.147753,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK19030",
+    "name": "Reinu Shyle George Joseph",
+    "address": "Door No:4, East Facing, Ground Floor, Gandhi Road, Velachery Main Road, Selaiyur , Rajakilpakkam, Ra, Chennai",
+    "pin": "600073",
+    "lat": 12.915038,
+    "lng": 80.148112,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK14076",
+    "name": "A Suganya Anandaraman",
+    "address": "New No.10/51, Ground Floor,West Facing, Agatheeswarar Nagar 6th Street, PozhichalurMain Road, Pozh, Chengalpattu",
+    "pin": "600074",
+    "lat": 12.98448,
+    "lng": 80.138634,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK15731",
+    "name": "Pallakonda Sarojana",
+    "address": "No.45, From North, West Facing , Ground Floor, Shop No: 2, Anna Salai, Pammal, Chennai, Pammal, Pall",
+    "pin": "600075",
+    "lat": 12.981133,
+    "lng": 80.143759,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK15682",
+    "name": "Gowri R",
+    "address": "15/4, North Facing, Ground Floor, Annai Nagar, Agragram, Korattur, Ambattur, Chennai",
+    "pin": "600076",
+    "lat": 13.114075,
+    "lng": 80.184756,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK21947",
+    "name": "Srinivasan P",
+    "address": "Door No 4, Shop No.4, From East, South Facing, Ground Floor, Nethaji Nagar, Korattur, Ambattur Taluk, Chennai",
+    "pin": "600076",
+    "lat": 13.114538,
+    "lng": 80.185881,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK06712",
+    "name": "Mr. Senthil Kumar.B",
+    "address": "SF No. 56/1, P. No. 18,18/2, GF, Ist Main Road, Prashanth Nagar, Oil Mill road, Thundalam, Thiruvallur",
+    "pin": "600077",
+    "lat": 13.067564,
+    "lng": 80.104635,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK07754",
+    "name": "Renuka Devi M G",
+    "address": "Plot No. 5, Sivan Koil Road, Sri Ganapathi Nagar,, Thiruvallur",
+    "pin": "600077",
+    "lat": 13.066845,
+    "lng": 80.105367,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK10914",
+    "name": "Renuka Devi Mg",
+    "address": "No. 16/12, Shop No.1, From South, Ground Floor, Thiruverkadu Main Road, Sanjai Gandhi Nagar, Perumal, Thiruvallur",
+    "pin": "600077",
+    "lat": 13.067066,
+    "lng": 80.105443,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK11170",
+    "name": "Renuga G",
+    "address": "Plot No.4161, East Facing, Shop No.1, From North, Ground Floor, Lig-I, TNHB, 6th Main Road, Ayapakka, Thiruvallur",
+    "pin": "600077",
+    "lat": 13.067536,
+    "lng": 80.105271,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK11596",
+    "name": "Shenbagavalli R",
+    "address": "Plot No 20, Shop No 2, from North, West Facing, Ground Floor, thiruverkadu Main Road, Aparna Nagar,, Thiruvallur",
+    "pin": "600077",
+    "lat": 13.066528,
+    "lng": 80.105333,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK11712",
+    "name": "Vasuhi K",
+    "address": "Plot No 21B, Shop No:12, Ground Floor, From West, South Facing, Kaveri Nagar, Koladi Main Road, Thir, Thiruvallur",
+    "pin": "600077",
+    "lat": 13.066695,
+    "lng": 80.105466,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK12722",
+    "name": "Rupa Tanti",
+    "address": "Door No D2/11/13, North Facing, Ground Floor, Tonakella Camp Road, Santhosh Nagar, Ayapakkam, Thiruvallur",
+    "pin": "600077",
+    "lat": 13.067285,
+    "lng": 80.105322,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK13007",
+    "name": "Palaniappan Kr",
+    "address": "SurveyNo 49/ Part, Plot No Commercial R97/10, Shop No 1, From West , South Facing, Ground Floor, Thiruvallur",
+    "pin": "600077",
+    "lat": 13.067071,
+    "lng": 80.105273,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK13241",
+    "name": "Lavanyaa Mahendra",
+    "address": "No.15/1, East Facing, Ground Floor, PilayarKoli Street,PH Road,Velappanchavadi,Numbal, Thiruvallur",
+    "pin": "600077",
+    "lat": 13.066879,
+    "lng": 80.105293,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK23530",
+    "name": "Revathi S",
+    "address": "No. 29, Shop No.4 And 5, From South, East Facing, Ground Floor, Thiruvallur",
+    "pin": "600077",
+    "lat": 13.067482,
+    "lng": 80.104664,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK24641",
+    "name": "Renuka Devi M G",
+    "address": "No 1/2, Shop No 1 From East, Ground Floor, Shivan Koil Street, Melpakkam, Poonamallee Taluk, Thiruvallur",
+    "pin": "600077",
+    "lat": 13.066953,
+    "lng": 80.105383,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK04948",
+    "name": "Mr. Mrs. V. Sumithi,Mr. G. Saravanan\"",
+    "address": "PLOT.NO.20,K.K.NAGAR 1ST SECTOR,6TH STREET, MAMBALAM, CHENNAI-600078",
+    "pin": "600078",
+    "lat": 13.043292,
+    "lng": 80.205707,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK12509",
+    "name": "Vidya Rajangam",
+    "address": "No 89(2A), From South, West Facing, Ground Floor, Shop No1, Pillaiyar Koil Street, Nesapakkam, Virug, Chennai",
+    "pin": "600078",
+    "lat": 13.043857,
+    "lng": 80.205865,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK16721",
+    "name": "Prasath Muthukumar",
+    "address": "NewNo.9, Old No.9, North Facing, Front Portion, Ground Floor, M.G.R Nagar, VenkataramanSalai, K., Chennai",
+    "pin": "600078",
+    "lat": 13.043351,
+    "lng": 80.205807,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK15538",
+    "name": "Praveena H",
+    "address": "No.30, Shop No.7, From South, East Facing, Ground Floor, Korattur Bus Stand, SRS Road, Station Road,, Chennai",
+    "pin": "600080",
+    "lat": 12.963577,
+    "lng": 80.23509,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK06265",
+    "name": "Mr. V. Murugeswaran",
+    "address": "D.No. 317/96, Shop no.5, GF, T H Road, New Washermenpet, Chennai",
+    "pin": "600081",
+    "lat": 13.128776,
+    "lng": 80.286678,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK07061",
+    "name": "A.V. Murugeshwaran",
+    "address": "No. 206/C-9, Ennore High Road Tondiarpet, Chennai",
+    "pin": "600081",
+    "lat": 13.129604,
+    "lng": 80.287115,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK12084",
+    "name": "Murugeswaran V (President Of Virudhunagar Hindu N",
+    "address": "Old No.233, New No.78, Shop No.2, West Facing, Ground Floor, Illaya Street, Tondiarpet, Chennai",
+    "pin": "600081",
+    "lat": 13.128649,
+    "lng": 80.287144,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK13906",
+    "name": "Venkatalakshmi S",
+    "address": "OLD No.139, New No.4, Shop No.1, From North, East Facing, Ground Floor, Nethaji Nagar 5th, Chennai",
+    "pin": "600081",
+    "lat": 13.128705,
+    "lng": 80.287237,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK16579",
+    "name": "Murugeswaran V (President)",
+    "address": "NNo.398/4, O.No.665/4, Run By Virudhunangar Hindu Nadars Charitable Society, Ground Floor, Shop No.1, Chennai",
+    "pin": "600081",
+    "lat": 13.128449,
+    "lng": 80.286682,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK08376",
+    "name": "Vijayalakshmi",
+    "address": "No2/2 South West Corner Ground Floor Saran Singh 17Th Street Gkm Colony, Chennai",
+    "pin": "600082",
+    "lat": 13.1241,
+    "lng": 80.317531,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK18433",
+    "name": "Aruna A",
+    "address": "No.48(D24), Shop No.5, From East , South Facing, Ground Floor, Karthikeyan Salai, Periyar Nagar 16, Chennai",
+    "pin": "600082",
+    "lat": 13.12399,
+    "lng": 80.317351,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK21610",
+    "name": "Kumari Balaji",
+    "address": "No. 123, North Facing, Ground Floor, Erikarai Street, Jafferkhanpet, Mambalam, Chennai",
+    "pin": "600083",
+    "lat": 13.036348,
+    "lng": 80.22667,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK24097",
+    "name": "Sridhanyaa R",
+    "address": "64 (17) 10th Avenue, Shop No.1 , From East, North Facing, Ground Floor, Ashok Nagar, Chennai",
+    "pin": "600083",
+    "lat": 13.036861,
+    "lng": 80.226547,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK05883",
+    "name": "Mrs. K. Lavanya Shankari",
+    "address": "Shop No. 1, D.no. 111, GF, Vellala Street, Purasaiwawakkam, Chennai",
+    "pin": "600084",
+    "lat": 13.10005,
+    "lng": 80.116138,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK05354",
+    "name": "Mr. Parthasarathy.R",
+    "address": "P. No. 101, Ground Floor, Shop No. 1 from West, Sri Kamakodi Nagar, Valasaravakkam, Chennai - 600087",
+    "pin": "600087",
+    "lat": 13.048227,
+    "lng": 80.180781,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK08027",
+    "name": "K. Lakshmana Murthy",
+    "address": "No.38, Shop No.1, From East, Ground Floor, Radhakrishnan Salai, Valasaravakkam, Chennai",
+    "pin": "600087",
+    "lat": 13.047631,
+    "lng": 80.180483,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK19982",
+    "name": "Akshaya R Y",
+    "address": "No. 103/2, Ground Floor, East Facing, Arcot Road, Valasaravakkam, Maduravoyal Taluk, Chennai",
+    "pin": "600087",
+    "lat": 13.047128,
+    "lng": 80.180299,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK21381",
+    "name": "J Lakshmigayathre",
+    "address": "No. 3/39, Ground Floor, Gangai Amman Koil Street, Valasaravakkam, Maduravoyal Taluk, Chennai",
+    "pin": "600087",
+    "lat": 13.048088,
+    "lng": 80.180691,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK07884",
+    "name": "Deenathayalan",
+    "address": "No.4/2, Andal Nagar, First Main Road, Adambakkam, Chennai",
+    "pin": "600088",
+    "lat": 12.1472,
+    "lng": 80.329394,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK08270",
+    "name": "Thiruvasakam.T",
+    "address": "66A Karikalan St (Vellalar St) Adambakkam, Chennai",
+    "pin": "600088",
+    "lat": 12.147417,
+    "lng": 80.32826,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK24783",
+    "name": "J Deenathayalan",
+    "address": "No. 2C/6(41/6), Shop No. 2 From East, Ground Floor, South Facing, Shawalace Colony Third Street, Ada, Chennai",
+    "pin": "600088",
+    "lat": 12.146619,
+    "lng": 80.328981,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK07410",
+    "name": "C.Chandrasekar",
+    "address": "Shop No-2,Door No- 4/18, Gf, Rayala Ngar Main Road, Ramapuram, Chennai",
+    "pin": "600089",
+    "lat": 13.024191,
+    "lng": 80.184745,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK14548",
+    "name": "Sarala S",
+    "address": "No.1/1C, Ground Floor, Shop No.1 From West, South Facing , GankaiyammanKovil Street,, Chennai",
+    "pin": "600089",
+    "lat": 13.023473,
+    "lng": 80.184938,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK07180",
+    "name": "M. Ganesan",
+    "address": "3, Elliots Beach Road, Besant Nagar, Chennai",
+    "pin": "600090",
+    "lat": 12.997282,
+    "lng": 80.21379,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK07161",
+    "name": "K Padma",
+    "address": "No.66,Shop.No.2, Ground Floor, Bazzar Road, Sadasiva Nagar, Madipakkam, Kancheepuram",
+    "pin": "600091",
+    "lat": 12.104556,
+    "lng": 80.143673,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK07533",
+    "name": "Yogesh Kanna L",
+    "address": "3/215, Muthu Complex, Shop No.4 (Ground Floor), Medavakkam Main Road, Moovarasampet, Madipakkam, Chengalpattu",
+    "pin": "600091",
+    "lat": 12.105101,
+    "lng": 80.144576,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK08101",
+    "name": "S. Hariharan",
+    "address": "Door No.46,Shop No1 , Puzhuthivakkam Main Road, Puzhuthivakkam, Chennai",
+    "pin": "600091",
+    "lat": 12.105156,
+    "lng": 80.143727,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK08669",
+    "name": "Vaishnavi. R",
+    "address": "Plot No.5-G1, Shop No 1 From North,Ground Floor,Enfield Avenue,Facing Dr Ambedkar Road,Madipakkam, Chennai",
+    "pin": "600091",
+    "lat": 12.105382,
+    "lng": 80.144405,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK10340",
+    "name": "T. Vidya",
+    "address": "Door No. 12, Ground Floor, Shop No. 4 From East, 24th Street, Balaji Nagar 2nd Extension, Puzhuthiva, Chennai",
+    "pin": "600091",
+    "lat": 12.105475,
+    "lng": 80.144277,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK14353",
+    "name": "Monica V",
+    "address": "Plot No.162/1, Ground Floor, Shop No.2 From West, North Facing , Easwaran Koil Street, Madipakkam, S, Chennai",
+    "pin": "600091",
+    "lat": 12.104841,
+    "lng": 80.143752,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK20403",
+    "name": "Ramya B",
+    "address": "Plot No.28, Shop No.2 From South, Ground Floor, East Facing, Ganesh Nagar First Street, Ganesh Nagar, Chennai",
+    "pin": "600091",
+    "lat": 12.105401,
+    "lng": 80.14459,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK21640",
+    "name": "Mahesh Chandrasekaran",
+    "address": "No. 68, Shop No.2 From North, Ground Floor, West Facing, Medavakkam Main Road, Chennai",
+    "pin": "600091",
+    "lat": 12.105043,
+    "lng": 80.144583,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK13986",
+    "name": "Sathyajeevani",
+    "address": "Door No. 51/1 (5/1), Plot No.5A, Ground Floor, Shop No.2 From North, West Facing, Kaliamman Koil Str, Chennai",
+    "pin": "600092",
+    "lat": 13.050585,
+    "lng": 80.193969,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK15575",
+    "name": "Selvi Subbarayalu",
+    "address": "Shop No: 3, No: 31/2, From East, North Facing, Ground Floor, Shop No. C, Thangal Street, Virugambakk, Chennai",
+    "pin": "600092",
+    "lat": 13.050088,
+    "lng": 80.194986,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK19644",
+    "name": "Sanhita Saha (Head Chennai Zone)",
+    "address": "L & T PrayasMedical Center, Plot No. 8 & 9, Ground Floor, South West Corner, Room No.106, East Fac, Chennai",
+    "pin": "600092",
+    "lat": 13.05051,
+    "lng": 80.194788,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK23416",
+    "name": "Sumathi",
+    "address": "New No 17, Old No 72, Shop No 1 From North, West Facing, Ground Floor, Chennai",
+    "pin": "600092",
+    "lat": 13.050063,
+    "lng": 80.193756,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK06090",
+    "name": "Mr. R.Parthasarathy",
+    "address": "4(4), Shop No.4, From North, GF, Kamarajar Street, mathialagan nagar Saligramam, Chennai",
+    "pin": "600093",
+    "lat": 13.042411,
+    "lng": 80.206753,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK08172",
+    "name": "M.Rameshkumar",
+    "address": "Old No:5 New No:11,Shop No-4 From South ,Ground Floor 2Nd Street Kamraj Nagar Sathya Gardens, Chennai",
+    "pin": "600093",
+    "lat": 13.042164,
+    "lng": 80.206266,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK01928",
+    "name": "S.Dinesh Kumar",
+    "address": "23 (12)Shop No. 1, From South, East Facing, Ground Floor, Sowrashtra Nagar2nd Street, Choolaimed, Chennai",
+    "pin": "600094",
+    "lat": 13.110718,
+    "lng": 80.368473,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK11755",
+    "name": "Vidyalakshmi M.",
+    "address": "No 1A/3/1, Ground Floor, Shop No 3, From North, West Facing, Sriramapuram First Street, Choolaimedu, Chennai",
+    "pin": "600094",
+    "lat": 13.110179,
+    "lng": 80.36963,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK14724",
+    "name": "Srinivasan P D",
+    "address": "No.1 (1A), Ground Floor, Shop No: 1 & 2 From West, North Facing , Kamala Nehru Nagar Main Road, Chennai",
+    "pin": "600094",
+    "lat": 13.110038,
+    "lng": 80.368713,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK07040",
+    "name": "Thiru N Anna Nidhi",
+    "address": "51, Ground Floor, Pallavan Nagar, Main Salai, Maduravoyal, Chennai, Maduravoyal Taluk",
+    "pin": "600095",
+    "lat": 13.0767,
+    "lng": 80.179712,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK08375",
+    "name": "Jeyalakshmi.N",
+    "address": "14,Thirukumaran Nagar,Mettukuppam Main Road, Chennai",
+    "pin": "600095",
+    "lat": 13.077662,
+    "lng": 80.179301,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK08413",
+    "name": "Hariharan R",
+    "address": "No.10A, Ground Floor, Shop No 5 From East, Alapakkam Main Road, Maduravoyal, Chennai",
+    "pin": "600095",
+    "lat": 13.076417,
+    "lng": 80.179585,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK10221",
+    "name": "Simitha",
+    "address": "4/2, 7th street, iyyappa nagar, maduravoyal, Chennai",
+    "pin": "600095",
+    "lat": 13.077396,
+    "lng": 80.179945,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK10704",
+    "name": "Ramesh B.",
+    "address": "Plot No. 6, G/F, Shop No. 2 From South, West Facing, Porur Gardens Phase-2, Metukuppam Vangaram Main, Chennai",
+    "pin": "600095",
+    "lat": 13.076542,
+    "lng": 80.1792,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK20757",
+    "name": "Sivagami S",
+    "address": "No.-2/3, Shop No.-02, from North, West Facing, Ground Floor, Ganga Nagar, MMDA Colony, Maduravoyal,, Chennai",
+    "pin": "600095",
+    "lat": 13.077796,
+    "lng": 80.17936,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK24714",
+    "name": "Sakunthala K",
+    "address": "78/72, Shop No.2 From North, Ground Floor, West Facing, Magathma Gandhi Street, Kelayanambakkam, Thiruvallur",
+    "pin": "600095",
+    "lat": 13.077254,
+    "lng": 80.178992,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK12732",
+    "name": "S Visalakshi",
+    "address": "No. 105A, Ground Floor, Shop No.2 From North , East Facing, OMR, Thirumalai Nagar Annexe, Perungudi, Chennai",
+    "pin": "600096",
+    "lat": 12.971977,
+    "lng": 80.244603,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK07150",
+    "name": "J Dhanakodi",
+    "address": "No: 1/154, Shop No 1 From West, Ground Floor, 200 Feet Radial Road, Thoraipakkam, Chennai",
+    "pin": "600097",
+    "lat": 12.935091,
+    "lng": 80.239971,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK08763",
+    "name": "B. Vimala",
+    "address": "No. 28-D 1St Main Road, Pallavan Kudiyiruppu, OkkiyaThoraipakkam, Chennai",
+    "pin": "600097",
+    "lat": 12.935458,
+    "lng": 80.239029,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK22763",
+    "name": "Lavanya Labrasi K",
+    "address": "No. 3/68, Shop No.1 From West, Ground Floor, North Facing, Kumarankudil Extension Second Cross Stree, Chennai",
+    "pin": "600097",
+    "lat": 12.935232,
+    "lng": 80.239146,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK25066",
+    "name": "Selvi G",
+    "address": "No. 100C, First Cross Street, Ground Floor, North Facing, Chandrasekaran Nagar, Okkiyam Thoraipakkam, Chennai",
+    "pin": "600097",
+    "lat": 12.936079,
+    "lng": 80.239448,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK01939",
+    "name": "P.Srinivasanu",
+    "address": "No 3(2), Room No.1,West Facing, Ground Floor, SivanandaNagar 1stStreet, Sivananda Nagar, Kolat, Chennai",
+    "pin": "600099",
+    "lat": 13.120674,
+    "lng": 75.1973,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK10747",
+    "name": "Jancy",
+    "address": "No. 80G, G/F, Shop No.1, From South, 18th 1st Cross Street, Anjugam Nagar, Kolathur, Chennai",
+    "pin": "600099",
+    "lat": 13.120568,
+    "lng": 75.197744,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK11779",
+    "name": "Lalitha A",
+    "address": "No.33 (30), Ground Floor, Shop No 1, South-East Corner Facing, Ganapathy Rao Nagar, First Street, Ga, Chennai",
+    "pin": "600099",
+    "lat": 13.120425,
+    "lng": 75.197072,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK13653",
+    "name": "Aruna A",
+    "address": "Door No.22 (22), Ground Floor, Shop No.3, From South,East Facing , Lakshmiamman Koil, Chennai",
+    "pin": "600099",
+    "lat": 13.119648,
+    "lng": 75.196903,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK15370",
+    "name": "Revathi S",
+    "address": "No.3, Shop No.1, From South, Wast Facing , Ground Floor, Secretariat Colony, Vinayagapuram, Madhavar, Chennai",
+    "pin": "600099",
+    "lat": 13.120551,
+    "lng": 75.197744,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK15441",
+    "name": "N Premkumar",
+    "address": "No. 1C (67), First Floor, Shop No. 1 From East, North Facing , Thirumal Nagar, Puthagaram, Madhavara, Chennai",
+    "pin": "600099",
+    "lat": 13.120545,
+    "lng": 75.197114,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK19525",
+    "name": "Santhi",
+    "address": "Plot No:8, Shop No:2 From West , South Facing, Ground Floor, Elumalai Nagar, Puthagaram South, Putha, Chennai",
+    "pin": "600099",
+    "lat": 13.119707,
+    "lng": 75.196911,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK20814",
+    "name": "Priyaadharshini N",
+    "address": "No 22(36), Shop No 2, From South, West Facing, Ground Floor, Anna Street, Thenpalani Nagar, Kolathur, Chennai",
+    "pin": "600099",
+    "lat": 13.120573,
+    "lng": 75.19696,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK22458",
+    "name": "Murthy T",
+    "address": "No.232 A, Shop No.1, From East, North Facing, Ground Floor, Muthumariamman Koil Street, Annai Indra, Chennai",
+    "pin": "600099",
+    "lat": 13.120785,
+    "lng": 75.197584,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK01935",
+    "name": "Subramani N",
+    "address": "748 Ground Floor Anna Salai Ex Service men Colony Medavakkam Perumbakkam Main Road, Chennai",
+    "pin": "600100",
+    "lat": 12.926155,
+    "lng": 80.202781,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK05712",
+    "name": "Mrs. Lalitha Venkatraman",
+    "address": "Shop No-4, From South, Ground Floor, Velacherry Main Road Pallikarnai, Sholinganallur taluka, Chennai",
+    "pin": "600100",
+    "lat": 12.926002,
+    "lng": 80.203823,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK06120",
+    "name": "Mr. N. Subramani",
+    "address": "No. 7/493, GF, Shop No.7, Annai Therasa Street, Valacherry Main Road, Vijaya Nagaram, Chennai",
+    "pin": "600100",
+    "lat": 12.926007,
+    "lng": 80.202951,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK10436",
+    "name": "Dr. Anita Ramesh (Freedom From Relief And Research",
+    "address": "Freedom From Cancer Releif And Research Foundation) 7/749,Shop No-2, 1St Main Road,Nookampalayam, Chengalpattu",
+    "pin": "600100",
+    "lat": 12.926435,
+    "lng": 80.203822,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK12894",
+    "name": "Dr.R Akila",
+    "address": "No. 5/587, Ground Floor, Shop No.2 From North, EastFacing , Velachery Main Road, Near Kumaran, Chengalpattu",
+    "pin": "600100",
+    "lat": 12.926849,
+    "lng": 80.203928,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK14078",
+    "name": "Kalai Selvi T",
+    "address": "No.15, Ground Floor, Shop No.1 From North, West Facing, Velachery Main Road, Pallikaranai, Sholingan, Chennai",
+    "pin": "600100",
+    "lat": 12.926809,
+    "lng": 80.202851,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK04549",
+    "name": "Mrs. J.Kavitha",
+    "address": "4/12,FIRST FLOOR, EAST PORTION, ANNA NAGAR,WEST EXTENSION ,, Chennai",
+    "pin": "600101",
+    "lat": 13.158617,
+    "lng": 80.318131,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK22450",
+    "name": "S Prema",
+    "address": "No. 2 (76-B), Shop No.3, From West, South Facing, Ground Floor, L Block, 21 ST Street, Chennai",
+    "pin": "600102",
+    "lat": 13.151385,
+    "lng": 80.363289,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK08818",
+    "name": "P.J Rajeshwari",
+    "address": "67,Shop No 1, Velli Voyal Chavadi,Manali New Town,Minjur Panchyat Union, Thiruvallur",
+    "pin": "600103",
+    "lat": 13.203714,
+    "lng": 80.243846,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK14624",
+    "name": "Malarvizhi B",
+    "address": "Block No. 51/M1, Shop No.2, From West, Ground Floor, Manali New Town, Sadayankuppam, Thiruvottiyur T, Chennai",
+    "pin": "600103",
+    "lat": 13.2024,
+    "lng": 80.243062,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK14052",
+    "name": "Divyasree A",
+    "address": "Door No.132/2, Ground Floor, Shop No.2, From South, East Facing, Panchali Amman, Chennai",
+    "pin": "600106",
+    "lat": 13.139071,
+    "lng": 80.357941,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK15143",
+    "name": "Yamuna M",
+    "address": "15/3 (15/3), From North, Shop No.2, 3RD Street , West Facing, JalNagar, Arumbakkam, Maduravoyal, Chennai",
+    "pin": "600106",
+    "lat": 13.139154,
+    "lng": 80.358068,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK08161",
+    "name": "Latha Kandasamy",
+    "address": "No.28, Nt Patel Road, Nerkundram, Chennai",
+    "pin": "600107",
+    "lat": 13.088213,
+    "lng": 80.241618,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK17244",
+    "name": "Jayachandran N",
+    "address": "Door No.76, PlotNo. 177 & 178, ShopNo.4 From Norh, Ground Floor , East Facing, Devi Karumari Amm, Chennai",
+    "pin": "600107",
+    "lat": 13.087977,
+    "lng": 80.24143,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK20589",
+    "name": "R Nanda Kumar",
+    "address": "No. 1, Ground Floor, East Facing, R.J.R. Nagar First Street, Nerkundram, Maduravoyal Taluk, Chennai",
+    "pin": "600107",
+    "lat": 13.087904,
+    "lng": 80.240688,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK09281",
+    "name": "B Prabhu",
+    "address": "Shop No. 1, 48, GF, Railway Station Road, Devi Nagar, Annaur, Thiruvallur",
+    "pin": "600109",
+    "lat": 13.1016,
+    "lng": 80.28121,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK01940",
+    "name": "S. N. Jayashathi",
+    "address": "Plot No 17 Shop No 1 &2 From West Ground Floor Thirumalai Nagar 1st Main Road Kolathur, Chennai",
+    "pin": "600110",
+    "lat": 13.227317,
+    "lng": 80.396726,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK16020",
+    "name": "S Yasotha",
+    "address": "No.80, Shop No.1, From West, South Facing , Ground Floor, Munusamy Nagar, Ponniammanmedu, Madhavaram, Chennai",
+    "pin": "600110",
+    "lat": 13.228055,
+    "lng": 80.396496,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK16953",
+    "name": "G Mohana Sundari",
+    "address": "121, Shop No 2 From South, West Facing , Sri Raman Salai, Thanigachalam Nagar A Block, Ponniammanmed, Chennai",
+    "pin": "600110",
+    "lat": 13.2271,
+    "lng": 80.397092,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK22651",
+    "name": "K R Mahalakshmi",
+    "address": "Plot No: 15, North Part, Front Portion, East Facing, Ground Floor, 8th Main Road, Thanikachalam Naga, Chennai",
+    "pin": "600110",
+    "lat": 13.228006,
+    "lng": 80.39699,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK11875",
+    "name": "R. Ankit Jain",
+    "address": "No.143/71, Ground Floor, Shop No.1, From East, North Facing , Avathana Papaier Road, Choolai, Chennai",
+    "pin": "600112",
+    "lat": 13.031425,
+    "lng": 80.238146,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK13181",
+    "name": "Priyadharshini J",
+    "address": "No. 2A, Ground Floor, Shop No.2 From West, South Facing , Karumari Annan Koil Street, M.G.R Nagar, Chennai",
+    "pin": "600113",
+    "lat": 12.989241,
+    "lng": 80.252938,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK14380",
+    "name": "Rajeswari G",
+    "address": "No.2, Ground Floor, Shop No 3From North, East Facing, Ellamuthamman Koil Street, Nanganallur, Chennai",
+    "pin": "600114",
+    "lat": 13.031444,
+    "lng": 80.237904,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK19564",
+    "name": "Kesava J",
+    "address": "Door No.33/10, Shop No.2 From North, Ground Floor, West Facing, B.V. Nagar 3rd Main Road, Nanganallu, Chennai",
+    "pin": "600114",
+    "lat": 13.031416,
+    "lng": 80.238701,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK24161",
+    "name": "Valli Venkatesan",
+    "address": "No.2/23, Shop No. 2 and 3 From South, Ground Floor, East Facing, Nehru Colony 7th Street, Chennai",
+    "pin": "600114",
+    "lat": 13.03058,
+    "lng": 80.238289,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK08052",
+    "name": "Selvakumar P",
+    "address": "No 4/20, Shop No1, Dr Ambedkar Street, Ecr, Neelankarai,, Chennai",
+    "pin": "600115",
+    "lat": 12.985545,
+    "lng": 80.221805,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK07550",
+    "name": "Murugan. G.S",
+    "address": "No. 1/124-12 Shop No -3 From North, Ground Floor, Kamala Nagar Road Lane, Kamala Nagar, Porur, Chennai",
+    "pin": "600116",
+    "lat": 13.035093,
+    "lng": 80.152284,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK07755",
+    "name": "Shalini D",
+    "address": "No. 51/2, Ground Floor, Shop No 1 From West, Sri Ram Nagar,, Chennai",
+    "pin": "600116",
+    "lat": 13.035666,
+    "lng": 80.15209,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK15666",
+    "name": "Shakunthala S",
+    "address": "No.1/51, Ground Floor, Shop No.1 From West, South Facing, P.H. Road, Sivabootham, Karambakkam, Chennai",
+    "pin": "600116",
+    "lat": 13.035667,
+    "lng": 80.152088,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK17133",
+    "name": "Vasanthi N",
+    "address": "No. 281,Shop No.5 From North, Ground Floor, West Facing, Astalakshmi Nagar 9th Street,Alapakkam,, Chennai",
+    "pin": "600116",
+    "lat": 13.034984,
+    "lng": 80.152572,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK17295",
+    "name": "Asma Banu",
+    "address": "No.17/3 (62), Shop No.2 From East , Ground Floor, South Facing , Perumal Koil Street , Porur, Madura, Chennai",
+    "pin": "600116",
+    "lat": 13.036241,
+    "lng": 80.152109,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK22356",
+    "name": "D SAVUNYA",
+    "address": "Plot No 78, Shop No.3, From North,East Facing , Ground Floor, 3rd Street, Gajalakshmi Nagar, Nolambu, Chennai",
+    "pin": "600116",
+    "lat": 13.03581,
+    "lng": 80.152892,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK03112",
+    "name": "M. Ashokkumak",
+    "address": "School of Pharmaceutical Sciences Velan Nagar DV Vaithiyalingam Road, Chennai",
+    "pin": "600117",
+    "lat": 12.959322,
+    "lng": 80.174574,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK07463",
+    "name": "P. Radhakrishnan",
+    "address": "8/1, Dharmaraja Koil St. Keelkattazhai, Kancheepuram",
+    "pin": "600117",
+    "lat": 12.959392,
+    "lng": 80.174384,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK15539",
+    "name": "Umadevi",
+    "address": "No. 28A, Shop No.1 From West, South Facing, Ground Floor, Duraikannu Salai, Jameen Pallavaram, Chengalpattu",
+    "pin": "600117",
+    "lat": 12.958278,
+    "lng": 80.175124,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK20756",
+    "name": "Lavanya Labrasi K",
+    "address": "Door No.-123A, Shop No.-01, from North, East Facing, Ground Floor, R.K.V. Avenue, Zamin Pallavaram, Chengalpattu",
+    "pin": "600117",
+    "lat": 12.958209,
+    "lng": 80.175268,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK06662",
+    "name": "Mr. V. Murugeshwaran",
+    "address": "7/2, Shop No. 1, East Facing, Gf, Kalldasan Street Erukkancherry, Chennai",
+    "pin": "600118",
+    "lat": 13.127627,
+    "lng": 80.239681,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK06945",
+    "name": "P. Sridharan",
+    "address": "2/3 (32), Shop No.4, From East, GF, Abirami Avenue Ist Street, Kodungaiyur, Chennai",
+    "pin": "600118",
+    "lat": 13.127167,
+    "lng": 80.239151,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK08436",
+    "name": "A.Maharani",
+    "address": "New No.11 Old No.5/805, 2nd Main Road, Muthamil Nagar, Kodungaiyur, Chennai",
+    "pin": "600118",
+    "lat": 13.126617,
+    "lng": 80.240055,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK14734",
+    "name": "Dineshbabu P",
+    "address": "No. 26/1, Plot No. M (3B/1), Shop No.3 & 4, From South , East Facing , Ground Floor, Seetharam Nagar, Chennai",
+    "pin": "600118",
+    "lat": 13.126445,
+    "lng": 80.239427,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK20194",
+    "name": "M Anisa Banu",
+    "address": "No. 163/1 (70/1), East Facing, Ground Floor, Kamaraj Salai, Kodungaiyur, Tondiarpet (Part 4), Tondia, Chennai",
+    "pin": "600118",
+    "lat": 13.126364,
+    "lng": 80.24017,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK21189",
+    "name": "S Revathi",
+    "address": "Plot No 30/1, Shop No.1 From East, North Facing, Ground Floor, Venkateshwara Colony 10th Street, Ven, Chennai",
+    "pin": "600118",
+    "lat": 13.127104,
+    "lng": 80.239121,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK23492",
+    "name": "Murugeswaran V (President)",
+    "address": "No. 44/1, Shop No.1 From North, West Facing, Ground Floor, 1st Street, Thendral Nagar, Kodungaiyur,, Chennai",
+    "pin": "600118",
+    "lat": 13.126688,
+    "lng": 80.240129,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK04070",
+    "name": "Mr. S. Kumar",
+    "address": "No-1/291, Subash Chnadra Bose,Semmanchery,, Chennai",
+    "pin": "600119",
+    "lat": 12.89278,
+    "lng": 80.228164,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK09352",
+    "name": "Arava Swathi",
+    "address": "No 42, Ground Floor, Sathyavanimuthu Street, Sholinganallur, Chennai",
+    "pin": "600119",
+    "lat": 12.892927,
+    "lng": 80.227238,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK14573",
+    "name": "J Kanagavalli",
+    "address": "No.1A, Ground Floor, Shop No.3 From West, Lal Bahadhur Sastri Street, Sholinganallur Taluk, Chennai",
+    "pin": "600119",
+    "lat": 12.892763,
+    "lng": 80.228268,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK17464",
+    "name": "Jayashri C",
+    "address": "Old No.341/1, New No. 414/2, Ground Floor, EastFacing , Village HighRoad, Sholinganallur, Sholin, Chennai",
+    "pin": "600119",
+    "lat": 12.893088,
+    "lng": 80.228458,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK11161",
+    "name": "J Savithiri",
+    "address": "No.6/125,Shop No.1 From East,Ground Floor,Mangadu Main road,Jothi Nagar,Paraniputthur, Kancheepuram",
+    "pin": "600122",
+    "lat": 13.017239,
+    "lng": 80.104067,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK12992",
+    "name": "Ramya S",
+    "address": "Door No.8/101, Ground Floor, Shop No.2 From East, North Facing, Mugambigai Nagar, Chinnappanicheri, Kancheepuram",
+    "pin": "600122",
+    "lat": 13.017266,
+    "lng": 80.104529,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK13507",
+    "name": "Saranya E B",
+    "address": "Door No.5, ST-63,Ground Floor, Shop No.2 From East, North Facing, Parshavanath, Kancheepuram",
+    "pin": "600122",
+    "lat": 13.017503,
+    "lng": 80.104038,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK19563",
+    "name": "Yuvaraj C",
+    "address": "No:206, From East, North Facing, Ground Floor, Shop No:2, Thiru Vi Ka Street, Gerugambakkam, Kundrat, Chennai",
+    "pin": "600122",
+    "lat": 13.017839,
+    "lng": 80.105081,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK24050",
+    "name": "K Anupriya",
+    "address": "Door No.4/106, Shop No.1, From West, South Facing, Ground Floor, MGR Street, Srinivasapuram, Kancheepuram",
+    "pin": "600122",
+    "lat": 13.016866,
+    "lng": 80.104402,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK10939",
+    "name": "Palaniappan Kr",
+    "address": "Plot No.1, North Facing, Shop No.1, From West, Ground Floor Phase-1, Vasanthapur, Kancheepuram",
+    "pin": "600123",
+    "lat": 13.02019,
+    "lng": 80.041515,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK12942",
+    "name": "Ramji K",
+    "address": "Door.No.34/1, ST-11, Shop No 1, From East, North Facing , Ground Floor, Gangai Kondan Mandabam, Thiruvallur",
+    "pin": "600124",
+    "lat": 13.052665,
+    "lng": 80.022178,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK06722",
+    "name": "Mr. P Anandaraj",
+    "address": "No.3/1589/B, Shop No. 2, From West, Mugalivakkam main road, Mugalivakkam chennai,, Kancheepuram",
+    "pin": "600125",
+    "lat": 12.963033,
+    "lng": 80.172812,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK14291",
+    "name": "Uma A",
+    "address": "Door No. 01, Ground Floor, Shop No. 02 From North, East Facing, Ramachandra Colony, Manapakkam Main, Chennai",
+    "pin": "600125",
+    "lat": 12.963737,
+    "lng": 80.17297,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK15276",
+    "name": "Saraswathi Subbarayalu",
+    "address": "No.3/2570, Ground Floor, Shop No.2 From North, West Facing, IndiraGandhi Street, Mugalivakkam, Ala, Chennai",
+    "pin": "600125",
+    "lat": 12.963095,
+    "lng": 80.172752,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK20582",
+    "name": "S Srimathi",
+    "address": "No. 3/320/3, Shop No.1 From West, Ground Floor, North Facing, Rajeshwari Avenue, Mukalivakkam, Aland, Chennai",
+    "pin": "600125",
+    "lat": 12.964065,
+    "lng": 80.172933,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK06250",
+    "name": "Mrs. Kalaiselvi",
+    "address": "9/68, Shop No.1, South Facing, GF, Agaramthen Main road, Kancheepuram",
+    "pin": "600126",
+    "lat": 12.902642,
+    "lng": 80.154102,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK08154",
+    "name": "M.Senthil Kumar",
+    "address": "7/3, 7Th Street, Vgp Srinivasa Nagar , Madambakkam, Chengalpattu",
+    "pin": "600126",
+    "lat": 12.902804,
+    "lng": 80.155019,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK08179",
+    "name": "Shyamala.G",
+    "address": "Door No. 47, 2Nd, Secretariat Colony, Agarm Main Road, Paduvanchery, Chengalpattu",
+    "pin": "600126",
+    "lat": 12.903192,
+    "lng": 80.155015,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK23754",
+    "name": "Shibiya V",
+    "address": "No 11/478, Shop No 2 From North, West Facing, Ground Floor, Bharathi Nagar 3rd Street, Chengalpattu",
+    "pin": "600126",
+    "lat": 12.902721,
+    "lng": 80.153945,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK23922",
+    "name": "Ramya B",
+    "address": "No. 18, S.No.705/1, Shop No.1, From North East Facing, Ground Floor, East Mada Street, Chengalpattu",
+    "pin": "600126",
+    "lat": 12.902712,
+    "lng": 80.153949,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK06342",
+    "name": "Mrs. Manju Priya",
+    "address": "389/3 From North to south, East Facing, GF, Shop No.1, Gandhi Road, Nedugundaram, Kancheepuram",
+    "pin": "600127",
+    "lat": 12.862464,
+    "lng": 80.126732,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK08985",
+    "name": "C S Madhuben Gandhi",
+    "address": "SA 4/2, North Facing Ground Floor, TNPHC, Melakottaiyaur, Chengalpattu",
+    "pin": "600127",
+    "lat": 12.863146,
+    "lng": 80.126512,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK09951",
+    "name": "Mrs. Anitha Ramesh",
+    "address": "no 12 Ground floor north facing vandalur to kelambakkam main road nallambakkam panchayat kandaigai, Chengalpattu",
+    "pin": "600127",
+    "lat": 12.862768,
+    "lng": 80.127669,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK10428",
+    "name": "C. Karpagam",
+    "address": "934, Shop 4, From East North Facing, Ground Floor, Vandalore to Kelambakkam Main Road, Chengalpattu",
+    "pin": "600127",
+    "lat": 12.862608,
+    "lng": 80.126515,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK11401",
+    "name": "M Senthil Kumar",
+    "address": "No.2/376, Ground Floor, Shop No.1 From North, West Facing, Mambakkam \u2013 Medavakkam Main Road, Pillaiy, Chengalpattu",
+    "pin": "600127",
+    "lat": 12.863101,
+    "lng": 80.126409,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK18637",
+    "name": "Sharmila Banu",
+    "address": "Door No.17, Ward No.14, Shop No.2 From West, South Facing, Ground Floor, Janakapuri Nagar, 2nd Stree, Chengalpattu",
+    "pin": "600127",
+    "lat": 12.863587,
+    "lng": 80.126571,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK18764",
+    "name": "Raja Krishnan C",
+    "address": "DoorNo.615,Shop No.1,From North, East Facing, Ground Floor, NellikuppamRoad, Melakkotaiyur,, Chengalpattu",
+    "pin": "600127",
+    "lat": 12.863705,
+    "lng": 80.126724,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK02993",
+    "name": "Mangadu Jas S. V Sumathi",
+    "address": "No234 NSK StreeyKundrathur main roadPeriyapanicheryChennai600128",
+    "pin": "600128",
+    "lat": 13.037654,
+    "lng": 80.034288,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK14923",
+    "name": "Sharmila C",
+    "address": "Door No. 4/158, Ground Floor,Shop C From East , South Facing , Kundathur Main Road , Koour Kundrat, Kancheepuram",
+    "pin": "600128",
+    "lat": 13.037446,
+    "lng": 80.034729,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK11746",
+    "name": "K. Amala",
+    "address": "No.2/543, Ground Floor, Shop No.1&2 From South, East Facing, Medavakkam Main Road, Kovilampakkam, Chengalpattu",
+    "pin": "600129",
+    "lat": 12.924347,
+    "lng": 80.198643,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK13208",
+    "name": "M Saradambal",
+    "address": "Door No.37, Ground Floor,, Shop No.5 From North, West Facing, Medavakkam Main Road, Kovilambakkam, Chengalpattu",
+    "pin": "600129",
+    "lat": 12.925333,
+    "lng": 80.199112,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK15825",
+    "name": "Chandra Gandhi Ravi",
+    "address": "No. 3/7/5902, Ground Floor, Shop No.1 From South, East Facing, Vinayagapuram 1 Street, S.Kolathur, K, Chengalpattu",
+    "pin": "600129",
+    "lat": 12.925294,
+    "lng": 80.19834,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK19399",
+    "name": "Geethanjali N",
+    "address": "No. 5/407, Shop No.1 From South, West Facing, Ground Floor, Ambedkar Salai Nanmangalam, Tambaram Tal, Chengalpattu",
+    "pin": "600129",
+    "lat": 12.925747,
+    "lng": 80.198479,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK21752",
+    "name": "Mahesh Chandrasekaran",
+    "address": "37, Shop No.5 From North , West Facing, Ground Floor, Medavakkam Main Road, Kovilambakkam, Chengalpattu",
+    "pin": "600129",
+    "lat": 12.92462,
+    "lng": 80.199078,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK24739",
+    "name": "Geetha",
+    "address": "Plot No:3, Shop No.3 From North, West Facing, Ground Floor, Vijayalakshmi Flats, Chrompet Salai, Chengalpattu",
+    "pin": "600129",
+    "lat": 12.924745,
+    "lng": 80.198753,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK14695",
+    "name": "P Santhiyarasmi",
+    "address": "Door No.12/570, Ground Floor, Shop No.2, From East, North Facing, Nethaji Nagar 13th Street, Perumpa, Chengalpattu",
+    "pin": "600130",
+    "lat": 12.705967,
+    "lng": 80.057212,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK17086",
+    "name": "Varsini Subramani Akila",
+    "address": "No: 2/64, ShopNo 2, From North WestFacing, Ground Floor, Karanai To Thazhambur Main Road, Kaaran, Chengalpattu",
+    "pin": "600130",
+    "lat": 12.706419,
+    "lng": 80.057167,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK17088",
+    "name": "P S Swethaa",
+    "address": "No.4, Shop No.3, From North, East Facing , GroundFloor, Hanuman Nagar, Siruseri Main Road, Thazham, Chengalpattu",
+    "pin": "600130",
+    "lat": 12.705993,
+    "lng": 80.056275,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK18638",
+    "name": "Sharmila Banu",
+    "address": "No.4/184-A, Shop No.1 From South, East Facing, Ground Floor, Pillaiyar Kovil Street, Thazhambur, Van, Chengalpattu",
+    "pin": "600130",
+    "lat": 12.705769,
+    "lng": 80.055975,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK10159",
+    "name": "Dr R Akila",
+    "address": "No. 6/186, Ground Floor, Shop No.3 From North, West Facing, Prathiksha Complex, Ottiyambakkam Main Road, Near Jaya Nagar Bus Stop, Sithalapakkam, Tambaram Taluk, Chengalpattu",
+    "pin": "600131",
+    "lat": 12.871431,
+    "lng": 80.156225,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK16821",
+    "name": "Maheswari M",
+    "address": "No. 9/43, Ground Floor, North Facing, 2nd Shop From East, Nagalakshmi Nagar, Ottiyambakkam Main Road, Chengalpattu",
+    "pin": "600131",
+    "lat": 12.870403,
+    "lng": 80.15592,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK25386",
+    "name": "Varsini S A",
+    "address": "Door No: 8/253 A, Shop No: 2, From North, West Facing, Ground Floor, Nookampalaiyam Main Road, Near, Chengalpattu",
+    "pin": "600131",
+    "lat": 12.870981,
+    "lng": 80.156716,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK12516",
+    "name": "Sabarigirinathan",
+    "address": "No 224, Shop No 1&2, From North, West Facing, Ground Floor, Bazaar Street, Periyapalayam, Ellapuram, Thiruvallur",
+    "pin": "601102",
+    "lat": 13.291971,
+    "lng": 80.010869,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK07817",
+    "name": "S.Revathi",
+    "address": "No18/2,No2,Ground Floor,Thirukulam Street , Gummidipoondi,, Thiruvallur",
+    "pin": "601201",
+    "lat": 13.432555,
+    "lng": 80.103997,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK17378",
+    "name": "Madhubala M",
+    "address": "No 20/12, ShopNo.2,West Facing , From North, Ground Floor,ST-05, KRK Complex,GNT Road(East, Thiruvallur",
+    "pin": "601201",
+    "lat": 13.432865,
+    "lng": 80.103458,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK24716",
+    "name": "Madhubala",
+    "address": "No 228, Shop No.3, From South, East Facing, Ground Floor, Gnt Road (West), Old Gummidipoondi, Gummi, Thiruvallur",
+    "pin": "601201",
+    "lat": 13.4328,
+    "lng": 80.103731,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK07795",
+    "name": "Sivakumar A S",
+    "address": "491,Shop No 6 From South, Ground Floor, T.H.Road,Minjur, Thiruvallur",
+    "pin": "601203",
+    "lat": 13.296497,
+    "lng": 80.231328,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK08044",
+    "name": "Lokeswari S",
+    "address": "Door No:51, Ground Floor, Shop No:1, North Facing, Velallar Street, Minjur, Thiruvallur",
+    "pin": "601203",
+    "lat": 13.297056,
+    "lng": 80.231309,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK06592",
+    "name": "S.Revathi",
+    "address": "Old No. 70/2, New No. 333, North Shop 3, GF, Thayuman Street, Thiruvallur",
+    "pin": "601204",
+    "lat": 13.339763,
+    "lng": 80.141032,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK07452",
+    "name": "R. Ramya",
+    "address": "Shop No.1, Survey.No.364/1, 364/21A, Thallur Avenue, Andarkuppam, Thiruvallur",
+    "pin": "601204",
+    "lat": 13.339895,
+    "lng": 80.140992,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK16903",
+    "name": "Kuppusamy Kannammal",
+    "address": "Plot No.37 & 38, Survey. No.364/1, 364/2A, Ground Floor, Shop No 1, From South(East Facing), Andar, Thiruvallur",
+    "pin": "601204",
+    "lat": 13.339689,
+    "lng": 80.141409,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK19903",
+    "name": "Logeshwari",
+    "address": "Door No 58, Shop No 1, From South, West Facing, Ground Floor, T.H. Road, Gandhi Nagar, Thadaperumbak, Thiruvallur",
+    "pin": "601204",
+    "lat": 13.339826,
+    "lng": 80.141539,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK22635",
+    "name": "Rekha T D",
+    "address": "Door No.11, Shop No.1, From East, North Facing, Ground Floor, Railway Station Road, Thiruvallur",
+    "pin": "601204",
+    "lat": 13.339124,
+    "lng": 80.140645,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK23840",
+    "name": "Logeshwari",
+    "address": "Door No 544/A, Shop No 2, From East, North Facing, Ground Floor, T.H. Road, Thiruvenkatapuram, Thiruvallur",
+    "pin": "601204",
+    "lat": 13.339198,
+    "lng": 80.141646,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK15158",
+    "name": "Tamilarasi",
+    "address": "7/139,West, Ground Floor, Mettu Street, Padapai, Kancheepuram",
+    "pin": "601301",
+    "lat": 12.892453,
+    "lng": 80.019345,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK22706",
+    "name": "P Geetha",
+    "address": "No. 4/184, Shop No. D From East, North Facing, Ground Floor, Mudichur Road,, Kancheepuram",
+    "pin": "601301",
+    "lat": 12.891209,
+    "lng": 80.019033,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK06249",
+    "name": "Mrs. Geethabalaji",
+    "address": "4/140A, West Facing the road, GF, Thiruvallur",
+    "pin": "602001",
+    "lat": 13.139388,
+    "lng": 79.913974,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK10600",
+    "name": "Jagadeesan R",
+    "address": "No 56/63, North Facing, Ground Floor, Kambar Street (Backside), Vigneshwar Nagar Entrance, Thiruvallur",
+    "pin": "602001",
+    "lat": 13.139238,
+    "lng": 79.913384,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK11877",
+    "name": "Kalaiselvi Sampath",
+    "address": "No 4, Shop No 1, From North, East Facing, Ground Floor, Annai Indra Salai, Rajajipuram, Thiruvallur",
+    "pin": "602001",
+    "lat": 13.138542,
+    "lng": 79.914248,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK23657",
+    "name": "Raghmaan K",
+    "address": "No.93, Shop No.5, From North West Facing, Ground Floor B, Jaya Nagar, Uthukottai Road, Tiruvallur T, Thiruvallur",
+    "pin": "602001",
+    "lat": 13.13939,
+    "lng": 79.91423,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK08896",
+    "name": "Indumathi S",
+    "address": "Survey No 346/19, Plot No 1B, Shop No.1 From South, West Facing, Ground Floor, Govindaraj Neelaveni Complex, SPH Road, Manavalanagar, Tiruvallur Taluk, Thiruvallur",
+    "pin": "602002",
+    "lat": 13.096545,
+    "lng": 79.967112,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK08115",
+    "name": "Tamil Kumaran.K",
+    "address": "393,Shop No.2 Door No.393, Kak Complex C.T.H.Road, Thirunindravur, Thiruvallur",
+    "pin": "602024",
+    "lat": 13.13704,
+    "lng": 79.958354,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK08893",
+    "name": "Sandhiya K",
+    "address": "No.2/11A, Shop No.5, From South, East Facing, Ground Floor, DSNComplex,CTH ( MTH) Road ,Veppampa, Thiruvallur",
+    "pin": "602024",
+    "lat": 13.136703,
+    "lng": 79.958123,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK09135",
+    "name": "Shabarisharmila",
+    "address": "Shop No:1, No:58&59, Nimilechery, Thiruvallur",
+    "pin": "602024",
+    "lat": 13.136085,
+    "lng": 79.959285,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK13812",
+    "name": "Santhakumari R",
+    "address": "No. 79, Shop No.1, From North, West Facing, Ground Floor, Dharmaraja Koil Street,Thiruninravur, Thiruvallur",
+    "pin": "602024",
+    "lat": 13.136421,
+    "lng": 79.959259,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK09263",
+    "name": "Shanthi.R",
+    "address": "No.1 Snr Complex ,Station Road , Sri Brindhavan Nagar, Putlur, Thiruvallur",
+    "pin": "602025",
+    "lat": 13.118875,
+    "lng": 79.944698,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK15397",
+    "name": "Rasul K",
+    "address": "No 28,29 Shop No 3, East Facing, Ground Floor, From South, 1st Street, R K S Complex, Sakthi Nagar,, Thiruvallur",
+    "pin": "602025",
+    "lat": 13.118149,
+    "lng": 79.943945,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK12220",
+    "name": "Priyanka P",
+    "address": "No:1, Shop No:2, From North, West Facing, Ground Floor, Seethanjeri Village and Post, Thiruvallur",
+    "pin": "602026",
+    "lat": 13.225841,
+    "lng": 79.942597,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK06736",
+    "name": "Kavitha. J",
+    "address": "Old No. 143, New No. 180, Shop No.3, West Facing, From North Ground Floor, Gandhi Salai, Ist Cross S, Kancheepuram",
+    "pin": "602105",
+    "lat": 12.921936,
+    "lng": 79.980421,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK16410",
+    "name": "Visalakshidevi",
+    "address": "Door No 89/50,East Facing , Tambaram Main Road, Ground Floor,Shop No 1 From South,Pattunoolcha, Kancheepuram",
+    "pin": "602105",
+    "lat": 12.921944,
+    "lng": 79.980533,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK15958",
+    "name": "Palaniammal Ah Anitha",
+    "address": "A/51, Shop No .11, From West, South Facing, Ground Floor, WalgreensArcade, Alagesan Nagar, Chengalpattu",
+    "pin": "603001",
+    "lat": 12.791744,
+    "lng": 79.990254,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK16136",
+    "name": "S. Jayalakshmi (Proprietor Of Pmbjk)",
+    "address": "Chengalpattu Railway Station, Ground Floor, Shop No.2, Near By Traffic Inspector Office",
+    "pin": "603001",
+    "lat": 12.792778,
+    "lng": 79.990721,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK10445",
+    "name": "Gayathri",
+    "address": "C5/3, Ground Floor, Shop No.1 from South, West Facing, Kamarajar Street, Ninnakarai Road Maraimalain, Chengalpattu",
+    "pin": "603002",
+    "lat": 12.752089,
+    "lng": 79.911466,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK08549",
+    "name": "Manjula Gopalakrishnan",
+    "address": "239 & 240 Jeeva Nagar, Pudupattinam, Kalpakkm, Chengalpattu",
+    "pin": "603102",
+    "lat": 12.506727,
+    "lng": 80.128986,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK05293",
+    "name": "Mr. C. Raja Krishnan",
+    "address": "1/115, NORTH FACING, GROUND FLOOR, KELIAMMAM KOVIL STREET, SHOP NO 3 FROM EAST, KELAMBAKKAM,, Kancheepuram",
+    "pin": "603103",
+    "lat": 12.118841,
+    "lng": 80.371308,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK11809",
+    "name": "C. Raja Krishnan",
+    "address": "No.1/63, Ground Floor, Shop No.2 From East, South Facing, Bharathiyar Street, Padur, Chengalpattu",
+    "pin": "603103",
+    "lat": 12.118455,
+    "lng": 80.371307,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK14895",
+    "name": "L Sharmila Banu",
+    "address": "No.1/132-B, West Facing, Pudupakkam Main Road Facing, Ground Floor, Shop No.1 From South, Kavarai, Chengalpattu",
+    "pin": "603103",
+    "lat": 12.118533,
+    "lng": 80.37118,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK15801",
+    "name": "S Yasotha",
+    "address": "3/420A, Shop No.1, West FacingFrom North, Ground Floor, Veeranam Road, Sathankuppam, Kelampakkam,, Chengalpattu",
+    "pin": "603103",
+    "lat": 12.11825,
+    "lng": 80.371596,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK09892",
+    "name": "V. Murugeswaran",
+    "address": "no-57 Ground floor, Mamallapuram Salai, Chengalpattu",
+    "pin": "603109",
+    "lat": 12.630838,
+    "lng": 80.066619,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK15396",
+    "name": "Gopalakrishnan P",
+    "address": "2/260, South Facing From West, Ground Floor Shop No 2 & 3, AyyapanKovil Street Narasankuppam, Neik, Chengalpattu",
+    "pin": "603109",
+    "lat": 12.630864,
+    "lng": 80.066839,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK08843",
+    "name": "Subhashini",
+    "address": "2A, Omr Main Road, Ground Floor, Shop No 1 From South, East Facing, Kannagapattu, Chengalpattu",
+    "pin": "603110",
+    "lat": 12.708671,
+    "lng": 80.16557,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK18761",
+    "name": "K Subhashini",
+    "address": "Door No.5/263A, East Facing, Shop No.1 From North, Ground Floor, Kailasanathar Kovil Street, Kovalam, Chengalpattu",
+    "pin": "603112",
+    "lat": 12.671757,
+    "lng": 80.149898,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK06192",
+    "name": "Mrs. J. Kavitha",
+    "address": "6, west Facing, GF, Shop No.2, Nandhivaram guduvancheri, Chennai",
+    "pin": "603202",
+    "lat": 12.763058,
+    "lng": 80.014475,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK15526",
+    "name": "Ramya E",
+    "address": "No. 168/2, Shop No 2 From East North Facing, Ground Floor Mahalakshmi Nagar, Guduvancheri, Vandalur, Chengalpattu",
+    "pin": "603202",
+    "lat": 12.763708,
+    "lng": 80.015489,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK19835",
+    "name": "Sambath Govindharaja",
+    "address": "No:99/1, Survey No: 352/4A, 352/4A1A1, 352/4A1PART, From South EastFacing, Ground Floor Shop No:01, Chengalpattu",
+    "pin": "603202",
+    "lat": 12.764007,
+    "lng": 80.014646,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK22617",
+    "name": "Ajay R",
+    "address": "No.4, Dhilshath Nagar, Ground Floor, Nellikuppam Main Road, Karanaippudhucheri, Kattankolathur, Chengalpattu",
+    "pin": "603202",
+    "lat": 12.764046,
+    "lng": 80.014741,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK10324",
+    "name": "C.Suguna",
+    "address": "No.11 Gf,Shop No.3 From West,South Facing,Pillaiyar Kaoi Street,Potheri, Chengalpattu",
+    "pin": "603203",
+    "lat": 12.683383,
+    "lng": 79.983796,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK10317",
+    "name": "Shanmugasundaram",
+    "address": "No. 8/2A, Ground Floor, Shop No.1 from west, north facing, jahir hussain street, pareri, singaperuma, Chengalpattu",
+    "pin": "603209",
+    "lat": 12.904963,
+    "lng": 80.022013,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK15039",
+    "name": "Ajay Ravikumar",
+    "address": "37, Shop No.5 From West, North Facing, Ground Floor, Maraimalai Nagar, Vallal Adhiyaman Street , Kez, Chengalpattu",
+    "pin": "603209",
+    "lat": 12.905619,
+    "lng": 80.021607,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK06300",
+    "name": "Mr. V. Selvakumar",
+    "address": "Plot No: 62,Shop No 1, From East Side South Facing, G/F, 2Nd Street, Jaycee Nagar, Urapakkam, Kancheepuram",
+    "pin": "603210",
+    "lat": 12.869602,
+    "lng": 80.080896,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK20969",
+    "name": "Ajay R",
+    "address": "49/20, Shop No 4, Ayyancheri Main Road, Ayancheri, Vandalur Taluk, Chengalpattu",
+    "pin": "603210",
+    "lat": 12.869505,
+    "lng": 80.080771,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK15748",
+    "name": "Dineshkumar C",
+    "address": "Plot No: 12, From North , West Facing , Ground Floor , Shop No.01, Swamy Nagar, Oorapakkam, Vandalur, Chengalpattu",
+    "pin": "603211",
+    "lat": 12.925109,
+    "lng": 80.199447,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK21170",
+    "name": "Vennila Parthasarathi",
+    "address": "1610, S.No 1610/4B, 1610/5A, From East North Facing, Shop No:4, Ground Floor, Periya Narasam Pettai, Kancheepuram",
+    "pin": "603406",
+    "lat": 12.593586,
+    "lng": 79.735554,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK02076",
+    "name": "V. Arulselvam",
+    "address": "12 Mailam Road Tindivanam Villupuram 604001, Viluppuram",
+    "pin": "604001",
+    "lat": 12.231559,
+    "lng": 79.650259,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK04550",
+    "name": "Mr. K.Arumugam",
+    "address": "NO.53, RAJAMPETTAI STREET,, Viluppuram",
+    "pin": "604001",
+    "lat": 12.231499,
+    "lng": 79.649884,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK21567",
+    "name": "Jayasudha",
+    "address": "No.12, Shop No.4 From South, West Facing, Ground Floor, Gingee Road, Tindivanam, Tindivanam Taluk, Viluppuram",
+    "pin": "604001",
+    "lat": 12.231183,
+    "lng": 79.649637,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK10439",
+    "name": "P. Vembu",
+    "address": "No.164C, Shop No.3&4, Ground Floor, North Facing, Jafer Complex, Gandhi Bazaar, Viluppuram",
+    "pin": "604202",
+    "lat": 12.264027,
+    "lng": 79.419328,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK19261",
+    "name": "Poonguzhali Dhanigachalam",
+    "address": "No.101/8, Shop No.8, South Facing, Ground Floor, Sri Lakshmi Ezhumalai Complex, Mailam Salai, Kootte, Viluppuram",
+    "pin": "604302",
+    "lat": 12.181404,
+    "lng": 79.616888,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK17386",
+    "name": "Selvi J",
+    "address": "Door No:159, ST-1, North Facing, ShopNo:1 From West Direction, Ground Floor, Sannathi Street, Mara, Viluppuram",
+    "pin": "604303",
+    "lat": 12.179564,
+    "lng": 79.916826,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK15190",
+    "name": "Anitha R",
+    "address": "Door No.14/7E, Shop No.2, West Facing, Ground Floor, Kanniamman Koil Street, Arcot Road, Cheyyar, Ba, Tiruvannamalai",
+    "pin": "604407",
+    "lat": 12.707569,
+    "lng": 79.559755,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK16171",
+    "name": "G. Jayalakshmi (Proprietor Of Pmbjk)",
+    "address": "Puducherry Railway Station, Pondicherry",
+    "pin": "605001",
+    "lat": 11.935066,
+    "lng": 79.834694,
+    "phone": "",
+    "state": "Puducherry"
+  },
+  {
+    "kendra_code": "PMBJK02799",
+    "name": "C.Govindarajulu",
+    "address": "2, Kamarajar Street, Senthamarainagar, Muthialpet, Puducherry, Pondicherry",
+    "pin": "605003",
+    "lat": 11.957372,
+    "lng": 79.835157,
+    "phone": "",
+    "state": "Puducherry"
+  },
+  {
+    "kendra_code": "PMBJK12282",
+    "name": "Suchitra Dash (P. R. Enterprises)",
+    "address": "24/7 Pharmacy/Medical Store, Which is Run by Pr Enterprises, Jipmer Campus, Jisph Building, Opp to N, Pondicherry",
+    "pin": "605006",
+    "lat": 11.950477,
+    "lng": 79.799435,
+    "phone": "",
+    "state": "Puducherry"
+  },
+  {
+    "kendra_code": "PMBJK03539",
+    "name": "Mr. C.Mouttayappane",
+    "address": "NO.32,CHURCH STREET, ARIYANKUPPAM, Pondicherry",
+    "pin": "605007",
+    "lat": 11.866634,
+    "lng": 79.792242,
+    "phone": "",
+    "state": "Puducherry"
+  },
+  {
+    "kendra_code": "PMBJK14117",
+    "name": "Datchanamourtty",
+    "address": "P 111 Thavalakuppam Paccs Ltd No. 99 Kamaraj Salai Thavalakuppam Puducherry, Pondicherry",
+    "pin": "605007",
+    "lat": 11.866214,
+    "lng": 79.791224,
+    "phone": "",
+    "state": "Puducherry"
+  },
+  {
+    "kendra_code": "PMBJK01769",
+    "name": "Nathan Charitable Trust, V Saminathan\"",
+    "address": "4 7 College Road Lawspet, Pondicherry",
+    "pin": "605008",
+    "lat": 11.953468,
+    "lng": 79.820863,
+    "phone": "",
+    "state": "Puducherry"
+  },
+  {
+    "kendra_code": "PMBJK16221",
+    "name": "Southri Jeya Anand",
+    "address": "26, Airport Road, Pakkumudayanpet, Puducherry, Lawspet, Pondicherry",
+    "pin": "605008",
+    "lat": 11.953872,
+    "lng": 79.821536,
+    "phone": "",
+    "state": "Puducherry"
+  },
+  {
+    "kendra_code": "PMBJK01764",
+    "name": "K.Rathika",
+    "address": "No250First Floor Opp Indira Gandhi Medical College Vazhudavur Road, Pondicherry",
+    "pin": "605009",
+    "lat": 11.942306,
+    "lng": 79.791783,
+    "phone": "",
+    "state": "Puducherry"
+  },
+  {
+    "kendra_code": "PMBJK16670",
+    "name": "Vijayashree N",
+    "address": "No 45 V V PNagar, Thattanchavady, KamarajRoad., Pondicherry",
+    "pin": "605009",
+    "lat": 11.941076,
+    "lng": 79.791786,
+    "phone": "",
+    "state": "Puducherry"
+  },
+  {
+    "kendra_code": "PMBJK02941",
+    "name": "Bala Krishnan & Ms. Prema S",
+    "address": "Lions Club Building JJ Nagar Arch (Opp) Villianur Main Road Moolakulam Pondicherry 10",
+    "pin": "605010",
+    "lat": 11.93507,
+    "lng": 79.782633,
+    "phone": "",
+    "state": "Puducherry"
+  },
+  {
+    "kendra_code": "PMBJK05286",
+    "name": "Miss. D. Thamizhisai",
+    "address": "NO.12, FIRST CROSS, AZEEZ NAGAR, REDDIYARPALAYAM, MUN-OULGARET, PUDUCHERRY,, Pondicherry",
+    "pin": "605010",
+    "lat": 11.934962,
+    "lng": 79.783119,
+    "phone": "",
+    "state": "Puducherry"
+  },
+  {
+    "kendra_code": "PMBJK01766",
+    "name": "Jothiraju",
+    "address": "Stall No GF 12MG Market Saram Municipal Complex Saram, Pondicherry",
+    "pin": "605013",
+    "lat": 11.939413,
+    "lng": 79.814433,
+    "phone": "",
+    "state": "Puducherry"
+  },
+  {
+    "kendra_code": "PMBJK01768",
+    "name": "S. Meenatchi",
+    "address": "2 Sellaperumal Koil Street KuyavarPalayam Puducherry605013, Pondicherry",
+    "pin": "605013",
+    "lat": 11.938643,
+    "lng": 79.814075,
+    "phone": "",
+    "state": "Puducherry"
+  },
+  {
+    "kendra_code": "PMBJK08895",
+    "name": "K. Premavidhya",
+    "address": "30/2 Lenin Street, Kuyavarpalayam, Pondicherry",
+    "pin": "605013",
+    "lat": 11.939045,
+    "lng": 79.815183,
+    "phone": "",
+    "state": "Puducherry"
+  },
+  {
+    "kendra_code": "PMBJK08941",
+    "name": "Arokiyamarie.R",
+    "address": "No38,298/3, R.V Nagar, Vallalar Salai Extension, Saram,, Pondicherry",
+    "pin": "605013",
+    "lat": 11.939057,
+    "lng": 79.813966,
+    "phone": "",
+    "state": "Puducherry"
+  },
+  {
+    "kendra_code": "PMBJK13811",
+    "name": "Prema Vidhya",
+    "address": "No 285 Lenin Street Kuyarvarpalayam Puducherry, Pondicherry",
+    "pin": "605013",
+    "lat": 11.938182,
+    "lng": 79.814675,
+    "phone": "",
+    "state": "Puducherry"
+  },
+  {
+    "kendra_code": "PMBJK18845",
+    "name": "S Bhuvaneswari",
+    "address": "Door No 1141, West Facing, Ground Floor, Shop No.1From South, MuruganKovil Street, Panankuppam P, Viluppuram",
+    "pin": "605103",
+    "lat": 11.913884,
+    "lng": 79.527183,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK12628",
+    "name": "Ponni",
+    "address": "D.No.202, Shop No.3 From East, Ground Floor, North Facing,Embalam Main Road, N.Manaveli, Nallathur, Cuddalore",
+    "pin": "605106",
+    "lat": 11.86061,
+    "lng": 79.652937,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK01767",
+    "name": "S. Sundari",
+    "address": "SHOP NO5CRPCOMPLEXWHIRLPOOL ROADThirubuvanai, Pondicherry",
+    "pin": "605107",
+    "lat": 11.932008,
+    "lng": 79.631152,
+    "phone": "",
+    "state": "Puducherry"
+  },
+  {
+    "kendra_code": "PMBJK01765",
+    "name": "Bala Baskaran",
+    "address": "FIRST FLOORMARKET ROAD & ODIYAMPET ROAD JUNCTIONOPPOSITE TO THROWPATHIAMMAN KOILVILLIANUR, Pondicherry",
+    "pin": "605110",
+    "lat": 11.90579,
+    "lng": 79.755996,
+    "phone": "",
+    "state": "Puducherry"
+  },
+  {
+    "kendra_code": "PMBJK06375",
+    "name": "Mrs. V.Geetha",
+    "address": "No.14, Kombakkam Road, Odiyampet, Pondicherry",
+    "pin": "605110",
+    "lat": 11.906145,
+    "lng": 79.755519,
+    "phone": "",
+    "state": "Puducherry"
+  },
+  {
+    "kendra_code": "PMBJK14023",
+    "name": "Devi T",
+    "address": "D.No.53/2, Shop No.2 From North, First Floor, East Facing, Padayatchiyar Complex, Tindivanam To Pond, Viluppuram",
+    "pin": "605501",
+    "lat": 11.983558,
+    "lng": 79.633703,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK20300",
+    "name": "G Jegan",
+    "address": "Door No. 662, South Facing, Ground Floor, T V Malai Road, Sithalampattu, Vikkiravandi Taluk, Viluppuram",
+    "pin": "605501",
+    "lat": 11.983156,
+    "lng": 79.632713,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK02118",
+    "name": "Hariharan",
+    "address": "Shop166 Trichy Trunk Road Villupuram Poonthottam 605602, Viluppuram",
+    "pin": "605602",
+    "lat": 11.941927,
+    "lng": 79.496607,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK11923",
+    "name": "S. Sai Krishnan",
+    "address": "No.5/8, Shop No.03 &4 From North, Ground Floor, West Facing, Fuji Complex, K.K Road, Viluppuram",
+    "pin": "605602",
+    "lat": 11.941653,
+    "lng": 79.497342,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK16144",
+    "name": "Sai Krishnan Sekar",
+    "address": "No.75/20, Shop No.3 From South, Ground Floor, West Facing, Tamil Nadu Housing Board, Kezhperumpakkam, Viluppuram",
+    "pin": "605602",
+    "lat": 11.942089,
+    "lng": 79.497441,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK09275",
+    "name": "C.Gobikrishnan",
+    "address": "2/100, Shop No:1 Bismillah Nagar, Vadakeeranoor, Kallakurichi",
+    "pin": "605702",
+    "lat": 12.008056,
+    "lng": 78.985032,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK15156",
+    "name": "Gobikrishnan",
+    "address": "Door No.3, Ground Floor, South Facing, Narikuravar ColonyRoad, Near Angalammamn Koil, Poruvallur, Kallakurichi",
+    "pin": "605702",
+    "lat": 12.006984,
+    "lng": 78.984581,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK03429",
+    "name": "S. Meena Bai D",
+    "address": "71 Market Street Tirukoilur 605757, Viluppuram",
+    "pin": "605757",
+    "lat": 11.964363,
+    "lng": 79.204046,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK14496",
+    "name": "Baalaji M",
+    "address": "No. 71A, Shop No.2 From West, Ground Floor, North Facing, Market Street, Tirukkollur (South), Tirukk, Kallakurichi",
+    "pin": "605757",
+    "lat": 11.965461,
+    "lng": 79.204392,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK16302",
+    "name": "Narasimman R",
+    "address": "No.124/38, Ground Floor, Keezhaiyar South Street(West Part), Cuddalore Road, Keezhaiyur, Tirukkoil, Kallakurichi",
+    "pin": "605757",
+    "lat": 11.964235,
+    "lng": 79.204125,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK20764",
+    "name": "Ramani Priya",
+    "address": "Door No:480/A, North Facing, Ground Floor, Shop No:1 From West Direction, Pagandal Koot Road, Vanapu, Kallakurichi",
+    "pin": "605801",
+    "lat": 11.92763,
+    "lng": 78.983354,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK20434",
+    "name": "Krishnaveni A",
+    "address": "No.12, ST-3, South Facing Shop, Ground Floor, Jambai Main Road, Manalurpettai Tirukkoilur Taluk, Kallakurichi",
+    "pin": "605802",
+    "lat": 11.978652,
+    "lng": 79.111996,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK08953",
+    "name": "Jayaprasanth.S",
+    "address": "Door No. 1/30, Abdul Kalam Aasath Stree, Pudhupettai Nagar, Cuddalore",
+    "pin": "606001",
+    "lat": 11.518286,
+    "lng": 79.324915,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK11203",
+    "name": "Kalaiselvi P",
+    "address": "No. 271, Shop No.3, From East, Ground Floor, North Facing, Cuddalore Main Road, Periyar Nagar South",
+    "pin": "606001",
+    "lat": 11.517958,
+    "lng": 79.324449,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK21865",
+    "name": "Anandhavel",
+    "address": "Door No 241/A, North Facing In Dhanalakshmi Health Care, Ground Floor, Room No 1 From North, Main Road Street, Pallipattu, Ropanarayananallur, Cuddalore",
+    "pin": "606104",
+    "lat": 11.610118,
+    "lng": 79.28436,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK11754",
+    "name": "Radha Shanmugam",
+    "address": "Door No. 234/139A, Ground Floor, North Facing, North Street, Main Road, Cuddalore",
+    "pin": "606106",
+    "lat": 11.425501,
+    "lng": 79.093797,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK10226",
+    "name": "J.Jancy",
+    "address": "No.2, Jothi Illam, Saraswathi Nagar, Kallakurichi",
+    "pin": "606107",
+    "lat": 11.729412,
+    "lng": 79.311845,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK10231",
+    "name": "S.Jagathesan",
+    "address": "202/40, 1St Floor, West Facing, Tvn Main Road, Kallakurichi",
+    "pin": "606107",
+    "lat": 11.730572,
+    "lng": 79.311926,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK10945",
+    "name": "S. Muthupriya",
+    "address": "S. No. 176/1, Shop No.2 From South, Ground Floor, East Facing, East Kandasamy Puram, Kallakurichi",
+    "pin": "606107",
+    "lat": 11.730737,
+    "lng": 79.312148,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK04364",
+    "name": "Mr. R. Arjunana",
+    "address": "634/21, Vijayapuram, Salem Main Road, Chinna Salem, Villupuram,Tamil Nadu, Viluppuram",
+    "pin": "606202",
+    "lat": 11.737784,
+    "lng": 78.960093,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK04433",
+    "name": "Mr. R. Arjunan/ Mr. R. Rajaram",
+    "address": "63/1, 63/2, Emapper Salem Main Road,, Viluppuram",
+    "pin": "606202",
+    "lat": 11.73799,
+    "lng": 78.960915,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK10085",
+    "name": "Rajakumari",
+    "address": "274, Thirukovilur Main Road, Kallakurichi",
+    "pin": "606206",
+    "lat": 11.745166,
+    "lng": 79.060399,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK06695",
+    "name": "Mr. Chithiran",
+    "address": "155, Kachirapalayam Road, Viluppuram",
+    "pin": "606213",
+    "lat": 11.737496,
+    "lng": 78.961473,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK23624",
+    "name": "C Aruljothi",
+    "address": "Door No 223C, South Facing, Ground Floor, Tittagudi Main Road, Ramanatham, Titagudi Taluk, Cuddalore",
+    "pin": "606303",
+    "lat": 11.44185,
+    "lng": 78.981404,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK12511",
+    "name": "C Gobikrishnan",
+    "address": "Old Door No.89/2 St-1, New Door No.10-107, Shop No.3 From North, Ground Floor, East Facing, Pootai R, Kallakurichi",
+    "pin": "606401",
+    "lat": 11.910305,
+    "lng": 78.816389,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK05725",
+    "name": "Mr. C.Gobikrishnan",
+    "address": "KOWSKI COMPLEX, SERAPPATTU MAIN ROAD, PUDUPATTU, SANKARAPURAM, VILLUPURAM, TAMIL NADU, Viluppuram",
+    "pin": "606402",
+    "lat": 11.933045,
+    "lng": 78.902776,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK02112",
+    "name": "S. S.Indumathi",
+    "address": "No 1 Thirukovilur road Melathikan Eadapalayam DistrictTVM Tamil Nadu 606601, Tiruvannamalai",
+    "pin": "606601",
+    "lat": 12.267549,
+    "lng": 79.074216,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK03595",
+    "name": "Mr. Prathap.G",
+    "address": "25,GROUND FLOOR, SHOP NO. 2, AVALURPRT MAIN ROAD,, Tiruvannamalai",
+    "pin": "606601",
+    "lat": 12.267825,
+    "lng": 79.073533,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK04102",
+    "name": "Mr.S.Thulasingaraja",
+    "address": "3/1J,Car Street, Thiruvannamalai,, Tiruvannamalai",
+    "pin": "606601",
+    "lat": 12.267578,
+    "lng": 79.07394,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK05208",
+    "name": "Mr. Arun Prabhu.M",
+    "address": "23/1I, WEST, GROUND FLOOR, AVALURPRT MAIN ROAD, TAMILMIN NAGAR, Tiruvannamalai",
+    "pin": "606601",
+    "lat": 12.267695,
+    "lng": 79.073619,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK22910",
+    "name": "Sai Krishnan",
+    "address": "No. 59, East Facing, Ground Floor, Thirumanjana Gopura Street, Near Angalamman Koil, Tiruvannamalai",
+    "pin": "606601",
+    "lat": 12.266868,
+    "lng": 79.073409,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK02882",
+    "name": "S. Ragavan",
+    "address": "139 VOC Nagar Tiruvannamalai 606603",
+    "pin": "606603",
+    "lat": 12.225325,
+    "lng": 79.071496,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK03596",
+    "name": "Mr. C.Ashok Kumar",
+    "address": "1531,KANJF MAIN ROAD,, Tiruvannamalai",
+    "pin": "606603",
+    "lat": 12.226232,
+    "lng": 79.07121,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK05597",
+    "name": "Mr. D. Murgan",
+    "address": "694/A, WEST, GROUND FLOOR,RING ROAD, SERIYANDHAL VILLAGE, THIRUVANNAMALAI, TAMIL NADU-606604, Tiruvannamalai",
+    "pin": "606604",
+    "lat": 12.239774,
+    "lng": 79.07456,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK15988",
+    "name": "Senthil Kumar",
+    "address": "954/C, Senthamil Nagar, Ground Floor, ST-4, Chengam, Chengam Taluk, Tiruvannamalai",
+    "pin": "606701",
+    "lat": 12.308851,
+    "lng": 78.791441,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK19337",
+    "name": "S Tamizhselvan",
+    "address": "420, Shop No.2 From East, Basement Floor, 2431 Karthikeyan Complex, Thanipadi Main Road, Thandarampa, Tiruvannamalai",
+    "pin": "606707",
+    "lat": 12.008718,
+    "lng": 78.433814,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK24264",
+    "name": "Manivelu C",
+    "address": "2727, East Facing, Shop No 1, From South , Ground Floor, Main Road, Thanipadi, Thandrampet Taluk, Tiruvannamalai",
+    "pin": "606708",
+    "lat": 12.10766,
+    "lng": 78.835489,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK03467",
+    "name": "Pradhan Mantri Bhartiya Janaushadi",
+    "address": "1/183, Bazar St, Tiruvannamalai",
+    "pin": "606751",
+    "lat": 12.434206,
+    "lng": 79.098717,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK04969",
+    "name": "Mr. R. Sunder",
+    "address": "2/62, CAR STREET,THERADI STREET, VETTAVALAM, THIRUVANNAMALAI, TAMIL NADU-606754, Tiruvannamalai",
+    "pin": "606754",
+    "lat": 12.108213,
+    "lng": 79.245513,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK24261",
+    "name": "Vallarasu K",
+    "address": "3/D, Shop No 1 From East, North Facing, Ground Floor, Diversion Road, Polur, Polur Taluk, Tiruvannamalai",
+    "pin": "606803",
+    "lat": 13.267522,
+    "lng": 80.050634,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK21622",
+    "name": "Sathya Selvaraj",
+    "address": "Door No 192, From South 1 Shop, East Facing, Ground Floor, Jeda Street, Adamangalam, Tiruvannamalai",
+    "pin": "606901",
+    "lat": 12.193518,
+    "lng": 79.360406,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK03274",
+    "name": "D. Devarajan",
+    "address": "134 Velalar Street Mudaiyur Village and Post Polur Tiruvannamalai 606902",
+    "pin": "606902",
+    "lat": 12.806397,
+    "lng": 79.831972,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK01965",
+    "name": "K.P Murugan",
+    "address": "No 30 Methaji Road Manjakuppam Cuddalore1607001",
+    "pin": "607001",
+    "lat": 11.757083,
+    "lng": 79.766418,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK01978",
+    "name": "J. Lawerence Raja Singh",
+    "address": "128 Sankara Naidu Street Thirupadriduliyur Cuddalore 607002 Tamil Nadu",
+    "pin": "607002",
+    "lat": 11.74967,
+    "lng": 79.750603,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK08667",
+    "name": "G.Iswariya",
+    "address": "03,Gandhinagar,Imperiyal Road,Thuraimugam, Cuddalore",
+    "pin": "607003",
+    "lat": 11.702783,
+    "lng": 79.735776,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK23717",
+    "name": "Anna Nidhi N, Sarala S, Ramalingam Gurusamy",
+    "address": "No.8, Ground Floor, West Facing, Shop No.3 From North, Imperial Road, Cuddalore",
+    "pin": "607003",
+    "lat": 11.702488,
+    "lng": 79.735112,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK11996",
+    "name": "Lawrence Rajasingh J",
+    "address": "No. 545A. Ground Floor, North Facing, Ksar Road, Nellikuppam, Cuddalore",
+    "pin": "607105",
+    "lat": 11.768838,
+    "lng": 79.665469,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK13280",
+    "name": "Shamshad Begum",
+    "address": "Door No. 211, Shop No. 1 From East, Ground Floor, South Facing, Main Road, Nellikuppam, Cuddalore",
+    "pin": "607105",
+    "lat": 11.768955,
+    "lng": 79.664398,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK01417",
+    "name": "J Sugumaran",
+    "address": "Shop2 (From west) 1A Avayampalayam Street Panruti, Cuddalore",
+    "pin": "607106",
+    "lat": 11.760029,
+    "lng": 79.547938,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK20405",
+    "name": "Sivaranjani K",
+    "address": "Door No.84/14, West Facing, Ground Floor, Shop No 1 From South, ST-2 Market Street, Melpattampakkam,, Cuddalore",
+    "pin": "607106",
+    "lat": 11.759543,
+    "lng": 79.548859,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK10635",
+    "name": "Dr. S. Tamilarasan",
+    "address": "No. 162, Cuddalore Main Road, Thiruvengadam Nagar, Thirasu Village",
+    "pin": "607112",
+    "lat": 11.80009,
+    "lng": 79.59204,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK16058",
+    "name": "Rajakumari Rajavel",
+    "address": "Door No.10/296, Shop No.2,East Facing,Palpalkaanthakka,Elavanasurkottai,Pidaga m,Ulundurpet Taluk, Kallakurichi",
+    "pin": "607202",
+    "lat": 11.728445,
+    "lng": 79.177494,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK04425",
+    "name": "Mr. A. Raji",
+    "address": "NO. 25, NEAR TO DAIRY MILK SHOP, ELLAIKAL STREET, CUDDALORE MAIN ROAD",
+    "pin": "607302",
+    "lat": 11.573672,
+    "lng": 79.60578,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK05895",
+    "name": "Mr. V.Ramachandiran",
+    "address": "No.2, Cuddalore Mian Road, Selliyamman Koi Street, Vadalur",
+    "pin": "607303",
+    "lat": 11.552178,
+    "lng": 79.551839,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK21541",
+    "name": "Sudha Devi",
+    "address": "Door No.85-B, East Facing, Ground Floor, Shop No 2 From South, Panruti Road West, Kalaignar Nagar, Cuddalore",
+    "pin": "607303",
+    "lat": 11.553301,
+    "lng": 79.551628,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK20006",
+    "name": "A Ananthi",
+    "address": "NRB-04, East Facing, A.S Complex, Ground Floor, Block 16, Veludiyanpattu(Neyveli TS), Kurinjipadi Ta, Cuddalore",
+    "pin": "607801",
+    "lat": 11.613075,
+    "lng": 79.511978,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK09427",
+    "name": "Prakash Rao",
+    "address": "No 51, Mandarakuppam, Cuddalore Main Road",
+    "pin": "607802",
+    "lat": 11.536635,
+    "lng": 79.615098,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK20301",
+    "name": "R Prapalachandran",
+    "address": "Door No.6/253, North Facing, Ground Floor, ST-1, Cuddalore Main Road, Mandharakuppam, Neyveli, Ganga",
+    "pin": "607802",
+    "lat": 11.536028,
+    "lng": 79.616106,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK03629",
+    "name": "Mr. P. Mohan",
+    "address": "10 A, Main Bazaar,BLOCK 12,, Cuddalore",
+    "pin": "607803",
+    "lat": 11.60979,
+    "lng": 79.514496,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK03788",
+    "name": "Dr. J. Ilango",
+    "address": "Opd Block-6, Nlc India Hospital, Neyveli,, Cuddalore",
+    "pin": "607803",
+    "lat": 11.610389,
+    "lng": 79.515221,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK03074",
+    "name": "Kesavan",
+    "address": "1 VGP Street Chidambaram, Cuddalore",
+    "pin": "608001",
+    "lat": 11.396391,
+    "lng": 79.693,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK08616",
+    "name": "Mr. Kalaiselvan P",
+    "address": "No.18, Ground Floor, North Main Road, Cuddalore",
+    "pin": "608001",
+    "lat": 11.396634,
+    "lng": 79.69285,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK11736",
+    "name": "Iswarya P",
+    "address": "Plot No.199/2, Ground Floor, South Facing, Selvaganapathy Nagar, C. Thandeeswaranallur, Cuddalore",
+    "pin": "608001",
+    "lat": 11.39705,
+    "lng": 79.693057,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK18847",
+    "name": "N Kesavan",
+    "address": "Door No.11, Shop No.4, West Face, Ground Floor, Peruma Street, North Side To South 4Th Shop, Manthak, Cuddalore",
+    "pin": "608001",
+    "lat": 11.397018,
+    "lng": 79.693765,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK08768",
+    "name": "N.Kesavan",
+    "address": "05 & 06, chakra avenue, OP main road, annamalainagar, chidambaram, Cuddalore",
+    "pin": "608002",
+    "lat": 11.393211,
+    "lng": 79.747499,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK15266",
+    "name": "Suganthi M",
+    "address": "Door No./Shop No.12 FromNorth, ST-3, Ground Floor, West Facing , Sivapuri Main Road (Sivapuri Quar, Cuddalore",
+    "pin": "608002",
+    "lat": 11.393445,
+    "lng": 79.747609,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK05122",
+    "name": "Agri.Ka. Pasumaivalavan",
+    "address": "4/1,Rettai theru, kattumannar koil, Cuddalore",
+    "pin": "608301",
+    "lat": 11.276855,
+    "lng": 79.541197,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK15324",
+    "name": "Kesavan",
+    "address": "Door No.254, Shop No.6 From South, Ground Floor, East Facing , Rajak Street 2, Ruthirasolai, Kumarat, Cuddalore",
+    "pin": "608301",
+    "lat": 11.276665,
+    "lng": 79.542206,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK13608",
+    "name": "S Deepalakshmi",
+    "address": "Door No.47, Shop No. 2 From North, Ground Floor, West Facing, Devadoss Nagar, Sirkali Main Road, Cuddalore",
+    "pin": "608401",
+    "lat": 11.347952,
+    "lng": 79.687304,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK16942",
+    "name": "Durga K",
+    "address": "Door No:230 B, Shop No:2, South Face, West Side To 2nd Shop, Ground Floor, MGR Salai, B.Mutlur, Bhuv, Cuddalore",
+    "pin": "608501",
+    "lat": 11.48242,
+    "lng": 79.704056,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK08198",
+    "name": "K.Vivachandran",
+    "address": "No,39A1 ,Keeraikara Street,Parangipettai &(Po),Bhuvanagiri, Cuddalore",
+    "pin": "608502",
+    "lat": 11.490404,
+    "lng": 79.804094,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK03551",
+    "name": "Mr. J.Rajesh",
+    "address": "229, VIRUDHACHALAM, MAIN ROAD, MELBHUVNAGIRI,CUDDALORE",
+    "pin": "608601",
+    "lat": 11.476698,
+    "lng": 79.62599,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK10824",
+    "name": "Sudhakar.J",
+    "address": "No. 18/B4, G/F, South Facing, Cuddalore Main Road, Aswin Complex, Keel",
+    "pin": "608601",
+    "lat": 11.476698,
+    "lng": 79.62692,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK17243",
+    "name": "Jayanthi",
+    "address": "Door No:27, Shop No:01, North Face, West Side to1st Shop, Ground Floor,Public Road, Mel Bhuvanag, Cuddalore",
+    "pin": "608601",
+    "lat": 11.477892,
+    "lng": 79.62664,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK09313",
+    "name": "Premalatha R",
+    "address": "83/11, Bhuvanagiri Main Road Keerapalayam Chidambaram, Cuddalore",
+    "pin": "608602",
+    "lat": 11.430423,
+    "lng": 79.783625,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK19404",
+    "name": "P Prasanna",
+    "address": "Door No:234, South Face, Ground Floor,Thirumuttam Main Road, Solatharam, Cuddalore",
+    "pin": "608701",
+    "lat": 11.378172,
+    "lng": 79.565127,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK09107",
+    "name": "R. Kannan",
+    "address": "Door No.111/41, Shop No.1, Ground Floor, Murugan Koil Street, Sethiyathoppu Post, Bhuvanagiri, Cuddalore",
+    "pin": "608702",
+    "lat": 11.416121,
+    "lng": 79.519729,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK08248",
+    "name": "G.Periyardhasan",
+    "address": "14/1,Ground Floor,Vinayagar koil Street Andimadam road, Cuddalore",
+    "pin": "608703",
+    "lat": 11.415451,
+    "lng": 79.406745,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK02030",
+    "name": "N Balamurali",
+    "address": "176 Pattamangalam Street Mayiladuthurai 60900",
+    "pin": "609001",
+    "lat": 11.092472,
+    "lng": 79.6527,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK05369",
+    "name": "Mrs. Kalaimani.S",
+    "address": "4A, GROUND FLOOR, VOC STREET, KASI STREET, MAYILADUTHURAI,NAGAPATTINAM, TAMIL NADU",
+    "pin": "609001",
+    "lat": 11.0915,
+    "lng": 79.653207,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK05829",
+    "name": "Mr. R.G.Muthukumar",
+    "address": "69, Ground Floor. Pattamangala Street, Nagapattinam",
+    "pin": "609001",
+    "lat": 11.091732,
+    "lng": 79.653784,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK14944",
+    "name": "Vani",
+    "address": "62/1, West, Ground Floor, Shop No:1,2 Annadurai Street {Koranadu North Street To Annasilai To Attran, Mayiladuthurai",
+    "pin": "609001",
+    "lat": 11.092621,
+    "lng": 79.652774,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK16111",
+    "name": "Chithra S",
+    "address": "B 13A/1,South Facing, Ground Floor, M.G Road, Mayiladuthurai",
+    "pin": "609001",
+    "lat": 11.091552,
+    "lng": 79.65298,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK16112",
+    "name": "Chithra S",
+    "address": "30, West Faceing, Ground Floor, Thiruvarur Road, Mayiladuthurai",
+    "pin": "609001",
+    "lat": 11.092499,
+    "lng": 79.652806,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK17164",
+    "name": "Guna Manisankar",
+    "address": "No. 4/1A, East Facing Shop, First Floor, Shop No.1, R D Complex, Sengamettu Street, Govt Hospital Ro, Mayiladuthurai",
+    "pin": "609001",
+    "lat": 11.092019,
+    "lng": 79.652409,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK20115",
+    "name": "Sai Krishnan Sekar",
+    "address": "Door 11/1, North Facing, Ground Floor, Second Shop From West, Sirkali Road, Mayiladuthurai Taluk",
+    "pin": "609001",
+    "lat": 11.092656,
+    "lng": 79.653308,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK20120",
+    "name": "Chithra Sekar",
+    "address": "No. 49A, Ground Floor, North Facing, First Shop From West, Thambikku Nallanpattinam, Kotha Theru, Th, Mayiladuthurai",
+    "pin": "609001",
+    "lat": 11.091907,
+    "lng": 79.65376,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK20649",
+    "name": "Chithra Sekar",
+    "address": "No. 22B1, East Facing, Ground Floor, First Shop From North, Thiruvilandur Bazzar Street, Mayiladuthu, Mayiladuthurai",
+    "pin": "609001",
+    "lat": 11.091575,
+    "lng": 79.652905,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK25290",
+    "name": "Rani Ramachandran",
+    "address": "Door No. 2/326/1, Shop No.2 From West, South Facing, Ground Floor, Main Road, Adaikalapuram, Tharuma, Mayiladuthurai",
+    "pin": "609105",
+    "lat": 11.052984,
+    "lng": 79.843647,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK15664",
+    "name": "Ganesh",
+    "address": "No. 1/65, West Faced Shop, Shop No.4 Ground Floor, Poombuhar Road, Mangaimadam, Sirkazhi Taluk, Mayiladuthurai",
+    "pin": "609106",
+    "lat": 11.148987,
+    "lng": 79.807996,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK11905",
+    "name": "A Arasi",
+    "address": "No. 163, Erukkur Post, Ground Floor, Shop No.2, Main Road, Arasur, Sirkali Taluk, Arasur, Mayiladuthurai",
+    "pin": "609108",
+    "lat": 11.288241,
+    "lng": 79.701052,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK01959",
+    "name": "S S. Chitra",
+    "address": "10A5 Shop 5 Ground Floor Sushmitha Complex Sirkali, Nagapattinam",
+    "pin": "609110",
+    "lat": 11.238658,
+    "lng": 79.734672,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK11878",
+    "name": "S Saikrishnan",
+    "address": "No.9/2, Ground Foor, Thadalan East Street, KRP Complex, Mayiladuthurai",
+    "pin": "609110",
+    "lat": 11.237496,
+    "lng": 79.735105,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK11879",
+    "name": "S. Chithra",
+    "address": "No.28D, Ground Floor, Katchery Road, Laam Alif Building, New Bus Stand, Mayiladuthurai",
+    "pin": "609110",
+    "lat": 11.238254,
+    "lng": 79.735158,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK19210",
+    "name": "Chithra Sekar",
+    "address": "No. 4/713, West Facing, Ground Floor, First Shop From The Entrance, Kollidam Kadai Veethi Main Road,, Mayiladuthurai",
+    "pin": "609110",
+    "lat": 11.237313,
+    "lng": 79.734892,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK24592",
+    "name": "P Prabahar",
+    "address": "No.7/117/A, North Face Shop, Ground Floor, Main Road, Thirumullaivasal, Sirkazhi Taluk, Mayiladuthurai",
+    "pin": "609113",
+    "lat": 11.214455,
+    "lng": 79.664853,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK04470",
+    "name": "Mr. V.Giri",
+    "address": "NO.528, KEELARADHAVEEDHI, SIRKALI, VAITHEESWARAN KOIL,, Nagapattinam",
+    "pin": "609117",
+    "lat": 11.12518,
+    "lng": 79.738023,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK05867",
+    "name": "Mr. S. Thangam",
+    "address": "32/3, West Face, GF, Valiya street Poraiyaru Tharangampadi nagai, Nagapattinam",
+    "pin": "609307",
+    "lat": 11.024304,
+    "lng": 79.835135,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK06325",
+    "name": "Mr.D. Tamizhvalavan",
+    "address": "403, West facing, GF, Main Road, Nagapattinam",
+    "pin": "609307",
+    "lat": 11.025499,
+    "lng": 79.836042,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK24262",
+    "name": "Vijayajanaki",
+    "address": "No. 32/3, ST-6, Ground Floor, Valiyar Street, Poraiyar, Tharangambadi Taluk, Mayiladuthurai",
+    "pin": "609307",
+    "lat": 11.024947,
+    "lng": 79.835061,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK04368",
+    "name": "Kesavan",
+    "address": "No.3/1345-2, Shop No.1, Ground Floor, Nehruji Road, Sembanarkoil Tranquobar, Nagapattinam",
+    "pin": "609309",
+    "lat": 11.052477,
+    "lng": 79.75481,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK07918",
+    "name": "Senthil Kumar",
+    "address": "New No.5/27,Old No.5/9A,Ground Floor,Main Road,Thirukadaiyur,, Nagapattinam",
+    "pin": "609311",
+    "lat": 10.920646,
+    "lng": 79.833479,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK14255",
+    "name": "Sai Krishnan Sekar",
+    "address": "No.5/54/A, West Faced Shop, Shop No.3, Ground Floor, Lakshmi Complex, Main Road, Thirukadaiyur, Thar, Mayiladuthurai",
+    "pin": "609311",
+    "lat": 10.920458,
+    "lng": 79.833624,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK15717",
+    "name": "Divya R",
+    "address": "No.339/3, Ground Floor,MainRoad, Salai Street, Kollumangudi, Agrakaduvangudi, Kaduvangudi, Nanni, Thiruvarur",
+    "pin": "609403",
+    "lat": 10.935064,
+    "lng": 79.654516,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK15161",
+    "name": "Selvi Ganesan",
+    "address": "No. 8/43, South Faced Shop, Ground Floor, Thiruvarur Road, Manganallur, Mayiladuthurai",
+    "pin": "609404",
+    "lat": 11.032113,
+    "lng": 79.646825,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK22423",
+    "name": "K Selvi",
+    "address": "No. 8/21/1, Shop No.2 From East, South Face Shop G F, STR Complex, Thiruvarur Road Manganallur, Mayiladuthurai",
+    "pin": "609404",
+    "lat": 11.033081,
+    "lng": 79.647605,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK15819",
+    "name": "Karthiga S",
+    "address": "Door No.30/1,West FacingShop, Ground Floor, ST- 3, Mariamman Kovil Street, Main Road, Peralam, Nann, Thiruvarur",
+    "pin": "609405",
+    "lat": 10.943604,
+    "lng": 79.653917,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK19459",
+    "name": "Kumaresan K",
+    "address": "Door No-3/294, Shop No-01 From East, South Facing , Ground Floor, Eravancheri Main Road, Manavalanal, Thiruvarur",
+    "pin": "609501",
+    "lat": 10.86459,
+    "lng": 79.552893,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK17330",
+    "name": "Jayalakshmi A",
+    "address": "Door No. 585, East FacingShop ,Shop No.2,Ground Floor, Main Road, Poonthottam, Agarathirumaala, Thiruvarur",
+    "pin": "609503",
+    "lat": 10.912758,
+    "lng": 79.646056,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK25132",
+    "name": "Tamilarasi Baskar",
+    "address": "Door No. 1/66/2, Shop No.2 From South, West Facing, Ground Floor, Thiruvarur Main Road, Poonthottam,",
+    "pin": "609503",
+    "lat": 10.913568,
+    "lng": 79.645273,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK03029",
+    "name": "K. Koumaravelou",
+    "address": "No 22 Neelakedangu Street Karaikal \u2013 609 602",
+    "pin": "609602",
+    "lat": 10.967895,
+    "lng": 79.792713,
+    "phone": "",
+    "state": "Puducherry"
+  },
+  {
+    "kendra_code": "PMBJK11785",
+    "name": "Selvamagan K",
+    "address": "Old No 24, New No 30, South Street, Kovilpathu, Karaikal",
+    "pin": "609602",
+    "lat": 10.968807,
+    "lng": 79.793068,
+    "phone": "",
+    "state": "Puducherry"
+  },
+  {
+    "kendra_code": "PMBJK16005",
+    "name": "Kulavilakku P",
+    "address": "113, Kamarajar Salai, Karaikal",
+    "pin": "609602",
+    "lat": 10.968062,
+    "lng": 79.793019,
+    "phone": "",
+    "state": "Puducherry"
+  },
+  {
+    "kendra_code": "PMBJK11744",
+    "name": "Geetha Senthilmurugan",
+    "address": "48, South Street, Thirunallar, Karaikal",
+    "pin": "609607",
+    "lat": 10.929916,
+    "lng": 79.774505,
+    "phone": "",
+    "state": "Puducherry"
+  },
+  {
+    "kendra_code": "PMBJK20763",
+    "name": "Renugadevi E",
+    "address": "No. 49/3, Shop No.2 From East, North Facing, Ground Floor, Main Road, Kollaapuram, nannilam Taluk, Thiruvarur",
+    "pin": "609608",
+    "lat": 10.953046,
+    "lng": 79.702405,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK05799",
+    "name": "Mr. S. Presenna",
+    "address": "584, BHARATHYAR ROAD, KEEZHAKASAKUDI, KARAIKAL, PUDUCHERRY",
+    "pin": "609609",
+    "lat": 10.977009,
+    "lng": 79.830178,
+    "phone": "",
+    "state": "Puducherry"
+  },
+  {
+    "kendra_code": "PMBJK18198",
+    "name": "Anithajothi",
+    "address": "No.1/83a,Shop No.1 From West , South Facing , Ground Floor, SouthStreet, Thiurmarugal, Nagapattinam",
+    "pin": "609702",
+    "lat": 10.882764,
+    "lng": 79.745301,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK20694",
+    "name": "Anitha Jothi",
+    "address": "No-98, ST-2, Facing North (Shop No 4 From West), Ground Floor, Main Road, Thittachery, Nagapattinam",
+    "pin": "609703",
+    "lat": 10.83142,
+    "lng": 79.808937,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK05342",
+    "name": "Mr. S. Swaminathan",
+    "address": "NO.13, NORTH SIDE, GROUND FLOOR,METTU STREET, KUTTALAM, NAGAPATTINAM, TAMIL NADU",
+    "pin": "609801",
+    "lat": 11.077967,
+    "lng": 79.555959,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK14924",
+    "name": "Mala Jagatheesan",
+    "address": "No. 90 A1, ST-9,Ground Floor, Mela Salai East, Kuttalam, Kuthalam Taluk, Mayiladuthurai",
+    "pin": "609801",
+    "lat": 11.078984,
+    "lng": 79.555651,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK21621",
+    "name": "Seetha",
+    "address": "No-613/1, Shop No-01 From East North Facing Ground Floor Main Road Narasinganpettai Thiruvidaimaruth, Thanjavur",
+    "pin": "609802",
+    "lat": 11.040383,
+    "lng": 79.499007,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK11956",
+    "name": "Prabha Ramakrishnan",
+    "address": "Door No 99, South Facing, Ground Floor, Salai Street, Vanathirajapuram Main Road, Vanadirajapuram Po, Mayiladuthurai",
+    "pin": "609806",
+    "lat": 11.082338,
+    "lng": 79.604143,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK05703",
+    "name": "Mrs. M. Andal",
+    "address": "NO 295, GROUND FLOOR, SIVAN THERKKU VEETHI PANDANALLUR,, Thanjavur",
+    "pin": "609807",
+    "lat": 11.106577,
+    "lng": 79.465247,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK13861",
+    "name": "Maheswran N",
+    "address": "Door No-59/5, South Facing, Ground Floor. Main Road, Thiruvalangadu, Kuthalam Taluk, Mayiladuthurai",
+    "pin": "609810",
+    "lat": 11.047258,
+    "lng": 79.527712,
+    "phone": "",
+    "state": "Tamil Nadu"
+  },
+  {
+    "kendra_code": "PMBJK22144",
+    "name": "Dhandapani P",
+    "address": "No. 5/60/2, South Facing Shop, Ground Floor, Main Road, Thiruvalangadu, Kuthalam Taluk, Mayiladuthurai",
+    "pin": "609810",
+    "lat": 11.046044,
+    "lng": 79.527535,
+    "phone": "",
     "state": "Tamil Nadu"
   }
 ]

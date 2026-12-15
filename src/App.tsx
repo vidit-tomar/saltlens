@@ -1,4 +1,4 @@
-import { RotateCcw } from 'lucide-react';
+import { ArrowLeft, RotateCcw } from 'lucide-react';
 import { useCallback, useEffect, useState } from 'react';
 import { normalizeMedicine } from '../shared/normalizer.ts';
 import type {
@@ -8,16 +8,17 @@ import type {
   VerifiedMedicineInput,
 } from '../shared/types.ts';
 import { CounterSlipModal } from './components/CounterSlipModal.tsx';
-import { KendraMap } from './components/KendraMap.tsx';
+import { KendraLocator } from './components/KendraLocator.tsx';
 import { RedactCanvas } from './components/RedactCanvas.tsx';
 import { ReportView } from './components/ReportView.tsx';
 import { SaltLensLogo } from './components/SaltLensLogo.tsx';
-import { UploadHome } from './components/UploadHome.tsx';
+import { UploadHome, type OpenKendraParams } from './components/UploadHome.tsx';
 import { VerifyList, type EditableMedicineDraft } from './components/VerifyList.tsx';
 import { I18nProvider, useI18n } from './i18n/useI18n.ts';
 import type { KendraWithDistance } from './lib/geo.ts';
+import { resolveTurnstileSiteKey } from './lib/turnstileClient.ts';
 
-type Screen = 'home' | 'redact' | 'verify' | 'report';
+type Screen = 'home' | 'redact' | 'verify' | 'report' | 'kendras';
 
 interface RuntimeConfig {
   dataAsOn: string;
@@ -72,16 +73,20 @@ function searchBrandsToDrafts(brands: SearchBrandResult[]): EditableMedicineDraf
 function SaltLensShell() {
   const { lang, setLang, t } = useI18n();
   const [screen, setScreen] = useState<Screen>('home');
-  const [config, setConfig] = useState<RuntimeConfig>({
+  const [config, setConfig] = useState<RuntimeConfig>(() => ({
     dataAsOn: '2026-12-13',
-    turnstileSiteKey: '',
+    turnstileSiteKey: resolveTurnstileSiteKey({
+      viteSiteKey: import.meta.env.VITE_TURNSTILE_SITE_KEY,
+      isDev: import.meta.env.DEV,
+    }),
     localMode: false,
-  });
+  }));
 
   const [selectedFile, setSelectedFile] = useState<File | null>(null);
   const [drafts, setDrafts] = useState<EditableMedicineDraft[]>([]);
   const [report, setReport] = useState<LookupResponse | null>(null);
   const [nearestKendra, setNearestKendra] = useState<KendraWithDistance | null>(null);
+  const [kendraLaunch, setKendraLaunch] = useState<OpenKendraParams>({});
   const [slipOpen, setSlipOpen] = useState(false);
 
   useEffect(() => {
@@ -92,7 +97,11 @@ function SaltLensShell() {
         if (!cancelled && data) {
           setConfig({
             dataAsOn: data.dataAsOn || '2026-12-13',
-            turnstileSiteKey: data.turnstileSiteKey || '',
+            turnstileSiteKey: resolveTurnstileSiteKey({
+              viteSiteKey: import.meta.env.VITE_TURNSTILE_SITE_KEY,
+              runtimeSiteKey: data.turnstileSiteKey,
+              isDev: import.meta.env.DEV,
+            }),
             localMode: Boolean(data.localMode),
           });
         }
@@ -109,6 +118,7 @@ function SaltLensShell() {
     setSelectedFile(null);
     setDrafts([]);
     setReport(null);
+    setKendraLaunch({});
     setSlipOpen(false);
     setScreen('home');
   };
@@ -153,7 +163,7 @@ function SaltLensShell() {
             </span>
           </button>
 
-          {screen !== 'home' && (
+          {screen !== 'home' && screen !== 'kendras' && (
             <nav
               aria-label="Progress"
               className="hidden items-center gap-1 rounded-full bg-[#E6DAC4] p-1 ring-1 ring-[#D8C9B0] md:flex"
@@ -240,7 +250,30 @@ function SaltLensShell() {
               setDrafts(searchBrandsToDrafts(brands));
               setScreen('verify');
             }}
+            onOpenKendras={(params) => {
+              setKendraLaunch(params ?? {});
+              setScreen('kendras');
+            }}
           />
+        )}
+
+        {screen === 'kendras' && (
+          <div className="space-y-4">
+            <div className="flex items-center justify-between">
+              <button
+                type="button"
+                onClick={() => setScreen('home')}
+                className="inline-flex items-center gap-1.5 rounded-lg border border-[#DDD0BA] bg-[#FAF5EB] px-3 py-1.5 text-xs font-semibold text-[#241F19] shadow-2xs transition hover:border-[#CBBBA0] hover:bg-[#F1E8D7]"
+              >
+                <ArrowLeft className="h-3.5 w-3.5" />
+                <span>{t.app.back}</span>
+              </button>
+            </div>
+            <KendraLocator
+              initialPin={kendraLaunch.initialPin}
+              initialCoords={kendraLaunch.initialCoords}
+            />
+          </div>
         )}
 
         {screen === 'redact' && selectedFile && (
@@ -277,12 +310,12 @@ function SaltLensShell() {
               report={report}
               onOpenSlip={() => setSlipOpen(true)}
               onJumpToKendras={() => {
-                document.getElementById('kendra-map-section')?.scrollIntoView({
+                document.getElementById('kendra-locator-section')?.scrollIntoView({
                   behavior: 'smooth',
                 });
               }}
             />
-            <KendraMap items={report.items} onNearestChange={handleNearestChange} />
+            <KendraLocator onNearestChange={handleNearestChange} />
           </div>
         )}
         </div>

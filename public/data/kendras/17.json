@@ -1,0 +1,832 @@
+[
+  {
+    "kendra_code": "PMBJK00803",
+    "name": "Vikas Thaper",
+    "address": "Jan Aushadhi Store Indra Gandhi Medical College Hospital (IGMC), Shimla",
+    "pin": "171001",
+    "lat": 31.101541,
+    "lng": 77.174722,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK03525",
+    "name": "Inder Dev",
+    "address": "Civil Hospital Thoeg Dist. Shimla",
+    "pin": "171001",
+    "lat": 31.101329,
+    "lng": 77.174423,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK05890",
+    "name": "Manoj Kumar",
+    "address": "Ground Floor, New Building, Near DDU Canteen, DDUZH, Shimla",
+    "pin": "171001",
+    "lat": 31.102339,
+    "lng": 77.175021,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK07140",
+    "name": "Hari Chand",
+    "address": "Kheneridail Builing, near KNH Hospital, Shimla",
+    "pin": "171001",
+    "lat": 31.101274,
+    "lng": 77.174372,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK20303",
+    "name": "Manthan Sharma",
+    "address": "Civil Hospital Chopal Tehsil: CHO, Shimla",
+    "pin": "171211",
+    "lat": 31.174137,
+    "lng": 77.377281,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK05841",
+    "name": "Dharam Parkash Sharma",
+    "address": "MGMSC Hospital, Khneri, Shimla",
+    "pin": "172001",
+    "lat": 31.42422,
+    "lng": 77.687377,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK06534",
+    "name": "Sushma Sharma",
+    "address": "Regional Hospital, Reckong Peo, Kinnaur",
+    "pin": "172107",
+    "lat": 31.536473,
+    "lng": 78.257956,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK24544",
+    "name": "Varun Chopra",
+    "address": "Shiv Shakti Niwas Below Regional Hospital Reckong PEO Tehsil Kalpa, Kinnaur",
+    "pin": "172107",
+    "lat": 31.536431,
+    "lng": 78.258058,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK00808",
+    "name": "Pradhan Mantri Bhartiya Jan Aushadhi Kendra",
+    "address": "Behind Dist Hospital, Solan",
+    "pin": "172212",
+    "lat": 32.045369,
+    "lng": 78.160995,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK06653",
+    "name": "Rahul Garg",
+    "address": "Near Yashwant Chowk, Mall Road, Sirmaur",
+    "pin": "173001",
+    "lat": 30.641968,
+    "lng": 77.322083,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK07119",
+    "name": "Devender Kumar Sharma",
+    "address": "VPO Sangrah, Tehsil Sangrah, Sirmaur",
+    "pin": "173023",
+    "lat": 30.730519,
+    "lng": 77.397895,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK15261",
+    "name": "Dinesh Kumar",
+    "address": "Hospital Road, V.P.O. Rajpur, Tehsil Paonta Sahib, Sirmour, Sirmaur",
+    "pin": "173025",
+    "lat": 30.554523,
+    "lng": 77.525168,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK21558",
+    "name": "Raksha kumari",
+    "address": "Near CHC Haripurdhar Tehsil Sangrah Tehsil: REN, Sirmaur",
+    "pin": "173032",
+    "lat": 30.813643,
+    "lng": 77.298195,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK02765",
+    "name": "Pritam Devi",
+    "address": "Sai Road Baddi Tehsil Baddi Dist Solan Himachal Pradesh 173205",
+    "pin": "173205",
+    "lat": 30.910099,
+    "lng": 77.051115,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK24323",
+    "name": "Neetu Pal",
+    "address": "SCO 01 Behind Himuda Commercial Complex Phase-1 Housing Board Colony Baddi, Tehsil: BAD, Solan",
+    "pin": "173205",
+    "lat": 30.909105,
+    "lng": 77.051131,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK12344",
+    "name": "Pradeep Chaudhary",
+    "address": "Thakur Niwas, Near CH Kunihar, Tehsil Arki, Solan",
+    "pin": "173207",
+    "lat": 30.960483,
+    "lng": 77.073483,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK25282",
+    "name": "Tejinder Kumar Yadav",
+    "address": "Matloob Hussain Building, Main Chowk, Chambaghat, Solan",
+    "pin": "173212",
+    "lat": 30.904749,
+    "lng": 77.098473,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK12110",
+    "name": "Hemant Kumar (Secretary)",
+    "address": "Village Chamian, P.O. Jubbar, Tehsil Kasauli, Solan",
+    "pin": "173225",
+    "lat": 30.915486,
+    "lng": 77.052731,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK12342",
+    "name": "Kuldeep Sharma",
+    "address": "Village Parow, P.O. Dharampur, Near Community Health Center Dhar Ki Ber, Tehsil Kasauli, Solan",
+    "pin": "173225",
+    "lat": 30.914678,
+    "lng": 77.052533,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK06267",
+    "name": "Kamal Kant Gautam",
+    "address": "Shop NO.19, Marketing Committee Complex near Bus Stand, Sadar, Bilaspur",
+    "pin": "174001",
+    "lat": 31.326237,
+    "lng": 76.77744,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK09851",
+    "name": "Dinesh Kumar Verma (Medical Superintendent Aiims)",
+    "address": "B-Block (OPD), Basement-1, AIIMS, Bilaspur",
+    "pin": "174001",
+    "lat": 31.32586,
+    "lng": 76.778597,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK15984",
+    "name": "Dinesh Kumar Verma",
+    "address": "First Floor OPD Block - B AIIMS Bilaspur",
+    "pin": "174001",
+    "lat": 31.325963,
+    "lng": 76.778341,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK00790",
+    "name": "Nitin Bhardwaj",
+    "address": "Shop No 41 Near CHC VPO Ghumarwin Tehsil, Bilaspur",
+    "pin": "174021",
+    "lat": 31.454914,
+    "lng": 76.697482,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK08933",
+    "name": "Shanti Malik",
+    "address": "Shop No. 5, R.N. Enclave, Near Bhatoli College, Ajouli, Una",
+    "pin": "174301",
+    "lat": 31.360332,
+    "lng": 76.332741,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK19992",
+    "name": "Som Nath Lath",
+    "address": "Situated at Adjoining CHC Dhusara, Tehsil Amb, Una",
+    "pin": "174302",
+    "lat": 31.559837,
+    "lng": 76.214365,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK00809",
+    "name": "Vivek Agarwal",
+    "address": "Jan Aushadhi Generic Drug Store Civil Hospital, Una",
+    "pin": "174303",
+    "lat": 31.502719,
+    "lng": 76.267512,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK10471",
+    "name": "Narinder Raizada",
+    "address": "Malahat Nagar, Una",
+    "pin": "174303",
+    "lat": 31.503609,
+    "lng": 76.267307,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK15390",
+    "name": "Anuradha",
+    "address": "Opposite Govt. Hospital Barsar, PO & Tehsil Brasar, Hamirpur",
+    "pin": "174305",
+    "lat": 31.506924,
+    "lng": 76.47589,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK09044",
+    "name": "Dharam Singh Verma",
+    "address": "Zonal Hospital, Mandi",
+    "pin": "175001",
+    "lat": 31.706206,
+    "lng": 76.92795,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK18158",
+    "name": "Rajeev Kumar",
+    "address": "V.P.O. Bari Gumanu Tehsil Sadar, Mandi",
+    "pin": "175001",
+    "lat": 31.706547,
+    "lng": 76.927921,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK18579",
+    "name": "Lalit Kumar",
+    "address": "VPO Bijni, Tehsil: SAD, Mandi",
+    "pin": "175001",
+    "lat": 31.706009,
+    "lng": 76.927675,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK05259",
+    "name": "Amit Kumar Saini",
+    "address": "Lower Bhojpur Sunder Nagar Bhojpur/ropa Mandi Himachal Pradesh",
+    "pin": "175002",
+    "lat": 31.584472,
+    "lng": 76.887515,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK23461",
+    "name": "Deep Kumari",
+    "address": "VPO Ratti, Tehsil Balh, Mandi",
+    "pin": "175008",
+    "lat": 31.603726,
+    "lng": 76.885888,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK23324",
+    "name": "Dushyant Kumar",
+    "address": "Civil Hospital Karsog Tehsil: Kar, Mandi",
+    "pin": "175011",
+    "lat": 31.375124,
+    "lng": 77.263415,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK04055",
+    "name": "Vinod Kumar/Ramesh Kumar",
+    "address": "Opp. Punjab and Sindh Bank Bhangrotu, Tehsil- Balh, Mandi",
+    "pin": "175021",
+    "lat": 31.688971,
+    "lng": 76.929641,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK06350",
+    "name": "Devender Kumar Sharma",
+    "address": "SLBSGMC&H, Ner Chowk, Mandi",
+    "pin": "175021",
+    "lat": 31.689274,
+    "lng": 76.929615,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK14221",
+    "name": "Rajeev Kumar",
+    "address": "Near SLBSGMC & H Mandi At Nerchowk, Balh Mandi",
+    "pin": "175021",
+    "lat": 31.688236,
+    "lng": 76.929121,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK00802",
+    "name": "Vinod Kumar",
+    "address": "H no 166 ward No 5 Near Civil Hospital Sarkaghat, Mandi",
+    "pin": "175024",
+    "lat": 31.692077,
+    "lng": 76.742727,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK09709",
+    "name": "Rakesh Kumar",
+    "address": "Near Post Office Chauntra, Chauntra, Joginder Nagar, Mandi",
+    "pin": "175032",
+    "lat": 31.731936,
+    "lng": 76.91671,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK12527",
+    "name": "Sonal",
+    "address": "Near C.H. Baldwara, Tehsil Baldwara, Distt. Mandi H.P.",
+    "pin": "175033",
+    "lat": 31.68974,
+    "lng": 76.910137,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK11413",
+    "name": "Tinku Kumar",
+    "address": "V.P.O.- Nihri, Near CHC Nihri, Mandi",
+    "pin": "175038",
+    "lat": 31.293738,
+    "lng": 77.125561,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK19108",
+    "name": "Dimple Kumari",
+    "address": "Manav Clinic Vpo Chailchowk, Teh Chachyot, Tehsil: Cha, Mandi",
+    "pin": "175045",
+    "lat": 31.509821,
+    "lng": 76.987077,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK00798",
+    "name": "Pawan",
+    "address": "Jan Aushadhi Store Zonal Hospital, Kullu",
+    "pin": "175101",
+    "lat": 31.963624,
+    "lng": 77.114286,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK13702",
+    "name": "Rahul Thakur",
+    "address": "VPO Rasion, Tehsil and District Kullu",
+    "pin": "175128",
+    "lat": 32.030725,
+    "lng": 77.111665,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK06581",
+    "name": "Sangeeta Anand",
+    "address": "Lower Keylong, P.O. Keylong, Lahul And Spiti",
+    "pin": "175132",
+    "lat": 32.562638,
+    "lng": 77.030797,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK00794",
+    "name": "Kishore Kumar Rana",
+    "address": "Jan Aushadhi Store Zonal Hospital Dr RPGMCT, Kangra",
+    "pin": "176001",
+    "lat": 32.110619,
+    "lng": 76.264015,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK03175",
+    "name": "Kishor Kumar",
+    "address": "Near Main Gate Opp SBI Bank DrRPGMC Tanda Tehsil Nagrota Bagwan DistKangra",
+    "pin": "176001",
+    "lat": 32.111368,
+    "lng": 76.263124,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK16897",
+    "name": "Vipan Kumar",
+    "address": "VPO & Tehsil Jawali, Teh. Jawali, Kangra",
+    "pin": "176023",
+    "lat": 32.129733,
+    "lng": 76.020461,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK11414",
+    "name": "Ranvir Singh",
+    "address": "Village Dhameta, Kangra",
+    "pin": "176025",
+    "lat": 32.093829,
+    "lng": 75.925287,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK00797",
+    "name": "Aman Sharma",
+    "address": "Civil Hospital, Kangra",
+    "pin": "176031",
+    "lat": 31.877534,
+    "lng": 76.307292,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK17130",
+    "name": "Kamini Sharma",
+    "address": "Khasra No. 738, VPO Jawalamukhi, Tehsil Jawalamukhi, Kangra",
+    "pin": "176031",
+    "lat": 31.877506,
+    "lng": 76.307353,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK03070",
+    "name": "Vyom Dutt",
+    "address": "villGaloti PostAnd Tehsil Khundain Dist Kangra Himachal pradesh",
+    "pin": "176032",
+    "lat": 31.834959,
+    "lng": 76.399349,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK19123",
+    "name": "Prince",
+    "address": "Situated Inside The Bijhari Co Operative Agricultural Service Society Limited at VPO Bijhari Teh. Dh, Hamirpur",
+    "pin": "176040",
+    "lat": 31.63955,
+    "lng": 76.530876,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK21883",
+    "name": "Anuradha",
+    "address": "Near ECHS Polyclinic Bhoranj Tehsil: BHO, Hamirpur",
+    "pin": "176045",
+    "lat": 31.636612,
+    "lng": 76.645326,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK12445",
+    "name": "Meena Kumari",
+    "address": "Near Toll Tax Barrior Yol Cantt Tehsil, Dharamshala, Kangra",
+    "pin": "176052",
+    "lat": 32.163011,
+    "lng": 76.404201,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK11411",
+    "name": "Pankaj Kumar",
+    "address": "Near Civil HospitalFirst Floor Shop No. 5, Kangra",
+    "pin": "176053",
+    "lat": 32.092157,
+    "lng": 75.94621,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK15787",
+    "name": "Bipan Kumar",
+    "address": "Gopalpur Market, PO Gopalpur, Tehsil Palampur, Kangra",
+    "pin": "176059",
+    "lat": 32.126671,
+    "lng": 76.470483,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK05205",
+    "name": "Mrs. Preeti Gupta",
+    "address": "Bharmat, P.O. Bnuri, Block Shawarna, Tehsil Palampur, Kangra, Himachal Pradesh",
+    "pin": "176061",
+    "lat": 32.109585,
+    "lng": 76.537093,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK06368",
+    "name": "Dimple Kumari",
+    "address": "Vill. Bhagaur, P.O. Ghallour, Tehsil- Jawlamukhi, Kangra",
+    "pin": "176066",
+    "lat": 31.829364,
+    "lng": 76.278223,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK03916",
+    "name": "Hitesh Rana",
+    "address": "CHC Jaisinghpur, Kangra",
+    "pin": "176095",
+    "lat": 31.945487,
+    "lng": 76.591864,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK17798",
+    "name": "Kshem Chander",
+    "address": "Co The Kahnphat CAS VPO Dheera Tehsil Dheera, Kangra",
+    "pin": "176101",
+    "lat": 32.017556,
+    "lng": 76.438837,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK11265",
+    "name": "Sarla Devi",
+    "address": "Main Bus Stand Jassur Tehsil, Kangra",
+    "pin": "176201",
+    "lat": 32.235547,
+    "lng": 75.838013,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK25407",
+    "name": "Savitri Devi",
+    "address": "Near Civil Hospital Nurpur Chougan Tehsil: Nur, Kangra",
+    "pin": "176202",
+    "lat": 32.3213,
+    "lng": 75.896194,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK00795",
+    "name": "Vivek Kumar",
+    "address": "Jan Aushadhi Store Zonal Hospital Dharamshala, Kangra",
+    "pin": "176215",
+    "lat": 32.213483,
+    "lng": 76.322468,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK08379",
+    "name": "Naetik Tandon (Director, Jan Swasthya Technologies",
+    "address": "At Saya Medicine Delivery Store C/O Jan Swasthya Technologies Pvt. Ltd. Khara Danda Road, Kangra",
+    "pin": "176215",
+    "lat": 32.214389,
+    "lng": 76.321658,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK00792",
+    "name": "Isha Bharti",
+    "address": "Inside Pandit Jawahar Lal Nehru Govt Medical College & Hospital, Chamba",
+    "pin": "176310",
+    "lat": 32.557937,
+    "lng": 76.124023,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK04264",
+    "name": "Puneet Puri",
+    "address": "Back Of OPD Block Near Blood Bank Of Pandit Jawahar Lal Nehru Tehsil And Distt. Chamba",
+    "pin": "176310",
+    "lat": 32.557256,
+    "lng": 76.12461,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK06719",
+    "name": "Mehboob",
+    "address": "VPO. Tissa, Tehsil. Churah, Chamba",
+    "pin": "176316",
+    "lat": 32.868992,
+    "lng": 76.150609,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK24951",
+    "name": "Pomila Rana",
+    "address": "In The Building Of Sh Prem Lal Situated At Vpo Tissa Tehsil Churah, Chamba",
+    "pin": "176316",
+    "lat": 32.868578,
+    "lng": 76.150521,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK11412",
+    "name": "Sunita Devi",
+    "address": "PO & Tehsil Indora, Kangra",
+    "pin": "176401",
+    "lat": 32.128651,
+    "lng": 75.693234,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK00793",
+    "name": "Ashwani Kumar",
+    "address": "Jan Aushadhi Store Regional Hospital, Hamirpur",
+    "pin": "177001",
+    "lat": 31.678581,
+    "lng": 76.518814,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK16260",
+    "name": "Anjna Kumari",
+    "address": "Ward No. 05, Near Radha Swami Satsang Bhawan, Lower Bazar, Hamirpur",
+    "pin": "177001",
+    "lat": 31.678896,
+    "lng": 76.519578,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK12274",
+    "name": "Ashok Kumar",
+    "address": "Near P.O. Kuthera VPO Kuthera, Hamirpur",
+    "pin": "177020",
+    "lat": 31.688951,
+    "lng": 76.503037,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK20526",
+    "name": "Sanjeev Kumar",
+    "address": "Vill Chahar Near Civil Hospital Tauni Devi, Hamirpur",
+    "pin": "177023",
+    "lat": 31.639077,
+    "lng": 76.60443,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK04838",
+    "name": "Jyoti Prakash Sharma",
+    "address": "Near Jolsappar, Tehsil Nadaum Distt. Hamirpur",
+    "pin": "177048",
+    "lat": 31.712207,
+    "lng": 76.456751,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK15089",
+    "name": "Neelam Kumari",
+    "address": "Shop No. 7, Bus Stand Dehra,, Kangra",
+    "pin": "177101",
+    "lat": 32.003432,
+    "lng": 76.176354,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK09395",
+    "name": "Sonika Prashar",
+    "address": "VPO Dadasiba, Kangra",
+    "pin": "177106",
+    "lat": 31.863948,
+    "lng": 76.179107,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK08448",
+    "name": "Sanjay Prashar",
+    "address": "Shop of Deshraj S/O Ranjit Singh, Near BPO Office, Kangra",
+    "pin": "177107",
+    "lat": 31.822433,
+    "lng": 76.211635,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK08397",
+    "name": "Rajeev Kumar",
+    "address": "Maain Bus Stand Chintapurni, Una",
+    "pin": "177110",
+    "lat": 31.821296,
+    "lng": 76.08027,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK16273",
+    "name": "Shivani Thakur",
+    "address": "Near Radha Swami Satsang, Tehsil Amb, Una",
+    "pin": "177203",
+    "lat": 31.689014,
+    "lng": 76.118728,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK16839",
+    "name": "Neetu Bala",
+    "address": "Opp. SDM Office Mubarakpur Road, Una",
+    "pin": "177203",
+    "lat": 31.690247,
+    "lng": 76.118437,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK06911",
+    "name": "Anil Kumar",
+    "address": "CHC Daulatpur, Una",
+    "pin": "177204",
+    "lat": 31.778381,
+    "lng": 76.00881,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  },
+  {
+    "kendra_code": "PMBJK16828",
+    "name": "Neeraj Kumar",
+    "address": "Vill. Rahjol, P.O. Tal, Hamirpur",
+    "pin": "177401",
+    "lat": 31.624938,
+    "lng": 76.58718,
+    "phone": "",
+    "state": "Himachal Pradesh"
+  }
+]
