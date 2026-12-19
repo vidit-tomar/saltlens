@@ -595,7 +595,17 @@ export function UploadHome({
           <p>
             {t.home.attributionPrefix} | {t.home.asOn} {dataAsOn}
           </p>
-          <p>{t.home.developedBy}</p>
+          <p className="flex flex-wrap items-center justify-center gap-x-1.5">
+            <span>{t.home.developedByPrefix}</span>
+            <a
+              href="https://vidittomar.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-[#1B5E53] underline decoration-[#1B5E53]/60 underline-offset-2 transition hover:text-[#144940] hover:decoration-[#144940]"
+            >
+              Vidit Tomar
+            </a>
+          </p>
         </div>
       </footer>
     </div>
